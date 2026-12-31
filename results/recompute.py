@@ -446,4 +446,27 @@ for nm, w in ([(k, (90, 15360, 0, 3600, 0)) for k in ("默认内核", "第 1 次
     v = [r for r in FN if r["kernel"] == nm]; marks = [o for r in v for o in r["ok"]]
     say(f"{nm}：用例数、启动次数、输出与第一次不同、判分次数、不合格", (len({r["case"] for r in v}), sum(r["launches"] for r in v), sum(len(r["changed"]) for r in v), len(marks), marks.count(False)), w)
 
+print("十七、Lean 解码内核的两种修改（num_warps 由 4 改为 8，num_stages 由 2 改为 1），12 种负载，每种 15 轮；比较对象是回退内核，它与自身比较偏离 1 超过 2% 的负载不计")
+W8, S1 = "lean_n128_w8_x1", "lean_s1"
+
+
+def fixes(pat):
+    """一次开机 → {负载: {改法: (相对回退内核的速度, 误差之比)}}，另有回退内核与自身之比、原内核的报错"""
+    out = {}
+    for r in lines(pat):
+        a = r["arms"]; m = lambda k: statistics.median(a[k]["raw"])
+        out[r["cell"]] = dict({k: (m("grouped") / m(k), a[k]["rmse"] / a["grouped"]["rmse"]) for k in (W8, S1) if a.get(k, {}).get("start")}, 自比=m("grouped") / m("grouped_again"), 原=a["lean_orig"])
+    return out
+
+
+LX = {1: fixes("boot1-leanfix-*/leanfix.jsonl"), 3: fixes("boot3-leanfix-*/leanfix.jsonl")}; count = lambda n: {c: v for c, v in LX[n].items() if abs(v["自比"] - 1) <= 0.02}
+for n in LX: say(f"第 {n} 次开机：负载数；原内核启动失败、报错为需求 66,560 字节和上限 65,536 字节的负载数", (len(LX[n]), sum(need(v["原"]) == (66560, 65536) for v in LX[n].values())), (12, 12))
+for n, k, w in ((1, W8, (12, 10, 0.51, 0.75, (1.06, 1.09))), (3, W8, (11, 10, 0.50, 0.75, (1.07,))), (3, S1, (11, 10, 0.49, 0.73, (1.05,)))):
+    x = sorted(v[k][0] for v in count(n).values()); slow = [y for y in x if y < 1]
+    say(f"第 {n} 次开机，{'num_warps 8' if k == W8 else 'num_stages 1'}：有效负载数、慢于回退内核的负载数、这些负载的最低和最高倍数、其余负载的倍数", (len(x), len(slow), round(slow[0], 2), round(slow[-1], 2), tuple(round(y, 2) for y in x if y >= 1)), w)
+say("第 3 次开机，两种修改的误差与回退内核之比，最小值和最大值", tuple(round(f(v[k][1] for v in LX[3].values() for k in (W8, S1)), 2) for f in (min, max)), (1.0, 1.02))
+say("num_warps 8 在两次开机中相差的最大百分比", round(100 * max(abs(v[W8][0] / LX[1][c][W8][0] - 1) for c, v in count(3).items() if c in count(1)), 1), 1.6)
+T4 = {"b1x65536": ((0.53, 0.51), (0.75, 0.73), (0.53, 0.51)), "b16x8192": ((0.65, 0.63), (0.57, 0.55), (0.66, 0.63)), "b16mix1k-16k": ((0.55, 0.55), (0.50, 0.49), (0.56, 0.55)), "b64x4096": (None, (0.64, 0.61), (1.07, 1.05))}
+for load_, w in T4.items(): say(f"第 3 次开机，负载 {load_}，16/8、28/4、32/8 头：num_warps 8 和 num_stages 1 的倍数，不计的写 None", tuple(tuple(round(v[k][0], 2) for k in (W8, S1)) if (v := count(3).get(f"{h}-{load_}")) else None for h in ("16x8", "28x4", "32x8")), w)
+
 print("\n" + (f"有 {bad} 个数字与说明不一致" if bad else "以上数字全部与说明一致")); sys.exit(bool(bad))

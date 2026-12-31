@@ -2,7 +2,7 @@
 """优化任务更换开机后的复测：从封存的原始记录计算，填进两份 README 标好的位置。只需要 Python，不需要显卡，不使用本仓库的其他代码。
 
   python results/agent/retest.py 第 2 次开机的封存目录 [第 3 次的]   给几次列几次；再运行一遍应当输出「没有变化」
-  python results/agent/retest.py                                 没有复测数据：只计算第 1 次开机，其余写「待填」
+  不给目录：只核对第 1 次开机的数字，不写任何文件
   加 --end                                                       不再复测，去掉仍然空着的列
 
 规则在 PROTOCOL.md（08:01 一条第 13 点，09:44 一条第 5 点，13:07 一条第 6 点）：每次开机都列出，不取平均，不挑选，差别大的形状逐一点名。
@@ -117,6 +117,7 @@ def each(all_):
 NAMES = [f"第 {i} 次开机" for i in range(1, 10)]
 d = json.load(open(FIRST, encoding="utf-8")); first = dict(boot=d["boot"], cells={c["case"]: cell(c, list(c["ms"])) for c in d["cells"]})
 print("第 1 次开机，从原始记录重新计算：正文中的", agree(open(os.path.join(HERE, "README.md"), encoding="utf-8").read()), "个数字全部一致")
+if not [a for a in sys.argv[1:] if a != "--end"]: sys.exit("没有给复测目录，两份 README 没有改动。用法见本文件开头。")
 all_ = [first, *boots([a for a in sys.argv[1:] if a != "--end"])]; blank = 0 if "--end" in sys.argv else max(0, 3 - len(all_)); more = all_[1:]
 one = "更换开机的复测待填。" if not more else f"重新创建云主机后又测量了 {len(more)} 次，给定形状的加速比" + ("依次为 " if len(more) > 1 else "为 ") + "；".join("、".join(f"{t[0]:.2f}" if (t := three(b, i, SEEN)) else "数据不全" for i in RUNS) for b in more) + "。"
 long = "\n".join([*total(all_, blank), *(each(all_) if more else [""]), "- 复测使用第 5 版性能测量脚本，第 1 次开机使用第 4 版并补充了一行修正，测量方法相同。本节由 [`retest.py`](retest.py) 从每一轮的原始耗时计算并填写。"])
