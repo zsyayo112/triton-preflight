@@ -1,0 +1,5 @@
+{"event": "begin", "file": "faults/cases/F08_1.py", "test": "test_vision[128]"}
+{"event": "test", "file": "faults/cases/F08_1.py", "test": "test_vision[128]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["0d6b35901d537c65"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F08_1.py", "test": "test_vision[256]"}
+{"event": "test", "file": "faults/cases/F08_1.py", "test": "test_vision[256]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["b4666d500e323f13"], "tried": [], "sec": 0.1}
+{"event": "file", "file": "faults/cases/F08_1.py", "sec": 7.8, "rss_mb": 1139}

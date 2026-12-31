@@ -1,0 +1,40 @@
+定稿 740530810acf，封存 953cde89db34，det.py 6ec219fae8e2
+[aiter] merge tuned file under model_configs/ and configs/ /opt/venv/lib/python3.12/site-packages/aiter/configs/a8w8_bpreshuffle_tuned_gemm.csv:/opt/venv/lib/python3.12/site-packages/aiter/configs/model_configs/a8w8_bpreshuffle_tuned_gemm_dsv3.csv
+[aiter] merge tuned file under model_configs/ and configs/ /opt/venv/lib/python3.12/site-packages/aiter/configs/a8w8_blockscale_tuned_gemm.csv:/opt/venv/lib/python3.12/site-packages/aiter/configs/model_configs/a8w8_blockscale_tuned_gemm_ds_v3.csv
+[aiter] merge tuned file under model_configs/ and configs/ /opt/venv/lib/python3.12/site-packages/aiter/configs/a8w8_blockscale_bpreshuffle_tuned_gemm.csv:/opt/venv/lib/python3.12/site-packages/aiter/configs/model_configs/a8w8_blockscale_bpreshuffle_tuned_gemm_dsv3.csv
+[aiter] import [module_aiter_enum] under /opt/venv/lib/python3.12/site-packages/aiter/jit/module_aiter_enum.so
+[W1231 15:13:58.332805179 Context.cpp:511] Warning: Attempting to use CK on an unsupported architecture! Cannot set backend to CK (function operator())
+PyTorch 2.10.0+rocm7.2.4.git3d3aa833，默认后端 _BlasBackend.Cublaslt；能切到 hipBLASLt：True；能用 CK：False；ROCBLAS_USE_HIPBLASLT=没设
+T=1 qkv：读一遍 62 微秒，原样 154（2.48 倍）；新核 dot 16×64×128 SK1 ROT1 4波 2级 65；垫行+Lt 117；垫行 118；Lt 154；确定性推理 180
+T=1 o：读一遍 41 微秒，原样 103（2.50 倍）；新核 mul 1×4×128 SK1 ROT0 1波 1级 45；垫行+Lt 85；垫行 85；Lt 103；确定性推理 160
+T=1 gate_up：读一遍 248 微秒，原样 558（2.25 倍）；新核 mul 1×1×1024 U8 SK1 ROT5 4波 1级 248；垫行+切16384 328；垫行+Lt+切16384 328；垫行+Lt+切12288 340；垫行+切12288 340；垫行 376
+T=1 down：读一遍 124 微秒，原样 251（2.02 倍）；新核 mul 1×4×512 SK1 ROT1 8波 1级 131；垫行+Lt 221；垫行 221；Lt 250；确定性推理 486
+    自比 [0.9997, 0.9997, 1.0042, 1.0013]，作废 0，读带宽 811.5 GB/s，{'显存最低': 1124, '核心中位': 2214, '热点最高': 55, '功耗中位': 187}
+T=8 qkv：读一遍 62 微秒，原样 155（2.50 倍）；新核 dot 16×64×128 SK1 ROT5 4波 2级 66；垫行+Lt 118；垫行 118；Lt 155；确定性推理 189
+T=8 o：读一遍 41 微秒，原样 104（2.51 倍）；新核 dot 16×16×128 SK1 ROT1 2波 2级 46；垫行 85；垫行+Lt 85；Lt 104；确定性推理 165
+T=8 gate_up：读一遍 248 微秒，原样 538（2.17 倍）；新核 dot 16×16×128 SK1 ROT5 1波 3级 256；垫行+切16384 329；垫行+Lt+切16384 329；垫行+Lt+切12288 341；垫行+切12288 341；垫行+Lt 378
+T=8 down：读一遍 124 微秒，原样 252（2.03 倍）；新核 dot 16×32×256 SK1 ROT5 2波 2级 133；垫行+Lt 222；垫行 222；Lt 252；确定性推理 527
+    自比 [1.0001, 0.9997, 0.9983, 0.9992]，作废 0，读带宽 812.1 GB/s，{'显存最低': 1124, '核心中位': 2213, '热点最高': 57, '功耗中位': 189}
+T=64 qkv：读一遍 62 微秒，原样 158（2.54 倍）；新核 dot 64×32×128 SK1 ROT1 4波 2级 76；垫行+Lt 121；垫行 122；Lt 158；确定性推理 213
+T=64 o：读一遍 41 微秒，原样 108（2.60 倍）；新核 dot 64×32×128 SK1 ROT5 4波 2级 53；垫行+Lt 85；垫行 86；Lt 108；确定性推理 185
+T=64 gate_up：读一遍 248 微秒，原样 613（2.47 倍）；新核 dot 64×64×64 SK1 ROT1 8波 3级 273；垫行+切12288 326；垫行+Lt+切12288 326；垫行+Lt+切16384 336；垫行+切16384 336；垫行 399
+T=64 down：读一遍 124 微秒，原样 261（2.10 倍）；新核 dot 64×32×128 SK1 ROT5 4波 2级 152；垫行+Lt 224；垫行 224；Lt 260；确定性推理 564
+    自比 [1.0009, 0.9979, 0.9997, 1.001]，作废 0，读带宽 810.8 GB/s，{'显存最低': 1124, '核心中位': 2206, '热点最高': 59, '功耗中位': 197}
+  Overriding a previously registered kernel for the same operator and the same dispatch key
+  operator: aten::mm(Tensor self, Tensor mat2) -> Tensor
+    registered at /pytorch/build/aten/src/ATen/RegisterSchema.cpp:6
+  dispatch key: CUDA
+  previous kernel: registered at /pytorch/aten/src/ATen/LegacyBatchingRegistrations.cpp:1076
+       new kernel: registered at /opt/venv/lib/python3.12/site-packages/sglang/srt/batch_invariant_ops/batch_invariant_ops.py:988 (Triggered internally at /pytorch/aten/src/ATen/core/dispatch/OperatorEntry.cpp:208.)
+  self.m.impl(
+打开那个模式以后，F.linear： [{'shape': 'qkv', 'calls': 1, 'equal': True}, {'shape': 'o', 'calls': 1, 'equal': True}, {'shape': 'gate_up', 'calls': 1, 'equal': True}, {'shape': 'down', 'calls': 1, 'equal': True}]
+# 补测：--enable-deterministic-inference 的那条核
+
+一层四个线性层合计，微秒；倍数每组先除再取中位数，括号里是自助法 95% 区间。
+
+- T=1：原样 1066.0；确定性推理 1462.5（对原样 0.730 倍（0.722–0.733））；新核 489.2；不写新核最好，不算它 751.2，算上它 751.2（qkv 垫行+Lt、o 垫行+Lt、gate_up 垫行+切16384、down 垫行+Lt）。新核对不写新核最好：不算它 1.535 倍（1.534–1.538），算上它 1.535 倍（1.534–1.538），还在 1.15 倍以上
+- T=8：原样 1048.4；确定性推理 1533.2（对原样 0.684 倍（0.681–0.690））；新核 500.7；不写新核最好，不算它 752.9，算上它 752.9（qkv 垫行+Lt、o 垫行、gate_up 垫行+切16384、down 垫行+Lt）。新核对不写新核最好：不算它 1.504 倍（1.502–1.506），算上它 1.504 倍（1.502–1.506），还在 1.15 倍以上
+- T=64：原样 1140.0；确定性推理 1680.3（对原样 0.679 倍（0.675–0.682））；新核 555.6；不写新核最好，不算它 756.5，算上它 756.5（qkv 垫行+Lt、o 垫行+Lt、gate_up 垫行+切12288、down 垫行+Lt）。新核对不写新核最好：不算它 1.362 倍（1.361–1.364），算上它 1.362 倍（1.361–1.364），还在 1.15 倍以上
+
+打开那个模式以后，F.linear 走的是同一条路：是
+

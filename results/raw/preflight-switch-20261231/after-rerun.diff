@@ -1,0 +1,150 @@
+diff -ru "\351\207\215\350\267\221\347\224\250\347\232\204/__main__.py" "\346\215\242\350\277\233\345\216\273\347\232\204/__main__.py"
+--- "\351\207\215\350\267\221\347\224\250\347\232\204/__main__.py"	2026-12-31 01:39:41.490359232 -1000
++++ "\346\215\242\350\277\233\345\216\273\347\232\204/__main__.py"	2026-12-31 01:39:41.549960133 -1000
+@@ -19,7 +19,7 @@
+   python -m preflight truth    --out 目录 --tests-root <上游仓库>/test/registered              在真卡上启动一遍，和离线结果逐条对比
+ 
+ 退出码：0 全起得来；1 有起不来的（自动调优自己会跳过的档位不算）；2 没有起不来的，但有没结论的，或者命令写错了。"""
+-import argparse, collections, json, os, sys, tempfile
++import argparse, collections, json, os, re, sys, tempfile
+ 
+ from .core import GPUS, NONE, STARTS, no_dump
+ from .report import deepest, idle, num, report, table
+@@ -155,15 +155,16 @@
+         rows.append([c, g, t, "用上了" if want else "没用上", "没算出来" if not mine else "用上了" if have else "没用上"])
+     print(table(["只改一个编译提示", "显卡", "Triton", "矩阵单元应该", "算出来"], rows))
+     print(f"\n{len(UNIT)} 条，不对的 {wrong}\n")
+-    rows, no = [], 0
++    rows, no, lack = [], 0, []  # lack：轻装的 SGLang 查不了这一项，写明缺哪个包，不算对也不算错
+     for c, g, t, want in COPY:
+-        mine = [r for case, r in pairs if (case, r["gpu"], r["triton"]) == (c, g, t) and r["kernel"] and r["verdict"] != NONE]
+-        have = [r["verdict"] in STARTS for r in mine]; ok = bool(have) and all(h == want for h in have); no += not ok
+-        rows.append([c, g, t, "全编得过" if want else "全编不过", f"{sum(have)} 种过，{len(have) - sum(have)} 种不过", "对上" if ok else "不对"])
++        got = [r for case, r in pairs if (case, r["gpu"], r["triton"]) == (c, g, t)]
++        have = [r["verdict"] in STARTS for r in got if r["kernel"] and r["verdict"] != NONE]; ok = bool(have) and all(h == want for h in have)
++        miss = [] if have else re.findall(r"No module named '([\w.]+)'", " ".join(r["error"] or "" for r in got)); lack += miss; no += not ok and not miss
++        rows.append([c, g, t, "全编得过" if want else "全编不过", f"{sum(have)} 种过，{len(have) - sum(have)} 种不过", "对上" if ok else f"没查，缺 {miss[0]}" if miss else "不对"])
+     print(table(["搬输入，启动五次", "显卡", "Triton", "真卡上", "离线算的（一样的启动算一种）", "结果"], rows))
+-    print(f"\n{len(COPY)} 条，不对的 {no}")
++    print(f"\n{len(COPY)} 条，不对的 {no}" + (f"，没查的 {len(lack)}：缺 {'、'.join(dict.fromkeys(lack))}，要装全套 SGLang" if lack else ""))
+     wrong += no
+-    return 1 if bad or wrong else 2 if none else 0
++    return 1 if bad or wrong else 2 if none or lack else 0
+ 
+ 
+ if __name__ == "__main__":
+diff -ru "\351\207\215\350\267\221\347\224\250\347\232\204/real.py" "\346\215\242\350\277\233\345\216\273\347\232\204/real.py"
+--- "\351\207\215\350\267\221\347\224\250\347\232\204/real.py"	2026-12-31 01:39:41.492701632 -1000
++++ "\346\215\242\350\277\233\345\216\273\347\232\204/real.py"	2026-12-31 01:39:41.558210534 -1000
+@@ -19,7 +19,7 @@
+ 
+ def share_card():
+     """和别人同用一张卡时（PREFLIGHT_CARD_MB=最多占多少 MB 显存）：显存封顶，超了自己报显存不够，不去挤别人。
+-    图捕获换成当场直接跑：有的消费卡上一开图捕获，整张卡就卡死，会连累别人。算子照样真的启动"""
++    图捕获换成当场直接跑：镜像的说明提示，消费卡上开启图捕获可能卡死整张卡，同一张卡上还有别的任务时不冒这个险。算子照样真的启动"""
+     mb = int(os.environ.get("PREFLIGHT_CARD_MB") or 0)
+     if not mb: return
+     import torch
+diff -ru "\351\207\215\350\267\221\347\224\250\347\232\204/single.py" "\346\215\242\350\277\233\345\216\273\347\232\204/single.py"
+--- "\351\207\215\350\267\221\347\224\250\347\232\204/single.py"	2026-12-31 01:39:41.484468132 -1000
++++ "\346\215\242\350\277\233\345\216\273\347\232\204/single.py"	2026-12-31 01:39:41.541745933 -1000
+@@ -1,12 +1,13 @@
+ """单独查一个算子：源码用改过的那份，启动参数用 run 截下来的。
+ 
+ 先走轻路：从源码里只挑出目标算子和它用到的函数、常量，不导入 torch 和 SGLang，一个进程查完所有的卡。
+-挑不出来（用到了要导入 SGLang 才知道的值）就走重路：每张卡 fork 一个进程，装好影子，再整个文件导入。"""
+-import ast, builtins, dis, importlib, importlib.util, json, os, sys, types
++挑不出来（用到了要导入 SGLang 才知道的值），或者单独执行不了，就走重路：每张卡 fork 一个进程，装好影子，再整个文件导入。"""
++import ast, builtins, dis, importlib, importlib.util, json, os, re, sys, types
+ 
+ from .core import COMP, ENV_ERRORS, GPUS, NONE, Compiler, Missing, compile_and_read, launch_id, no_dump, record, warm_up
+ 
+ STD = set(sys.stdlib_module_names) | {"triton"}
++JIT = re.compile(r"\b(triton|gluon)\.jit\b")
+ 
+ 
+ class Hard(Exception):
+@@ -14,14 +15,14 @@
+ 
+ 
+ def is_jit(node):
+-    return isinstance(node, ast.FunctionDef) and any("triton.jit" in ast.unparse(d) for d in node.decorator_list)
++    return isinstance(node, ast.FunctionDef) and any(JIT.search(ast.unparse(d)) for d in node.decorator_list)
+ 
+ 
+ def kernels(tree):
+-    """文件里有哪些算子：带 @triton.jit 的函数，还有「x = triton.jit(...)(函数)」这种写法里的函数"""
++    """文件里有哪些算子：带 @triton.jit、@gluon.jit 的函数，还有「x = triton.jit(...)(函数)」这种写法里的函数"""
+     out = {n.name for n in tree.body if is_jit(n)}
+     for n in ast.walk(tree):
+-        if isinstance(n, ast.Call) and "triton.jit" in ast.unparse(n.func): out |= {a.id for a in n.args if isinstance(a, ast.Name)}
++        if isinstance(n, ast.Call) and JIT.search(ast.unparse(n.func)): out |= {a.id for a in n.args if isinstance(a, ast.Name)}
+     return out
+ 
+ 
+@@ -119,18 +120,24 @@
+ 
+ 
+ def bare(f):
+-    """剥掉 triton.autotune、triton.heuristics 的外壳：档位已经挑好了，记录里就是挑中的值。拿到的是没套 triton.jit 的函数，就补上"""
++    """剥掉 triton.autotune、triton.heuristics 的外壳：档位已经挑好了，记录里就是挑中的值。拿到的是没套 triton.jit 的函数，就补上；用到 Gluon 的补 gluon.jit"""
+     while not hasattr(f, "params") and hasattr(f, "fn"): f = f.fn
+     if isinstance(f, types.FunctionType):
+-        import triton
+-        f = triton.jit(f)
++        used = (getattr(f.__globals__.get(n), "__name__", "") for n in f.__code__.co_names)
++        f = importlib.import_module("triton.experimental.gluon" if any(str(n).startswith("triton.experimental.gluon") for n in used) else "triton").jit(f)
+     return f
+ 
+ 
++def source_class(fn):
++    """Gluon 写的算子要用它自己的源码类：一个 warp 几个线程、数据怎么排，都从那里带进去。当成普通的编，好好的算子会报编译不过"""
++    from triton.compiler import ASTSource
++    return importlib.import_module("triton.experimental.gluon._runtime").GluonASTSource if type(fn).__name__ == "GluonJITFunction" else ASTSource
++
++
+ def build(fn, case, gpu, get):
+     """和 JITFunction.run 里做的一样：拼好参数，交给 Triton 编译"""
+     from triton.backends.compiler import GPUTarget
+-    from triton.compiler import ASTSource, compile as compile_
++    from triton.compiler import compile as compile_
+     old, new = list(case["signature"]), {p.name: i for i, p in enumerate(fn.params)}
+     untuple = lambda t: tuple(map(untuple, t)) if isinstance(t, list) else t
+     move = lambda pairs: {(new[old[k[0]]], *k[1:]): v for k, v in pairs if old[k[0]] in new}
+@@ -141,7 +148,7 @@
+         else: raise Missing(f"源码里多了参数 {p.name}，记录里没有它的值。改了参数就要改启动代码，请用 run 重新截")
+     opts = {**case["opts"], "debug": bool(case["opts"].get("debug") or fn.debug)}
+     backend, arch, warp, *_ = GPUS[gpu]
+-    return compile_and_read(compile_, ASTSource(fn, sig, consts, move(case["attrs"])), GPUTarget(backend, arch, warp), opts, gpu)
++    return compile_and_read(compile_, source_class(fn)(fn, sig, consts, move(case["attrs"])), GPUTarget(backend, arch, warp), opts, gpu)
+ 
+ 
+ def main():
+@@ -154,19 +161,23 @@
+     pool = Compiler(cfg["jobs"], cfg["cpu_sec"], done)
+     warm_up()
+     for tag in cfg["todo"]:
+-        case, fn, why = tag["case"], None, None
++        case, fn, why, broken = tag["case"], None, None, None
+         if not cfg["heavy"]:
+             try: fn = bare(light.get(case["module"], case["name"]))
+             except Hard as e: why = str(e)
+-            except Exception as e:  # 源码自己有错，还没到编译
+-                done(tag, dict(verdict=NONE if isinstance(e, ENV_ERRORS) else COMP, error=f"源码执行不了。{type(e).__name__}: {e}"))
++            except ENV_ERRORS as e:
++                done(tag, dict(verdict=NONE, error=f"源码执行不了。{type(e).__name__}: {e}"))
+                 continue
++            except Exception as e: broken = f"{type(e).__name__}: {e}"; why = f"单独执行不了：{broken}"  # 不一定是源码的错：SGLang 导入时会改几处 Triton，重路再试一次
+         if fn is None:
+             import torch  # 先导入再 fork，几张卡共用一份内存
+         by_hand = fn is not None
+ 
+         def work():
+-            f = fn if by_hand else bare(heavy(cfg["overlay"], case["module"], case["name"], tag["gpu"]))
++            try: f = fn if by_hand else bare(heavy(cfg["overlay"], case["module"], case["name"], tag["gpu"]))
++            except Missing as e:
++                if broken and str(e).endswith(broken): return dict(verdict=COMP, error=f"源码执行不了。{broken}")  # 两条路断在同一处，是源码自己有错，还没到编译
++                raise
+             get = light.get if by_hand else lambda m, n: getattr(importlib.import_module(m), n)
+             return dict(build(f, case, tag["gpu"], get), launch=launch_id(f, case))
+         pool.submit(dict(tag, how="轻" if by_hand else "重", **({"why_heavy": why} if why else {}), launch=launch_id(fn, case) if by_hand else None), work)

@@ -1,0 +1,5 @@
+{"event": "begin", "file": "faults/cases/F31.py", "test": "test_commit[noscale]"}
+{"event": "test", "file": "faults/cases/F31.py", "test": "test_commit[noscale]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["cf35e2531f18ce1f"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F31.py", "test": "test_commit[scale]"}
+{"event": "test", "file": "faults/cases/F31.py", "test": "test_commit[scale]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["b0cc4c6422549691"], "tried": [], "sec": 0.0}
+{"event": "file", "file": "faults/cases/F31.py", "sec": 3.9, "rss_mb": 1064}

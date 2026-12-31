@@ -1,0 +1,48 @@
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_swa_page_free.py", "test": "TestSwaPageFree::test_debug_rejects_out_of_bounds"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_swa_page_free.py", "test": "TestSwaPageFree::test_debug_rejects_out_of_bounds", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_swa_page_free.py", "test": "TestSwaPageFree::test_int32_mapping_last_page_before_sentinel"}
+{"event": "at", "step": "编译", "launch": "b091441487cdc306", "kernel": "get_and_clear_swa_pages_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "b091441487cdc306", "kernel": "get_and_clear_swa_pages_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "b091441487cdc306", "kernel": "get_and_clear_swa_pages_kernel"}
+{"event": "at", "step": "编译", "launch": "9ecd88f0fe4c6324", "kernel": "get_and_clear_swa_pages_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "9ecd88f0fe4c6324", "kernel": "get_and_clear_swa_pages_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "9ecd88f0fe4c6324", "kernel": "get_and_clear_swa_pages_kernel"}
+{"event": "at", "step": "编译", "launch": "53b5e014250f5eee", "kernel": "get_and_clear_swa_pages_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "53b5e014250f5eee", "kernel": "get_and_clear_swa_pages_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "53b5e014250f5eee", "kernel": "get_and_clear_swa_pages_kernel"}
+{"event": "at", "step": "编译", "launch": "190bfaa080619320", "kernel": "get_and_clear_swa_pages_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "190bfaa080619320", "kernel": "get_and_clear_swa_pages_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "190bfaa080619320", "kernel": "get_and_clear_swa_pages_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_swa_page_free.py", "test": "TestSwaPageFree::test_int32_mapping_last_page_before_sentinel", "outcome": "跑完", "why": null, "calls": 4, "new": 4, "launches": ["b091441487cdc306", "9ecd88f0fe4c6324", "53b5e014250f5eee", "190bfaa080619320"], "tried": [], "sec": 0.7}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_swa_page_free.py", "test": "TestSwaPageFree::test_page_mapping_validation"}
+{"event": "at", "step": "编译", "launch": "6a82f36757bd008e", "kernel": "get_and_clear_swa_pages_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "6a82f36757bd008e", "kernel": "get_and_clear_swa_pages_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "6a82f36757bd008e", "kernel": "get_and_clear_swa_pages_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_swa_page_free.py", "test": "TestSwaPageFree::test_page_mapping_validation", "outcome": "跑完", "why": null, "calls": 3, "new": 1, "launches": ["6a82f36757bd008e"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_swa_page_free.py", "test": "TestSwaPageFree::test_resolve_and_clear_matches_reference"}
+{"event": "at", "step": "编译", "launch": "eafa29051221ad87", "kernel": "get_and_clear_swa_pages_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "eafa29051221ad87", "kernel": "get_and_clear_swa_pages_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "eafa29051221ad87", "kernel": "get_and_clear_swa_pages_kernel"}
+{"event": "at", "step": "编译", "launch": "b25faa1e899cd151", "kernel": "get_and_clear_swa_pages_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "b25faa1e899cd151", "kernel": "get_and_clear_swa_pages_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "b25faa1e899cd151", "kernel": "get_and_clear_swa_pages_kernel"}
+{"event": "at", "step": "编译", "launch": "ab30b4fc2f9e6c9f", "kernel": "get_and_clear_swa_pages_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "ab30b4fc2f9e6c9f", "kernel": "get_and_clear_swa_pages_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "ab30b4fc2f9e6c9f", "kernel": "get_and_clear_swa_pages_kernel"}
+{"event": "at", "step": "编译", "launch": "1869ff2d3511b25f", "kernel": "get_and_clear_swa_pages_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "1869ff2d3511b25f", "kernel": "get_and_clear_swa_pages_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "1869ff2d3511b25f", "kernel": "get_and_clear_swa_pages_kernel"}
+{"event": "at", "step": "编译", "launch": "d7178e87abba2df3", "kernel": "get_and_clear_swa_pages_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "d7178e87abba2df3", "kernel": "get_and_clear_swa_pages_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "d7178e87abba2df3", "kernel": "get_and_clear_swa_pages_kernel"}
+{"event": "at", "step": "编译", "launch": "5a222612e0631324", "kernel": "get_and_clear_swa_pages_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "5a222612e0631324", "kernel": "get_and_clear_swa_pages_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "5a222612e0631324", "kernel": "get_and_clear_swa_pages_kernel"}
+{"event": "at", "step": "编译", "launch": "23631c0bb26f93a9", "kernel": "get_and_clear_swa_pages_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "23631c0bb26f93a9", "kernel": "get_and_clear_swa_pages_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "23631c0bb26f93a9", "kernel": "get_and_clear_swa_pages_kernel"}
+{"event": "at", "step": "编译", "launch": "27e12b76f8cc76aa", "kernel": "get_and_clear_swa_pages_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "27e12b76f8cc76aa", "kernel": "get_and_clear_swa_pages_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "27e12b76f8cc76aa", "kernel": "get_and_clear_swa_pages_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_swa_page_free.py", "test": "TestSwaPageFree::test_resolve_and_clear_matches_reference", "outcome": "跑完", "why": null, "calls": 64, "new": 8, "launches": ["eafa29051221ad87", "b25faa1e899cd151", "ab30b4fc2f9e6c9f", "1869ff2d3511b25f", "d7178e87abba2df3", "5a222612e0631324", "23631c0bb26f93a9", "27e12b76f8cc76aa"], "tried": [], "sec": 0.8}
+{"event": "file", "file": "test/registered/kernels/ops/memory/test_swa_page_free.py", "sec": 8.1, "rss_mb": 1270}

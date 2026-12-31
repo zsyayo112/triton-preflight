@@ -1,0 +1,5 @@
+{"event": "begin", "file": "F26.py", "test": "test_v2_lite[1]"}
+{"event": "test", "file": "F26.py", "test": "test_v2_lite[1]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["73e36b82b8c57773", "d0de37024fd3632c"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "F26.py", "test": "test_v2_lite[8]"}
+{"event": "test", "file": "F26.py", "test": "test_v2_lite[8]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["73e36b82b8c57773", "d0de37024fd3632c"], "tried": [], "sec": 0.0}
+{"event": "file", "file": "F26.py", "sec": 6.6, "rss_mb": 715}

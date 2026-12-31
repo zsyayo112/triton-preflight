@@ -1,0 +1,2257 @@
+{
+"faults-20261231/F01-post-120.jsonl": [
+0,
+0,
+24
+],
+"faults-20261231/F01-post-121.jsonl": [
+0,
+0,
+24
+],
+"faults-20261231/F01-post-89.jsonl": [
+0,
+0,
+24
+],
+"faults-20261231/F01-pre-120.jsonl": [
+1,
+0,
+16
+],
+"faults-20261231/F01-pre-121.jsonl": [
+1,
+0,
+16
+],
+"faults-20261231/F01-pre-89.jsonl": [
+1,
+0,
+16
+],
+"faults-20261231/F03-post.jsonl": [
+0,
+0,
+3
+],
+"faults-20261231/F03-pre.jsonl": [
+1,
+0,
+3
+],
+"faults-20261231/F04-post.jsonl": [
+0,
+0,
+8
+],
+"faults-20261231/F04-pre.jsonl": [
+1,
+0,
+8
+],
+"faults-20261231/F05-post.jsonl": [
+0,
+0,
+2
+],
+"faults-20261231/F05-pre.jsonl": [
+1,
+0,
+2
+],
+"faults-20261231/F06-post.jsonl": [
+0,
+0,
+4
+],
+"faults-20261231/F06-pre.jsonl": [
+1,
+0,
+4
+],
+"faults-20261231/F07-post-120.jsonl": [
+0,
+0,
+12
+],
+"faults-20261231/F07-post-86.jsonl": [
+0,
+0,
+12
+],
+"faults-20261231/F07-post-89.jsonl": [
+0,
+0,
+12
+],
+"faults-20261231/F07-pre-120.jsonl": [
+1,
+0,
+12
+],
+"faults-20261231/F07-pre-86.jsonl": [
+1,
+0,
+12
+],
+"faults-20261231/F07-pre-89.jsonl": [
+1,
+0,
+12
+],
+"faults-20261231/F08-post.jsonl": [
+0,
+0,
+8
+],
+"faults-20261231/F08-pre.jsonl": [
+1,
+0,
+8
+],
+"faults-20261231/F09-post.jsonl": [
+0,
+0,
+36
+],
+"faults-20261231/F09-pre.jsonl": [
+1,
+0,
+36
+],
+"faults-20261231/F10-post.jsonl": [
+0,
+0,
+6
+],
+"faults-20261231/F10-pre.jsonl": [
+1,
+0,
+6
+],
+"faults-20261231/F11-post.jsonl": [
+0,
+0,
+5
+],
+"faults-20261231/F11-pre.jsonl": [
+1,
+0,
+5
+],
+"faults-20261231/F12-post.jsonl": [
+0,
+0,
+13
+],
+"faults-20261231/F12-pre.jsonl": [
+1,
+0,
+13
+],
+"faults-20261231/F14-post-120.jsonl": [
+0,
+0,
+22
+],
+"faults-20261231/F14-post-121.jsonl": [
+0,
+0,
+22
+],
+"faults-20261231/F14-pre-120.jsonl": [
+1,
+0,
+22
+],
+"faults-20261231/F14-pre-121.jsonl": [
+0,
+0,
+22
+],
+"faults-20261231/F17-post.jsonl": [
+2,
+0,
+7
+],
+"faults-20261231/F17-pre-340.jsonl": [
+0,
+0,
+6
+],
+"faults-20261231/F17-pre-360.jsonl": [
+1,
+0,
+6
+],
+"faults-20261231/F17-pre.jsonl": [
+1,
+0,
+6
+],
+"faults-20261231/F18-post-351.jsonl": [
+0,
+0,
+8
+],
+"faults-20261231/F18-post.jsonl": [
+1,
+0,
+5
+],
+"faults-20261231/F18-pre-11ec.jsonl": [
+1,
+0,
+5
+],
+"faults-20261231/F18-pre-351.jsonl": [
+1,
+0,
+8
+],
+"faults-20261231/F18-pre-ae84.jsonl": [
+1,
+0,
+5
+],
+"faults-20261231/F18-pre-f788.jsonl": [
+1,
+0,
+5
+],
+"faults-20261231/F18-pre-rocm.jsonl": [
+1,
+0,
+5
+],
+"faults-20261231/F18-pre-rocm720.jsonl": [
+1,
+0,
+5
+],
+"faults-20261231/F18-pre.jsonl": [
+1,
+0,
+5
+],
+"faults-20261231/F19-post-ba5c.jsonl": [
+0,
+0,
+12
+],
+"faults-20261231/F19-post.jsonl": [
+0,
+0,
+12
+],
+"faults-20261231/F19-pre-ba5c.jsonl": [
+0,
+0,
+12
+],
+"faults-20261231/F19-pre.jsonl": [
+0,
+0,
+12
+],
+"faults-20261231/F20-post-320.jsonl": [
+1,
+0,
+4
+],
+"faults-20261231/F20-pre-320.jsonl": [
+1,
+0,
+4
+],
+"faults-20261231/F22-post-300.jsonl": [
+1,
+0,
+112
+],
+"faults-20261231/F22-post-325.jsonl": [
+1,
+0,
+112
+],
+"faults-20261231/F22-post-radeon.jsonl": [
+1,
+0,
+112
+],
+"faults-20261231/F22-pre-300.jsonl": [
+1,
+0,
+112
+],
+"faults-20261231/F22-pre-325.jsonl": [
+1,
+0,
+112
+],
+"faults-20261231/F22-pre-radeon.jsonl": [
+1,
+0,
+112
+],
+"faults-20261231/F23-post.jsonl": [
+2,
+12,
+347
+],
+"faults-20261231/F23-pre.jsonl": [
+1,
+12,
+350
+],
+"faults-20261231/F24-post.jsonl": [
+1,
+0,
+4
+],
+"faults-20261231/F24-pre.jsonl": [
+1,
+0,
+2
+],
+"faults-20261231/F25-post.jsonl": [
+0,
+0,
+6
+],
+"faults-20261231/F25-pre.jsonl": [
+1,
+0,
+6
+],
+"faults-20261231/answers.jsonl": "读不了 KeyError 'gpu'",
+"faults-after-20261231/F19-1-post-4227.jsonl": [
+0,
+0,
+12
+],
+"faults-after-20261231/F19-1-pre-4227.jsonl": [
+1,
+0,
+12
+],
+"faults-after-20261231/F19-2-post-4227.jsonl": [
+0,
+0,
+12
+],
+"faults-after-20261231/F19-2-pre-4227.jsonl": [
+1,
+0,
+12
+],
+"faults-after-20261231/F29-post-new.jsonl": [
+0,
+0,
+27
+],
+"faults-after-20261231/F29-pre-new.jsonl": [
+2,
+0,
+26
+],
+"faults-again-20261231/F01-post-120.jsonl": [
+0,
+0,
+24
+],
+"faults-again-20261231/F01-post-121.jsonl": [
+0,
+0,
+24
+],
+"faults-again-20261231/F01-post-89.jsonl": [
+0,
+0,
+24
+],
+"faults-again-20261231/F01-pre-120.jsonl": [
+1,
+0,
+16
+],
+"faults-again-20261231/F01-pre-121.jsonl": [
+1,
+0,
+16
+],
+"faults-again-20261231/F01-pre-89.jsonl": [
+1,
+0,
+16
+],
+"faults-again-20261231/F03-post.jsonl": [
+0,
+0,
+3
+],
+"faults-again-20261231/F03-pre.jsonl": [
+1,
+0,
+3
+],
+"faults-again-20261231/F04-post.jsonl": [
+0,
+0,
+8
+],
+"faults-again-20261231/F04-pre.jsonl": [
+1,
+0,
+8
+],
+"faults-again-20261231/F05-post.jsonl": [
+0,
+0,
+2
+],
+"faults-again-20261231/F05-pre.jsonl": [
+1,
+0,
+2
+],
+"faults-again-20261231/F06-post.jsonl": [
+0,
+0,
+4
+],
+"faults-again-20261231/F06-pre.jsonl": [
+1,
+0,
+4
+],
+"faults-again-20261231/F07-post-120.jsonl": [
+0,
+0,
+12
+],
+"faults-again-20261231/F07-post-86.jsonl": [
+0,
+0,
+12
+],
+"faults-again-20261231/F07-post-89.jsonl": [
+0,
+0,
+12
+],
+"faults-again-20261231/F07-pre-120.jsonl": [
+1,
+0,
+12
+],
+"faults-again-20261231/F07-pre-86.jsonl": [
+1,
+0,
+12
+],
+"faults-again-20261231/F07-pre-89.jsonl": [
+1,
+0,
+12
+],
+"faults-again-20261231/F08-post.jsonl": [
+0,
+0,
+8
+],
+"faults-again-20261231/F08-pre.jsonl": [
+1,
+0,
+8
+],
+"faults-again-20261231/F09-post.jsonl": [
+0,
+0,
+36
+],
+"faults-again-20261231/F09-pre.jsonl": [
+1,
+0,
+36
+],
+"faults-again-20261231/F10-post.jsonl": [
+0,
+0,
+6
+],
+"faults-again-20261231/F10-pre.jsonl": [
+1,
+0,
+6
+],
+"faults-again-20261231/F11-post.jsonl": [
+0,
+0,
+5
+],
+"faults-again-20261231/F11-pre.jsonl": [
+1,
+0,
+5
+],
+"faults-again-20261231/F12-post.jsonl": [
+0,
+0,
+13
+],
+"faults-again-20261231/F12-pre.jsonl": [
+1,
+0,
+13
+],
+"faults-again-20261231/F14-post-120.jsonl": [
+0,
+0,
+22
+],
+"faults-again-20261231/F14-post-121.jsonl": [
+0,
+0,
+22
+],
+"faults-again-20261231/F14-pre-120.jsonl": [
+1,
+0,
+22
+],
+"faults-again-20261231/F14-pre-121.jsonl": [
+0,
+0,
+22
+],
+"faults-again-20261231/F17-post.jsonl": [
+2,
+0,
+7
+],
+"faults-again-20261231/F17-pre-340.jsonl": [
+0,
+0,
+6
+],
+"faults-again-20261231/F17-pre-360.jsonl": [
+1,
+0,
+6
+],
+"faults-again-20261231/F17-pre.jsonl": [
+1,
+0,
+6
+],
+"faults-again-20261231/F18-post-351.jsonl": [
+0,
+0,
+8
+],
+"faults-again-20261231/F18-post.jsonl": [
+1,
+0,
+5
+],
+"faults-again-20261231/F18-pre-11ec.jsonl": [
+1,
+0,
+5
+],
+"faults-again-20261231/F18-pre-351.jsonl": [
+1,
+0,
+8
+],
+"faults-again-20261231/F18-pre-ae84.jsonl": [
+1,
+0,
+5
+],
+"faults-again-20261231/F18-pre-f788.jsonl": [
+1,
+0,
+5
+],
+"faults-again-20261231/F18-pre-rocm.jsonl": [
+1,
+0,
+5
+],
+"faults-again-20261231/F18-pre-rocm720.jsonl": [
+1,
+0,
+5
+],
+"faults-again-20261231/F18-pre.jsonl": [
+1,
+0,
+5
+],
+"faults-again-20261231/F19-post-ba5c.jsonl": [
+0,
+0,
+12
+],
+"faults-again-20261231/F19-post.jsonl": [
+0,
+0,
+12
+],
+"faults-again-20261231/F19-pre-ba5c.jsonl": [
+0,
+0,
+12
+],
+"faults-again-20261231/F19-pre.jsonl": [
+0,
+0,
+12
+],
+"faults-again-20261231/F20-post-320.jsonl": [
+1,
+0,
+4
+],
+"faults-again-20261231/F20-pre-320.jsonl": [
+1,
+0,
+4
+],
+"faults-again-20261231/F22-post-300.jsonl": [
+1,
+0,
+112
+],
+"faults-again-20261231/F22-post-325.jsonl": [
+1,
+0,
+112
+],
+"faults-again-20261231/F22-post-radeon.jsonl": [
+1,
+0,
+112
+],
+"faults-again-20261231/F22-pre-300.jsonl": [
+1,
+0,
+112
+],
+"faults-again-20261231/F22-pre-325.jsonl": [
+1,
+0,
+112
+],
+"faults-again-20261231/F22-pre-radeon.jsonl": [
+1,
+0,
+112
+],
+"faults-again-20261231/F23-final/F23-post.jsonl": [
+2,
+12,
+348
+],
+"faults-again-20261231/F23-final/F23-pre.jsonl": [
+1,
+12,
+348
+],
+"faults-again-20261231/F23-post.jsonl": [
+2,
+12,
+348
+],
+"faults-again-20261231/F23-pre.jsonl": [
+1,
+12,
+348
+],
+"faults-again-20261231/F24-post-amd.jsonl": [
+0,
+0,
+4
+],
+"faults-again-20261231/F24-post.jsonl": [
+1,
+0,
+4
+],
+"faults-again-20261231/F24-pre-amd.jsonl": [
+1,
+0,
+2
+],
+"faults-again-20261231/F24-pre.jsonl": [
+1,
+0,
+2
+],
+"faults-again-20261231/F25-post.jsonl": [
+0,
+0,
+6
+],
+"faults-again-20261231/F25-pre.jsonl": [
+1,
+0,
+6
+],
+"faults-extra-20261231/F01-1-pre.jsonl": [
+1,
+0,
+4
+],
+"faults-extra-20261231/F01-2-pre.jsonl": [
+1,
+0,
+5
+],
+"faults-extra-20261231/F01-3-post.jsonl": [
+0,
+0,
+5
+],
+"faults-extra-20261231/F01-3-pre.jsonl": [
+1,
+0,
+5
+],
+"faults-extra-20261231/F01-5-pre.jsonl": [
+1,
+0,
+5
+],
+"faults-extra-20261231/F01-6-pre.jsonl": [
+1,
+0,
+5
+],
+"faults-extra-20261231/F01-7-pre.jsonl": [
+1,
+0,
+2
+],
+"faults-extra-20261231/F02-post.jsonl": [
+1,
+0,
+160
+],
+"faults-extra-20261231/F02-pre.jsonl": [
+1,
+0,
+160
+],
+"faults-extra-20261231/F04-1-post.jsonl": [
+0,
+0,
+1
+],
+"faults-extra-20261231/F04-1-pre.jsonl": [
+1,
+0,
+1
+],
+"faults-extra-20261231/F05-1-pre.jsonl": [
+1,
+0,
+2
+],
+"faults-extra-20261231/F05-2-pre.jsonl": [
+1,
+0,
+1
+],
+"faults-extra-20261231/F06-1-pre.jsonl": [
+1,
+0,
+2
+],
+"faults-extra-20261231/F06-2-pre.jsonl": [
+1,
+0,
+2
+],
+"faults-extra-20261231/F06-3-pre.jsonl": [
+1,
+0,
+2
+],
+"faults-extra-20261231/F06-4-pre.jsonl": [
+1,
+0,
+2
+],
+"faults-extra-20261231/F07-1-pre-86.jsonl": [
+1,
+0,
+2
+],
+"faults-extra-20261231/F07-1-pre-89.jsonl": [
+1,
+0,
+2
+],
+"faults-extra-20261231/F08-1-post.jsonl": [
+0,
+0,
+2
+],
+"faults-extra-20261231/F08-1-pre.jsonl": [
+1,
+0,
+2
+],
+"faults-extra-20261231/F08-2-post.jsonl": [
+0,
+0,
+4
+],
+"faults-extra-20261231/F08-2-pre.jsonl": [
+1,
+0,
+4
+],
+"faults-extra-20261231/F08-3-post.jsonl": [
+2,
+0,
+51
+],
+"faults-extra-20261231/F08-3-pre.jsonl": [
+1,
+0,
+63
+],
+"faults-extra-20261231/F13-post.jsonl": [
+0,
+0,
+49
+],
+"faults-extra-20261231/F13-pre.jsonl": [
+1,
+6,
+67
+],
+"faults-extra-20261231/F14-2-post.jsonl": [
+0,
+0,
+22
+],
+"faults-extra-20261231/F14-2-pre.jsonl": [
+1,
+0,
+22
+],
+"faults-extra-20261231/F14-3-post.jsonl": [
+0,
+0,
+22
+],
+"faults-extra-20261231/F14-3-pre.jsonl": [
+1,
+0,
+22
+],
+"faults-extra-20261231/F15-pre-340.jsonl": [
+1,
+0,
+98
+],
+"faults-extra-20261231/F15-pre-4227.jsonl": [
+1,
+0,
+98
+],
+"faults-extra-20261231/F16-post.jsonl": [
+0,
+0,
+813
+],
+"faults-extra-20261231/F16-pre.jsonl": [
+0,
+15,
+783
+],
+"faults-extra-20261231/F19-1-post.jsonl": [
+0,
+0,
+12
+],
+"faults-extra-20261231/F19-1-pre.jsonl": [
+0,
+0,
+12
+],
+"faults-extra-20261231/F19-2-post.jsonl": [
+0,
+0,
+12
+],
+"faults-extra-20261231/F19-2-pre.jsonl": [
+0,
+0,
+12
+],
+"faults-extra-20261231/F19-post-4227.jsonl": [
+0,
+0,
+12
+],
+"faults-extra-20261231/F19-pre-4227.jsonl": [
+1,
+0,
+12
+],
+"faults-extra-20261231/F20-1-pre.jsonl": [
+1,
+0,
+4
+],
+"faults-extra-20261231/F20-2-pre.jsonl": [
+1,
+0,
+4
+],
+"faults-extra-20261231/F21-post-340-942.jsonl": [
+0,
+0,
+72
+],
+"faults-extra-20261231/F21-post-340-950.jsonl": [
+0,
+0,
+72
+],
+"faults-extra-20261231/F21-post-4227-942.jsonl": [
+0,
+0,
+72
+],
+"faults-extra-20261231/F21-post-4227-950.jsonl": [
+0,
+0,
+72
+],
+"faults-extra-20261231/F21-pre-340-942.jsonl": [
+0,
+0,
+72
+],
+"faults-extra-20261231/F21-pre-340-950.jsonl": [
+0,
+0,
+72
+],
+"faults-extra-20261231/F21-pre-4227-942.jsonl": [
+1,
+0,
+72
+],
+"faults-extra-20261231/F21-pre-4227-950.jsonl": [
+1,
+0,
+72
+],
+"faults-extra-20261231/F26-1-post-310.jsonl": [
+0,
+0,
+2
+],
+"faults-extra-20261231/F26-1-post.jsonl": [
+0,
+0,
+2
+],
+"faults-extra-20261231/F26-1-pre-310.jsonl": [
+0,
+0,
+2
+],
+"faults-extra-20261231/F26-1-pre.jsonl": [
+0,
+0,
+2
+],
+"faults-extra-20261231/F26-2-pre-300.jsonl": [
+1,
+0,
+2
+],
+"faults-extra-20261231/F26-2-pre-310.jsonl": [
+1,
+0,
+2
+],
+"faults-extra-20261231/F26-post.jsonl": [
+0,
+0,
+2
+],
+"faults-extra-20261231/F26-pre.jsonl": [
+1,
+0,
+2
+],
+"faults-extra-20261231/F27-post.jsonl": [
+0,
+0,
+3
+],
+"faults-extra-20261231/F27-pre.jsonl": [
+1,
+0,
+3
+],
+"faults-extra-20261231/F28-post.jsonl": [
+0,
+0,
+13
+],
+"faults-extra-20261231/F28-pre.jsonl": [
+1,
+0,
+10
+],
+"faults-extra-20261231/F29-post.jsonl": [
+0,
+0,
+27
+],
+"faults-extra-20261231/F29-pre.jsonl": [
+2,
+0,
+26
+],
+"faults-extra-20261231/F30-pre.jsonl": [
+1,
+0,
+3
+],
+"faults-extra-20261231/F31-post.jsonl": [
+0,
+0,
+1
+],
+"faults-extra-20261231/F31-pre.jsonl": [
+1,
+0,
+2
+],
+"faults-extra-20261231/F32-post.jsonl": [
+0,
+0,
+33
+],
+"faults-extra-20261231/F32-pre.jsonl": [
+1,
+2,
+13
+],
+"faults-extra-20261231/F33-post-amd.jsonl": [
+0,
+0,
+2
+],
+"faults-extra-20261231/F33-post.jsonl": [
+0,
+0,
+2
+],
+"faults-extra-20261231/F33-pre-amd.jsonl": [
+1,
+0,
+2
+],
+"faults-extra-20261231/F33-pre.jsonl": [
+1,
+0,
+2
+],
+"faults-extra-20261231/F34-post-370.jsonl": [
+0,
+0,
+107
+],
+"faults-extra-20261231/F34-post.jsonl": [
+0,
+0,
+107
+],
+"faults-extra-20261231/F34-pre-370.jsonl": [
+1,
+0,
+107
+],
+"faults-extra-20261231/F34-pre.jsonl": [
+1,
+0,
+107
+],
+"faults-extra-20261231/F35-post-amd.jsonl": [
+0,
+0,
+1
+],
+"faults-extra-20261231/F35-post.jsonl": [
+0,
+0,
+1
+],
+"faults-extra-20261231/F35-pre-amd.jsonl": [
+1,
+0,
+16
+],
+"faults-extra-20261231/F35-pre.jsonl": [
+1,
+0,
+16
+],
+"faults-extra-20261231/F36-post.jsonl": [
+0,
+0,
+1
+],
+"faults-extra-20261231/F36-pre.jsonl": [
+1,
+0,
+1
+],
+"faults-extra-20261231/answers-more.jsonl": "读不了 KeyError 'gpu'",
+"faults-extra-20261231/answers-single.jsonl": "读不了 KeyError 'gpu'",
+"faults-extra-20261231/answers-variants.jsonl": "读不了 KeyError 'gpu'",
+"kernel-check-20261231/after.jsonl": "读不了 KeyError 'gpu'",
+"kernel-check-20261231/before.jsonl": "读不了 KeyError 'gpu'",
+"upstream-tests-offline-20261231/off-3.6.0.0.jsonl": [
+2,
+0,
+236
+],
+"upstream-tests-offline-20261231/off-3.6.0.1.jsonl": [
+2,
+0,
+311
+],
+"upstream-tests-offline-20261231/off-3.6.0.10.jsonl": [
+1,
+0,
+143
+],
+"upstream-tests-offline-20261231/off-3.6.0.11.jsonl": [
+2,
+0,
+278
+],
+"upstream-tests-offline-20261231/off-3.6.0.2.jsonl": [
+2,
+0,
+347
+],
+"upstream-tests-offline-20261231/off-3.6.0.3.jsonl": [
+1,
+0,
+385
+],
+"upstream-tests-offline-20261231/off-3.6.0.4.jsonl": [
+2,
+0,
+258
+],
+"upstream-tests-offline-20261231/off-3.6.0.5.jsonl": [
+2,
+18,
+361
+],
+"upstream-tests-offline-20261231/off-3.6.0.6.jsonl": [
+1,
+20,
+170
+],
+"upstream-tests-offline-20261231/off-3.6.0.7.jsonl": [
+2,
+0,
+90
+],
+"upstream-tests-offline-20261231/off-3.6.0.8.jsonl": [
+1,
+0,
+125
+],
+"upstream-tests-offline-20261231/off-3.6.0.9.jsonl": [
+2,
+0,
+121
+],
+"upstream-tests-offline-after-20261231/off-after.jsonl": [
+0,
+0,
+257
+],
+"upstream-tests-offline-new-20261231/match.jsonl": "读不了 KeyError 'gpu'",
+"upstream-tests-offline-new-20261231/off-new.0.jsonl": [
+2,
+0,
+236
+],
+"upstream-tests-offline-new-20261231/off-new.1.jsonl": [
+2,
+0,
+307
+],
+"upstream-tests-offline-new-20261231/off-new.10.jsonl": [
+1,
+0,
+143
+],
+"upstream-tests-offline-new-20261231/off-new.11.jsonl": [
+2,
+0,
+181
+],
+"upstream-tests-offline-new-20261231/off-new.2.jsonl": [
+2,
+0,
+339
+],
+"upstream-tests-offline-new-20261231/off-new.3.jsonl": [
+1,
+0,
+404
+],
+"upstream-tests-offline-new-20261231/off-new.4.jsonl": [
+2,
+0,
+269
+],
+"upstream-tests-offline-new-20261231/off-new.5.jsonl": [
+2,
+18,
+361
+],
+"upstream-tests-offline-new-20261231/off-new.6.jsonl": [
+1,
+20,
+170
+],
+"upstream-tests-offline-new-20261231/off-new.7.jsonl": [
+2,
+0,
+88
+],
+"upstream-tests-offline-new-20261231/off-new.8.jsonl": [
+1,
+0,
+126
+],
+"upstream-tests-offline-new-20261231/off-new.9.jsonl": [
+2,
+0,
+121
+],
+"upstream-tests-w7900-20261231/activation__test_activation.jsonl": [
+0,
+0,
+1
+],
+"upstream-tests-w7900-20261231/activation__test_situ_and_mul.jsonl": [
+2,
+0,
+3
+],
+"upstream-tests-w7900-20261231/attention__dsv4__test_dsv4_fused_metadata_refresh.jsonl": [
+0,
+0,
+10
+],
+"upstream-tests-w7900-20261231/attention__minicpm_sala__test_minicpm_compress_k.jsonl": [
+2,
+0,
+1
+],
+"upstream-tests-w7900-20261231/attention__qsa__test_qsa_fused_kv_prepare.jsonl": [
+1,
+0,
+148
+],
+"upstream-tests-w7900-20261231/attention__qsa__test_qsa_hip_splitk_decode.jsonl": [
+0,
+0,
+2
+],
+"upstream-tests-w7900-20261231/attention__qsa__test_qsa_rocm.jsonl": [
+2,
+0,
+1
+],
+"upstream-tests-w7900-20261231/attention__qsa__test_qsa_strided_zero_fill.jsonl": [
+2,
+0,
+7
+],
+"upstream-tests-w7900-20261231/attention__test_attn_res_mix_large_tokens.jsonl": [
+2,
+0,
+1
+],
+"upstream-tests-w7900-20261231/attention__test_combine_topk_swa_indices.jsonl": [
+0,
+0,
+5
+],
+"upstream-tests-w7900-20261231/attention__test_dcp_lse_combine.jsonl": [
+0,
+0,
+24
+],
+"upstream-tests-w7900-20261231/attention__test_dcp_owned_asm_hip.jsonl": [
+2,
+0,
+5
+],
+"upstream-tests-w7900-20261231/attention__test_dcp_qrep_hip.jsonl": [
+0,
+0,
+4
+],
+"upstream-tests-w7900-20261231/attention__test_decode_metadata_mapping.jsonl": [
+0,
+0,
+28
+],
+"upstream-tests-w7900-20261231/attention__test_dsa_kpool_metadata_fusion.jsonl": [
+0,
+0,
+1
+],
+"upstream-tests-w7900-20261231/attention__test_dsa_kpool_multi_pool.jsonl": [
+0,
+0,
+3
+],
+"upstream-tests-w7900-20261231/attention__test_dsa_metadata.jsonl": [
+0,
+0,
+16
+],
+"upstream-tests-w7900-20261231/attention__test_dsv4_dequant_k_cache.jsonl": [
+0,
+0,
+5
+],
+"upstream-tests-w7900-20261231/attention__test_fused_norm_gate_strided.jsonl": [
+0,
+0,
+58
+],
+"upstream-tests-w7900-20261231/attention__test_fused_verify_triton_gdn.jsonl": [
+2,
+0,
+31
+],
+"upstream-tests-w7900-20261231/attention__test_gdn_decode_fused_proj_conv.jsonl": [
+0,
+0,
+9
+],
+"upstream-tests-w7900-20261231/attention__test_gdn_fused_split_ratio3.jsonl": [
+0,
+0,
+1
+],
+"upstream-tests-w7900-20261231/attention__test_gdn_prefill_graph.jsonl": [
+2,
+0,
+1
+],
+"upstream-tests-w7900-20261231/attention__test_inkling_checkpoint_indices.jsonl": [
+2,
+0,
+1
+],
+"upstream-tests-w7900-20261231/attention__test_iquest_q1_learned_sink.jsonl": [
+2,
+0,
+1
+],
+"upstream-tests-w7900-20261231/attention__test_kda_input_pack.jsonl": [
+1,
+0,
+3
+],
+"upstream-tests-w7900-20261231/attention__test_kda_prefill_graph.jsonl": [
+2,
+0,
+1
+],
+"upstream-tests-w7900-20261231/attention__test_kda_replayssm_fold.jsonl": [
+0,
+0,
+3
+],
+"upstream-tests-w7900-20261231/attention__test_kda_replayssm_fold_batched.jsonl": [
+0,
+0,
+10
+],
+"upstream-tests-w7900-20261231/attention__test_kda_replayssm_ring_fused.jsonl": [
+0,
+0,
+14
+],
+"upstream-tests-w7900-20261231/attention__test_kda_replayssm_ring_ragged.jsonl": [
+0,
+0,
+9
+],
+"upstream-tests-w7900-20261231/attention__test_minimax_decode_topk.jsonl": [
+2,
+0,
+1
+],
+"upstream-tests-w7900-20261231/attention__test_minimax_m3_qk_norm_rope.jsonl": [
+2,
+0,
+48
+],
+"upstream-tests-w7900-20261231/attention__test_minimax_sparse_gqa.jsonl": [
+0,
+18,
+103
+],
+"upstream-tests-w7900-20261231/attention__test_minimax_verify_topk_idx.jsonl": [
+2,
+18,
+71
+],
+"upstream-tests-w7900-20261231/attention__test_mla_kv_pack_quantize_fp8.jsonl": [
+2,
+0,
+37
+],
+"upstream-tests-w7900-20261231/attention__test_mla_v_absorb.jsonl": [
+0,
+0,
+6
+],
+"upstream-tests-w7900-20261231/attention__test_msa_v1_decode_plan.jsonl": [
+0,
+0,
+4
+],
+"upstream-tests-w7900-20261231/attention__test_muse_spark_qk_norm_rope_store.jsonl": [
+0,
+0,
+12
+],
+"upstream-tests-w7900-20261231/attention__test_q8kv8_dsa_nope_bf16_prefill.jsonl": [
+0,
+0,
+14
+],
+"upstream-tests-w7900-20261231/attention__test_qk_norm_rope_hip.jsonl": [
+2,
+0,
+1
+],
+"upstream-tests-w7900-20261231/attention__test_qwen3_next_fused_qk_prologue.jsonl": [
+2,
+0,
+1
+],
+"upstream-tests-w7900-20261231/attention__test_suffix_attention_merge.jsonl": [
+0,
+0,
+2
+],
+"upstream-tests-w7900-20261231/attention__test_triton_mla_window_dcp.jsonl": [
+2,
+0,
+1
+],
+"upstream-tests-w7900-20261231/attention__test_triton_sparse_mla_hip.jsonl": [
+1,
+1,
+24
+],
+"upstream-tests-w7900-20261231/attention__test_unlimited_ocr_dash_decode_meta.jsonl": [
+2,
+0,
+1
+],
+"upstream-tests-w7900-20261231/attention__test_unlimited_ocr_dash_route.jsonl": [
+0,
+0,
+24
+],
+"upstream-tests-w7900-20261231/attention__test_vision_rope.jsonl": [
+0,
+0,
+1
+],
+"upstream-tests-w7900-20261231/diffusion__test_activation.jsonl": [
+0,
+0,
+7
+],
+"upstream-tests-w7900-20261231/diffusion__test_aten_head_rmsnorm.jsonl": [
+2,
+0,
+6
+],
+"upstream-tests-w7900-20261231/diffusion__test_head_gate.jsonl": [
+0,
+0,
+5
+],
+"upstream-tests-w7900-20261231/diffusion__test_layout.jsonl": [
+2,
+0,
+127
+],
+"upstream-tests-w7900-20261231/diffusion__test_minimax_h3_vae_output.jsonl": [
+2,
+0,
+1
+],
+"upstream-tests-w7900-20261231/diffusion__test_model_fast_paths.jsonl": [
+2,
+0,
+1
+],
+"upstream-tests-w7900-20261231/diffusion__test_modulate.jsonl": [
+0,
+0,
+47
+],
+"upstream-tests-w7900-20261231/diffusion__test_sana_wm_reverse_scan.jsonl": [
+2,
+0,
+1
+],
+"upstream-tests-w7900-20261231/elementwise__test_hc_combine_norm_hip.jsonl": [
+0,
+0,
+1
+],
+"upstream-tests-w7900-20261231/elementwise__test_row_scale.jsonl": [
+0,
+0,
+6
+],
+"upstream-tests-w7900-20261231/elementwise__test_row_sum.jsonl": [
+0,
+0,
+12
+],
+"upstream-tests-w7900-20261231/elementwise__test_sigmoid_gate_mul.jsonl": [
+0,
+0,
+15
+],
+"upstream-tests-w7900-20261231/elementwise__test_sigmoid_gate_mul_broadcast.jsonl": [
+0,
+0,
+12
+],
+"upstream-tests-w7900-20261231/embeddings__test_engram_gather.jsonl": [
+0,
+0,
+36
+],
+"upstream-tests-w7900-20261231/embeddings__test_qwen4_ple_offload.jsonl": [
+2,
+0,
+1
+],
+"upstream-tests-w7900-20261231/embeddings__test_vocab_parallel_embedding.jsonl": [
+2,
+0,
+1
+],
+"upstream-tests-w7900-20261231/files.jsonl": "读不了 KeyError 'gpu'",
+"upstream-tests-w7900-20261231/gemm__test_triton_scaled_mm.jsonl": [
+2,
+0,
+4
+],
+"upstream-tests-w7900-20261231/kv_canary__test_kernel_config.jsonl": [
+0,
+0,
+2
+],
+"upstream-tests-w7900-20261231/kv_canary__test_pipeline_e2e.jsonl": [
+0,
+0,
+4
+],
+"upstream-tests-w7900-20261231/kv_canary__test_plan_fuzz.jsonl": [
+0,
+0,
+49
+],
+"upstream-tests-w7900-20261231/kv_canary__test_plan_hand.jsonl": [
+0,
+0,
+23
+],
+"upstream-tests-w7900-20261231/kv_canary__test_scatter_req_token_ids.jsonl": [
+0,
+0,
+3
+],
+"upstream-tests-w7900-20261231/kvcache__test_dsv41_request_window_copy.jsonl": [
+0,
+0,
+30
+],
+"upstream-tests-w7900-20261231/kvcache__test_dsv4_fp4_index_k_cache.jsonl": [
+0,
+0,
+8
+],
+"upstream-tests-w7900-20261231/kvcache__test_hicache.jsonl": [
+2,
+0,
+1
+],
+"upstream-tests-w7900-20261231/kvcache__test_hicache_page_first_write_back.jsonl": [
+2,
+0,
+17
+],
+"upstream-tests-w7900-20261231/kvcache__test_hicache_strided_device_rows.jsonl": [
+2,
+0,
+1
+],
+"upstream-tests-w7900-20261231/kvcache__test_hisparse_slot_mapping.jsonl": [
+0,
+0,
+24
+],
+"upstream-tests-w7900-20261231/kvcache__test_masked_set_kv_buffer_strided.jsonl": [
+2,
+0,
+1
+],
+"upstream-tests-w7900-20261231/kvcache__test_minimax_m31_hicache.jsonl": [
+2,
+0,
+1
+],
+"upstream-tests-w7900-20261231/kvcache__test_mxfp8_host_allocation.jsonl": [
+2,
+0,
+1
+],
+"upstream-tests-w7900-20261231/kvcache__test_page_unified_host_pool.jsonl": [
+2,
+0,
+18
+],
+"upstream-tests-w7900-20261231/kvcache__test_pd_dcp_gather.jsonl": [
+2,
+0,
+1
+],
+"upstream-tests-w7900-20261231/kvcache__test_prefix_valid_fp8.jsonl": [
+2,
+0,
+1
+],
+"upstream-tests-w7900-20261231/kvcache__test_set_mla_kv_buffer.jsonl": [
+2,
+0,
+12
+],
+"upstream-tests-w7900-20261231/kvcache__test_shuffle_5d_fp8_write.jsonl": [
+0,
+0,
+5
+],
+"upstream-tests-w7900-20261231/kvcache__test_store_cache.jsonl": [
+2,
+0,
+176
+],
+"upstream-tests-w7900-20261231/layernorm__test_fused_qk_gemma_rmsnorm_gate.jsonl": [
+2,
+0,
+1
+],
+"upstream-tests-w7900-20261231/layernorm__test_fused_rms_fp8_group_quant.jsonl": [
+2,
+0,
+1
+],
+"upstream-tests-w7900-20261231/layernorm__test_gemma4_qkv_norm.jsonl": [
+0,
+0,
+2
+],
+"upstream-tests-w7900-20261231/layernorm__test_gemma_rmsnorm_round_sum.jsonl": [
+0,
+0,
+2
+],
+"upstream-tests-w7900-20261231/layernorm__test_hy4_decode_kernels.jsonl": [
+2,
+0,
+1
+],
+"upstream-tests-w7900-20261231/layernorm__test_minimax_m3_rmsnorm.jsonl": [
+0,
+0,
+10
+],
+"upstream-tests-w7900-20261231/layernorm__test_qknorm.jsonl": [
+2,
+0,
+1
+],
+"upstream-tests-w7900-20261231/layernorm__test_triton_qk_rmsnorm.jsonl": [
+2,
+0,
+1
+],
+"upstream-tests-w7900-20261231/lora__test_dense_lora_backend.jsonl": [
+2,
+0,
+36
+],
+"upstream-tests-w7900-20261231/lora__test_dense_lora_geometry.jsonl": [
+0,
+0,
+2
+],
+"upstream-tests-w7900-20261231/lora__test_dense_lora_inkling_sink.jsonl": [
+2,
+0,
+1
+],
+"upstream-tests-w7900-20261231/lora__test_dense_lora_kernels.jsonl": [
+0,
+0,
+50
+],
+"upstream-tests-w7900-20261231/lora__test_dense_lora_mla_correction.jsonl": [
+0,
+0,
+29
+],
+"upstream-tests-w7900-20261231/lora__test_dense_lora_routing_graph.jsonl": [
+0,
+0,
+8
+],
+"upstream-tests-w7900-20261231/lora__test_fused_moe_lora_kernel.jsonl": [
+2,
+0,
+1
+],
+"upstream-tests-w7900-20261231/lora__test_moe_lora_contiguous_row_domain.jsonl": [
+0,
+0,
+8
+],
+"upstream-tests-w7900-20261231/lora__test_moe_lora_down_b_into_base.jsonl": [
+0,
+0,
+9
+],
+"upstream-tests-w7900-20261231/lora__test_moe_lora_per_row_b.jsonl": [
+0,
+0,
+12
+],
+"upstream-tests-w7900-20261231/lora__test_moe_lora_schedule_builder.jsonl": [
+0,
+0,
+1
+],
+"upstream-tests-w7900-20261231/mamba__test_causal_conv1d_split_output.jsonl": [
+0,
+0,
+4
+],
+"upstream-tests-w7900-20261231/mamba__test_fused_replay_state_indices.jsonl": [
+0,
+0,
+6
+],
+"upstream-tests-w7900-20261231/mamba__test_mtp_hicache.jsonl": [
+2,
+0,
+1
+],
+"upstream-tests-w7900-20261231/mamba__test_sconv_cache.jsonl": [
+0,
+0,
+87
+],
+"upstream-tests-w7900-20261231/mamba__test_sconv_decode_metadata.jsonl": [
+0,
+0,
+6
+],
+"upstream-tests-w7900-20261231/mamba__test_sconv_extend_metadata.jsonl": [
+0,
+0,
+74
+],
+"upstream-tests-w7900-20261231/mamba__test_sconv_tracking.jsonl": [
+0,
+0,
+29
+],
+"upstream-tests-w7900-20261231/mamba__test_transfer_mamba.jsonl": [
+2,
+0,
+1
+],
+"upstream-tests-w7900-20261231/mamba__test_verify_commit_triton.jsonl": [
+0,
+0,
+6
+],
+"upstream-tests-w7900-20261231/memory__test_blake3.jsonl": [
+0,
+0,
+13
+],
+"upstream-tests-w7900-20261231/memory__test_interleave_rows.jsonl": [
+2,
+0,
+116
+],
+"upstream-tests-w7900-20261231/memory__test_paged_allocator.jsonl": [
+0,
+0,
+12
+],
+"upstream-tests-w7900-20261231/memory__test_small_copy.jsonl": [
+0,
+0,
+34
+],
+"upstream-tests-w7900-20261231/memory__test_swa_page_free.jsonl": [
+0,
+0,
+13
+],
+"upstream-tests-w7900-20261231/memory__test_translate_token_ids_strided.jsonl": [
+0,
+0,
+10
+],
+"upstream-tests-w7900-20261231/memory__test_virtual_slot_binding.jsonl": [
+0,
+0,
+2
+],
+"upstream-tests-w7900-20261231/moe__test_block_int8.jsonl": [
+2,
+0,
+1
+],
+"upstream-tests-w7900-20261231/moe__test_block_topk_triton.jsonl": [
+2,
+0,
+1
+],
+"upstream-tests-w7900-20261231/moe__test_ep_scatter.jsonl": [
+0,
+0,
+28
+],
+"upstream-tests-w7900-20261231/moe__test_eplb_map_record.jsonl": [
+0,
+0,
+2
+],
+"upstream-tests-w7900-20261231/moe__test_fp8_per_token_to_per_tensor_quant.jsonl": [
+0,
+0,
+16
+],
+"upstream-tests-w7900-20261231/moe__test_gemma4_expert_activation.jsonl": [
+0,
+0,
+4
+],
+"upstream-tests-w7900-20261231/moe__test_inkling_silu_and_mul.jsonl": [
+2,
+0,
+30
+],
+"upstream-tests-w7900-20261231/moe__test_int8_kernel.jsonl": [
+2,
+0,
+1
+],
+"upstream-tests-w7900-20261231/moe__test_jit_grouped_topk.jsonl": [
+2,
+0,
+12
+],
+"upstream-tests-w7900-20261231/moe__test_minimax_m3_mxfp8.jsonl": [
+2,
+0,
+1
+],
+"upstream-tests-w7900-20261231/moe__test_moe_align_small_numel.jsonl": [
+0,
+0,
+9
+],
+"upstream-tests-w7900-20261231/moe__test_moe_fused_gate.jsonl": [
+2,
+0,
+71
+],
+"upstream-tests-w7900-20261231/moe__test_mova_routed_linear.jsonl": [
+2,
+0,
+1
+],
+"upstream-tests-w7900-20261231/moe__test_pad_expert_counts.jsonl": [
+0,
+0,
+6
+],
+"upstream-tests-w7900-20261231/quantization__test_awq_dequant.jsonl": [
+2,
+0,
+2
+],
+"upstream-tests-w7900-20261231/quantization__test_fp4_indexer_quant.jsonl": [
+0,
+0,
+1
+],
+"upstream-tests-w7900-20261231/quantization__test_fp8_utils_aiter.jsonl": [
+2,
+0,
+1
+],
+"upstream-tests-w7900-20261231/quantization__test_gptq_triton.jsonl": [
+2,
+0,
+1
+],
+"upstream-tests-w7900-20261231/quantization__test_w4a16_skinny_triton.jsonl": [
+0,
+0,
+8
+],
+"upstream-tests-w7900-20261231/sampling__test_lm_head_output_dtype.jsonl": [
+2,
+0,
+1
+],
+"upstream-tests-w7900-20261231/sampling__test_logit_bias.jsonl": [
+0,
+0,
+4
+],
+"upstream-tests-w7900-20261231/sampling__test_renorm.jsonl": [
+2,
+0,
+141
+],
+"upstream-tests-w7900-20261231/sampling__test_softmax.jsonl": [
+0,
+0,
+17
+],
+"upstream-tests-w7900-20261231/sampling__test_watermark_selector.jsonl": [
+0,
+0,
+32
+],
+"upstream-tests-w7900-20261231/skipped.jsonl": "读不了 KeyError 'gpu'",
+"upstream-tests-w7900-20261231/speculative__test_block_verification.jsonl": [
+2,
+0,
+1
+],
+"upstream-tests-w7900-20261231/speculative__test_boundary_kv_fix_kernels.jsonl": [
+0,
+0,
+14
+],
+"upstream-tests-w7900-20261231/speculative__test_deterministic_fast_sample.jsonl": [
+2,
+0,
+1
+],
+"upstream-tests-w7900-20261231/speculative__test_dflash_domino.jsonl": [
+2,
+0,
+1
+],
+"upstream-tests-w7900-20261231/speculative__test_domino_rollout_fused.jsonl": [
+2,
+0,
+1
+],
+"upstream-tests-w7900-20261231/speculative__test_draft_decode_kv_indices_read_table.jsonl": [
+0,
+0,
+6
+],
+"upstream-tests-w7900-20261231/speculative__test_draft_decode_window.jsonl": [
+2,
+0,
+1
+],
+"upstream-tests-w7900-20261231/speculative__test_dspark_fused_kv_write.jsonl": [
+0,
+0,
+2
+],
+"upstream-tests-w7900-20261231/speculative__test_dspark_markov_sample.jsonl": [
+2,
+0,
+35
+],
+"upstream-tests-w7900-20261231/speculative__test_gather_spec_extras.jsonl": [
+0,
+0,
+14
+],
+"upstream-tests-w7900-20261231/speculative__test_next_verify_prep.jsonl": [
+2,
+0,
+131
+],
+"upstream-tests-w7900-20261231/speculative__test_spec_kv_indices_grid.jsonl": [
+0,
+0,
+117
+],
+"upstream-tests-w7900-20261231/speculative__test_spec_topk1.jsonl": [
+0,
+0,
+13
+],
+"upstream-tests-w7900-20261231/speculative__test_speculative_sampling.jsonl": [
+2,
+0,
+1
+],
+"upstream-tests-w7900-20261231/speculative__test_uniform_extend_translation.jsonl": [
+0,
+0,
+1
+],
+"upstream-tests-w7900-8g-20261231/attention__qsa__test_qsa_fused_kv_prepare.jsonl": [
+1,
+0,
+153
+],
+"upstream-tests-w7900-8g-20261231/attention__qsa__test_qsa_strided_zero_fill.jsonl": [
+2,
+0,
+7
+],
+"upstream-tests-w7900-8g-20261231/attention__test_attn_res_mix_large_tokens.jsonl": [
+2,
+0,
+1
+],
+"upstream-tests-w7900-8g-20261231/attention__test_kda_input_pack.jsonl": [
+1,
+0,
+4
+],
+"upstream-tests-w7900-8g-20261231/files.jsonl": "读不了 KeyError 'gpu'",
+"upstream-tests-w7900-8g-20261231/memory__test_interleave_rows.jsonl": [
+2,
+0,
+105
+],
+"upstream-tests-w7900-8g-20261231/moe__test_inkling_silu_and_mul.jsonl": [
+2,
+0,
+30
+],
+"w7900-offline-20261231/shadow-3.6.0-0.0.jsonl": [
+1,
+0,
+16
+],
+"w7900-offline-20261231/shadow-3.6.0-0.1.jsonl": [
+1,
+0,
+48
+],
+"w7900-offline-20261231/shadow-3.6.0-0.2.jsonl": [
+1,
+0,
+24
+],
+"w7900-offline-20261231/shadow-3.6.0-0.3.jsonl": [
+1,
+0,
+24
+],
+"w7900-offline-20261231/shadow-3.6.0-1.0.jsonl": [
+1,
+0,
+16
+],
+"w7900-offline-20261231/shadow-3.6.0-1.1.jsonl": [
+1,
+0,
+48
+],
+"w7900-offline-20261231/shadow-3.6.0-1.2.jsonl": [
+1,
+0,
+10
+],
+"w7900-offline-20261231/shadow-3.6.0-decode.jsonl": [
+0,
+0,
+32
+],
+"w7900-offline-20261231/shadow-3.6.0-moe.jsonl": [
+1,
+0,
+52
+],
+"w7900-offline-20261231/shadow-3.9.0-0.jsonl": [
+1,
+0,
+131
+],
+"w7900-offline-20261231/shadow-3.9.0-1.jsonl": [
+1,
+0,
+69
+],
+"w7900-offline-3.9.0-20261231/shadow-3.9.0-0.jsonl": [
+1,
+0,
+68
+],
+"w7900-offline-3.9.0-20261231/shadow-3.9.0-1.jsonl": [
+1,
+0,
+66
+],
+"w7900-offline-3.9.0-20261231/shadow-3.9.0-2.jsonl": [
+1,
+0,
+66
+],
+"w7900-offline-3.9.0-20261231/shadow-3.9.0-3.jsonl": [
+1,
+0,
+67
+],
+"w7900-real-20261231/real-3.6.0+rocm7.2.4.git4ed88892-0.jsonl": [
+1,
+0,
+28
+],
+"w7900-real-20261231/real-3.6.0+rocm7.2.4.git4ed88892-1.jsonl": [
+1,
+0,
+29
+],
+"w7900-real-20261231/real-3.6.0+rocm7.2.4.git4ed88892-2.jsonl": [
+1,
+0,
+30
+],
+"w7900-real-20261231/real-3.6.0+rocm7.2.4.git4ed88892-3.jsonl": [
+1,
+0,
+31
+],
+"w7900-real-20261231/real-3.6.0+rocm7.2.4.git4ed88892-4.jsonl": [
+1,
+0,
+31
+],
+"w7900-real-20261231/real-3.6.0+rocm7.2.4.git4ed88892-5.jsonl": [
+1,
+0,
+30
+],
+"w7900-real-20261231/real-3.6.0+rocm7.2.4.git4ed88892-6.jsonl": [
+1,
+0,
+30
+],
+"w7900-real-20261231/real-3.6.0+rocm7.2.4.git4ed88892-7.jsonl": [
+1,
+0,
+29
+],
+"w7900-real-20261231/real-3.6.0+rocm7.2.4.git4ed88892-8.jsonl": [
+1,
+0,
+29
+],
+"w7900-real-20261231/real-3.6.0+rocm7.2.4.git4ed88892-9.jsonl": [
+1,
+0,
+28
+],
+"w7900-real-20261231/real-3.9.0-0.jsonl": [
+1,
+0,
+28
+],
+"w7900-real-20261231/real-3.9.0-1.jsonl": [
+1,
+0,
+29
+],
+"w7900-real-20261231/real-3.9.0-2.jsonl": [
+1,
+0,
+30
+],
+"w7900-real-20261231/real-3.9.0-3.jsonl": [
+1,
+0,
+31
+],
+"w7900-real-20261231/real-3.9.0-4.jsonl": [
+1,
+0,
+31
+],
+"w7900-real-20261231/real-3.9.0-5.jsonl": [
+1,
+0,
+30
+],
+"w7900-real-20261231/real-3.9.0-6.jsonl": [
+1,
+0,
+30
+],
+"w7900-real-20261231/real-3.9.0-7.jsonl": [
+1,
+0,
+29
+],
+"w7900-real-20261231/real-3.9.0-8.jsonl": [
+1,
+0,
+29
+],
+"w7900-real-20261231/real-3.9.0-9.jsonl": [
+1,
+0,
+28
+]
+}

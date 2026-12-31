@@ -1,0 +1,3 @@
+{"event": "begin", "file": "F30.py", "test": "(导入)"}
+{"event": "test", "file": "F30.py", "test": "(导入)", "outcome": "中断", "why": "E   AttributeError: module 'torch._C._cpu' has no attribute '_is_amx_tile_supported'", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "file", "file": "F30.py", "sec": 3.0, "rss_mb": 743}

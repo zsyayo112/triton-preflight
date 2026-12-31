@@ -1,0 +1,19 @@
+{"event": "begin", "file": "faults/cases/F32.py", "test": "test_static_quant_fp8[bf16]"}
+{"event": "test", "file": "faults/cases/F32.py", "test": "test_static_quant_fp8[bf16]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["5598e5b648ae162f"], "tried": [], "sec": 1.0}
+{"event": "begin", "file": "faults/cases/F32.py", "test": "test_static_quant_fp8[fp32]"}
+{"event": "test", "file": "faults/cases/F32.py", "test": "test_static_quant_fp8[fp32]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["3b8e302c12ba92a9"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F32.py", "test": "test_fp8_quantize"}
+{"event": "test", "file": "faults/cases/F32.py", "test": "test_fp8_quantize", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["f8dc4a16a4d3ff3a"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F32.py", "test": "test_per_tensor_quant_mla[bf16]"}
+{"event": "test", "file": "faults/cases/F32.py", "test": "test_per_tensor_quant_mla[bf16]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["7b44409389f7f95d", "f3323f3dab54e7a0"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "faults/cases/F32.py", "test": "test_per_tensor_quant_mla[fp32]"}
+{"event": "test", "file": "faults/cases/F32.py", "test": "test_per_tensor_quant_mla[fp32]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["6aa843b2e97fbf10", "6d21ef6042254051"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "faults/cases/F32.py", "test": "test_masked_mla[bf16]"}
+{"event": "test", "file": "faults/cases/F32.py", "test": "test_masked_mla[bf16]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["11498c384fe48fe6"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F32.py", "test": "test_masked_mla[fp32]"}
+{"event": "test", "file": "faults/cases/F32.py", "test": "test_masked_mla[fp32]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["47c3b2c52e939d43"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F32.py", "test": "test_hopper_moe[bf16]"}
+{"event": "test", "file": "faults/cases/F32.py", "test": "test_hopper_moe[bf16]", "outcome": "中断", "why": "RuntimeError: 这一档编译不过（shadow.py:254）", "calls": 1, "new": 1, "launches": ["ba17d17899a3af67"], "tried": ["ba17d17899a3af67"], "sec": 0.2}
+{"event": "begin", "file": "faults/cases/F32.py", "test": "test_hopper_moe[fp32]"}
+{"event": "test", "file": "faults/cases/F32.py", "test": "test_hopper_moe[fp32]", "outcome": "中断", "why": "RuntimeError: 这一档编译不过（shadow.py:254）", "calls": 1, "new": 1, "launches": ["cb264caabfe9a793"], "tried": ["cb264caabfe9a793"], "sec": 0.1}
+{"event": "file", "file": "faults/cases/F32.py", "sec": 2.9, "rss_mb": 965}

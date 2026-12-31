@@ -1,0 +1,13 @@
+{"event": "begin", "file": "F07.py", "test": "test_float32[80-80]"}
+{"event": "test", "file": "F07.py", "test": "test_float32[80-80]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["3f6e67b7e9c377d1", "aac014b3142a406e"], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "F07.py", "test": "test_float32[128-128]"}
+{"event": "test", "file": "F07.py", "test": "test_float32[128-128]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["18e2f85e09d833d7", "514c39e81d9a1e74"], "tried": [], "sec": 3.3}
+{"event": "begin", "file": "F07.py", "test": "test_float32[192-192]"}
+{"event": "test", "file": "F07.py", "test": "test_float32[192-192]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["62eb49251ad59e6f", "3fee9541d9aa3f02"], "tried": [], "sec": 3.3}
+{"event": "begin", "file": "F07.py", "test": "test_float32[256-256]"}
+{"event": "test", "file": "F07.py", "test": "test_float32[256-256]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["124e9eb1ff05a8cd", "a90bb8da51466b87"], "tried": [], "sec": 3.2}
+{"event": "begin", "file": "F07.py", "test": "test_float32[512-512]"}
+{"event": "test", "file": "F07.py", "test": "test_float32[512-512]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["c0ec1daa3dfb5495", "8f5423248d323bac"], "tried": [], "sec": 2.1}
+{"event": "begin", "file": "F07.py", "test": "test_float32[576-512]"}
+{"event": "test", "file": "F07.py", "test": "test_float32[576-512]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["ec52712fe0f24516", "08193fa48c448e91"], "tried": [], "sec": 3.6}
+{"event": "file", "file": "F07.py", "sec": 18.1, "rss_mb": 861}

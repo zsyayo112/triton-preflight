@@ -1,0 +1,126 @@
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_triton_sparse_mla_hip.py", "test": "test_cu_count_uses_tensor_device"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_triton_sparse_mla_hip.py", "test": "test_cu_count_uses_tensor_device", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_triton_sparse_mla_hip.py", "test": "test_page_offset_i32_boundary"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_triton_sparse_mla_hip.py", "test": "test_page_offset_i32_boundary", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_triton_sparse_mla_hip.py", "test": "test_gfx950_fp8_gate_supports_tp8_prefill"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_triton_sparse_mla_hip.py", "test": "test_gfx950_fp8_gate_supports_tp8_prefill", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_triton_sparse_mla_hip.py", "test": "test_splitk_workspaces_are_graph_and_stream_safe"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_triton_sparse_mla_hip.py", "test": "test_splitk_workspaces_are_graph_and_stream_safe", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_triton_sparse_mla_hip.py", "test": "test_short_prefill_index_bound_matches_full_scan[2048]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_triton_sparse_mla_hip.py", "test": "test_short_prefill_index_bound_matches_full_scan[2048]", "outcome": "跳过", "why": "Skipped: topk_length path is gfx950-only", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_triton_sparse_mla_hip.py", "test": "test_short_prefill_index_bound_matches_full_scan[2050]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_triton_sparse_mla_hip.py", "test": "test_short_prefill_index_bound_matches_full_scan[2050]", "outcome": "跳过", "why": "Skipped: topk_length path is gfx950-only", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_triton_sparse_mla_hip.py", "test": "test_gfx950_fp8_64h_decode_plan_matches_reference[False-15]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_triton_sparse_mla_hip.py", "test": "test_gfx950_fp8_64h_decode_plan_matches_reference[False-15]", "outcome": "跳过", "why": "Skipped: decode plan is gfx950-only", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_triton_sparse_mla_hip.py", "test": "test_gfx950_fp8_64h_decode_plan_matches_reference[False-16]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_triton_sparse_mla_hip.py", "test": "test_gfx950_fp8_64h_decode_plan_matches_reference[False-16]", "outcome": "跳过", "why": "Skipped: decode plan is gfx950-only", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_triton_sparse_mla_hip.py", "test": "test_gfx950_fp8_64h_decode_plan_matches_reference[False-48]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_triton_sparse_mla_hip.py", "test": "test_gfx950_fp8_64h_decode_plan_matches_reference[False-48]", "outcome": "跳过", "why": "Skipped: decode plan is gfx950-only", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_triton_sparse_mla_hip.py", "test": "test_gfx950_fp8_64h_decode_plan_matches_reference[False-60]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_triton_sparse_mla_hip.py", "test": "test_gfx950_fp8_64h_decode_plan_matches_reference[False-60]", "outcome": "跳过", "why": "Skipped: decode plan is gfx950-only", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_triton_sparse_mla_hip.py", "test": "test_gfx950_fp8_64h_decode_plan_matches_reference[False-96]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_triton_sparse_mla_hip.py", "test": "test_gfx950_fp8_64h_decode_plan_matches_reference[False-96]", "outcome": "跳过", "why": "Skipped: decode plan is gfx950-only", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_triton_sparse_mla_hip.py", "test": "test_gfx950_fp8_64h_decode_plan_matches_reference[False-128]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_triton_sparse_mla_hip.py", "test": "test_gfx950_fp8_64h_decode_plan_matches_reference[False-128]", "outcome": "跳过", "why": "Skipped: decode plan is gfx950-only", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_triton_sparse_mla_hip.py", "test": "test_gfx950_fp8_64h_decode_plan_matches_reference[True-15]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_triton_sparse_mla_hip.py", "test": "test_gfx950_fp8_64h_decode_plan_matches_reference[True-15]", "outcome": "跳过", "why": "Skipped: decode plan is gfx950-only", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_triton_sparse_mla_hip.py", "test": "test_gfx950_fp8_64h_decode_plan_matches_reference[True-16]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_triton_sparse_mla_hip.py", "test": "test_gfx950_fp8_64h_decode_plan_matches_reference[True-16]", "outcome": "跳过", "why": "Skipped: decode plan is gfx950-only", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_triton_sparse_mla_hip.py", "test": "test_gfx950_fp8_64h_decode_plan_matches_reference[True-48]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_triton_sparse_mla_hip.py", "test": "test_gfx950_fp8_64h_decode_plan_matches_reference[True-48]", "outcome": "跳过", "why": "Skipped: decode plan is gfx950-only", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_triton_sparse_mla_hip.py", "test": "test_gfx950_fp8_64h_decode_plan_matches_reference[True-60]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_triton_sparse_mla_hip.py", "test": "test_gfx950_fp8_64h_decode_plan_matches_reference[True-60]", "outcome": "跳过", "why": "Skipped: decode plan is gfx950-only", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_triton_sparse_mla_hip.py", "test": "test_gfx950_fp8_64h_decode_plan_matches_reference[True-96]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_triton_sparse_mla_hip.py", "test": "test_gfx950_fp8_64h_decode_plan_matches_reference[True-96]", "outcome": "跳过", "why": "Skipped: decode plan is gfx950-only", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_triton_sparse_mla_hip.py", "test": "test_gfx950_fp8_64h_decode_plan_matches_reference[True-128]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_triton_sparse_mla_hip.py", "test": "test_gfx950_fp8_64h_decode_plan_matches_reference[True-128]", "outcome": "跳过", "why": "Skipped: decode plan is gfx950-only", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_triton_sparse_mla_hip.py", "test": "test_gfx950_fp8_64h_return_lse_matches_reference[48]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_triton_sparse_mla_hip.py", "test": "test_gfx950_fp8_64h_return_lse_matches_reference[48]", "outcome": "跳过", "why": "Skipped: decode plan is gfx950-only", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_triton_sparse_mla_hip.py", "test": "test_gfx950_fp8_64h_return_lse_matches_reference[96]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_triton_sparse_mla_hip.py", "test": "test_gfx950_fp8_64h_return_lse_matches_reference[96]", "outcome": "跳过", "why": "Skipped: decode plan is gfx950-only", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_triton_sparse_mla_hip.py", "test": "test_decode_plan_leaves_few_rows_to_the_block_h16_path"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_triton_sparse_mla_hip.py", "test": "test_decode_plan_leaves_few_rows_to_the_block_h16_path", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_triton_sparse_mla_hip.py", "test": "test_reduce_d_chunk_is_bitwise_identical[2]"}
+{"event": "at", "step": "编译", "launch": "488eecc51f0723e9", "kernel": "_sparse_mla_reduce_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "488eecc51f0723e9", "kernel": "_sparse_mla_reduce_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "488eecc51f0723e9", "kernel": "_sparse_mla_reduce_kernel"}
+{"event": "at", "step": "编译", "launch": "bf3b6e7adf88666c", "kernel": "_sparse_mla_reduce_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "bf3b6e7adf88666c", "kernel": "_sparse_mla_reduce_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "bf3b6e7adf88666c", "kernel": "_sparse_mla_reduce_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_triton_sparse_mla_hip.py", "test": "test_reduce_d_chunk_is_bitwise_identical[2]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["488eecc51f0723e9", "bf3b6e7adf88666c"], "tried": [], "sec": 0.8}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_triton_sparse_mla_hip.py", "test": "test_reduce_d_chunk_is_bitwise_identical[4]"}
+{"event": "at", "step": "编译", "launch": "e4b176c90426ff0a", "kernel": "_sparse_mla_reduce_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "e4b176c90426ff0a", "kernel": "_sparse_mla_reduce_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "e4b176c90426ff0a", "kernel": "_sparse_mla_reduce_kernel"}
+{"event": "at", "step": "编译", "launch": "c5c7cba67b04d175", "kernel": "_sparse_mla_reduce_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "c5c7cba67b04d175", "kernel": "_sparse_mla_reduce_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "c5c7cba67b04d175", "kernel": "_sparse_mla_reduce_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_triton_sparse_mla_hip.py", "test": "test_reduce_d_chunk_is_bitwise_identical[4]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["e4b176c90426ff0a", "c5c7cba67b04d175"], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_triton_sparse_mla_hip.py", "test": "test_dcp_owned_count_decode_merges_to_full_kv[False-16-1]"}
+{"event": "at", "step": "编译", "launch": "c17445386219a253", "kernel": "transform_index_page_table_dcp_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "c17445386219a253", "kernel": "transform_index_page_table_dcp_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "c17445386219a253", "kernel": "transform_index_page_table_dcp_kernel"}
+{"event": "at", "step": "编译", "launch": "3c5e5bc10553a169", "kernel": "_sparse_mla_fused_kernel"}
+{"event": "at", "step": "编译", "launch": "bcac4701ec20cb6d", "kernel": "transform_index_page_table_dcp_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "bcac4701ec20cb6d", "kernel": "transform_index_page_table_dcp_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "bcac4701ec20cb6d", "kernel": "transform_index_page_table_dcp_kernel"}
+{"event": "at", "step": "编译", "launch": "034a8ff363d88163", "kernel": "transform_index_page_table_dcp_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "034a8ff363d88163", "kernel": "transform_index_page_table_dcp_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "034a8ff363d88163", "kernel": "transform_index_page_table_dcp_kernel"}
+{"event": "at", "step": "编译", "launch": "b705a84e84eadef2", "kernel": "transform_index_page_table_dcp_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "b705a84e84eadef2", "kernel": "transform_index_page_table_dcp_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "b705a84e84eadef2", "kernel": "transform_index_page_table_dcp_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_triton_sparse_mla_hip.py", "test": "test_dcp_owned_count_decode_merges_to_full_kv[False-16-1]", "outcome": "跑完", "why": null, "calls": 8, "new": 5, "launches": ["c17445386219a253", "3c5e5bc10553a169", "bcac4701ec20cb6d", "034a8ff363d88163", "b705a84e84eadef2"], "tried": [], "sec": 1.6}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_triton_sparse_mla_hip.py", "test": "test_dcp_owned_count_decode_merges_to_full_kv[False-16-4]"}
+{"event": "at", "step": "编译", "launch": "ff03681091f64978", "kernel": "_sparse_mla_split_k_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "ff03681091f64978", "kernel": "_sparse_mla_split_k_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "ff03681091f64978", "kernel": "_sparse_mla_split_k_kernel"}
+{"event": "at", "step": "编译", "launch": "490eb96f7132d724", "kernel": "_sparse_mla_reduce_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "490eb96f7132d724", "kernel": "_sparse_mla_reduce_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "490eb96f7132d724", "kernel": "_sparse_mla_reduce_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_triton_sparse_mla_hip.py", "test": "test_dcp_owned_count_decode_merges_to_full_kv[False-16-4]", "outcome": "跑完", "why": null, "calls": 12, "new": 2, "launches": ["c17445386219a253", "ff03681091f64978", "490eb96f7132d724", "bcac4701ec20cb6d", "034a8ff363d88163", "b705a84e84eadef2"], "tried": [], "sec": 2.4}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_triton_sparse_mla_hip.py", "test": "test_dcp_owned_count_decode_merges_to_full_kv[False-64-1]"}
+{"event": "at", "step": "编译", "launch": "f56ee91d7ccc58da", "kernel": "_sparse_mla_fused_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_triton_sparse_mla_hip.py", "test": "test_dcp_owned_count_decode_merges_to_full_kv[False-64-1]", "outcome": "跑完", "why": null, "calls": 8, "new": 1, "launches": ["c17445386219a253", "f56ee91d7ccc58da", "bcac4701ec20cb6d", "034a8ff363d88163", "b705a84e84eadef2"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_triton_sparse_mla_hip.py", "test": "test_dcp_owned_count_decode_merges_to_full_kv[False-64-4]"}
+{"event": "at", "step": "编译", "launch": "adc494ffffe49f7d", "kernel": "_sparse_mla_split_k_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "adc494ffffe49f7d", "kernel": "_sparse_mla_split_k_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "adc494ffffe49f7d", "kernel": "_sparse_mla_split_k_kernel"}
+{"event": "at", "step": "编译", "launch": "836314efc70cd17e", "kernel": "_sparse_mla_reduce_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "836314efc70cd17e", "kernel": "_sparse_mla_reduce_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "836314efc70cd17e", "kernel": "_sparse_mla_reduce_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_triton_sparse_mla_hip.py", "test": "test_dcp_owned_count_decode_merges_to_full_kv[False-64-4]", "outcome": "跑完", "why": null, "calls": 12, "new": 2, "launches": ["c17445386219a253", "adc494ffffe49f7d", "836314efc70cd17e", "bcac4701ec20cb6d", "034a8ff363d88163", "b705a84e84eadef2"], "tried": [], "sec": 2.1}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_triton_sparse_mla_hip.py", "test": "test_dcp_owned_count_decode_merges_to_full_kv[True-16-1]"}
+{"event": "at", "step": "编译", "launch": "b508b4d990bfa343", "kernel": "_sparse_mla_fused_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_triton_sparse_mla_hip.py", "test": "test_dcp_owned_count_decode_merges_to_full_kv[True-16-1]", "outcome": "跑完", "why": null, "calls": 8, "new": 1, "launches": ["c17445386219a253", "b508b4d990bfa343", "bcac4701ec20cb6d", "034a8ff363d88163", "b705a84e84eadef2"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_triton_sparse_mla_hip.py", "test": "test_dcp_owned_count_decode_merges_to_full_kv[True-16-4]"}
+{"event": "at", "step": "编译", "launch": "4abd542f6838b45b", "kernel": "_sparse_mla_split_k_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_triton_sparse_mla_hip.py", "test": "test_dcp_owned_count_decode_merges_to_full_kv[True-16-4]", "outcome": "中断", "why": "420 秒没有动静", "calls": 0, "new": 0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_triton_sparse_mla_hip.py", "test": "test_dcp_owned_count_decode_merges_to_full_kv[True-64-1]"}
+{"event": "at", "step": "跑完返回", "launch": "c17445386219a253", "kernel": "transform_index_page_table_dcp_kernel"}
+{"event": "at", "step": "编译", "launch": "fa1c59b67242f825", "kernel": "_sparse_mla_fused_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "bcac4701ec20cb6d", "kernel": "transform_index_page_table_dcp_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "034a8ff363d88163", "kernel": "transform_index_page_table_dcp_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "b705a84e84eadef2", "kernel": "transform_index_page_table_dcp_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_triton_sparse_mla_hip.py", "test": "test_dcp_owned_count_decode_merges_to_full_kv[True-64-1]", "outcome": "跑完", "why": null, "calls": 8, "new": 1, "launches": ["c17445386219a253", "fa1c59b67242f825", "bcac4701ec20cb6d", "034a8ff363d88163", "b705a84e84eadef2"], "tried": [], "sec": 1.8}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_triton_sparse_mla_hip.py", "test": "test_dcp_owned_count_decode_merges_to_full_kv[True-64-4]"}
+{"event": "at", "step": "编译", "launch": "787a99e2c9a19b8b", "kernel": "_sparse_mla_split_k_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_triton_sparse_mla_hip.py", "test": "test_dcp_owned_count_decode_merges_to_full_kv[True-64-4]", "outcome": "中断", "why": "420 秒没有动静", "calls": 0, "new": 0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_triton_sparse_mla_hip.py", "test": "test_scaled_kv_prefill_matches_reference[6-kv_dtype0]"}
+{"event": "at", "step": "编译", "launch": "0564dba339592a6e", "kernel": "_quantize_k_cache_fast_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "0564dba339592a6e", "kernel": "_quantize_k_cache_fast_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "0564dba339592a6e", "kernel": "_quantize_k_cache_fast_kernel"}
+{"event": "at", "step": "编译", "launch": "65a57da2ac18aaf3", "kernel": "_sparse_mla_split_k_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_triton_sparse_mla_hip.py", "test": "test_scaled_kv_prefill_matches_reference[6-kv_dtype0]", "outcome": "中断", "why": "420 秒没有动静", "calls": 0, "new": 0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_triton_sparse_mla_hip.py", "test": "test_scaled_kv_prefill_matches_reference[6-kv_dtype1]"}
+{"event": "at", "step": "跑完返回", "launch": "0564dba339592a6e", "kernel": "_quantize_k_cache_fast_kernel"}
+{"event": "at", "step": "编译", "launch": "65a57da2ac18aaf3", "kernel": "_sparse_mla_split_k_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_triton_sparse_mla_hip.py", "test": "test_scaled_kv_prefill_matches_reference[6-kv_dtype1]", "outcome": "中断", "why": "420 秒没有动静", "calls": 0, "new": 0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_triton_sparse_mla_hip.py", "test": "test_scaled_kv_prefill_matches_reference[1024-kv_dtype0]"}
+{"event": "at", "step": "跑完返回", "launch": "0564dba339592a6e", "kernel": "_quantize_k_cache_fast_kernel"}
+{"event": "at", "step": "编译", "launch": "6822dd5448716822", "kernel": "_sparse_mla_fwd_split_dim_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_triton_sparse_mla_hip.py", "test": "test_scaled_kv_prefill_matches_reference[1024-kv_dtype0]", "outcome": "中断", "why": "RuntimeError: 这一档编译不过（real.py:90）", "calls": 2, "new": 1, "launches": ["0564dba339592a6e", "6822dd5448716822"], "tried": ["6822dd5448716822"], "sec": 0.7}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_triton_sparse_mla_hip.py", "test": "test_scaled_kv_prefill_matches_reference[1024-kv_dtype1]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_triton_sparse_mla_hip.py", "test": "test_scaled_kv_prefill_matches_reference[1024-kv_dtype1]", "outcome": "中断", "why": "RuntimeError: 这一档编译不过（real.py:90）", "calls": 2, "new": 0, "launches": ["0564dba339592a6e", "6822dd5448716822"], "tried": ["6822dd5448716822"], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_triton_sparse_mla_hip.py", "test": "test_scaled_kv_decode_matches_reference[1-None]"}
+{"event": "at", "step": "编译", "launch": "408f2906a5a5c7d1", "kernel": "_sparse_mla_split_k_kernel"}

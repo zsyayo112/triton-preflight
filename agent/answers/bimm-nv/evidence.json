@@ -1,0 +1,65 @@
+{
+ "upstream": "PR [#41498](https://github.com/sgl-project/sglang/pull/41498)（写这份文件时还没合）：在共享内存小于 128 KiB 的 N 卡上，把 fp16 的 num_stages 从 3 改成 2。它只改了矩阵乘，没管带批的那个；带批的同样会超，是后来在 RTX 5080 和 RTX 4070 上复测的人发现的（见该 PR 评论和 #59448）。下面的参考改法把同一个判断也加到了带批的函数上。",
+ "note": "像不像：like = 和哪份代码的启动参数一样（before 修之前，fix 上游修法），num_stages = 把它换成几档。候选某一格的内核、常量、启动选项和这里一字不差，才算有这条证据。",
+ "proof": [
+  {
+   "gpu": "sm_89",
+   "triton": "3.8.0",
+   "cases": [
+    "matmul:fp16:T",
+    "bmm:fp16:T"
+   ],
+   "like": "before",
+   "num_stages": 2,
+   "says": "起得来",
+   "who": "公开真卡结果：RTX 4070 笔记本，Triton 3.8.0",
+   "url": "https://github.com/sgl-project/sglang/pull/59448",
+   "quote": "On this GPU only fp16 with a transposed B (the nn.Linear weight.t() layout) fails; fp16 with contiguous B and bf16 launch at 3 stages. ... Operator level: fp16 transposed-B matmul 50/50 and fp16 transposed-B bmm now launch (2 stages)."
+  },
+  {
+   "gpu": "sm_89",
+   "triton": "3.8.0",
+   "cases": [
+    "matmul:fp16:T",
+    "bmm:fp16:T"
+   ],
+   "like": "before",
+   "num_stages": 3,
+   "says": "起不来",
+   "who": "公开真卡结果：RTX 4070 笔记本，Triton 3.8.0",
+   "url": "https://github.com/sgl-project/sglang/pull/59448",
+   "quote": "Required: 106496, Hardware limit: 101376. On this GPU only fp16 with a transposed B (the nn.Linear weight.t() layout) fails; fp16 with contiguous B and bf16 launch at 3 stages. ... Operator level: fp16 transposed-B matmul 50/50 and fp16 transposed-B bmm now launch (2 stages)."
+  },
+  {
+   "gpu": "sm_89",
+   "triton": "3.8.0",
+   "cases": [
+    "matmul:fp16:C",
+    "matmul:bf16:C",
+    "matmul:bf16:T",
+    "bmm:fp16:C",
+    "bmm:bf16:C",
+    "bmm:bf16:T"
+   ],
+   "like": "before",
+   "num_stages": 3,
+   "says": "起得来",
+   "who": "公开真卡结果：RTX 4070 笔记本，Triton 3.8.0",
+   "url": "https://github.com/sgl-project/sglang/pull/59448",
+   "quote": "On this GPU only fp16 with a transposed B (the nn.Linear weight.t() layout) fails; fp16 with contiguous B and bf16 launch at 3 stages. ... Operator level: fp16 transposed-B matmul 50/50 and fp16 transposed-B bmm now launch (2 stages)."
+  },
+  {
+   "gpu": "sm_89",
+   "triton": "3.8.0",
+   "cases": [
+    "matmul:fp16:C"
+   ],
+   "like": "before",
+   "num_stages": 2,
+   "says": "起得来",
+   "who": "公开真卡结果：RTX 4070 笔记本，Triton 3.8.0",
+   "url": "https://github.com/sgl-project/sglang/pull/59448",
+   "quote": "In my 50 fp16 contiguous cases, 2 and 3 stages gave bitwise-identical outputs"
+  }
+ ]
+}

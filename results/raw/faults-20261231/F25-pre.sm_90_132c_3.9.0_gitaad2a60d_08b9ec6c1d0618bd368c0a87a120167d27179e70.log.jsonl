@@ -1,0 +1,13 @@
+{"event": "begin", "file": "faults/cases/F25.py", "test": "test_block_fp8[64-swap]"}
+{"event": "test", "file": "faults/cases/F25.py", "test": "test_block_fp8[64-swap]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["f40b555cff11a139"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F25.py", "test": "test_block_fp8[64-plain]"}
+{"event": "test", "file": "faults/cases/F25.py", "test": "test_block_fp8[64-plain]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["8b8c0432d596b4cd"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F25.py", "test": "test_block_fp8[128-swap]"}
+{"event": "test", "file": "faults/cases/F25.py", "test": "test_block_fp8[128-swap]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["9fa31e362f568cbc"], "tried": [], "sec": 0.4}
+{"event": "begin", "file": "faults/cases/F25.py", "test": "test_block_fp8[128-plain]"}
+{"event": "test", "file": "faults/cases/F25.py", "test": "test_block_fp8[128-plain]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["f5218d6d7305c2cf"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F25.py", "test": "test_block_fp8[256-swap]"}
+{"event": "test", "file": "faults/cases/F25.py", "test": "test_block_fp8[256-swap]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["84b5b989f094c929"], "tried": [], "sec": 0.5}
+{"event": "begin", "file": "faults/cases/F25.py", "test": "test_block_fp8[256-plain]"}
+{"event": "test", "file": "faults/cases/F25.py", "test": "test_block_fp8[256-plain]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["005d4f173ad4d3ca"], "tried": [], "sec": 0.0}
+{"event": "file", "file": "faults/cases/F25.py", "sec": 2.5, "rss_mb": 956}

@@ -1,0 +1,41 @@
+{"event": "begin", "file": "test/registered/kernels/ops/kvcache/test_dsv4_fp4_index_k_cache.py", "test": "test_fp4_index_cache_store_layout[1]"}
+{"event": "at", "step": "编译", "launch": "085fabd52a1bfd9b", "kernel": "_quantize_store_fp4_index_k_cache_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "085fabd52a1bfd9b", "kernel": "_quantize_store_fp4_index_k_cache_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "085fabd52a1bfd9b", "kernel": "_quantize_store_fp4_index_k_cache_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/kvcache/test_dsv4_fp4_index_k_cache.py", "test": "test_fp4_index_cache_store_layout[1]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["085fabd52a1bfd9b"], "tried": [], "sec": 1.5}
+{"event": "begin", "file": "test/registered/kernels/ops/kvcache/test_dsv4_fp4_index_k_cache.py", "test": "test_fp4_index_cache_store_layout[16]"}
+{"event": "test", "file": "test/registered/kernels/ops/kvcache/test_dsv4_fp4_index_k_cache.py", "test": "test_fp4_index_cache_store_layout[16]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["085fabd52a1bfd9b"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/kvcache/test_dsv4_fp4_index_k_cache.py", "test": "test_fp4_index_cache_store_layout[96]"}
+{"event": "test", "file": "test/registered/kernels/ops/kvcache/test_dsv4_fp4_index_k_cache.py", "test": "test_fp4_index_cache_store_layout[96]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["085fabd52a1bfd9b"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/kvcache/test_dsv4_fp4_index_k_cache.py", "test": "test_fp4_index_cache_store_dcp_owned_slots[0]"}
+{"event": "at", "step": "编译", "launch": "83f4cfac9d9ff9d7", "kernel": "_quantize_store_fp4_index_k_cache_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "83f4cfac9d9ff9d7", "kernel": "_quantize_store_fp4_index_k_cache_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "83f4cfac9d9ff9d7", "kernel": "_quantize_store_fp4_index_k_cache_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/kvcache/test_dsv4_fp4_index_k_cache.py", "test": "test_fp4_index_cache_store_dcp_owned_slots[0]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["83f4cfac9d9ff9d7"], "tried": [], "sec": 0.6}
+{"event": "begin", "file": "test/registered/kernels/ops/kvcache/test_dsv4_fp4_index_k_cache.py", "test": "test_fp4_index_cache_store_dcp_owned_slots[1]"}
+{"event": "at", "step": "编译", "launch": "532a7a1d00607b34", "kernel": "_quantize_store_fp4_index_k_cache_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "532a7a1d00607b34", "kernel": "_quantize_store_fp4_index_k_cache_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "532a7a1d00607b34", "kernel": "_quantize_store_fp4_index_k_cache_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/kvcache/test_dsv4_fp4_index_k_cache.py", "test": "test_fp4_index_cache_store_dcp_owned_slots[1]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["532a7a1d00607b34"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/kvcache/test_dsv4_fp4_index_k_cache.py", "test": "test_fp4_index_cache_store_dcp_owned_slots[2]"}
+{"event": "at", "step": "编译", "launch": "705959e376da7ebc", "kernel": "_quantize_store_fp4_index_k_cache_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "705959e376da7ebc", "kernel": "_quantize_store_fp4_index_k_cache_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "705959e376da7ebc", "kernel": "_quantize_store_fp4_index_k_cache_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/kvcache/test_dsv4_fp4_index_k_cache.py", "test": "test_fp4_index_cache_store_dcp_owned_slots[2]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["705959e376da7ebc"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/kvcache/test_dsv4_fp4_index_k_cache.py", "test": "test_fp4_index_cache_fused_store_matches_batched_store[False]"}
+{"event": "at", "step": "编译", "launch": "7bb20d526f26d0dc", "kernel": "_quantize_fp4_indexer_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "7bb20d526f26d0dc", "kernel": "_quantize_fp4_indexer_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "7bb20d526f26d0dc", "kernel": "_quantize_fp4_indexer_kernel"}
+{"event": "at", "step": "编译", "launch": "7d67c9fd022decd1", "kernel": "_store_fp4_index_k_cache_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "7d67c9fd022decd1", "kernel": "_store_fp4_index_k_cache_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "7d67c9fd022decd1", "kernel": "_store_fp4_index_k_cache_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/kvcache/test_dsv4_fp4_index_k_cache.py", "test": "test_fp4_index_cache_fused_store_matches_batched_store[False]", "outcome": "跑完", "why": null, "calls": 4, "new": 2, "launches": ["7bb20d526f26d0dc", "7d67c9fd022decd1", "085fabd52a1bfd9b"], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "test/registered/kernels/ops/kvcache/test_dsv4_fp4_index_k_cache.py", "test": "test_fp4_index_cache_fused_store_matches_batched_store[True]"}
+{"event": "at", "step": "编译", "launch": "336b9e9622bca4ef", "kernel": "_quantize_fp4_indexer_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "336b9e9622bca4ef", "kernel": "_quantize_fp4_indexer_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "336b9e9622bca4ef", "kernel": "_quantize_fp4_indexer_kernel"}
+{"event": "at", "step": "编译", "launch": "e22d2d9e7545bfb0", "kernel": "_quantize_store_fp4_index_k_cache_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "e22d2d9e7545bfb0", "kernel": "_quantize_store_fp4_index_k_cache_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "e22d2d9e7545bfb0", "kernel": "_quantize_store_fp4_index_k_cache_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/kvcache/test_dsv4_fp4_index_k_cache.py", "test": "test_fp4_index_cache_fused_store_matches_batched_store[True]", "outcome": "跑完", "why": null, "calls": 4, "new": 2, "launches": ["336b9e9622bca4ef", "7d67c9fd022decd1", "e22d2d9e7545bfb0"], "tried": [], "sec": 0.2}
+{"event": "file", "file": "test/registered/kernels/ops/kvcache/test_dsv4_fp4_index_k_cache.py", "sec": 4.8, "rss_mb": 1380}

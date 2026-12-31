@@ -1,0 +1,51 @@
+
+######## full-1 第 4 轮
+judge-0                _extend_reduce_g_kernel    b8f2f1c45df85b4a 网格[1, 1, 8] 3.6.0: 起得来 16 '' | 3.6.0+rocm: 起得来 16 ''
+judge-0                _extend_split_g_kernel     c8b1475b77b5a330 网格[1, 1, 392] 3.6.0: 起不来·编译  'RuntimeError: PassManager::run failed\n=true}, ' | 3.6.0+rocm: 起不来·编译  'RuntimeError: PassManager::run failed\n=true}, '
+judge-1                _extend_reduce_g_kernel    b8f2f1c45df85b4a 网格[1, 1, 8] 3.6.0: 起得来 16 '' | 3.6.0+rocm: 起得来 16 ''
+judge-1                _extend_split_g_kernel     c8b1475b77b5a330 网格[1, 1, 392] 3.6.0: 起不来·编译  'RuntimeError: PassManager::run failed\n=true}, ' | 3.6.0+rocm: 起不来·编译  'RuntimeError: PassManager::run failed\n=true}, '
+judge-2                _extend_reduce_g_kernel    b8f2f1c45df85b4a 网格[1, 1, 8] 3.6.0: 起得来 16 '' | 3.6.0+rocm: 起得来 16 ''
+judge-2                _extend_split_g_kernel     c8b1475b77b5a330 网格[1, 1, 392] 3.6.0: 起不来·编译  'RuntimeError: PassManager::run failed\n=true}, ' | 3.6.0+rocm: 起不来·编译  'RuntimeError: PassManager::run failed\n=true}, '
+judge-3                _extend_reduce_g_kernel    b8f2f1c45df85b4a 网格[1, 1, 8] 3.6.0: 起得来 16 '' | 3.6.0+rocm: 起得来 16 ''
+judge-3                _extend_split_g_kernel     c8b1475b77b5a330 网格[1, 1, 392] 3.6.0: 起不来·编译  'RuntimeError: PassManager::run failed\n=true}, ' | 3.6.0+rocm: 起不来·编译  'RuntimeError: PassManager::run failed\n=true}, '
+pre-24x4x256-4096-64   _extend_reduce_kernel      9f3579cd5d350aa3 网格[1, 1, 24] 3.6.0: 起得来 256 '' | 3.6.0+rocm: 起得来 256 ''
+pre-24x4x256-4096-64   _extend_split_kernel       6cf347f8b6fb423e 网格[1, 1, 408] 3.6.0: 起得来 32768 '' | 3.6.0+rocm: 起得来 32768 ''
+pre-28x4x128-4096-64   _extend_reduce_kernel      a6b2cff41bf1148f 网格[1, 1, 28] 3.6.0: 起得来 256 '' | 3.6.0+rocm: 起得来 256 ''
+pre-28x4x128-4096-64   _extend_split_kernel       f64c15d30cb2440a 网格[1, 1, 420] 3.6.0: 起得来 16384 '' | 3.6.0+rocm: 起得来 16384 ''
+pre-32x8x128-32768-16  _extend_reduce_g_kernel    688395941d2ccf5e 网格[1, 1, 8] 3.6.0: 起得来 256 '' | 3.6.0+rocm: 起得来 256 ''
+pre-32x8x128-32768-16  _extend_split_g_kernel     04c29e59e79f3f99 网格[1, 1, 392] 3.6.0: 起得来 16384 '' | 3.6.0+rocm: 起得来 16384 ''
+pre-32x8x128-32768-256 _extend_reduce_g_kernel    b09ce6d52e29986f 网格[1, 16, 8] 3.6.0: 起得来 256 '' | 3.6.0+rocm: 起得来 256 ''
+pre-32x8x128-32768-256 _extend_split_g_kernel     b277c308410f66c5 网格[1, 16, 32] 3.6.0: 起得来 16384 '' | 3.6.0+rocm: 起得来 16384 ''
+pre-32x8x128-32768-64  _extend_reduce_g_kernel    aa52d468ce41e747 网格[1, 4, 8] 3.6.0: 起得来 256 '' | 3.6.0+rocm: 起得来 256 ''
+pre-32x8x128-32768-64  _extend_split_g_kernel     9eb972ec73dd93cb 网格[1, 4, 104] 3.6.0: 起得来 16384 '' | 3.6.0+rocm: 起得来 16384 ''
+pre-32x8x128-4096-64-4 _extend_reduce_g_kernel    3de4f1a1e334a216 网格[4, 4, 8] 3.6.0: 起得来 256 '' | 3.6.0+rocm: 起得来 256 ''
+pre-32x8x128-4096-64-4 _extend_split_g_kernel     ff10562aa682c185 网格[4, 4, 32] 3.6.0: 起得来 16384 '' | 3.6.0+rocm: 起得来 16384 ''
+体检 6 格共 12 次不同的启动；对错头 4 个用例共 2 次；两边都有的： []
+--- 编不过的那次：judge-3 _extend_split_g_kernel c8b1475b77b5a330
+   和 pre-32x8x128-32768-16 比，不同： {'启动 num_warps': (8, 4), '常量 28': ('16', '1'), '常量 31': ('64', '4')}
+   和 pre-32x8x128-32768-256 比，不同： {'启动 num_warps': (8, 4), '常量 23': (None, '1'), '常量 28': ('16', '1'), '常量 31': ('64', '4'), '常量 32': ('4', '49'), '标记 23': ('["[\'tt.divisibility\', 16]"]', None), '签名 num_m_tiles': ('"i32"', '"constexpr"')}
+   和 pre-32x8x128-32768-64 比，不同： {'启动 num_warps': (8, 4), '常量 23': (None, '1'), '常量 28': ('16', '1'), '常量 31': ('64', '4'), '常量 32': ('13', '49'), '标记 23': ('[]', None), '签名 num_m_tiles': ('"i32"', '"constexpr"')}
+   和 pre-32x8x128-4096-64-4 比，不同： {'启动 num_warps': (8, 4), '常量 23': (None, '1'), '常量 28': ('16', '1'), '常量 31': ('64', '4'), '常量 32': ('4', '49'), '标记 23': ('[]', None), '签名 num_m_tiles': ('"i32"', '"constexpr"')}
+
+######## full-2 第 4 轮
+judge-0                _combine_kernel            0c61f437713d3f1c 网格[32] 3.6.0: 起得来 2048 '' | 3.6.0+rocm: 起得来 2048 ''
+judge-0                _fwd_kernel_split          1f534f1642da3337 网格[8, 9] 3.6.0: 起不来·编译  'RuntimeError: PassManager::run failed\n=true}, ' | 3.6.0+rocm: 起不来·编译  'RuntimeError: PassManager::run failed\n=true}, '
+judge-1                _combine_kernel            0c61f437713d3f1c 网格[32] 3.6.0: 起得来 2048 '' | 3.6.0+rocm: 起得来 2048 ''
+judge-1                _fwd_kernel_split          1f534f1642da3337 网格[8, 9] 3.6.0: 起不来·编译  'RuntimeError: PassManager::run failed\n=true}, ' | 3.6.0+rocm: 起不来·编译  'RuntimeError: PassManager::run failed\n=true}, '
+judge-2                _combine_kernel            0c61f437713d3f1c 网格[32] 3.6.0: 起得来 2048 '' | 3.6.0+rocm: 起得来 2048 ''
+judge-2                _fwd_kernel_split          1f534f1642da3337 网格[8, 9] 3.6.0: 起不来·编译  'RuntimeError: PassManager::run failed\n=true}, ' | 3.6.0+rocm: 起不来·编译  'RuntimeError: PassManager::run failed\n=true}, '
+judge-3                _combine_kernel            0c61f437713d3f1c 网格[32] 3.6.0: 起得来 2048 '' | 3.6.0+rocm: 起得来 2048 ''
+judge-3                _fwd_kernel_split          1f534f1642da3337 网格[8, 9] 3.6.0: 起不来·编译  'RuntimeError: PassManager::run failed\n=true}, ' | 3.6.0+rocm: 起不来·编译  'RuntimeError: PassManager::run failed\n=true}, '
+pre-24x4x256-4096-64   _fwd_kernel                128440cd69889d66 网格[1, 24, 1] 3.6.0: 起得来 32768 '' | 3.6.0+rocm: 起得来 32768 ''
+pre-28x4x128-4096-64   _fwd_kernel                f73fc9ce08ceb859 网格[1, 28, 1] 3.6.0: 起得来 16384 '' | 3.6.0+rocm: 起得来 16384 ''
+pre-32x8x128-32768-16  _combine_kernel            1a3e4510c4d0f03d 网格[512] 3.6.0: 起得来 2048 '' | 3.6.0+rocm: 起得来 2048 ''
+pre-32x8x128-32768-16  _fwd_kernel_split          36bf9f5b46b05fa9 网格[8, 24] 3.6.0: 起得来 32768 '' | 3.6.0+rocm: 起得来 32768 ''
+pre-32x8x128-32768-256 _combine_kernel            fd50aee8e86be4e4 网格[8192] 3.6.0: 起得来 2048 '' | 3.6.0+rocm: 起得来 2048 ''
+pre-32x8x128-32768-256 _fwd_kernel_split          1cedadf4f10ed894 网格[64, 3] 3.6.0: 起得来 32768 '' | 3.6.0+rocm: 起得来 32768 ''
+pre-32x8x128-32768-64  _combine_kernel            5ac830b84c0bf884 网格[2048] 3.6.0: 起得来 2048 '' | 3.6.0+rocm: 起得来 2048 ''
+pre-32x8x128-32768-64  _fwd_kernel_split          1cedadf4f10ed894 网格[64, 3] 3.6.0: 起得来 32768 '' | 3.6.0+rocm: 起得来 32768 ''
+pre-32x8x128-4096-64-4 _fwd_kernel                7f8425f041f69732 网格[4, 32, 1] 3.6.0: 起得来 16384 '' | 3.6.0+rocm: 起得来 16384 ''
+体检 6 格共 8 次不同的启动；对错头 4 个用例共 2 次；两边都有的： []
+--- 编不过的那次：judge-3 _fwd_kernel_split 1f534f1642da3337
+   和 pre-32x8x128-32768-16 比，不同： {'常量 34': ('16', '1')}
+   和 pre-32x8x128-32768-64 比，不同： {'启动 num_warps': (8, 4), '常量 16': (None, '1'), '常量 34': ('32', '1'), '标记 16': ('[]', None), '签名 num_m_tiles': ('"i32"', '"constexpr"')}

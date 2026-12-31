@@ -1,0 +1,25 @@
+{"event": "begin", "file": "test/registered/kernels/ops/mamba/test_fused_replay_state_indices.py", "test": "TestFusedReplayStateIndices::test_matrix"}
+{"event": "at", "step": "编译", "launch": "6e24632a75559a73", "kernel": "_fused_replay_state_indices_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "6e24632a75559a73", "kernel": "_fused_replay_state_indices_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "6e24632a75559a73", "kernel": "_fused_replay_state_indices_kernel"}
+{"event": "at", "step": "编译", "launch": "176ace36df715329", "kernel": "_fused_replay_state_indices_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "176ace36df715329", "kernel": "_fused_replay_state_indices_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "176ace36df715329", "kernel": "_fused_replay_state_indices_kernel"}
+{"event": "at", "step": "编译", "launch": "71bb9be5df190b4d", "kernel": "_fused_replay_state_indices_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "71bb9be5df190b4d", "kernel": "_fused_replay_state_indices_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "71bb9be5df190b4d", "kernel": "_fused_replay_state_indices_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/mamba/test_fused_replay_state_indices.py", "test": "TestFusedReplayStateIndices::test_matrix", "outcome": "跑完", "why": null, "calls": 120, "new": 3, "launches": ["6e24632a75559a73", "176ace36df715329", "71bb9be5df190b4d"], "tried": [], "sec": 2.0}
+{"event": "begin", "file": "test/registered/kernels/ops/mamba/test_fused_replay_state_indices.py", "test": "TestFusedReplayStateIndices::test_shared_mamba_slots"}
+{"event": "test", "file": "test/registered/kernels/ops/mamba/test_fused_replay_state_indices.py", "test": "TestFusedReplayStateIndices::test_shared_mamba_slots", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["6e24632a75559a73"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/mamba/test_fused_replay_state_indices.py", "test": "TestFusedReplayStateIndices::test_v2p_matrix"}
+{"event": "at", "step": "编译", "launch": "9dbe19eaaf06feac", "kernel": "_fused_replay_state_indices_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "9dbe19eaaf06feac", "kernel": "_fused_replay_state_indices_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "9dbe19eaaf06feac", "kernel": "_fused_replay_state_indices_kernel"}
+{"event": "at", "step": "编译", "launch": "3492175fff441753", "kernel": "_fused_replay_state_indices_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "3492175fff441753", "kernel": "_fused_replay_state_indices_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "3492175fff441753", "kernel": "_fused_replay_state_indices_kernel"}
+{"event": "at", "step": "编译", "launch": "505d9e443010482b", "kernel": "_fused_replay_state_indices_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "505d9e443010482b", "kernel": "_fused_replay_state_indices_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "505d9e443010482b", "kernel": "_fused_replay_state_indices_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/mamba/test_fused_replay_state_indices.py", "test": "TestFusedReplayStateIndices::test_v2p_matrix", "outcome": "跑完", "why": null, "calls": 74, "new": 3, "launches": ["9dbe19eaaf06feac", "3492175fff441753", "505d9e443010482b"], "tried": [], "sec": 0.7}
+{"event": "file", "file": "test/registered/kernels/ops/mamba/test_fused_replay_state_indices.py", "sec": 9.2, "rss_mb": 1251}

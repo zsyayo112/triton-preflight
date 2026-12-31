@@ -1,0 +1,49 @@
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_row_compact.py", "test": "test_row_compact_bitexact[False-8-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_row_compact.py", "test": "test_row_compact_bitexact[False-8-1]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 1.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_row_compact.py", "test": "test_row_compact_bitexact[False-8-3]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_row_compact.py", "test": "test_row_compact_bitexact[False-8-3]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_row_compact.py", "test": "test_row_compact_bitexact[False-8-200]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_row_compact.py", "test": "test_row_compact_bitexact[False-8-200]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_row_compact.py", "test": "test_row_compact_bitexact[False-8-4096]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_row_compact.py", "test": "test_row_compact_bitexact[False-8-4096]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_row_compact.py", "test": "test_row_compact_bitexact[False-256-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_row_compact.py", "test": "test_row_compact_bitexact[False-256-1]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_row_compact.py", "test": "test_row_compact_bitexact[False-256-3]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_row_compact.py", "test": "test_row_compact_bitexact[False-256-3]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_row_compact.py", "test": "test_row_compact_bitexact[False-256-200]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_row_compact.py", "test": "test_row_compact_bitexact[False-256-200]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_row_compact.py", "test": "test_row_compact_bitexact[False-256-4096]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_row_compact.py", "test": "test_row_compact_bitexact[False-256-4096]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_row_compact.py", "test": "test_row_compact_bitexact[False-16384-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_row_compact.py", "test": "test_row_compact_bitexact[False-16384-1]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_row_compact.py", "test": "test_row_compact_bitexact[False-16384-3]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_row_compact.py", "test": "test_row_compact_bitexact[False-16384-3]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_row_compact.py", "test": "test_row_compact_bitexact[False-16384-200]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_row_compact.py", "test": "test_row_compact_bitexact[False-16384-200]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_row_compact.py", "test": "test_row_compact_bitexact[False-16384-4096]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_row_compact.py", "test": "test_row_compact_bitexact[False-16384-4096]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_row_compact.py", "test": "test_row_compact_bitexact[True-8-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_row_compact.py", "test": "test_row_compact_bitexact[True-8-1]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_row_compact.py", "test": "test_row_compact_bitexact[True-8-3]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_row_compact.py", "test": "test_row_compact_bitexact[True-8-3]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_row_compact.py", "test": "test_row_compact_bitexact[True-8-200]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_row_compact.py", "test": "test_row_compact_bitexact[True-8-200]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_row_compact.py", "test": "test_row_compact_bitexact[True-8-4096]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_row_compact.py", "test": "test_row_compact_bitexact[True-8-4096]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_row_compact.py", "test": "test_row_compact_bitexact[True-256-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_row_compact.py", "test": "test_row_compact_bitexact[True-256-1]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_row_compact.py", "test": "test_row_compact_bitexact[True-256-3]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_row_compact.py", "test": "test_row_compact_bitexact[True-256-3]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_row_compact.py", "test": "test_row_compact_bitexact[True-256-200]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_row_compact.py", "test": "test_row_compact_bitexact[True-256-200]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_row_compact.py", "test": "test_row_compact_bitexact[True-256-4096]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_row_compact.py", "test": "test_row_compact_bitexact[True-256-4096]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_row_compact.py", "test": "test_row_compact_bitexact[True-16384-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_row_compact.py", "test": "test_row_compact_bitexact[True-16384-1]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_row_compact.py", "test": "test_row_compact_bitexact[True-16384-3]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_row_compact.py", "test": "test_row_compact_bitexact[True-16384-3]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_row_compact.py", "test": "test_row_compact_bitexact[True-16384-200]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_row_compact.py", "test": "test_row_compact_bitexact[True-16384-200]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_row_compact.py", "test": "test_row_compact_bitexact[True-16384-4096]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_row_compact.py", "test": "test_row_compact_bitexact[True-16384-4096]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "file", "file": "test/registered/kernels/ops/memory/test_row_compact.py", "sec": 2.1, "rss_mb": 980}

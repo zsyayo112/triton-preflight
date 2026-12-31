@@ -1,0 +1,57 @@
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_gather_spec_extras.py", "test": "TestGatherSpecExtras::test_duplicate_indices"}
+{"event": "at", "step": "编译", "launch": "f6e7d9b1335e9bba", "kernel": "_gather_rows_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "f6e7d9b1335e9bba", "kernel": "_gather_rows_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "f6e7d9b1335e9bba", "kernel": "_gather_rows_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_gather_spec_extras.py", "test": "TestGatherSpecExtras::test_duplicate_indices", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["f6e7d9b1335e9bba"], "tried": [], "sec": 0.8}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_gather_spec_extras.py", "test": "TestGatherSpecExtras::test_empty_indices_returns_empty_rows"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_gather_spec_extras.py", "test": "TestGatherSpecExtras::test_empty_indices_returns_empty_rows", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_gather_spec_extras.py", "test": "TestGatherSpecExtras::test_hidden_dtype_variants"}
+{"event": "at", "step": "编译", "launch": "371fca96e4a3b98a", "kernel": "_gather_rows_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "371fca96e4a3b98a", "kernel": "_gather_rows_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "371fca96e4a3b98a", "kernel": "_gather_rows_kernel"}
+{"event": "at", "step": "编译", "launch": "acc102e744490350", "kernel": "_gather_rows_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "acc102e744490350", "kernel": "_gather_rows_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "acc102e744490350", "kernel": "_gather_rows_kernel"}
+{"event": "at", "step": "编译", "launch": "c04ae0a772bfe89f", "kernel": "_gather_rows_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "c04ae0a772bfe89f", "kernel": "_gather_rows_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "c04ae0a772bfe89f", "kernel": "_gather_rows_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_gather_spec_extras.py", "test": "TestGatherSpecExtras::test_hidden_dtype_variants", "outcome": "跑完", "why": null, "calls": 3, "new": 3, "launches": ["371fca96e4a3b98a", "acc102e744490350", "c04ae0a772bfe89f"], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_gather_spec_extras.py", "test": "TestGatherSpecExtras::test_index_dtype_variants"}
+{"event": "at", "step": "编译", "launch": "2c057ce75a99ac86", "kernel": "_gather_rows_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "2c057ce75a99ac86", "kernel": "_gather_rows_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "2c057ce75a99ac86", "kernel": "_gather_rows_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_gather_spec_extras.py", "test": "TestGatherSpecExtras::test_index_dtype_variants", "outcome": "跑完", "why": null, "calls": 2, "new": 1, "launches": ["2c057ce75a99ac86", "371fca96e4a3b98a"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_gather_spec_extras.py", "test": "TestGatherSpecExtras::test_matches_reference_across_shapes"}
+{"event": "at", "step": "编译", "launch": "82dd7d4dc13b85ef", "kernel": "_gather_rows_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "82dd7d4dc13b85ef", "kernel": "_gather_rows_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "82dd7d4dc13b85ef", "kernel": "_gather_rows_kernel"}
+{"event": "at", "step": "编译", "launch": "da950d1dd8c74ee2", "kernel": "_gather_rows_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "da950d1dd8c74ee2", "kernel": "_gather_rows_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "da950d1dd8c74ee2", "kernel": "_gather_rows_kernel"}
+{"event": "at", "step": "编译", "launch": "613dd4abccf3defd", "kernel": "_gather_rows_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "613dd4abccf3defd", "kernel": "_gather_rows_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "613dd4abccf3defd", "kernel": "_gather_rows_kernel"}
+{"event": "at", "step": "编译", "launch": "447ef375a7631960", "kernel": "_gather_rows_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "447ef375a7631960", "kernel": "_gather_rows_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "447ef375a7631960", "kernel": "_gather_rows_kernel"}
+{"event": "at", "step": "编译", "launch": "bfbbe7ca569508a7", "kernel": "_gather_rows_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "bfbbe7ca569508a7", "kernel": "_gather_rows_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "bfbbe7ca569508a7", "kernel": "_gather_rows_kernel"}
+{"event": "at", "step": "编译", "launch": "6ba32a2c36eb3543", "kernel": "_gather_rows_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "6ba32a2c36eb3543", "kernel": "_gather_rows_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "6ba32a2c36eb3543", "kernel": "_gather_rows_kernel"}
+{"event": "at", "step": "编译", "launch": "fd3db4d71378ef64", "kernel": "_gather_rows_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "fd3db4d71378ef64", "kernel": "_gather_rows_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "fd3db4d71378ef64", "kernel": "_gather_rows_kernel"}
+{"event": "at", "step": "编译", "launch": "44a8abaadb4b434c", "kernel": "_gather_rows_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "44a8abaadb4b434c", "kernel": "_gather_rows_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "44a8abaadb4b434c", "kernel": "_gather_rows_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_gather_spec_extras.py", "test": "TestGatherSpecExtras::test_matches_reference_across_shapes", "outcome": "跑完", "why": null, "calls": 12, "new": 8, "launches": ["82dd7d4dc13b85ef", "da950d1dd8c74ee2", "613dd4abccf3defd", "447ef375a7631960", "371fca96e4a3b98a", "bfbbe7ca569508a7", "6ba32a2c36eb3543", "fd3db4d71378ef64", "44a8abaadb4b434c"], "tried": [], "sec": 0.9}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_gather_spec_extras.py", "test": "TestGatherSpecExtras::test_non_contiguous_indices"}
+{"event": "at", "step": "编译", "launch": "20d2025947d50b99", "kernel": "_gather_rows_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "20d2025947d50b99", "kernel": "_gather_rows_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "20d2025947d50b99", "kernel": "_gather_rows_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_gather_spec_extras.py", "test": "TestGatherSpecExtras::test_non_contiguous_indices", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["20d2025947d50b99"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_gather_spec_extras.py", "test": "TestGatherSpecExtras::test_outputs_do_not_alias_source_buffers"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_gather_spec_extras.py", "test": "TestGatherSpecExtras::test_outputs_do_not_alias_source_buffers", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["20d2025947d50b99"], "tried": [], "sec": 0.0}
+{"event": "file", "file": "test/registered/kernels/ops/speculative/test_gather_spec_extras.py", "sec": 8.3, "rss_mb": 1219}

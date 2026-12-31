@@ -1,0 +1,203 @@
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_fused_verify_triton_gdn.py", "test": "test_fused_gdn_mtp_precision[1-1]"}
+{"event": "at", "step": "编译", "launch": "d1f996ad0f2d01ba", "kernel": "fused_gdn_gating_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "d1f996ad0f2d01ba", "kernel": "fused_gdn_gating_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "d1f996ad0f2d01ba", "kernel": "fused_gdn_gating_kernel"}
+{"event": "at", "step": "编译", "launch": "75e587a704523a0e", "kernel": "fused_recurrent_gated_delta_rule_update_fwd_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "75e587a704523a0e", "kernel": "fused_recurrent_gated_delta_rule_update_fwd_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "75e587a704523a0e", "kernel": "fused_recurrent_gated_delta_rule_update_fwd_kernel"}
+{"event": "at", "step": "编译", "launch": "cb0720342cd96939", "kernel": "fused_sigmoid_gating_delta_rule_update_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "cb0720342cd96939", "kernel": "fused_sigmoid_gating_delta_rule_update_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "cb0720342cd96939", "kernel": "fused_sigmoid_gating_delta_rule_update_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_fused_verify_triton_gdn.py", "test": "test_fused_gdn_mtp_precision[1-1]", "outcome": "跑完", "why": null, "calls": 3, "new": 3, "launches": ["d1f996ad0f2d01ba", "75e587a704523a0e", "cb0720342cd96939"], "tried": [], "sec": 1.7}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_fused_verify_triton_gdn.py", "test": "test_fused_gdn_mtp_precision[1-8]"}
+{"event": "at", "step": "编译", "launch": "460bf114fb203c90", "kernel": "fused_recurrent_gated_delta_rule_update_fwd_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "460bf114fb203c90", "kernel": "fused_recurrent_gated_delta_rule_update_fwd_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "460bf114fb203c90", "kernel": "fused_recurrent_gated_delta_rule_update_fwd_kernel"}
+{"event": "at", "step": "编译", "launch": "5b51c6e5dc9e03a0", "kernel": "fused_sigmoid_gating_delta_rule_update_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "5b51c6e5dc9e03a0", "kernel": "fused_sigmoid_gating_delta_rule_update_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "5b51c6e5dc9e03a0", "kernel": "fused_sigmoid_gating_delta_rule_update_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_fused_verify_triton_gdn.py", "test": "test_fused_gdn_mtp_precision[1-8]", "outcome": "跑完", "why": null, "calls": 3, "new": 2, "launches": ["d1f996ad0f2d01ba", "460bf114fb203c90", "5b51c6e5dc9e03a0"], "tried": [], "sec": 0.5}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_fused_verify_triton_gdn.py", "test": "test_fused_gdn_mtp_precision[1-16]"}
+{"event": "at", "step": "编译", "launch": "11ed85d4542594c1", "kernel": "fused_recurrent_gated_delta_rule_update_fwd_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "11ed85d4542594c1", "kernel": "fused_recurrent_gated_delta_rule_update_fwd_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "11ed85d4542594c1", "kernel": "fused_recurrent_gated_delta_rule_update_fwd_kernel"}
+{"event": "at", "step": "编译", "launch": "2f5ee09fb4ccdd2d", "kernel": "fused_sigmoid_gating_delta_rule_update_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "2f5ee09fb4ccdd2d", "kernel": "fused_sigmoid_gating_delta_rule_update_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "2f5ee09fb4ccdd2d", "kernel": "fused_sigmoid_gating_delta_rule_update_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_fused_verify_triton_gdn.py", "test": "test_fused_gdn_mtp_precision[1-16]", "outcome": "跑完", "why": null, "calls": 3, "new": 2, "launches": ["d1f996ad0f2d01ba", "11ed85d4542594c1", "2f5ee09fb4ccdd2d"], "tried": [], "sec": 0.5}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_fused_verify_triton_gdn.py", "test": "test_fused_gdn_mtp_precision[4-1]"}
+{"event": "at", "step": "编译", "launch": "65d43f35410687c5", "kernel": "fused_recurrent_gated_delta_rule_update_fwd_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "65d43f35410687c5", "kernel": "fused_recurrent_gated_delta_rule_update_fwd_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "65d43f35410687c5", "kernel": "fused_recurrent_gated_delta_rule_update_fwd_kernel"}
+{"event": "at", "step": "编译", "launch": "929a209cbd1f8575", "kernel": "fused_sigmoid_gating_delta_rule_update_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "929a209cbd1f8575", "kernel": "fused_sigmoid_gating_delta_rule_update_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "929a209cbd1f8575", "kernel": "fused_sigmoid_gating_delta_rule_update_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_fused_verify_triton_gdn.py", "test": "test_fused_gdn_mtp_precision[4-1]", "outcome": "跑完", "why": null, "calls": 3, "new": 2, "launches": ["d1f996ad0f2d01ba", "65d43f35410687c5", "929a209cbd1f8575"], "tried": [], "sec": 0.5}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_fused_verify_triton_gdn.py", "test": "test_fused_gdn_mtp_precision[4-8]"}
+{"event": "at", "step": "编译", "launch": "f588e608cd1fc68c", "kernel": "fused_recurrent_gated_delta_rule_update_fwd_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "f588e608cd1fc68c", "kernel": "fused_recurrent_gated_delta_rule_update_fwd_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "f588e608cd1fc68c", "kernel": "fused_recurrent_gated_delta_rule_update_fwd_kernel"}
+{"event": "at", "step": "编译", "launch": "64eb5a412d5a4e23", "kernel": "fused_sigmoid_gating_delta_rule_update_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "64eb5a412d5a4e23", "kernel": "fused_sigmoid_gating_delta_rule_update_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "64eb5a412d5a4e23", "kernel": "fused_sigmoid_gating_delta_rule_update_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_fused_verify_triton_gdn.py", "test": "test_fused_gdn_mtp_precision[4-8]", "outcome": "跑完", "why": null, "calls": 3, "new": 2, "launches": ["d1f996ad0f2d01ba", "f588e608cd1fc68c", "64eb5a412d5a4e23"], "tried": [], "sec": 0.5}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_fused_verify_triton_gdn.py", "test": "test_fused_gdn_mtp_precision[4-16]"}
+{"event": "at", "step": "编译", "launch": "655a25c1b6c16672", "kernel": "fused_recurrent_gated_delta_rule_update_fwd_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "655a25c1b6c16672", "kernel": "fused_recurrent_gated_delta_rule_update_fwd_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "655a25c1b6c16672", "kernel": "fused_recurrent_gated_delta_rule_update_fwd_kernel"}
+{"event": "at", "step": "编译", "launch": "f0b6d63ebd10d9dd", "kernel": "fused_sigmoid_gating_delta_rule_update_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "f0b6d63ebd10d9dd", "kernel": "fused_sigmoid_gating_delta_rule_update_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "f0b6d63ebd10d9dd", "kernel": "fused_sigmoid_gating_delta_rule_update_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_fused_verify_triton_gdn.py", "test": "test_fused_gdn_mtp_precision[4-16]", "outcome": "跑完", "why": null, "calls": 3, "new": 2, "launches": ["d1f996ad0f2d01ba", "655a25c1b6c16672", "f0b6d63ebd10d9dd"], "tried": [], "sec": 0.5}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_fused_verify_triton_gdn.py", "test": "test_fused_gdn_mtp_precision[8-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_fused_verify_triton_gdn.py", "test": "test_fused_gdn_mtp_precision[8-1]", "outcome": "跑完", "why": null, "calls": 3, "new": 0, "launches": ["d1f996ad0f2d01ba", "460bf114fb203c90", "5b51c6e5dc9e03a0"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_fused_verify_triton_gdn.py", "test": "test_fused_gdn_mtp_precision[8-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_fused_verify_triton_gdn.py", "test": "test_fused_gdn_mtp_precision[8-8]", "outcome": "跑完", "why": null, "calls": 3, "new": 0, "launches": ["d1f996ad0f2d01ba", "655a25c1b6c16672", "f0b6d63ebd10d9dd"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_fused_verify_triton_gdn.py", "test": "test_fused_gdn_mtp_precision[8-16]"}
+{"event": "at", "step": "编译", "launch": "20a08fc719fa0d88", "kernel": "fused_recurrent_gated_delta_rule_update_fwd_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "20a08fc719fa0d88", "kernel": "fused_recurrent_gated_delta_rule_update_fwd_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "20a08fc719fa0d88", "kernel": "fused_recurrent_gated_delta_rule_update_fwd_kernel"}
+{"event": "at", "step": "编译", "launch": "a492eb90f74b3cf2", "kernel": "fused_sigmoid_gating_delta_rule_update_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "a492eb90f74b3cf2", "kernel": "fused_sigmoid_gating_delta_rule_update_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "a492eb90f74b3cf2", "kernel": "fused_sigmoid_gating_delta_rule_update_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_fused_verify_triton_gdn.py", "test": "test_fused_gdn_mtp_precision[8-16]", "outcome": "跑完", "why": null, "calls": 3, "new": 2, "launches": ["d1f996ad0f2d01ba", "20a08fc719fa0d88", "a492eb90f74b3cf2"], "tried": [], "sec": 0.5}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_fused_verify_triton_gdn.py", "test": "test_qwen35_tp4_fused_gdn_mtp_precision[1]"}
+{"event": "at", "step": "编译", "launch": "6461e6c207972f71", "kernel": "fused_gdn_gating_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "6461e6c207972f71", "kernel": "fused_gdn_gating_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "6461e6c207972f71", "kernel": "fused_gdn_gating_kernel"}
+{"event": "at", "step": "编译", "launch": "9ebf408751e12414", "kernel": "fused_recurrent_gated_delta_rule_update_fwd_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "9ebf408751e12414", "kernel": "fused_recurrent_gated_delta_rule_update_fwd_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "9ebf408751e12414", "kernel": "fused_recurrent_gated_delta_rule_update_fwd_kernel"}
+{"event": "at", "step": "编译", "launch": "3eb09d9c710057a9", "kernel": "fused_sigmoid_gating_delta_rule_update_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "3eb09d9c710057a9", "kernel": "fused_sigmoid_gating_delta_rule_update_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "3eb09d9c710057a9", "kernel": "fused_sigmoid_gating_delta_rule_update_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_fused_verify_triton_gdn.py", "test": "test_qwen35_tp4_fused_gdn_mtp_precision[1]", "outcome": "跑完", "why": null, "calls": 3, "new": 3, "launches": ["6461e6c207972f71", "9ebf408751e12414", "3eb09d9c710057a9"], "tried": [], "sec": 0.6}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_fused_verify_triton_gdn.py", "test": "test_qwen35_tp4_fused_gdn_mtp_precision[3]"}
+{"event": "at", "step": "编译", "launch": "66180168c4f028fb", "kernel": "fused_recurrent_gated_delta_rule_update_fwd_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "66180168c4f028fb", "kernel": "fused_recurrent_gated_delta_rule_update_fwd_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "66180168c4f028fb", "kernel": "fused_recurrent_gated_delta_rule_update_fwd_kernel"}
+{"event": "at", "step": "编译", "launch": "7971c4dcfeca002b", "kernel": "fused_sigmoid_gating_delta_rule_update_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "7971c4dcfeca002b", "kernel": "fused_sigmoid_gating_delta_rule_update_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "7971c4dcfeca002b", "kernel": "fused_sigmoid_gating_delta_rule_update_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_fused_verify_triton_gdn.py", "test": "test_qwen35_tp4_fused_gdn_mtp_precision[3]", "outcome": "跑完", "why": null, "calls": 3, "new": 2, "launches": ["6461e6c207972f71", "66180168c4f028fb", "7971c4dcfeca002b"], "tried": [], "sec": 0.5}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_fused_verify_triton_gdn.py", "test": "test_qwen35_tp4_fused_gdn_mtp_precision[16]"}
+{"event": "at", "step": "编译", "launch": "f1a0e3b7916e2427", "kernel": "fused_recurrent_gated_delta_rule_update_fwd_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "f1a0e3b7916e2427", "kernel": "fused_recurrent_gated_delta_rule_update_fwd_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "f1a0e3b7916e2427", "kernel": "fused_recurrent_gated_delta_rule_update_fwd_kernel"}
+{"event": "at", "step": "编译", "launch": "dc71b037fab266c8", "kernel": "fused_sigmoid_gating_delta_rule_update_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "dc71b037fab266c8", "kernel": "fused_sigmoid_gating_delta_rule_update_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "dc71b037fab266c8", "kernel": "fused_sigmoid_gating_delta_rule_update_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_fused_verify_triton_gdn.py", "test": "test_qwen35_tp4_fused_gdn_mtp_precision[16]", "outcome": "跑完", "why": null, "calls": 3, "new": 2, "launches": ["6461e6c207972f71", "f1a0e3b7916e2427", "dc71b037fab266c8"], "tried": [], "sec": 0.5}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_fused_verify_triton_gdn.py", "test": "test_qwen35_tp4_launch_config_is_narrow"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_fused_verify_triton_gdn.py", "test": "test_qwen35_tp4_launch_config_is_narrow", "outcome": "跳过", "why": "Skipped: requires AMD gfx95", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_fused_verify_triton_gdn.py", "test": "test_sm90_verify_launch_config_is_narrow"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_fused_verify_triton_gdn.py", "test": "test_sm90_verify_launch_config_is_narrow", "outcome": "跳过", "why": "Skipped: requires SM90", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_fused_verify_triton_gdn.py", "test": "test_sm90_verify_launch_is_bit_exact[False-16-32-4-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_fused_verify_triton_gdn.py", "test": "test_sm90_verify_launch_is_bit_exact[False-16-32-4-1]", "outcome": "跳过", "why": "Skipped: requires SM90", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_fused_verify_triton_gdn.py", "test": "test_sm90_verify_launch_is_bit_exact[False-16-32-4-3]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_fused_verify_triton_gdn.py", "test": "test_sm90_verify_launch_is_bit_exact[False-16-32-4-3]", "outcome": "跳过", "why": "Skipped: requires SM90", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_fused_verify_triton_gdn.py", "test": "test_sm90_verify_launch_is_bit_exact[False-16-32-4-16]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_fused_verify_triton_gdn.py", "test": "test_sm90_verify_launch_is_bit_exact[False-16-32-4-16]", "outcome": "跳过", "why": "Skipped: requires SM90", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_fused_verify_triton_gdn.py", "test": "test_sm90_verify_launch_is_bit_exact[False-16-32-4-64]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_fused_verify_triton_gdn.py", "test": "test_sm90_verify_launch_is_bit_exact[False-16-32-4-64]", "outcome": "跳过", "why": "Skipped: requires SM90", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_fused_verify_triton_gdn.py", "test": "test_sm90_verify_launch_is_bit_exact[False-16-32-16-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_fused_verify_triton_gdn.py", "test": "test_sm90_verify_launch_is_bit_exact[False-16-32-16-1]", "outcome": "跳过", "why": "Skipped: requires SM90", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_fused_verify_triton_gdn.py", "test": "test_sm90_verify_launch_is_bit_exact[False-16-32-16-3]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_fused_verify_triton_gdn.py", "test": "test_sm90_verify_launch_is_bit_exact[False-16-32-16-3]", "outcome": "跳过", "why": "Skipped: requires SM90", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_fused_verify_triton_gdn.py", "test": "test_sm90_verify_launch_is_bit_exact[False-16-32-16-16]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_fused_verify_triton_gdn.py", "test": "test_sm90_verify_launch_is_bit_exact[False-16-32-16-16]", "outcome": "跳过", "why": "Skipped: requires SM90", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_fused_verify_triton_gdn.py", "test": "test_sm90_verify_launch_is_bit_exact[False-16-32-16-64]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_fused_verify_triton_gdn.py", "test": "test_sm90_verify_launch_is_bit_exact[False-16-32-16-64]", "outcome": "跳过", "why": "Skipped: requires SM90", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_fused_verify_triton_gdn.py", "test": "test_sm90_verify_launch_is_bit_exact[False-4-16-4-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_fused_verify_triton_gdn.py", "test": "test_sm90_verify_launch_is_bit_exact[False-4-16-4-1]", "outcome": "跳过", "why": "Skipped: requires SM90", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_fused_verify_triton_gdn.py", "test": "test_sm90_verify_launch_is_bit_exact[False-4-16-4-3]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_fused_verify_triton_gdn.py", "test": "test_sm90_verify_launch_is_bit_exact[False-4-16-4-3]", "outcome": "跳过", "why": "Skipped: requires SM90", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_fused_verify_triton_gdn.py", "test": "test_sm90_verify_launch_is_bit_exact[False-4-16-4-16]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_fused_verify_triton_gdn.py", "test": "test_sm90_verify_launch_is_bit_exact[False-4-16-4-16]", "outcome": "跳过", "why": "Skipped: requires SM90", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_fused_verify_triton_gdn.py", "test": "test_sm90_verify_launch_is_bit_exact[False-4-16-4-64]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_fused_verify_triton_gdn.py", "test": "test_sm90_verify_launch_is_bit_exact[False-4-16-4-64]", "outcome": "跳过", "why": "Skipped: requires SM90", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_fused_verify_triton_gdn.py", "test": "test_sm90_verify_launch_is_bit_exact[False-4-16-16-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_fused_verify_triton_gdn.py", "test": "test_sm90_verify_launch_is_bit_exact[False-4-16-16-1]", "outcome": "跳过", "why": "Skipped: requires SM90", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_fused_verify_triton_gdn.py", "test": "test_sm90_verify_launch_is_bit_exact[False-4-16-16-3]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_fused_verify_triton_gdn.py", "test": "test_sm90_verify_launch_is_bit_exact[False-4-16-16-3]", "outcome": "跳过", "why": "Skipped: requires SM90", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_fused_verify_triton_gdn.py", "test": "test_sm90_verify_launch_is_bit_exact[False-4-16-16-16]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_fused_verify_triton_gdn.py", "test": "test_sm90_verify_launch_is_bit_exact[False-4-16-16-16]", "outcome": "跳过", "why": "Skipped: requires SM90", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_fused_verify_triton_gdn.py", "test": "test_sm90_verify_launch_is_bit_exact[False-4-16-16-64]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_fused_verify_triton_gdn.py", "test": "test_sm90_verify_launch_is_bit_exact[False-4-16-16-64]", "outcome": "跳过", "why": "Skipped: requires SM90", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_fused_verify_triton_gdn.py", "test": "test_sm90_verify_launch_is_bit_exact[True-16-32-4-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_fused_verify_triton_gdn.py", "test": "test_sm90_verify_launch_is_bit_exact[True-16-32-4-1]", "outcome": "跳过", "why": "Skipped: requires SM90", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_fused_verify_triton_gdn.py", "test": "test_sm90_verify_launch_is_bit_exact[True-16-32-4-3]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_fused_verify_triton_gdn.py", "test": "test_sm90_verify_launch_is_bit_exact[True-16-32-4-3]", "outcome": "跳过", "why": "Skipped: requires SM90", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_fused_verify_triton_gdn.py", "test": "test_sm90_verify_launch_is_bit_exact[True-16-32-4-16]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_fused_verify_triton_gdn.py", "test": "test_sm90_verify_launch_is_bit_exact[True-16-32-4-16]", "outcome": "跳过", "why": "Skipped: requires SM90", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_fused_verify_triton_gdn.py", "test": "test_sm90_verify_launch_is_bit_exact[True-16-32-4-64]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_fused_verify_triton_gdn.py", "test": "test_sm90_verify_launch_is_bit_exact[True-16-32-4-64]", "outcome": "跳过", "why": "Skipped: requires SM90", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_fused_verify_triton_gdn.py", "test": "test_sm90_verify_launch_is_bit_exact[True-16-32-16-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_fused_verify_triton_gdn.py", "test": "test_sm90_verify_launch_is_bit_exact[True-16-32-16-1]", "outcome": "跳过", "why": "Skipped: requires SM90", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_fused_verify_triton_gdn.py", "test": "test_sm90_verify_launch_is_bit_exact[True-16-32-16-3]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_fused_verify_triton_gdn.py", "test": "test_sm90_verify_launch_is_bit_exact[True-16-32-16-3]", "outcome": "跳过", "why": "Skipped: requires SM90", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_fused_verify_triton_gdn.py", "test": "test_sm90_verify_launch_is_bit_exact[True-16-32-16-16]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_fused_verify_triton_gdn.py", "test": "test_sm90_verify_launch_is_bit_exact[True-16-32-16-16]", "outcome": "跳过", "why": "Skipped: requires SM90", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_fused_verify_triton_gdn.py", "test": "test_sm90_verify_launch_is_bit_exact[True-16-32-16-64]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_fused_verify_triton_gdn.py", "test": "test_sm90_verify_launch_is_bit_exact[True-16-32-16-64]", "outcome": "跳过", "why": "Skipped: requires SM90", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_fused_verify_triton_gdn.py", "test": "test_sm90_verify_launch_is_bit_exact[True-4-16-4-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_fused_verify_triton_gdn.py", "test": "test_sm90_verify_launch_is_bit_exact[True-4-16-4-1]", "outcome": "跳过", "why": "Skipped: requires SM90", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_fused_verify_triton_gdn.py", "test": "test_sm90_verify_launch_is_bit_exact[True-4-16-4-3]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_fused_verify_triton_gdn.py", "test": "test_sm90_verify_launch_is_bit_exact[True-4-16-4-3]", "outcome": "跳过", "why": "Skipped: requires SM90", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_fused_verify_triton_gdn.py", "test": "test_sm90_verify_launch_is_bit_exact[True-4-16-4-16]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_fused_verify_triton_gdn.py", "test": "test_sm90_verify_launch_is_bit_exact[True-4-16-4-16]", "outcome": "跳过", "why": "Skipped: requires SM90", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_fused_verify_triton_gdn.py", "test": "test_sm90_verify_launch_is_bit_exact[True-4-16-4-64]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_fused_verify_triton_gdn.py", "test": "test_sm90_verify_launch_is_bit_exact[True-4-16-4-64]", "outcome": "跳过", "why": "Skipped: requires SM90", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_fused_verify_triton_gdn.py", "test": "test_sm90_verify_launch_is_bit_exact[True-4-16-16-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_fused_verify_triton_gdn.py", "test": "test_sm90_verify_launch_is_bit_exact[True-4-16-16-1]", "outcome": "跳过", "why": "Skipped: requires SM90", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_fused_verify_triton_gdn.py", "test": "test_sm90_verify_launch_is_bit_exact[True-4-16-16-3]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_fused_verify_triton_gdn.py", "test": "test_sm90_verify_launch_is_bit_exact[True-4-16-16-3]", "outcome": "跳过", "why": "Skipped: requires SM90", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_fused_verify_triton_gdn.py", "test": "test_sm90_verify_launch_is_bit_exact[True-4-16-16-16]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_fused_verify_triton_gdn.py", "test": "test_sm90_verify_launch_is_bit_exact[True-4-16-16-16]", "outcome": "跳过", "why": "Skipped: requires SM90", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_fused_verify_triton_gdn.py", "test": "test_sm90_verify_launch_is_bit_exact[True-4-16-16-64]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_fused_verify_triton_gdn.py", "test": "test_sm90_verify_launch_is_bit_exact[True-4-16-16-64]", "outcome": "跳过", "why": "Skipped: requires SM90", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_fused_verify_triton_gdn.py", "test": "test_mtp_single_step_decode[1]"}
+{"event": "at", "step": "编译", "launch": "4ff8505bb9718bfe", "kernel": "fused_recurrent_gated_delta_rule_update_fwd_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "4ff8505bb9718bfe", "kernel": "fused_recurrent_gated_delta_rule_update_fwd_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "4ff8505bb9718bfe", "kernel": "fused_recurrent_gated_delta_rule_update_fwd_kernel"}
+{"event": "at", "step": "编译", "launch": "6c7271e9b54653ee", "kernel": "fused_sigmoid_gating_delta_rule_update_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "6c7271e9b54653ee", "kernel": "fused_sigmoid_gating_delta_rule_update_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "6c7271e9b54653ee", "kernel": "fused_sigmoid_gating_delta_rule_update_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_fused_verify_triton_gdn.py", "test": "test_mtp_single_step_decode[1]", "outcome": "跑完", "why": null, "calls": 3, "new": 2, "launches": ["d1f996ad0f2d01ba", "4ff8505bb9718bfe", "6c7271e9b54653ee"], "tried": [], "sec": 0.7}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_fused_verify_triton_gdn.py", "test": "test_mtp_single_step_decode[16]"}
+{"event": "at", "step": "编译", "launch": "47cc95648a9ac268", "kernel": "fused_recurrent_gated_delta_rule_update_fwd_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "47cc95648a9ac268", "kernel": "fused_recurrent_gated_delta_rule_update_fwd_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "47cc95648a9ac268", "kernel": "fused_recurrent_gated_delta_rule_update_fwd_kernel"}
+{"event": "at", "step": "编译", "launch": "53d3e6f9868c5bda", "kernel": "fused_sigmoid_gating_delta_rule_update_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "53d3e6f9868c5bda", "kernel": "fused_sigmoid_gating_delta_rule_update_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "53d3e6f9868c5bda", "kernel": "fused_sigmoid_gating_delta_rule_update_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_fused_verify_triton_gdn.py", "test": "test_mtp_single_step_decode[16]", "outcome": "跑完", "why": null, "calls": 3, "new": 2, "launches": ["d1f996ad0f2d01ba", "47cc95648a9ac268", "53d3e6f9868c5bda"], "tried": [], "sec": 0.6}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_fused_verify_triton_gdn.py", "test": "test_mtp_single_step_decode[128]"}
+{"event": "at", "step": "编译", "launch": "c1c35a5ec7b46e9b", "kernel": "fused_recurrent_gated_delta_rule_update_fwd_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "c1c35a5ec7b46e9b", "kernel": "fused_recurrent_gated_delta_rule_update_fwd_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "c1c35a5ec7b46e9b", "kernel": "fused_recurrent_gated_delta_rule_update_fwd_kernel"}
+{"event": "at", "step": "编译", "launch": "7373ec247f7ad614", "kernel": "fused_sigmoid_gating_delta_rule_update_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "7373ec247f7ad614", "kernel": "fused_sigmoid_gating_delta_rule_update_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "7373ec247f7ad614", "kernel": "fused_sigmoid_gating_delta_rule_update_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_fused_verify_triton_gdn.py", "test": "test_mtp_single_step_decode[128]", "outcome": "跑完", "why": null, "calls": 3, "new": 2, "launches": ["d1f996ad0f2d01ba", "c1c35a5ec7b46e9b", "7373ec247f7ad614"], "tried": [], "sec": 0.6}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_fused_verify_triton_gdn.py", "test": "test_verify_scratch_pitch_uses_allocated_steps"}
+{"event": "at", "step": "编译", "launch": "8f96082faf818d14", "kernel": "fused_sigmoid_gating_delta_rule_update_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "8f96082faf818d14", "kernel": "fused_sigmoid_gating_delta_rule_update_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "8f96082faf818d14", "kernel": "fused_sigmoid_gating_delta_rule_update_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_fused_verify_triton_gdn.py", "test": "test_verify_scratch_pitch_uses_allocated_steps", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["8f96082faf818d14"], "tried": [], "sec": 0.8}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_fused_verify_triton_gdn.py", "test": "test_pp_spec_padded_entry_writes_no_request_row"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_fused_verify_triton_gdn.py", "test": "test_pp_spec_padded_entry_writes_no_request_row", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["8f96082faf818d14"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_fused_verify_triton_gdn.py", "test": "test_verify_scratch_in_padded_request_entry"}
+{"event": "at", "step": "编译", "launch": "8b1e8e79f218dd16", "kernel": "fused_sigmoid_gating_delta_rule_update_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "8b1e8e79f218dd16", "kernel": "fused_sigmoid_gating_delta_rule_update_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "8b1e8e79f218dd16", "kernel": "fused_sigmoid_gating_delta_rule_update_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_fused_verify_triton_gdn.py", "test": "test_verify_scratch_in_padded_request_entry", "outcome": "跑完", "why": null, "calls": 2, "new": 1, "launches": ["8b1e8e79f218dd16"], "tried": [], "sec": 0.8}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_fused_verify_triton_gdn.py", "test": "test_verify_scratch_rows_past_int32_elements[False]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_fused_verify_triton_gdn.py", "test": "test_verify_scratch_rows_past_int32_elements[False]", "outcome": "跳过", "why": "Skipped: needs 14 GiB of free device memory", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_fused_verify_triton_gdn.py", "test": "test_verify_scratch_rows_past_int32_elements[True]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_fused_verify_triton_gdn.py", "test": "test_verify_scratch_rows_past_int32_elements[True]", "outcome": "跳过", "why": "Skipped: needs 14 GiB of free device memory", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_fused_verify_triton_gdn.py", "test": "test_fused_recurrent_update_strided_state_pool"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_fused_verify_triton_gdn.py", "test": "test_fused_recurrent_update_strided_state_pool", "outcome": "中断", "why": "ModuleNotFoundError: No module named 'aiter.ops.triton.gemm'（quark_w4a4_mxfp4.py:168）", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 5.5}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_fused_verify_triton_gdn.py", "test": "test_fused_recurrent_update_rejects_unpacked_state_slots"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_fused_verify_triton_gdn.py", "test": "test_fused_recurrent_update_rejects_unpacked_state_slots", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "file", "file": "test/registered/kernels/ops/attention/test_fused_verify_triton_gdn.py", "sec": 18.9, "rss_mb": 1539}

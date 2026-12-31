@@ -1,0 +1,9 @@
+{"event": "begin", "file": "test/registered/kernels/ops/layernorm/test_gemma4_qkv_norm.py", "test": "TestGemma4QKVNorm::test_qkv_norm_with_full_and_sliding_head_dimensions"}
+{"event": "at", "step": "编译", "launch": "a8a1ab7d04dc5cff", "kernel": "_gemma_qkv_rmsnorm_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "a8a1ab7d04dc5cff", "kernel": "_gemma_qkv_rmsnorm_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "a8a1ab7d04dc5cff", "kernel": "_gemma_qkv_rmsnorm_kernel"}
+{"event": "at", "step": "编译", "launch": "9af513d3e7cdd393", "kernel": "_gemma_qkv_rmsnorm_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "9af513d3e7cdd393", "kernel": "_gemma_qkv_rmsnorm_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "9af513d3e7cdd393", "kernel": "_gemma_qkv_rmsnorm_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/layernorm/test_gemma4_qkv_norm.py", "test": "TestGemma4QKVNorm::test_qkv_norm_with_full_and_sliding_head_dimensions", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["a8a1ab7d04dc5cff", "9af513d3e7cdd393"], "tried": [], "sec": 1.2}
+{"event": "file", "file": "test/registered/kernels/ops/layernorm/test_gemma4_qkv_norm.py", "sec": 6.9, "rss_mb": 1281}

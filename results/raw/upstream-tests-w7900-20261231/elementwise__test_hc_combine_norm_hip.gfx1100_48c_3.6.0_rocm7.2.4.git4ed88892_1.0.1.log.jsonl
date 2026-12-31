@@ -1,0 +1,6 @@
+{"event": "begin", "file": "test/registered/kernels/ops/elementwise/test_hc_combine_norm_hip.py", "test": "TestHcCombineNormHip::test_combine_norm_matches_torch"}
+{"event": "at", "step": "编译", "launch": "7b58f2bd52240055", "kernel": "_hc_combine_norm_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "7b58f2bd52240055", "kernel": "_hc_combine_norm_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "7b58f2bd52240055", "kernel": "_hc_combine_norm_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/elementwise/test_hc_combine_norm_hip.py", "test": "TestHcCombineNormHip::test_combine_norm_matches_torch", "outcome": "跑完", "why": null, "calls": 3, "new": 1, "launches": ["7b58f2bd52240055"], "tried": [], "sec": 1.1}
+{"event": "file", "file": "test/registered/kernels/ops/elementwise/test_hc_combine_norm_hip.py", "sec": 7.3, "rss_mb": 1333}

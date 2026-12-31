@@ -1,0 +1,11 @@
+{"event": "begin", "file": "F29.py", "test": "test_gpt_oss[1]"}
+{"event": "test", "file": "F29.py", "test": "test_gpt_oss[1]", "outcome": "跑完", "why": null, "calls": 8, "new": 8, "launches": ["bfdf50e5d8e4adff", "a49e2e7b11cf459c", "3c13c73c9ce09149", "15d766078753e2e2", "f2b645b6ac417bf7", "831776203737df47", "e08cd90bbaf15f14", "a42409753d0b54e4"], "tried": [], "sec": 7.0}
+{"event": "begin", "file": "F29.py", "test": "test_gpt_oss[64]"}
+{"event": "test", "file": "F29.py", "test": "test_gpt_oss[64]", "outcome": "跑完", "why": null, "calls": 7, "new": 7, "launches": ["4658128aca7fb130", "71617c9c9beb7dbf", "e16ba8129cbe028d", "0668a9f03f6109c3", "5895522bfb850c99", "8e612b81a0c8da18", "b7f96174d587af6f"], "tried": [], "sec": 3.9}
+{"event": "begin", "file": "F29.py", "test": "test_gpt_oss[512]"}
+{"event": "test", "file": "F29.py", "test": "test_gpt_oss[512]", "outcome": "跑完", "why": null, "calls": 7, "new": 4, "launches": ["bfb551532a6225c7", "921c1830ed5879a6", "8028e756b757c7ea", "7e3730d5f6b4da67", "5895522bfb850c99", "8e612b81a0c8da18", "b7f96174d587af6f"], "tried": [], "sec": 2.0}
+{"event": "begin", "file": "F29.py", "test": "test_gpt_oss[2048]"}
+{"event": "test", "file": "F29.py", "test": "test_gpt_oss[2048]", "outcome": "跑完", "why": null, "calls": 7, "new": 4, "launches": ["e01166afd94fc202", "670ed64a8e67ead1", "8028e756b757c7ea", "7e3730d5f6b4da67", "79d618c5967071b6", "dca2e136ea599282", "b7f96174d587af6f"], "tried": [], "sec": 2.2}
+{"event": "begin", "file": "F29.py", "test": "test_gpt_oss[8192]"}
+{"event": "test", "file": "F29.py", "test": "test_gpt_oss[8192]", "outcome": "跑完", "why": null, "calls": 7, "new": 4, "launches": ["6893d8eb06517547", "135811cf58df4a07", "8028e756b757c7ea", "7e3730d5f6b4da67", "8c6e710ea880b619", "f16cff843c352e4b", "b7f96174d587af6f"], "tried": [], "sec": 2.8}
+{"event": "file", "file": "F29.py", "sec": 19.8, "rss_mb": 2675}

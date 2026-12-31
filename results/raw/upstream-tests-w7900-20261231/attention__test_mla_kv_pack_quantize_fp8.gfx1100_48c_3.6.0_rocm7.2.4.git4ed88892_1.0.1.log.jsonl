@@ -1,0 +1,360 @@
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[1-8-shape0-dtype0]"}
+{"event": "at", "step": "编译", "launch": "84993ef58fab3c35", "kernel": "_v0_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "84993ef58fab3c35", "kernel": "_v0_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "84993ef58fab3c35", "kernel": "_v0_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[1-8-shape0-dtype0]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["84993ef58fab3c35"], "tried": [], "sec": 0.9}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[1-8-shape0-dtype1]"}
+{"event": "at", "step": "编译", "launch": "1e58d1ae1646747b", "kernel": "_v0_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "1e58d1ae1646747b", "kernel": "_v0_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "1e58d1ae1646747b", "kernel": "_v0_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[1-8-shape0-dtype1]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["1e58d1ae1646747b"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[1-8-shape1-dtype0]"}
+{"event": "at", "step": "编译", "launch": "00524b6184901fe0", "kernel": "_v0_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "00524b6184901fe0", "kernel": "_v0_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "00524b6184901fe0", "kernel": "_v0_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[1-8-shape1-dtype0]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["00524b6184901fe0"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[1-8-shape1-dtype1]"}
+{"event": "at", "step": "编译", "launch": "b6c38979bb573970", "kernel": "_v0_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "b6c38979bb573970", "kernel": "_v0_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "b6c38979bb573970", "kernel": "_v0_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[1-8-shape1-dtype1]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["b6c38979bb573970"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[1-16-shape0-dtype0]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[1-16-shape0-dtype0]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["84993ef58fab3c35"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[1-16-shape0-dtype1]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[1-16-shape0-dtype1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["1e58d1ae1646747b"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[1-16-shape1-dtype0]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[1-16-shape1-dtype0]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["00524b6184901fe0"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[1-16-shape1-dtype1]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[1-16-shape1-dtype1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["b6c38979bb573970"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[1-32-shape0-dtype0]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[1-32-shape0-dtype0]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["84993ef58fab3c35"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[1-32-shape0-dtype1]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[1-32-shape0-dtype1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["1e58d1ae1646747b"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[1-32-shape1-dtype0]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[1-32-shape1-dtype0]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["00524b6184901fe0"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[1-32-shape1-dtype1]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[1-32-shape1-dtype1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["b6c38979bb573970"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[1-64-shape0-dtype0]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[1-64-shape0-dtype0]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["84993ef58fab3c35"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[1-64-shape0-dtype1]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[1-64-shape0-dtype1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["1e58d1ae1646747b"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[1-64-shape1-dtype0]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[1-64-shape1-dtype0]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["00524b6184901fe0"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[1-64-shape1-dtype1]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[1-64-shape1-dtype1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["b6c38979bb573970"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[4-8-shape0-dtype0]"}
+{"event": "at", "step": "编译", "launch": "08d862cc721489ef", "kernel": "_v0_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "08d862cc721489ef", "kernel": "_v0_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "08d862cc721489ef", "kernel": "_v0_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[4-8-shape0-dtype0]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["08d862cc721489ef"], "tried": [], "sec": 0.3}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[4-8-shape0-dtype1]"}
+{"event": "at", "step": "编译", "launch": "1c95a17f3e15de8f", "kernel": "_v0_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "1c95a17f3e15de8f", "kernel": "_v0_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "1c95a17f3e15de8f", "kernel": "_v0_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[4-8-shape0-dtype1]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["1c95a17f3e15de8f"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[4-8-shape1-dtype0]"}
+{"event": "at", "step": "编译", "launch": "b95df6e75c10425f", "kernel": "_v0_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "b95df6e75c10425f", "kernel": "_v0_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "b95df6e75c10425f", "kernel": "_v0_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[4-8-shape1-dtype0]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["b95df6e75c10425f"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[4-8-shape1-dtype1]"}
+{"event": "at", "step": "编译", "launch": "ccd326f2fad4c419", "kernel": "_v0_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "ccd326f2fad4c419", "kernel": "_v0_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "ccd326f2fad4c419", "kernel": "_v0_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[4-8-shape1-dtype1]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["ccd326f2fad4c419"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[4-16-shape0-dtype0]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[4-16-shape0-dtype0]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["08d862cc721489ef"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[4-16-shape0-dtype1]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[4-16-shape0-dtype1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["1c95a17f3e15de8f"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[4-16-shape1-dtype0]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[4-16-shape1-dtype0]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["b95df6e75c10425f"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[4-16-shape1-dtype1]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[4-16-shape1-dtype1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["ccd326f2fad4c419"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[4-32-shape0-dtype0]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[4-32-shape0-dtype0]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["08d862cc721489ef"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[4-32-shape0-dtype1]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[4-32-shape0-dtype1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["1c95a17f3e15de8f"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[4-32-shape1-dtype0]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[4-32-shape1-dtype0]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["b95df6e75c10425f"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[4-32-shape1-dtype1]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[4-32-shape1-dtype1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["ccd326f2fad4c419"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[4-64-shape0-dtype0]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[4-64-shape0-dtype0]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["08d862cc721489ef"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[4-64-shape0-dtype1]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[4-64-shape0-dtype1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["1c95a17f3e15de8f"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[4-64-shape1-dtype0]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[4-64-shape1-dtype0]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["b95df6e75c10425f"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[4-64-shape1-dtype1]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[4-64-shape1-dtype1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["ccd326f2fad4c419"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[17-8-shape0-dtype0]"}
+{"event": "at", "step": "编译", "launch": "9fa87f823f5ac998", "kernel": "_v1_flat_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "9fa87f823f5ac998", "kernel": "_v1_flat_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "9fa87f823f5ac998", "kernel": "_v1_flat_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[17-8-shape0-dtype0]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["9fa87f823f5ac998"], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[17-8-shape0-dtype1]"}
+{"event": "at", "step": "编译", "launch": "8f318b73b0ba6810", "kernel": "_v1_flat_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "8f318b73b0ba6810", "kernel": "_v1_flat_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "8f318b73b0ba6810", "kernel": "_v1_flat_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[17-8-shape0-dtype1]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["8f318b73b0ba6810"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[17-8-shape1-dtype0]"}
+{"event": "at", "step": "编译", "launch": "6dbf0986c62893f9", "kernel": "_v1_flat_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "6dbf0986c62893f9", "kernel": "_v1_flat_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "6dbf0986c62893f9", "kernel": "_v1_flat_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[17-8-shape1-dtype0]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["6dbf0986c62893f9"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[17-8-shape1-dtype1]"}
+{"event": "at", "step": "编译", "launch": "fdf6c7490b44cfc9", "kernel": "_v1_flat_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "fdf6c7490b44cfc9", "kernel": "_v1_flat_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "fdf6c7490b44cfc9", "kernel": "_v1_flat_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[17-8-shape1-dtype1]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["fdf6c7490b44cfc9"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[17-16-shape0-dtype0]"}
+{"event": "at", "step": "编译", "launch": "2a5f75738f9fd715", "kernel": "_v1_flat_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "2a5f75738f9fd715", "kernel": "_v1_flat_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "2a5f75738f9fd715", "kernel": "_v1_flat_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[17-16-shape0-dtype0]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["2a5f75738f9fd715"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[17-16-shape0-dtype1]"}
+{"event": "at", "step": "编译", "launch": "38164327d7d17889", "kernel": "_v1_flat_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "38164327d7d17889", "kernel": "_v1_flat_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "38164327d7d17889", "kernel": "_v1_flat_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[17-16-shape0-dtype1]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["38164327d7d17889"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[17-16-shape1-dtype0]"}
+{"event": "at", "step": "编译", "launch": "5e90ac2c248a975d", "kernel": "_v1_flat_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "5e90ac2c248a975d", "kernel": "_v1_flat_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "5e90ac2c248a975d", "kernel": "_v1_flat_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[17-16-shape1-dtype0]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["5e90ac2c248a975d"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[17-16-shape1-dtype1]"}
+{"event": "at", "step": "编译", "launch": "afa1d0952c906992", "kernel": "_v1_flat_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "afa1d0952c906992", "kernel": "_v1_flat_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "afa1d0952c906992", "kernel": "_v1_flat_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[17-16-shape1-dtype1]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["afa1d0952c906992"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[17-32-shape0-dtype0]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[17-32-shape0-dtype0]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["2a5f75738f9fd715"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[17-32-shape0-dtype1]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[17-32-shape0-dtype1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["38164327d7d17889"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[17-32-shape1-dtype0]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[17-32-shape1-dtype0]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["5e90ac2c248a975d"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[17-32-shape1-dtype1]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[17-32-shape1-dtype1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["afa1d0952c906992"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[17-64-shape0-dtype0]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[17-64-shape0-dtype0]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["2a5f75738f9fd715"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[17-64-shape0-dtype1]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[17-64-shape0-dtype1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["38164327d7d17889"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[17-64-shape1-dtype0]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[17-64-shape1-dtype0]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["5e90ac2c248a975d"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[17-64-shape1-dtype1]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[17-64-shape1-dtype1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["afa1d0952c906992"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[64-8-shape0-dtype0]"}
+{"event": "at", "step": "编译", "launch": "e39903dced6d780d", "kernel": "_v1_flat_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "e39903dced6d780d", "kernel": "_v1_flat_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "e39903dced6d780d", "kernel": "_v1_flat_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[64-8-shape0-dtype0]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["e39903dced6d780d"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[64-8-shape0-dtype1]"}
+{"event": "at", "step": "编译", "launch": "68e382f30c6e369c", "kernel": "_v1_flat_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "68e382f30c6e369c", "kernel": "_v1_flat_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "68e382f30c6e369c", "kernel": "_v1_flat_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[64-8-shape0-dtype1]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["68e382f30c6e369c"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[64-8-shape1-dtype0]"}
+{"event": "at", "step": "编译", "launch": "d19c695c7dc14d7b", "kernel": "_v1_flat_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "d19c695c7dc14d7b", "kernel": "_v1_flat_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "d19c695c7dc14d7b", "kernel": "_v1_flat_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[64-8-shape1-dtype0]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["d19c695c7dc14d7b"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[64-8-shape1-dtype1]"}
+{"event": "at", "step": "编译", "launch": "24441c05cfff0437", "kernel": "_v1_flat_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "24441c05cfff0437", "kernel": "_v1_flat_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "24441c05cfff0437", "kernel": "_v1_flat_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[64-8-shape1-dtype1]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["24441c05cfff0437"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[64-16-shape0-dtype0]"}
+{"event": "at", "step": "编译", "launch": "1dff935d611efaea", "kernel": "_v1_flat_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "1dff935d611efaea", "kernel": "_v1_flat_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "1dff935d611efaea", "kernel": "_v1_flat_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[64-16-shape0-dtype0]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["1dff935d611efaea"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[64-16-shape0-dtype1]"}
+{"event": "at", "step": "编译", "launch": "5d92e672e8414174", "kernel": "_v1_flat_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "5d92e672e8414174", "kernel": "_v1_flat_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "5d92e672e8414174", "kernel": "_v1_flat_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[64-16-shape0-dtype1]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["5d92e672e8414174"], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[64-16-shape1-dtype0]"}
+{"event": "at", "step": "编译", "launch": "4ea44912500fbe50", "kernel": "_v1_flat_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "4ea44912500fbe50", "kernel": "_v1_flat_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "4ea44912500fbe50", "kernel": "_v1_flat_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[64-16-shape1-dtype0]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["4ea44912500fbe50"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[64-16-shape1-dtype1]"}
+{"event": "at", "step": "编译", "launch": "107c622fb46497a4", "kernel": "_v1_flat_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "107c622fb46497a4", "kernel": "_v1_flat_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "107c622fb46497a4", "kernel": "_v1_flat_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[64-16-shape1-dtype1]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["107c622fb46497a4"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[64-32-shape0-dtype0]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[64-32-shape0-dtype0]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["1dff935d611efaea"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[64-32-shape0-dtype1]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[64-32-shape0-dtype1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["5d92e672e8414174"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[64-32-shape1-dtype0]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[64-32-shape1-dtype0]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["4ea44912500fbe50"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[64-32-shape1-dtype1]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[64-32-shape1-dtype1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["107c622fb46497a4"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[64-64-shape0-dtype0]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[64-64-shape0-dtype0]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["1dff935d611efaea"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[64-64-shape0-dtype1]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[64-64-shape0-dtype1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["5d92e672e8414174"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[64-64-shape1-dtype0]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[64-64-shape1-dtype0]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["4ea44912500fbe50"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[64-64-shape1-dtype1]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[64-64-shape1-dtype1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["107c622fb46497a4"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[257-8-shape0-dtype0]"}
+{"event": "at", "step": "编译", "launch": "fa4a6277a64b85cb", "kernel": "_v0_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "fa4a6277a64b85cb", "kernel": "_v0_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "fa4a6277a64b85cb", "kernel": "_v0_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[257-8-shape0-dtype0]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["fa4a6277a64b85cb"], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[257-8-shape0-dtype1]"}
+{"event": "at", "step": "编译", "launch": "d812f2fca69030b8", "kernel": "_v0_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "d812f2fca69030b8", "kernel": "_v0_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "d812f2fca69030b8", "kernel": "_v0_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[257-8-shape0-dtype1]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["d812f2fca69030b8"], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[257-8-shape1-dtype0]"}
+{"event": "at", "step": "编译", "launch": "0236193296f086ca", "kernel": "_v0_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "0236193296f086ca", "kernel": "_v0_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "0236193296f086ca", "kernel": "_v0_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[257-8-shape1-dtype0]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["0236193296f086ca"], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[257-8-shape1-dtype1]"}
+{"event": "at", "step": "编译", "launch": "3a885555dbbd475f", "kernel": "_v0_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "3a885555dbbd475f", "kernel": "_v0_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "3a885555dbbd475f", "kernel": "_v0_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[257-8-shape1-dtype1]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["3a885555dbbd475f"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[257-16-shape0-dtype0]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[257-16-shape0-dtype0]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["fa4a6277a64b85cb"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[257-16-shape0-dtype1]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[257-16-shape0-dtype1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["d812f2fca69030b8"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[257-16-shape1-dtype0]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[257-16-shape1-dtype0]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["0236193296f086ca"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[257-16-shape1-dtype1]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[257-16-shape1-dtype1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["3a885555dbbd475f"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[257-32-shape0-dtype0]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[257-32-shape0-dtype0]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["fa4a6277a64b85cb"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[257-32-shape0-dtype1]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[257-32-shape0-dtype1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["d812f2fca69030b8"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[257-32-shape1-dtype0]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[257-32-shape1-dtype0]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["0236193296f086ca"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[257-32-shape1-dtype1]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[257-32-shape1-dtype1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["3a885555dbbd475f"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[257-64-shape0-dtype0]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[257-64-shape0-dtype0]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["fa4a6277a64b85cb"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[257-64-shape0-dtype1]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[257-64-shape0-dtype1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["d812f2fca69030b8"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[257-64-shape1-dtype0]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[257-64-shape1-dtype0]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["0236193296f086ca"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[257-64-shape1-dtype1]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[257-64-shape1-dtype1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["3a885555dbbd475f"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[1024-8-shape0-dtype0]"}
+{"event": "at", "step": "编译", "launch": "66742db24b228da1", "kernel": "_v0_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "66742db24b228da1", "kernel": "_v0_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "66742db24b228da1", "kernel": "_v0_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[1024-8-shape0-dtype0]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["66742db24b228da1"], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[1024-8-shape0-dtype1]"}
+{"event": "at", "step": "编译", "launch": "7c8bd0604d92a0af", "kernel": "_v0_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "7c8bd0604d92a0af", "kernel": "_v0_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "7c8bd0604d92a0af", "kernel": "_v0_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[1024-8-shape0-dtype1]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["7c8bd0604d92a0af"], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[1024-8-shape1-dtype0]"}
+{"event": "at", "step": "编译", "launch": "3c9fae603abd6c37", "kernel": "_v0_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "3c9fae603abd6c37", "kernel": "_v0_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "3c9fae603abd6c37", "kernel": "_v0_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[1024-8-shape1-dtype0]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["3c9fae603abd6c37"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[1024-8-shape1-dtype1]"}
+{"event": "at", "step": "编译", "launch": "4115a00d5fb82c52", "kernel": "_v0_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "4115a00d5fb82c52", "kernel": "_v0_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "4115a00d5fb82c52", "kernel": "_v0_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[1024-8-shape1-dtype1]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["4115a00d5fb82c52"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[1024-16-shape0-dtype0]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[1024-16-shape0-dtype0]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["66742db24b228da1"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[1024-16-shape0-dtype1]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[1024-16-shape0-dtype1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["7c8bd0604d92a0af"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[1024-16-shape1-dtype0]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[1024-16-shape1-dtype0]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["3c9fae603abd6c37"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[1024-16-shape1-dtype1]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[1024-16-shape1-dtype1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["4115a00d5fb82c52"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[1024-32-shape0-dtype0]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[1024-32-shape0-dtype0]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["66742db24b228da1"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[1024-32-shape0-dtype1]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[1024-32-shape0-dtype1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["7c8bd0604d92a0af"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[1024-32-shape1-dtype0]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[1024-32-shape1-dtype0]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["3c9fae603abd6c37"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[1024-32-shape1-dtype1]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[1024-32-shape1-dtype1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["4115a00d5fb82c52"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[1024-64-shape0-dtype0]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[1024-64-shape0-dtype0]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["66742db24b228da1"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[1024-64-shape0-dtype1]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[1024-64-shape0-dtype1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["7c8bd0604d92a0af"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[1024-64-shape1-dtype0]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[1024-64-shape1-dtype0]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["3c9fae603abd6c37"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[1024-64-shape1-dtype1]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[1024-64-shape1-dtype1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["4115a00d5fb82c52"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[4096-8-shape0-dtype0]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[4096-8-shape0-dtype0]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["e39903dced6d780d"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[4096-8-shape0-dtype1]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[4096-8-shape0-dtype1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["68e382f30c6e369c"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[4096-8-shape1-dtype0]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[4096-8-shape1-dtype0]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["d19c695c7dc14d7b"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[4096-8-shape1-dtype1]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[4096-8-shape1-dtype1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["24441c05cfff0437"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[4096-16-shape0-dtype0]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[4096-16-shape0-dtype0]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["1dff935d611efaea"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[4096-16-shape0-dtype1]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[4096-16-shape0-dtype1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["5d92e672e8414174"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[4096-16-shape1-dtype0]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[4096-16-shape1-dtype0]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["4ea44912500fbe50"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[4096-16-shape1-dtype1]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[4096-16-shape1-dtype1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["107c622fb46497a4"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[4096-32-shape0-dtype0]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[4096-32-shape0-dtype0]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["1dff935d611efaea"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[4096-32-shape0-dtype1]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[4096-32-shape0-dtype1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["5d92e672e8414174"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[4096-32-shape1-dtype0]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[4096-32-shape1-dtype0]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["4ea44912500fbe50"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[4096-32-shape1-dtype1]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[4096-32-shape1-dtype1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["107c622fb46497a4"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[4096-64-shape0-dtype0]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[4096-64-shape0-dtype0]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["1dff935d611efaea"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[4096-64-shape0-dtype1]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[4096-64-shape0-dtype1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["5d92e672e8414174"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[4096-64-shape1-dtype0]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[4096-64-shape1-dtype0]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["4ea44912500fbe50"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[4096-64-shape1-dtype1]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[4096-64-shape1-dtype1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["107c622fb46497a4"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[16384-8-shape0-dtype0]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[16384-8-shape0-dtype0]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["e39903dced6d780d"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[16384-8-shape0-dtype1]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[16384-8-shape0-dtype1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["68e382f30c6e369c"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[16384-8-shape1-dtype0]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[16384-8-shape1-dtype0]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["d19c695c7dc14d7b"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[16384-8-shape1-dtype1]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[16384-8-shape1-dtype1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["24441c05cfff0437"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[16384-16-shape0-dtype0]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[16384-16-shape0-dtype0]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["1dff935d611efaea"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[16384-16-shape0-dtype1]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[16384-16-shape0-dtype1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["5d92e672e8414174"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[16384-16-shape1-dtype0]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[16384-16-shape1-dtype0]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["4ea44912500fbe50"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[16384-16-shape1-dtype1]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[16384-16-shape1-dtype1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["107c622fb46497a4"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[16384-32-shape0-dtype0]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[16384-32-shape0-dtype0]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["1dff935d611efaea"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[16384-32-shape0-dtype1]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[16384-32-shape0-dtype1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["5d92e672e8414174"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[16384-32-shape1-dtype0]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[16384-32-shape1-dtype0]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["4ea44912500fbe50"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[16384-32-shape1-dtype1]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[16384-32-shape1-dtype1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["107c622fb46497a4"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[16384-64-shape0-dtype0]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[16384-64-shape0-dtype0]", "outcome": "中断", "why": "OutOfMemoryError: HIP out of memory. Tried to allocate 768.00 MiB. GPU 0 has a total capacity of 47.98 GiB of which 3.01 GiB is free. 2.44 GiB allowed; Of the allocated memory 1.94 GiB is allocated by PyTorch, and 140.00 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setti（test_mla_kv_pack_quantize_fp8.py:41）", "calls": 1, "new": 0, "launches": ["1dff935d611efaea"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[16384-64-shape0-dtype1]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[16384-64-shape0-dtype1]", "outcome": "中断", "why": "OutOfMemoryError: HIP out of memory. Tried to allocate 384.00 MiB. GPU 0 has a total capacity of 47.98 GiB of which 3.01 GiB is free. 2.44 GiB allowed; Of the allocated memory 2.00 GiB is allocated by PyTorch, and 74.00 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try settin（test_mla_kv_pack_quantize_fp8.py:35）", "calls": 1, "new": 0, "launches": ["5d92e672e8414174"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[16384-64-shape1-dtype0]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[16384-64-shape1-dtype0]", "outcome": "中断", "why": "OutOfMemoryError: HIP out of memory. Tried to allocate 384.00 MiB. GPU 0 has a total capacity of 47.98 GiB of which 3.01 GiB is free. 2.44 GiB allowed; Of the allocated memory 1.78 GiB is allocated by PyTorch, and 301.00 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setti（test_mla_kv_pack_quantize_fp8.py:41）", "calls": 1, "new": 0, "launches": ["4ea44912500fbe50"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[16384-64-shape1-dtype1]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_correctness[16384-64-shape1-dtype1]", "outcome": "中断", "why": "OutOfMemoryError: HIP out of memory. Tried to allocate 384.00 MiB. GPU 0 has a total capacity of 47.98 GiB of which 2.82 GiB is free. 2.44 GiB allowed; Of the allocated memory 2.00 GiB is allocated by PyTorch, and 268.00 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setti（test_mla_kv_pack_quantize_fp8.py:41）", "calls": 1, "new": 0, "launches": ["107c622fb46497a4"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_strided_inputs[dtype0]"}
+{"event": "at", "step": "编译", "launch": "3df5ad3915ed9473", "kernel": "_v0_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "3df5ad3915ed9473", "kernel": "_v0_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "3df5ad3915ed9473", "kernel": "_v0_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_strided_inputs[dtype0]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["3df5ad3915ed9473"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_kpe_2d_accepted"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "test": "test_kpe_2d_accepted", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["08d862cc721489ef"], "tried": [], "sec": 0.0}
+{"event": "file", "file": "test/registered/kernels/ops/attention/test_mla_kv_pack_quantize_fp8.py", "sec": 7.0, "rss_mb": 1042}

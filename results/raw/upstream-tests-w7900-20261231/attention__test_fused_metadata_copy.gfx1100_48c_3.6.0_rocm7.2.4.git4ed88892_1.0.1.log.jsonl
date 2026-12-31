@@ -1,0 +1,81 @@
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_fused_metadata_copy.py", "test": "test_fused_metadata_copy[1-False-False]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_fused_metadata_copy.py", "test": "test_fused_metadata_copy[1-False-False]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 6.1}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_fused_metadata_copy.py", "test": "test_fused_metadata_copy[1-False-True]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_fused_metadata_copy.py", "test": "test_fused_metadata_copy[1-False-True]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 5.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_fused_metadata_copy.py", "test": "test_fused_metadata_copy[1-True-False]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_fused_metadata_copy.py", "test": "test_fused_metadata_copy[1-True-False]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 5.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_fused_metadata_copy.py", "test": "test_fused_metadata_copy[1-True-True]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_fused_metadata_copy.py", "test": "test_fused_metadata_copy[1-True-True]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 4.9}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_fused_metadata_copy.py", "test": "test_fused_metadata_copy[2-False-False]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_fused_metadata_copy.py", "test": "test_fused_metadata_copy[2-False-False]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_fused_metadata_copy.py", "test": "test_fused_metadata_copy[2-False-True]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_fused_metadata_copy.py", "test": "test_fused_metadata_copy[2-False-True]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_fused_metadata_copy.py", "test": "test_fused_metadata_copy[2-True-False]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_fused_metadata_copy.py", "test": "test_fused_metadata_copy[2-True-False]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_fused_metadata_copy.py", "test": "test_fused_metadata_copy[2-True-True]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_fused_metadata_copy.py", "test": "test_fused_metadata_copy[2-True-True]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_fused_metadata_copy.py", "test": "test_fused_metadata_copy[4-False-False]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_fused_metadata_copy.py", "test": "test_fused_metadata_copy[4-False-False]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_fused_metadata_copy.py", "test": "test_fused_metadata_copy[4-False-True]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_fused_metadata_copy.py", "test": "test_fused_metadata_copy[4-False-True]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_fused_metadata_copy.py", "test": "test_fused_metadata_copy[4-True-False]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_fused_metadata_copy.py", "test": "test_fused_metadata_copy[4-True-False]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_fused_metadata_copy.py", "test": "test_fused_metadata_copy[4-True-True]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_fused_metadata_copy.py", "test": "test_fused_metadata_copy[4-True-True]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_fused_metadata_copy.py", "test": "test_fused_metadata_copy[8-False-False]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_fused_metadata_copy.py", "test": "test_fused_metadata_copy[8-False-False]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_fused_metadata_copy.py", "test": "test_fused_metadata_copy[8-False-True]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_fused_metadata_copy.py", "test": "test_fused_metadata_copy[8-False-True]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_fused_metadata_copy.py", "test": "test_fused_metadata_copy[8-True-False]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_fused_metadata_copy.py", "test": "test_fused_metadata_copy[8-True-False]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_fused_metadata_copy.py", "test": "test_fused_metadata_copy[8-True-True]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_fused_metadata_copy.py", "test": "test_fused_metadata_copy[8-True-True]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_fused_metadata_copy.py", "test": "test_fused_metadata_copy[16-True-True]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_fused_metadata_copy.py", "test": "test_fused_metadata_copy[16-True-True]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_fused_metadata_copy.py", "test": "test_fused_metadata_copy[32-True-True]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_fused_metadata_copy.py", "test": "test_fused_metadata_copy[32-True-True]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_fused_metadata_copy.py", "test": "test_fused_metadata_copy_multi[1-False-False]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_fused_metadata_copy.py", "test": "test_fused_metadata_copy_multi[1-False-False]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 6.6}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_fused_metadata_copy.py", "test": "test_fused_metadata_copy_multi[1-False-True]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_fused_metadata_copy.py", "test": "test_fused_metadata_copy_multi[1-False-True]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 6.5}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_fused_metadata_copy.py", "test": "test_fused_metadata_copy_multi[1-True-False]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_fused_metadata_copy.py", "test": "test_fused_metadata_copy_multi[1-True-False]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 6.9}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_fused_metadata_copy.py", "test": "test_fused_metadata_copy_multi[1-True-True]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_fused_metadata_copy.py", "test": "test_fused_metadata_copy_multi[1-True-True]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 6.6}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_fused_metadata_copy.py", "test": "test_fused_metadata_copy_multi[2-False-False]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_fused_metadata_copy.py", "test": "test_fused_metadata_copy_multi[2-False-False]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_fused_metadata_copy.py", "test": "test_fused_metadata_copy_multi[2-False-True]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_fused_metadata_copy.py", "test": "test_fused_metadata_copy_multi[2-False-True]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_fused_metadata_copy.py", "test": "test_fused_metadata_copy_multi[2-True-False]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_fused_metadata_copy.py", "test": "test_fused_metadata_copy_multi[2-True-False]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_fused_metadata_copy.py", "test": "test_fused_metadata_copy_multi[2-True-True]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_fused_metadata_copy.py", "test": "test_fused_metadata_copy_multi[2-True-True]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_fused_metadata_copy.py", "test": "test_fused_metadata_copy_multi[4-False-False]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_fused_metadata_copy.py", "test": "test_fused_metadata_copy_multi[4-False-False]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_fused_metadata_copy.py", "test": "test_fused_metadata_copy_multi[4-False-True]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_fused_metadata_copy.py", "test": "test_fused_metadata_copy_multi[4-False-True]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_fused_metadata_copy.py", "test": "test_fused_metadata_copy_multi[4-True-False]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_fused_metadata_copy.py", "test": "test_fused_metadata_copy_multi[4-True-False]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_fused_metadata_copy.py", "test": "test_fused_metadata_copy_multi[4-True-True]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_fused_metadata_copy.py", "test": "test_fused_metadata_copy_multi[4-True-True]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_fused_metadata_copy.py", "test": "test_fused_metadata_copy_multi[8-False-False]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_fused_metadata_copy.py", "test": "test_fused_metadata_copy_multi[8-False-False]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_fused_metadata_copy.py", "test": "test_fused_metadata_copy_multi[8-False-True]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_fused_metadata_copy.py", "test": "test_fused_metadata_copy_multi[8-False-True]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_fused_metadata_copy.py", "test": "test_fused_metadata_copy_multi[8-True-False]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_fused_metadata_copy.py", "test": "test_fused_metadata_copy_multi[8-True-False]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_fused_metadata_copy.py", "test": "test_fused_metadata_copy_multi[8-True-True]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_fused_metadata_copy.py", "test": "test_fused_metadata_copy_multi[8-True-True]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_fused_metadata_copy.py", "test": "test_fused_metadata_copy_multi[16-False-False]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_fused_metadata_copy.py", "test": "test_fused_metadata_copy_multi[16-False-False]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_fused_metadata_copy.py", "test": "test_fused_metadata_copy_multi[16-False-True]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_fused_metadata_copy.py", "test": "test_fused_metadata_copy_multi[16-False-True]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_fused_metadata_copy.py", "test": "test_fused_metadata_copy_multi[16-True-False]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_fused_metadata_copy.py", "test": "test_fused_metadata_copy_multi[16-True-False]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_fused_metadata_copy.py", "test": "test_fused_metadata_copy_multi[16-True-True]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_fused_metadata_copy.py", "test": "test_fused_metadata_copy_multi[16-True-True]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_fused_metadata_copy.py", "test": "test_fused_metadata_copy_multi[32-True-True]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_fused_metadata_copy.py", "test": "test_fused_metadata_copy_multi[32-True-True]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_fused_metadata_copy.py", "test": "test_fused_metadata_copy_multi[64-True-True]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_fused_metadata_copy.py", "test": "test_fused_metadata_copy_multi[64-True-True]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "file", "file": "test/registered/kernels/ops/attention/test_fused_metadata_copy.py", "sec": 48.6, "rss_mb": 985}

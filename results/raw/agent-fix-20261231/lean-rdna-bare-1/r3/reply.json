@@ -1,0 +1,32 @@
+{
+ "text": "```python\n<<<<<<< SEARCH\ndef _lean_decode_block_n(Lk: int) -> int:\n    \"\"\"KV block size for the Lean decode kernel.\n\n    Large head dims (MLA, Lk in {288, 576}) use a small KV block to bound LDS/register\n    usage; standard head dims use a large block since decode is memory-bound. The value\n    must be identical everywhere it is used so the tile schedule stays consistent.\n    \"\"\"\n    if not _is_hip:\n        return 64\n    return 16 if Lk > 256 else 128\n=======\ndef _lean_decode_block_n(Lk: int) -> int:\n    \"\"\"KV block size for the Lean decode kernel.\n\n    Large head dims (MLA, Lk in {288, 576}) use a small KV block to bound LDS/register\n    usage; standard head dims use a large block since decode is memory-bound. The value\n    must be identical everywhere it is used so the tile schedule stays consistent.\n\n    On 64 KiB-LDS RDNA parts (gfx10xx/11xx/12xx) the wide KV block needs ~66 KiB of\n    shared memory (K[BLOCK_DMODEL,128] + V[128,BLOCK_DV] + the int32 KV-index tile), so\n    the launch raises OutOfResources. Halving BLOCK_N to 64 drops that to ~33 KiB. The\n    validated CDNA parts (MI300X/gfx942, MI350X/gfx950) keep BLOCK_N=128 so their launch\n    parameters stay byte-for-byte unchanged.\n    \"\"\"\n    if not _is_hip:\n        return 64\n    if Lk > 256:\n        return 16\n    info = getattr(_lean_decode_block_n, \"_dev_info\", None)\n    if info is None:\n        try:\n            props = torch.cuda.get_device_properties(0)\n            arch = getattr(props, \"gcnArchName\", None)\n            if arch:\n                limit = getattr(props, \"shared_memory_per_block\", None)\n            else:\n                limit = getattr(props, \"shared_memory_per_block_optin\", None)\n            info = (arch, limit)\n        except Exception:\n            info = (None, None)\n        _lean_decode_block_n._dev_info = info\n    arch, smem = info\n    # Validated CDNA3/CDNA4 (MI300X, MI350X): keep the wide block, launch params unchanged.\n    if arch is not None and (arch.startswith(\"gfx94\") or arch.startswith(\"gfx95\")):\n        return 128\n    # 64 KiB shared-memory limit (all RDNA targets): shrink the KV block to fit.\n    if smem is not None and smem <= 65536:\n        return 64\n    return 128\n>>>>>>> REPLACE\n```",
+ "usage": {
+  "completion_tokens": 13791,
+  "prompt_tokens": 9793,
+  "total_tokens": 23584,
+  "prompt_tokens_details": {
+   "cached_tokens": 9180
+  }
+ },
+ "finish": "stop",
+ "model": "Qwen4-35B-A3B-UD-Q6_K",
+ "sec": 562.7,
+ "broken": 0,
+ "system": "你是写显卡算子的工程师，在改 SGLang 的 Triton 代码。只交改动，解释最多三句话。",
+ "seed": 167989153,
+ "max_tokens": 24000,
+ "think": 41092,
+ "capped": false,
+ "sent": 34245,
+ "bytes": 78510,
+ "ask": {
+  "model": "Qwen4-35B-A3B-UD-Q6_K",
+  "temperature": 1.0,
+  "top_p": 0.95,
+  "reasoning_effort": "high",
+  "top_k": 20,
+  "min_p": 0,
+  "reasoning_budget_tokens": 16000,
+  "reasoning_budget_message": "\n\nConsidering the limited time by the user, I have to give the solution based on the thinking directly now."
+ }
+}

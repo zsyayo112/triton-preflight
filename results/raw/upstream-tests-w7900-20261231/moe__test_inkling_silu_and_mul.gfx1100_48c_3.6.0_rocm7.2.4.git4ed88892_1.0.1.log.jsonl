@@ -1,0 +1,182 @@
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_inkling_silu_and_mul.py", "test": "test_matches_reference[False-True-1-1024]"}
+{"event": "at", "step": "编译", "launch": "e0137027242e785b", "kernel": "silu_and_mul_interleaved_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "e0137027242e785b", "kernel": "silu_and_mul_interleaved_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "e0137027242e785b", "kernel": "silu_and_mul_interleaved_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_inkling_silu_and_mul.py", "test": "test_matches_reference[False-True-1-1024]", "outcome": "跑完", "why": null, "calls": 2, "new": 1, "launches": ["e0137027242e785b"], "tried": [], "sec": 1.3}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_inkling_silu_and_mul.py", "test": "test_matches_reference[False-True-6-768]"}
+{"event": "at", "step": "编译", "launch": "0c12728aab10761d", "kernel": "silu_and_mul_interleaved_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "0c12728aab10761d", "kernel": "silu_and_mul_interleaved_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "0c12728aab10761d", "kernel": "silu_and_mul_interleaved_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_inkling_silu_and_mul.py", "test": "test_matches_reference[False-True-6-768]", "outcome": "跑完", "why": null, "calls": 2, "new": 1, "launches": ["0c12728aab10761d"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_inkling_silu_and_mul.py", "test": "test_matches_reference[False-True-384-1024]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_inkling_silu_and_mul.py", "test": "test_matches_reference[False-True-384-1024]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["e0137027242e785b"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_inkling_silu_and_mul.py", "test": "test_matches_reference[False-True-1536-2048]"}
+{"event": "at", "step": "编译", "launch": "329ae7778c377819", "kernel": "silu_and_mul_interleaved_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "329ae7778c377819", "kernel": "silu_and_mul_interleaved_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "329ae7778c377819", "kernel": "silu_and_mul_interleaved_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_inkling_silu_and_mul.py", "test": "test_matches_reference[False-True-1536-2048]", "outcome": "跑完", "why": null, "calls": 2, "new": 1, "launches": ["329ae7778c377819"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_inkling_silu_and_mul.py", "test": "test_matches_reference[False-True-4096-3072]"}
+{"event": "at", "step": "编译", "launch": "b8985195479a4e98", "kernel": "silu_and_mul_interleaved_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "b8985195479a4e98", "kernel": "silu_and_mul_interleaved_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "b8985195479a4e98", "kernel": "silu_and_mul_interleaved_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_inkling_silu_and_mul.py", "test": "test_matches_reference[False-True-4096-3072]", "outcome": "跑完", "why": null, "calls": 2, "new": 1, "launches": ["b8985195479a4e98"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_inkling_silu_and_mul.py", "test": "test_matches_reference[False-True-49152-1024]"}
+{"event": "at", "step": "编译", "launch": "d4b80ed0d51bfd87", "kernel": "silu_and_mul_interleaved_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "d4b80ed0d51bfd87", "kernel": "silu_and_mul_interleaved_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "d4b80ed0d51bfd87", "kernel": "silu_and_mul_interleaved_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_inkling_silu_and_mul.py", "test": "test_matches_reference[False-True-49152-1024]", "outcome": "跑完", "why": null, "calls": 2, "new": 1, "launches": ["d4b80ed0d51bfd87"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_inkling_silu_and_mul.py", "test": "test_matches_reference[False-False-1-1024]"}
+{"event": "at", "step": "编译", "launch": "b7830cfe27e6dcb8", "kernel": "silu_and_mul_non_interleaved_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "b7830cfe27e6dcb8", "kernel": "silu_and_mul_non_interleaved_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "b7830cfe27e6dcb8", "kernel": "silu_and_mul_non_interleaved_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_inkling_silu_and_mul.py", "test": "test_matches_reference[False-False-1-1024]", "outcome": "跑完", "why": null, "calls": 2, "new": 1, "launches": ["b7830cfe27e6dcb8"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_inkling_silu_and_mul.py", "test": "test_matches_reference[False-False-6-768]"}
+{"event": "at", "step": "编译", "launch": "7cfbac5e85177c91", "kernel": "silu_and_mul_non_interleaved_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "7cfbac5e85177c91", "kernel": "silu_and_mul_non_interleaved_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "7cfbac5e85177c91", "kernel": "silu_and_mul_non_interleaved_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_inkling_silu_and_mul.py", "test": "test_matches_reference[False-False-6-768]", "outcome": "跑完", "why": null, "calls": 2, "new": 1, "launches": ["7cfbac5e85177c91"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_inkling_silu_and_mul.py", "test": "test_matches_reference[False-False-384-1024]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_inkling_silu_and_mul.py", "test": "test_matches_reference[False-False-384-1024]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["b7830cfe27e6dcb8"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_inkling_silu_and_mul.py", "test": "test_matches_reference[False-False-1536-2048]"}
+{"event": "at", "step": "编译", "launch": "2fc00994483d0925", "kernel": "silu_and_mul_non_interleaved_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "2fc00994483d0925", "kernel": "silu_and_mul_non_interleaved_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "2fc00994483d0925", "kernel": "silu_and_mul_non_interleaved_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_inkling_silu_and_mul.py", "test": "test_matches_reference[False-False-1536-2048]", "outcome": "跑完", "why": null, "calls": 2, "new": 1, "launches": ["2fc00994483d0925"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_inkling_silu_and_mul.py", "test": "test_matches_reference[False-False-4096-3072]"}
+{"event": "at", "step": "编译", "launch": "ccc40d4b5af56ab2", "kernel": "silu_and_mul_non_interleaved_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "ccc40d4b5af56ab2", "kernel": "silu_and_mul_non_interleaved_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "ccc40d4b5af56ab2", "kernel": "silu_and_mul_non_interleaved_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_inkling_silu_and_mul.py", "test": "test_matches_reference[False-False-4096-3072]", "outcome": "跑完", "why": null, "calls": 2, "new": 1, "launches": ["ccc40d4b5af56ab2"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_inkling_silu_and_mul.py", "test": "test_matches_reference[False-False-49152-1024]"}
+{"event": "at", "step": "编译", "launch": "3884ea3ec1546dae", "kernel": "silu_and_mul_non_interleaved_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "3884ea3ec1546dae", "kernel": "silu_and_mul_non_interleaved_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "3884ea3ec1546dae", "kernel": "silu_and_mul_non_interleaved_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_inkling_silu_and_mul.py", "test": "test_matches_reference[False-False-49152-1024]", "outcome": "跑完", "why": null, "calls": 2, "new": 1, "launches": ["3884ea3ec1546dae"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_inkling_silu_and_mul.py", "test": "test_matches_reference[True-True-1-1024]"}
+{"event": "at", "step": "编译", "launch": "3c06f0690d35c6ea", "kernel": "silu_and_mul_interleaved_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "3c06f0690d35c6ea", "kernel": "silu_and_mul_interleaved_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "3c06f0690d35c6ea", "kernel": "silu_and_mul_interleaved_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_inkling_silu_and_mul.py", "test": "test_matches_reference[True-True-1-1024]", "outcome": "跑完", "why": null, "calls": 2, "new": 1, "launches": ["3c06f0690d35c6ea"], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_inkling_silu_and_mul.py", "test": "test_matches_reference[True-True-6-768]"}
+{"event": "at", "step": "编译", "launch": "e54658e096b61697", "kernel": "silu_and_mul_interleaved_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "e54658e096b61697", "kernel": "silu_and_mul_interleaved_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "e54658e096b61697", "kernel": "silu_and_mul_interleaved_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_inkling_silu_and_mul.py", "test": "test_matches_reference[True-True-6-768]", "outcome": "跑完", "why": null, "calls": 2, "new": 1, "launches": ["e54658e096b61697"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_inkling_silu_and_mul.py", "test": "test_matches_reference[True-True-384-1024]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_inkling_silu_and_mul.py", "test": "test_matches_reference[True-True-384-1024]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["3c06f0690d35c6ea"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_inkling_silu_and_mul.py", "test": "test_matches_reference[True-True-1536-2048]"}
+{"event": "at", "step": "编译", "launch": "b7862c25d51cc249", "kernel": "silu_and_mul_interleaved_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "b7862c25d51cc249", "kernel": "silu_and_mul_interleaved_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "b7862c25d51cc249", "kernel": "silu_and_mul_interleaved_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_inkling_silu_and_mul.py", "test": "test_matches_reference[True-True-1536-2048]", "outcome": "跑完", "why": null, "calls": 2, "new": 1, "launches": ["b7862c25d51cc249"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_inkling_silu_and_mul.py", "test": "test_matches_reference[True-True-4096-3072]"}
+{"event": "at", "step": "编译", "launch": "9baa80921e7e9f73", "kernel": "silu_and_mul_interleaved_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "9baa80921e7e9f73", "kernel": "silu_and_mul_interleaved_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "9baa80921e7e9f73", "kernel": "silu_and_mul_interleaved_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_inkling_silu_and_mul.py", "test": "test_matches_reference[True-True-4096-3072]", "outcome": "跑完", "why": null, "calls": 2, "new": 1, "launches": ["9baa80921e7e9f73"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_inkling_silu_and_mul.py", "test": "test_matches_reference[True-True-49152-1024]"}
+{"event": "at", "step": "编译", "launch": "ed0532383687da48", "kernel": "silu_and_mul_interleaved_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "ed0532383687da48", "kernel": "silu_and_mul_interleaved_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "ed0532383687da48", "kernel": "silu_and_mul_interleaved_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_inkling_silu_and_mul.py", "test": "test_matches_reference[True-True-49152-1024]", "outcome": "跑完", "why": null, "calls": 2, "new": 1, "launches": ["ed0532383687da48"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_inkling_silu_and_mul.py", "test": "test_matches_reference[True-False-1-1024]"}
+{"event": "at", "step": "编译", "launch": "9ecdbd641af8cd6a", "kernel": "silu_and_mul_non_interleaved_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "9ecdbd641af8cd6a", "kernel": "silu_and_mul_non_interleaved_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "9ecdbd641af8cd6a", "kernel": "silu_and_mul_non_interleaved_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_inkling_silu_and_mul.py", "test": "test_matches_reference[True-False-1-1024]", "outcome": "跑完", "why": null, "calls": 2, "new": 1, "launches": ["9ecdbd641af8cd6a"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_inkling_silu_and_mul.py", "test": "test_matches_reference[True-False-6-768]"}
+{"event": "at", "step": "编译", "launch": "0570c68b3bfa135b", "kernel": "silu_and_mul_non_interleaved_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "0570c68b3bfa135b", "kernel": "silu_and_mul_non_interleaved_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "0570c68b3bfa135b", "kernel": "silu_and_mul_non_interleaved_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_inkling_silu_and_mul.py", "test": "test_matches_reference[True-False-6-768]", "outcome": "跑完", "why": null, "calls": 2, "new": 1, "launches": ["0570c68b3bfa135b"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_inkling_silu_and_mul.py", "test": "test_matches_reference[True-False-384-1024]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_inkling_silu_and_mul.py", "test": "test_matches_reference[True-False-384-1024]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["9ecdbd641af8cd6a"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_inkling_silu_and_mul.py", "test": "test_matches_reference[True-False-1536-2048]"}
+{"event": "at", "step": "编译", "launch": "c1ca29825778036b", "kernel": "silu_and_mul_non_interleaved_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "c1ca29825778036b", "kernel": "silu_and_mul_non_interleaved_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "c1ca29825778036b", "kernel": "silu_and_mul_non_interleaved_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_inkling_silu_and_mul.py", "test": "test_matches_reference[True-False-1536-2048]", "outcome": "跑完", "why": null, "calls": 2, "new": 1, "launches": ["c1ca29825778036b"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_inkling_silu_and_mul.py", "test": "test_matches_reference[True-False-4096-3072]"}
+{"event": "at", "step": "编译", "launch": "9ee3627ee6609c87", "kernel": "silu_and_mul_non_interleaved_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "9ee3627ee6609c87", "kernel": "silu_and_mul_non_interleaved_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "9ee3627ee6609c87", "kernel": "silu_and_mul_non_interleaved_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_inkling_silu_and_mul.py", "test": "test_matches_reference[True-False-4096-3072]", "outcome": "跑完", "why": null, "calls": 2, "new": 1, "launches": ["9ee3627ee6609c87"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_inkling_silu_and_mul.py", "test": "test_matches_reference[True-False-49152-1024]"}
+{"event": "at", "step": "编译", "launch": "73310f0cf6633991", "kernel": "silu_and_mul_non_interleaved_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "73310f0cf6633991", "kernel": "silu_and_mul_non_interleaved_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "73310f0cf6633991", "kernel": "silu_and_mul_non_interleaved_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_inkling_silu_and_mul.py", "test": "test_matches_reference[True-False-49152-1024]", "outcome": "跑完", "why": null, "calls": 2, "new": 1, "launches": ["73310f0cf6633991"], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_inkling_silu_and_mul.py", "test": "test_out_dtype[out_dtype0]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_inkling_silu_and_mul.py", "test": "test_out_dtype[out_dtype0]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["3c06f0690d35c6ea"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_inkling_silu_and_mul.py", "test": "test_out_dtype[out_dtype1]"}
+{"event": "at", "step": "编译", "launch": "34f2a2b0301a1127", "kernel": "silu_and_mul_interleaved_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "34f2a2b0301a1127", "kernel": "silu_and_mul_interleaved_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "34f2a2b0301a1127", "kernel": "silu_and_mul_interleaved_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_inkling_silu_and_mul.py", "test": "test_out_dtype[out_dtype1]", "outcome": "跑完", "why": null, "calls": 2, "new": 1, "launches": ["34f2a2b0301a1127"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_inkling_silu_and_mul.py", "test": "test_odd_widths[7-384]"}
+{"event": "at", "step": "编译", "launch": "f1c722199f9778e5", "kernel": "silu_and_mul_interleaved_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "f1c722199f9778e5", "kernel": "silu_and_mul_interleaved_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "f1c722199f9778e5", "kernel": "silu_and_mul_interleaved_kernel"}
+{"event": "at", "step": "编译", "launch": "62e5a98019c9a8f1", "kernel": "silu_and_mul_non_interleaved_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "62e5a98019c9a8f1", "kernel": "silu_and_mul_non_interleaved_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "62e5a98019c9a8f1", "kernel": "silu_and_mul_non_interleaved_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_inkling_silu_and_mul.py", "test": "test_odd_widths[7-384]", "outcome": "跑完", "why": null, "calls": 4, "new": 2, "launches": ["f1c722199f9778e5", "62e5a98019c9a8f1"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_inkling_silu_and_mul.py", "test": "test_odd_widths[33-960]"}
+{"event": "at", "step": "编译", "launch": "4325f334ffffca65", "kernel": "silu_and_mul_interleaved_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "4325f334ffffca65", "kernel": "silu_and_mul_interleaved_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "4325f334ffffca65", "kernel": "silu_and_mul_interleaved_kernel"}
+{"event": "at", "step": "编译", "launch": "47d504b73d121250", "kernel": "silu_and_mul_non_interleaved_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "47d504b73d121250", "kernel": "silu_and_mul_non_interleaved_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "47d504b73d121250", "kernel": "silu_and_mul_non_interleaved_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_inkling_silu_and_mul.py", "test": "test_odd_widths[33-960]", "outcome": "跑完", "why": null, "calls": 4, "new": 2, "launches": ["4325f334ffffca65", "47d504b73d121250"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_inkling_silu_and_mul.py", "test": "test_odd_widths[5-512]"}
+{"event": "at", "step": "编译", "launch": "cce9f8226aebf4e0", "kernel": "silu_and_mul_interleaved_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "cce9f8226aebf4e0", "kernel": "silu_and_mul_interleaved_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "cce9f8226aebf4e0", "kernel": "silu_and_mul_interleaved_kernel"}
+{"event": "at", "step": "编译", "launch": "83d39619b6aca1c4", "kernel": "silu_and_mul_non_interleaved_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "83d39619b6aca1c4", "kernel": "silu_and_mul_non_interleaved_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "83d39619b6aca1c4", "kernel": "silu_and_mul_non_interleaved_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_inkling_silu_and_mul.py", "test": "test_odd_widths[5-512]", "outcome": "跑完", "why": null, "calls": 4, "new": 2, "launches": ["cce9f8226aebf4e0", "83d39619b6aca1c4"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_inkling_silu_and_mul.py", "test": "test_layouts_bitwise_consistent"}
+{"event": "at", "step": "编译", "launch": "fb4b3a14332dcb8c", "kernel": "silu_and_mul_interleaved_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "fb4b3a14332dcb8c", "kernel": "silu_and_mul_interleaved_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "fb4b3a14332dcb8c", "kernel": "silu_and_mul_interleaved_kernel"}
+{"event": "at", "step": "编译", "launch": "56f0268f1a151c84", "kernel": "silu_and_mul_non_interleaved_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "56f0268f1a151c84", "kernel": "silu_and_mul_non_interleaved_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "56f0268f1a151c84", "kernel": "silu_and_mul_non_interleaved_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_inkling_silu_and_mul.py", "test": "test_layouts_bitwise_consistent", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["fb4b3a14332dcb8c", "56f0268f1a151c84"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_inkling_silu_and_mul.py", "test": "test_small_shared_expert_batches[768-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_inkling_silu_and_mul.py", "test": "test_small_shared_expert_batches[768-1]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["e54658e096b61697"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_inkling_silu_and_mul.py", "test": "test_small_shared_expert_batches[768-2]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_inkling_silu_and_mul.py", "test": "test_small_shared_expert_batches[768-2]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["e54658e096b61697"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_inkling_silu_and_mul.py", "test": "test_small_shared_expert_batches[768-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_inkling_silu_and_mul.py", "test": "test_small_shared_expert_batches[768-4]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["e54658e096b61697"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_inkling_silu_and_mul.py", "test": "test_small_shared_expert_batches[768-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_inkling_silu_and_mul.py", "test": "test_small_shared_expert_batches[768-8]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["e54658e096b61697"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_inkling_silu_and_mul.py", "test": "test_small_shared_expert_batches[768-16]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_inkling_silu_and_mul.py", "test": "test_small_shared_expert_batches[768-16]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["e54658e096b61697"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_inkling_silu_and_mul.py", "test": "test_small_shared_expert_batches[1024-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_inkling_silu_and_mul.py", "test": "test_small_shared_expert_batches[1024-1]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["3c06f0690d35c6ea"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_inkling_silu_and_mul.py", "test": "test_small_shared_expert_batches[1024-2]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_inkling_silu_and_mul.py", "test": "test_small_shared_expert_batches[1024-2]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["3c06f0690d35c6ea"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_inkling_silu_and_mul.py", "test": "test_small_shared_expert_batches[1024-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_inkling_silu_and_mul.py", "test": "test_small_shared_expert_batches[1024-4]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["3c06f0690d35c6ea"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_inkling_silu_and_mul.py", "test": "test_small_shared_expert_batches[1024-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_inkling_silu_and_mul.py", "test": "test_small_shared_expert_batches[1024-8]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["3c06f0690d35c6ea"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_inkling_silu_and_mul.py", "test": "test_small_shared_expert_batches[1024-16]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_inkling_silu_and_mul.py", "test": "test_small_shared_expert_batches[1024-16]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["3c06f0690d35c6ea"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_inkling_silu_and_mul.py", "test": "test_small_shared_expert_batches[1536-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_inkling_silu_and_mul.py", "test": "test_small_shared_expert_batches[1536-1]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["fb4b3a14332dcb8c"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_inkling_silu_and_mul.py", "test": "test_small_shared_expert_batches[1536-2]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_inkling_silu_and_mul.py", "test": "test_small_shared_expert_batches[1536-2]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["fb4b3a14332dcb8c"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_inkling_silu_and_mul.py", "test": "test_small_shared_expert_batches[1536-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_inkling_silu_and_mul.py", "test": "test_small_shared_expert_batches[1536-4]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["fb4b3a14332dcb8c"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_inkling_silu_and_mul.py", "test": "test_small_shared_expert_batches[1536-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_inkling_silu_and_mul.py", "test": "test_small_shared_expert_batches[1536-8]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["fb4b3a14332dcb8c"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_inkling_silu_and_mul.py", "test": "test_small_shared_expert_batches[1536-16]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_inkling_silu_and_mul.py", "test": "test_small_shared_expert_batches[1536-16]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["fb4b3a14332dcb8c"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_inkling_silu_and_mul.py", "test": "test_zero_rows"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_inkling_silu_and_mul.py", "test": "test_zero_rows", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_inkling_silu_and_mul.py", "test": "test_int64_offsets"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_inkling_silu_and_mul.py", "test": "test_int64_offsets", "outcome": "中断", "why": "OutOfMemoryError: HIP out of memory. Tried to allocate 4.00 GiB. GPU 0 has a total capacity of 47.98 GiB of which 9.28 GiB is free. 2.44 GiB allowed; Of the allocated memory 0 bytes is allocated by PyTorch, and 0 bytes is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYT（test_inkling_silu_and_mul.py:145）", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "file", "file": "test/registered/kernels/ops/moe/test_inkling_silu_and_mul.py", "sec": 5.5, "rss_mb": 1159}

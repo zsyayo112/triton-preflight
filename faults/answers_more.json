@@ -1,0 +1,171 @@
+[
+  {
+    "id": "F26",
+    "标题": "_fwd_grouped_kernel_stage2，MLA 解码，gfx942",
+    "Required": 131072,
+    "上限": 65536,
+    "原文摘句": "triton.runtime.errors.OutOfResources: out of resource: shared memory, Required: 131072, Hardware limit: 65536",
+    "出处链接": [
+      "https://github.com/sgl-project/sglang/issues/2384",
+      "https://github.com/sgl-project/sglang/pull/2601"
+    ],
+    "把握": "高。报错栈一直到 _decode_grouped_softmax_reducev_fwd",
+    "变体答案": [
+      {
+        "编号": "F26-1",
+        "Required": null,
+        "上限": 65536,
+        "原文摘句": "If you get the error like raise OutOfResources(self.metadata.shared, max_shared, \"shared memory\"), same with … #2384. Solved with … decode_attention.py +410",
+        "出处链接": [
+          "https://github.com/sgl-project/sglang/pull/2601"
+        ]
+      },
+      {
+        "编号": "F26-2",
+        "Required": null,
+        "上限": null,
+        "原文摘句": "same error when running /deepseek-coder-v2-instruct-awq on A40",
+        "出处链接": [
+          "https://github.com/sgl-project/sglang/issues/2384"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "F27",
+    "标题": "_w8a8_block_fp8_matmul 的 FP8 编译，gfx942",
+    "Required": null,
+    "上限": null,
+    "编译报错原文": "fp8_kernel.py:176:33: error: Unsupported conversion from 'f8E4M3FN' to 'f16'",
+    "原文摘句": "it would encounter the error \"… fp8_kernel.py:176:33: error: Unsupported conversion from 'f8E4M3FN' to 'f16'\" with torch.float8_e4m3fn at w8a8_block_fp8_matmul",
+    "出处链接": [
+      "https://github.com/sgl-project/sglang/pull/2601",
+      "https://github.com/sgl-project/sglang/pull/2637"
+    ],
+    "把握": "中。报错原文有，行号和 v0.4.1 对得上；卡是从 PR 正文（MI300X）看出来的"
+  },
+  {
+    "id": "F28",
+    "标题": "默认档位的分块 FP8 核，MI300X VF",
+    "Required": 212992,
+    "上限": 65536,
+    "原文摘句": "triton.runtime.errors.OutOfResources: out of resource: shared memory, Required: 212992, Hardware limit: 65536",
+    "出处链接": [
+      "https://github.com/sgl-project/sglang/issues/3219",
+      "https://github.com/sgl-project/sglang/pull/3505"
+    ],
+    "把握": "低。数字和卡是真的，但是哪个核是推的，而且 #3505 里另一套虚拟化环境用默认档位没挂"
+  },
+  {
+    "id": "F29",
+    "标题": "triton_kernels 的 MXFP4 matmul_ogs，sm_120",
+    "Required": null,
+    "上限": null,
+    "编译报错原文": "opt_flags.py, line 218, in make_default_opt_flags_nvidia: assert num_stages >= 1",
+    "原文摘句": "the triton_kernels MXFP4 path can pick a tile that exceeds the per-block shared-memory budget and hits assert num_stages >= 1 during GPT-OSS startup",
+    "出处链接": [
+      "https://github.com/sgl-project/sglang/pull/20040",
+      "https://github.com/sgl-project/sglang/pull/19718"
+    ],
+    "把握": "高（有完整报错栈）；没有具体字节数，#19718 的评论里说这张卡每块共享内存约 101KB"
+  },
+  {
+    "id": "F30",
+    "标题": "fused_moe_kernel 调优档位，sm_80，Triton 3.4.0",
+    "Required": null,
+    "上限": null,
+    "编译报错原文": "fused_moe.py:554:24: error: operand #0 does not dominate this use … Pipeline failed while executing [TritonGPURemoveLayoutConversions on 'builtin.module' operation] … RuntimeError: PassManager::run failed",
+    "原文摘句": "error: operand #0 does not dominate this use",
+    "出处链接": [
+      "https://github.com/sgl-project/sglang/issues/9182"
+    ],
+    "把握": "高（A100 上的完整报错）",
+    "变体答案": [
+      {
+        "编号": "F30-1",
+        "Required": null,
+        "上限": null,
+        "原文摘句": "Some problem for Qwen3-30B-A3B, on 4090 48G.",
+        "出处链接": [
+          "https://github.com/sgl-project/sglang/issues/9182"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "F31",
+    "标题": "set_kv_buffer_prefix_valid_tiled_fp8，sm_86",
+    "Required": null,
+    "上限": null,
+    "编译报错原文": "ValueError: type fp8e4nv not supported in this architecture. The supported fp8 dtypes are ('fp8e4b15', 'fp8e5').",
+    "原文摘句": "an SM86 box is sent straight into the fused kernel and crashes on startup",
+    "出处链接": [
+      "https://github.com/sgl-project/sglang/pull/45488"
+    ],
+    "把握": "高（作者在两张 RTX 3090 上验证过）；Triton 版本是推的"
+  },
+  {
+    "id": "F32",
+    "标题": "FP8 量化核，sm_80",
+    "Required": null,
+    "上限": null,
+    "编译报错原文": "原文没贴报错",
+    "原文摘句": "Select the Triton E4M3 FP8 dtype by CUDA architecture so A100/SM80 uses tl.float8e4b15 instead of unsupported tl.float8e4nv.",
+    "出处链接": [
+      "https://github.com/sgl-project/sglang/pull/31340"
+    ],
+    "把握": "中。卡写明是 A100，但没有报错原文，编译失败是从「unsupported」读出来的"
+  },
+  {
+    "id": "F33",
+    "标题": "apply_token_bitmask_inplace_kernel，gfx942，线程数",
+    "Required": null,
+    "上限": null,
+    "要求的线程数": 2048,
+    "线程数上限": 1024,
+    "原文摘句": "BLOCK_SIZE=4096 with fp32 logits asks for 32 x 64 = 2048 threads against a 1024-thread limit and the launch fails with triton.runtime.errors.OutOfResources",
+    "出处链接": [
+      "https://github.com/sgl-project/sglang/pull/40351"
+    ],
+    "把握": "高（MI300X 实测，写明了算法）；Triton 版本是推的"
+  },
+  {
+    "id": "F34",
+    "标题": "_qsa_fused_kv_prepare，gfx942，Triton 3.7.0",
+    "Required": null,
+    "上限": null,
+    "编译报错原文": "fused_kv.py:104:14: error: 'arith.select' op failed to verify that condition is signless i1 or has matching shape … Pipeline failed while executing [`TritonAMDGPUCanonicalizePointers` on 'tt.func' operation: @_qsa_fused_kv_prepare]",
+    "原文摘句": "147 of its 174 cases fail",
+    "出处链接": [
+      "https://github.com/sgl-project/sglang/pull/54081",
+      "https://github.com/sgl-project/sglang/issues/45847"
+    ],
+    "把握": "高（MI325X 上三个镜像前后对照）"
+  },
+  {
+    "id": "F35",
+    "标题": "MAGI-2 的 Hopper 专用核跑到 AMD 上",
+    "Required": null,
+    "上限": null,
+    "编译报错原文": "CompilationError <- AttributeError: 'HIPOptions' object has no attrib…（原文就截断在这里）",
+    "原文摘句": "test_magi2_moe_kernels.py (6 failures) — CompilationError <- AttributeError: 'HIPOptions' object has no attrib… (since 2026-12-01)",
+    "出处链接": [
+      "https://github.com/sgl-project/sglang/issues/45847",
+      "https://github.com/sgl-project/sglang/pull/53949",
+      "https://github.com/sgl-project/sglang/pull/54998"
+    ],
+    "把握": "低。真卡 CI 报错是有的，但哪种卡没写明，报错也被截断"
+  },
+  {
+    "id": "F36",
+    "标题": "_mxfp4_quant_rows，Triton 3.9",
+    "Required": null,
+    "上限": null,
+    "编译报错原文": "too many indices for tensor of rank 0",
+    "原文摘句": "Triton 3.9 rejects that (\"too many indices for tensor of rank 0\"), so the Muse Spark MXFP4 MoE path fails to JIT-compile",
+    "出处链接": [
+      "https://github.com/sgl-project/sglang/pull/50949"
+    ],
+    "把握": "中。报错原文有，显卡型号是推的"
+  }
+]

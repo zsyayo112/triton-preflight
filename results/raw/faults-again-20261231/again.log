@@ -1,0 +1,205 @@
+02:21:01 开始
+sm_120  Triton 3.6.0  SGLang cedb43d5229bf1e335255076ba9eec325705c8b6  1 个文件
+sm_120  Triton 3.6.0  SGLang fc27ce06660fc0641e9103696360bf1dd28b852f  1 个文件
+gfx950  Triton 3.9.0  SGLang 25d3a62f418f6abc8f273a74ec864cd7e4f4e319  2 个文件
+gfx950  Triton 3.9.0  SGLang ac20f5cb2ccf5c9f1c3601a7cd11161692505402  2 个文件
+sm_121  Triton 3.6.0  SGLang cedb43d5229bf1e335255076ba9eec325705c8b6  1 个文件
+  用时 56 秒
+02:21:56 F01 pre-121 退出码 1
+sm_121  Triton 3.6.0  SGLang fc27ce06660fc0641e9103696360bf1dd28b852f  1 个文件
+  用时 57 秒
+02:21:58 F01 pre-120 退出码 1
+sm_89  Triton 3.6.0  SGLang cedb43d5229bf1e335255076ba9eec325705c8b6  1 个文件
+  用时 58 秒
+02:21:58 F01 post-120 退出码 0
+sm_89  Triton 3.6.0  SGLang fc27ce06660fc0641e9103696360bf1dd28b852f  1 个文件
+  用时 78 秒
+02:23:16 F01 pre-89 退出码 1
+sm_89  Triton 3.1.0  SGLang 3dc9ff3ce8bb88dcbcf2655f616bd5439f224c11  1 个文件
+  用时 79 秒
+02:23:17 F01 post-89 退出码 0
+sm_89  Triton 3.1.0  SGLang 21463e321ad8fe4d56688d8603c661899cbcd779  1 个文件
+  用时 83 秒
+02:23:20 F01 post-121 退出码 0
+sm_89  Triton 3.1.0  SGLang 0f52fb55ecd992f856892dc9fdec281e467e1ca9  1 个文件
+  用时 15 秒
+02:23:33 F03 post 退出码 0
+sm_89  Triton 3.1.0  SGLang 75b656488a6418c14421611132ea0b4bc10e993d  1 个文件
+  用时 18 秒
+02:23:35 F03 pre 退出码 1
+sm_86  Triton 3.1.0  SGLang d89c0e4b7ed3b9d4b119cf66544765cc4c7adadb  1 个文件
+  用时 17 秒
+02:23:53 F05 pre 退出码 1
+sm_86  Triton 3.1.0  SGLang 45fdf1f7f397a323754745126fd954cce50ffff1  1 个文件
+  用时 33 秒
+02:24:07 F04 post 退出码 0
+sm_120  Triton 3.5.1  SGLang 046b29be1601e019ea1f9b835bb34de4bd0f8646  1 个文件
+  用时 14 秒
+02:24:07 F05 post 退出码 0
+sm_120  Triton 3.5.1  SGLang 632c7afa8ce20c2a696380ccf5b28337fd9903b7  1 个文件
+  用时 59 秒
+02:24:20 F04 pre 退出码 1
+sm_86  Triton 3.8.0  SGLang 9d91aa7eeddbaabf8d451179347ca1a3b90368cd  1 个文件
+  用时 14 秒
+02:24:21 F06 post 退出码 0
+sm_86  Triton 3.8.0  SGLang 519d67a929364c351a5aa56d7b873759f3fe566c  1 个文件
+  用时 19 秒
+02:24:26 F06 pre 退出码 1
+sm_89  Triton 3.8.0  SGLang 9d91aa7eeddbaabf8d451179347ca1a3b90368cd  1 个文件
+  用时 33 秒
+02:24:55 F07 post-86 退出码 0
+sm_89  Triton 3.8.0  SGLang 519d67a929364c351a5aa56d7b873759f3fe566c  1 个文件
+  用时 46 秒
+02:25:06 F07 pre-86 退出码 1
+sm_120  Triton 3.8.0  SGLang 9d91aa7eeddbaabf8d451179347ca1a3b90368cd  1 个文件
+  用时 46 秒
+02:25:12 F07 pre-89 退出码 1
+sm_120  Triton 3.8.0  SGLang 519d67a929364c351a5aa56d7b873759f3fe566c  1 个文件
+  用时 30 秒
+02:25:25 F07 post-89 退出码 0
+sm_120  Triton 3.6.0  SGLang 573c075fef769908952bee069a9b1aa80474501d  1 个文件
+  用时 31 秒
+02:25:43 F07 post-120 退出码 0
+sm_120  Triton 3.6.0  SGLang 0be4816eaafb09624afde8b80aa6c55abfcaaaed  1 个文件
+  用时 42 秒
+02:25:48 F07 pre-120 退出码 1
+gfx942  Triton 3.8.0  SGLang 08fc290f48a865f2cd0b9cf7a90f5a1c44dc0bd1  1 个文件
+  用时 28 秒
+02:25:53 F08 pre 退出码 1
+gfx942  Triton 3.8.0  SGLang 51f7ea84c794a747ef56a440e4fd44d6af075cc5  1 个文件
+  用时 20 秒
+02:26:04 F08 post 退出码 0
+gfx942  Triton 3.8.0  SGLang e7808030a7a561f228cd2ff562e980348c7ffbbe  1 个文件
+  用时 17 秒
+02:26:21 F10 pre 退出码 1
+gfx942  Triton 3.8.0  SGLang 75b1acbc8f1d3fc3b172d49210b9d6d755049db6  1 个文件
+  用时 33 秒
+  用时 28 秒
+02:26:21 F09 pre 退出码 1
+02:26:21 F09 post 退出码 0
+gfx942  Triton 3.8.0  SGLang 51e977b07120bd257e499559d1b69f7b9d519cd6  1 个文件
+gfx942  Triton 3.8.0  SGLang 67c2e8ef000049f48068f36e5e7a5dcf64e7ed50  1 个文件
+  用时 15 秒
+02:26:36 F10 post 退出码 0
+gfx942  Triton 3.7.0  SGLang 1d758d9548a713fbe4248b9c299f4b5bb16517e2  1 个文件
+  用时 15 秒
+  用时 15 秒
+02:26:37 F11 pre 退出码 1
+02:26:37 F11 post 退出码 0
+gfx942  Triton 3.7.0  SGLang 231d4622e5f235d2d63e498c6aac6773e1d30f44  1 个文件
+sm_120  Triton 3.8.0  SGLang 8396d60a14ef03b23d2cdaa5c64adb18eba7c703  1 个文件
+  用时 17 秒
+02:26:53 F12 pre 退出码 1
+  用时 17 秒
+02:26:54 F12 post 退出码 0
+sm_120  Triton 3.8.0  SGLang 3ea2a17224a0ff3a4681d18e97fa0abfe27dc18f  1 个文件
+sm_121  Triton 3.8.0  SGLang 8396d60a14ef03b23d2cdaa5c64adb18eba7c703  1 个文件
+  用时 28 秒
+02:27:05 F14 pre-120 退出码 1
+sm_121  Triton 3.8.0  SGLang 3ea2a17224a0ff3a4681d18e97fa0abfe27dc18f  1 个文件
+  用时 20 秒
+02:27:13 F14 post-120 退出码 0
+gfx950  Triton 3.7.0  SGLang 434a5904afc10ab038e2ee244b36d3fef81ccac3  1 个文件
+  用时 28 秒
+02:27:21 F14 pre-121 退出码 0
+gfx950  Triton 3.7.0  SGLang ad53c99c1b28b822d22fa0c1cb979443925b0826  1 个文件
+  用时 20 秒
+02:27:25 F14 post-121 退出码 0
+sm_90  Triton 3.9.0+gitaad2a60d  SGLang 08b9ec6c1d0618bd368c0a87a120167d27179e70  1 个文件
+  用时 12 秒
+02:27:26 F24 pre 退出码 1
+sm_90  Triton 3.9.0+gitaad2a60d  SGLang faa56e2b5c5c5dee60eb5dd7b6251944a21a6104  1 个文件
+  用时 13 秒
+02:27:35 F24 post 退出码 1
+gfx942  Triton 3.6.0+git42270451  SGLang 8361561c24a58df6404bb8c9aea0f7d516b046c1  1 个文件
+  用时 16 秒
+02:27:41 F25 pre 退出码 1
+gfx942  Triton 3.7.0  SGLang 8eaffdf382e06b7dc50fc5c76cc5aad9c36bb0e4  1 个文件
+  用时 16 秒
+02:27:42 F25 post 退出码 0
+gfx942  Triton 3.6.0  SGLang 8361561c24a58df6404bb8c9aea0f7d516b046c1  1 个文件
+  用时 14 秒
+02:27:49 F17 pre 退出码 1
+gfx942  Triton 3.4.0  SGLang 8361561c24a58df6404bb8c9aea0f7d516b046c1  1 个文件
+  用时 12 秒
+02:27:54 F17 pre-360 退出码 1
+gfx950  Triton 3.4.0  SGLang 5d12280ae75bfe63dcf68701559f1e0c654f8250  1 个文件
+  用时 19 秒
+02:28:00 F17 post 退出码 2
+gfx950  Triton 3.4.0  SGLang 11c37a4ba83b9f82bc8f871711e2ae0749b40fc1  1 个文件
+  用时 13 秒
+02:28:02 F17 pre-340 退出码 0
+gfx950  Triton 3.4.0+rocm7.0.2.gitf9e5bf54  SGLang 5d12280ae75bfe63dcf68701559f1e0c654f8250  1 个文件
+  用时 19 秒
+02:28:13 F18 pre 退出码 1
+gfx950  Triton 3.4.0+rocm7.2.0.git0cace8d2  SGLang 5d12280ae75bfe63dcf68701559f1e0c654f8250  1 个文件
+  用时 18 秒
+02:28:19 F18 post 退出码 1
+gfx950  Triton 3.4.0+git11ec6354  SGLang 5d12280ae75bfe63dcf68701559f1e0c654f8250  1 个文件
+  用时 17 秒
+02:28:19 F18 pre-rocm 退出码 1
+gfx950  Triton 3.4.0+gitae848267  SGLang 5d12280ae75bfe63dcf68701559f1e0c654f8250  1 个文件
+  用时 19 秒
+02:28:33 F18 pre-rocm720 退出码 1
+gfx950  Triton 3.4.0+gitf7888497  SGLang 5d12280ae75bfe63dcf68701559f1e0c654f8250  1 个文件
+  用时 18 秒
+02:28:36 F18 pre-11ec 退出码 1
+gfx950  Triton 3.5.1  SGLang 5d12280ae75bfe63dcf68701559f1e0c654f8250  1 个文件
+  用时 20 秒
+02:28:39 F18 pre-ae84 退出码 1
+gfx950  Triton 3.5.1  SGLang 11c37a4ba83b9f82bc8f871711e2ae0749b40fc1  1 个文件
+  用时 17 秒
+02:28:50 F18 pre-f788 退出码 1
+gfx950  Triton 3.6.0  SGLang a2b589fdf8cac90acc2f8e3ede03f94caa4956cc  1 个文件
+  用时 18 秒
+02:28:54 F18 pre-351 退出码 1
+gfx950  Triton 3.6.0  SGLang 0f06dd2994f3cbc1ae2a3a1a0819ae430bacf6ab  1 个文件
+  用时 20 秒
+02:28:59 F18 post-351 退出码 0
+gfx950  Triton 3.6.0+rocm7.2.0.gitba5c1517  SGLang a2b589fdf8cac90acc2f8e3ede03f94caa4956cc  1 个文件
+  用时 18 秒
+02:29:08 F19 pre 退出码 0
+gfx950  Triton 3.6.0+rocm7.2.0.gitba5c1517  SGLang 0f06dd2994f3cbc1ae2a3a1a0819ae430bacf6ab  1 个文件
+  用时 18 秒
+02:29:12 F19 post 退出码 0
+gfx942  Triton 3.2.0  SGLang 888cb175a6a8a24b4ffe07ee0e1ace1bda8ea850  1 个文件
+  用时 18 秒
+02:29:17 F19 pre-ba5c 退出码 0
+gfx942  Triton 3.2.0  SGLang 14b0a35144aafb70fc5745ab34f74ddd56b88fec  1 个文件
+  用时 13 秒
+  用时 18 秒
+02:29:26 F20 pre-320 退出码 1
+02:29:26 F19 post-ba5c 退出码 0
+gfx942  Triton 3.2.0  SGLang 1baa9e6cf90b30aaa7dae51c01baa25229e8f7d5  1 个文件
+gfx942  Triton 3.2.0  SGLang 11eea69e70aaca8385658a2346e9327b6dcfa20a  1 个文件
+  用时 14 秒
+02:29:31 F20 post-320 退出码 1
+gfx942  Triton 3.2.0  SGLang 1baa9e6cf90b30aaa7dae51c01baa25229e8f7d5  1 个文件
+  test/registered/kernels/ops/moe/test_gluon_moe_gfx950.py TestGluonMoeGfx950::test_tp8_m32768_raw_partials_beyond_2gib：内存超过 9000 MB
+  test/registered/kernels/ops/moe/test_gluon_moe_gfx950.py TestGluonMoeGfx950::test_tp8_m32768_raw_partials_beyond_2gib：内存超过 9000 MB
+  用时 95 秒
+02:31:01 F22 pre-300 退出码 1
+gfx942  Triton 3.2.0  SGLang 11eea69e70aaca8385658a2346e9327b6dcfa20a  1 个文件
+  用时 93 秒
+02:31:04 F22 pre-325 退出码 1
+gfx942  Triton 3.2.0  SGLang 1baa9e6cf90b30aaa7dae51c01baa25229e8f7d5  1 个文件
+  用时 114 秒
+02:31:20 F22 post-300 退出码 1
+gfx942  Triton 3.2.0  SGLang 11eea69e70aaca8385658a2346e9327b6dcfa20a  1 个文件
+  用时 87 秒
+02:32:28 F22 post-325 退出码 1
+gfx950  Triton 3.7.0+amd.rocm7.2.0.git89002410  SGLang 434a5904afc10ab038e2ee244b36d3fef81ccac3  1 个文件
+  用时 86 秒
+02:32:31 F22 pre-radeon 退出码 1
+gfx950  Triton 3.7.0+amd.rocm7.2.0.git89002410  SGLang ad53c99c1b28b822d22fa0c1cb979443925b0826  1 个文件
+  用时 10 秒
+02:32:39 F24 pre-amd 退出码 1
+  用时 12 秒
+02:32:43 F24 post-amd 退出码 0
+  用时 84 秒
+02:32:44 F22 post-radeon 退出码 1
+  用时 750 秒
+02:33:31 F23 pre 退出码 1
+  用时 754 秒
+02:33:35 F23 post 退出码 2
+02:33:35 完

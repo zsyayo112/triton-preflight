@@ -1,0 +1,27 @@
+F26 pre c36736c841 3.0.0 gfx942
+F26 post c7ae474a49 3.0.0 gfx942
+F27 pre efc52f85e2 3.0.0 gfx942
+F27 post 30828e7192 3.0.0 gfx942
+F28 pre e868d0b60e 3.2.0 gfx942 --card-name AMD%Instinct%MI300X%VF
+F28 post 6ce6eabbcc 3.2.0 gfx942 --card-name AMD%Instinct%MI300X%VF
+F30 pre 8cd344586e 3.4.0 sm_80
+F31 pre 9241f85d05 3.8.0 sm_86
+F31 post 1796c3afcc 3.8.0 sm_86
+F32 pre 3079157175 3.6.0 sm_80
+F32 post 7de8792758 3.6.0 sm_80
+F33 pre f9c2791460 3.7.0 gfx942
+F33 post 5df9051e60 3.7.0 gfx942
+F36 pre 25d3a62f41 3.9.0 gfx950
+F36 post ddaa5411a4 3.9.0 gfx950
+F35 pre 435ab537cd 3.8.0 gfx942
+F35 post 51fcd12735 3.8.0 gfx942
+F29 pre de1a0afcbc 3.5.1 sm_120
+F29 post 759700c808 3.5.1 sm_120
+F33 pre-amd f9c2791460 3.7.0+amd.rocm7.2.0.git89002410 gfx942
+F33 post-amd 5df9051e60 3.7.0+amd.rocm7.2.0.git89002410 gfx942
+F35 pre-amd 435ab537cd 3.7.0+amd.rocm7.2.0.git89002410 gfx942
+F35 post-amd 51fcd12735 3.7.0+amd.rocm7.2.0.git89002410 gfx942
+F34 pre 7f43eb06f5 3.7.0+amd.rocm7.2.0.git89002410 gfx942 --tests /var/tmp/preflight-exam/faults/cases/F34.py /var/tmp/preflight-exam/src/7f43eb06f5/test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py
+F34 post b67e35b5c7 3.7.0+amd.rocm7.2.0.git89002410 gfx942 --tests /var/tmp/preflight-exam/faults/cases/F34.py /var/tmp/preflight-exam/src/b67e35b5c7/test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py
+F34 pre-370 7f43eb06f5 3.7.0 gfx942 --tests /var/tmp/preflight-exam/faults/cases/F34.py /var/tmp/preflight-exam/src/7f43eb06f5/test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py
+F34 post-370 b67e35b5c7 3.7.0 gfx942 --tests /var/tmp/preflight-exam/faults/cases/F34.py /var/tmp/preflight-exam/src/b67e35b5c7/test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py

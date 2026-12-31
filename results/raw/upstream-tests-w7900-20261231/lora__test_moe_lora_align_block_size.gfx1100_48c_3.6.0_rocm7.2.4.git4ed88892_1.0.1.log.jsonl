@@ -1,0 +1,9 @@
+{"event": "begin", "file": "test/registered/kernels/ops/lora/test_moe_lora_align_block_size.py", "test": "test_moe_lora_align_block_size[16-32-64-6-200]"}
+{"event": "test", "file": "test/registered/kernels/ops/lora/test_moe_lora_align_block_size.py", "test": "test_moe_lora_align_block_size[16-32-64-6-200]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 8.7}
+{"event": "begin", "file": "test/registered/kernels/ops/lora/test_moe_lora_align_block_size.py", "test": "test_moe_lora_align_block_size[16-32-64-6-4096]"}
+{"event": "test", "file": "test/registered/kernels/ops/lora/test_moe_lora_align_block_size.py", "test": "test_moe_lora_align_block_size[16-32-64-6-4096]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "test/registered/kernels/ops/lora/test_moe_lora_align_block_size.py", "test": "test_moe_lora_align_block_size[16-32-512-6-200]"}
+{"event": "test", "file": "test/registered/kernels/ops/lora/test_moe_lora_align_block_size.py", "test": "test_moe_lora_align_block_size[16-32-512-6-200]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/lora/test_moe_lora_align_block_size.py", "test": "test_moe_lora_align_block_size[16-32-512-6-4096]"}
+{"event": "test", "file": "test/registered/kernels/ops/lora/test_moe_lora_align_block_size.py", "test": "test_moe_lora_align_block_size[16-32-512-6-4096]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.5}
+{"event": "file", "file": "test/registered/kernels/ops/lora/test_moe_lora_align_block_size.py", "sec": 11.4, "rss_mb": 960}

@@ -1,0 +1,8 @@
+{
+ "task": "bimm-rdna",
+ "group": "full",
+ "n": 2,
+ "fake": false,
+ "stop": "都过了",
+ "model": "Qwen4-35B-A3B-UD-Q6_K"
+}

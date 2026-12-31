@@ -1,0 +1,137 @@
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_clamp_position.py", "test": "TestClampPosition::test_normal[dtype0-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_clamp_position.py", "test": "TestClampPosition::test_normal[dtype0-1]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 4.8}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_clamp_position.py", "test": "TestClampPosition::test_normal[dtype0-2]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_clamp_position.py", "test": "TestClampPosition::test_normal[dtype0-2]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_clamp_position.py", "test": "TestClampPosition::test_normal[dtype0-127]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_clamp_position.py", "test": "TestClampPosition::test_normal[dtype0-127]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_clamp_position.py", "test": "TestClampPosition::test_normal[dtype0-128]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_clamp_position.py", "test": "TestClampPosition::test_normal[dtype0-128]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_clamp_position.py", "test": "TestClampPosition::test_normal[dtype0-255]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_clamp_position.py", "test": "TestClampPosition::test_normal[dtype0-255]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_clamp_position.py", "test": "TestClampPosition::test_normal[dtype0-256]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_clamp_position.py", "test": "TestClampPosition::test_normal[dtype0-256]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_clamp_position.py", "test": "TestClampPosition::test_normal[dtype0-1024]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_clamp_position.py", "test": "TestClampPosition::test_normal[dtype0-1024]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_clamp_position.py", "test": "TestClampPosition::test_normal[dtype0-4097]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_clamp_position.py", "test": "TestClampPosition::test_normal[dtype0-4097]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_clamp_position.py", "test": "TestClampPosition::test_normal[dtype1-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_clamp_position.py", "test": "TestClampPosition::test_normal[dtype1-1]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 4.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_clamp_position.py", "test": "TestClampPosition::test_normal[dtype1-2]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_clamp_position.py", "test": "TestClampPosition::test_normal[dtype1-2]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_clamp_position.py", "test": "TestClampPosition::test_normal[dtype1-127]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_clamp_position.py", "test": "TestClampPosition::test_normal[dtype1-127]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_clamp_position.py", "test": "TestClampPosition::test_normal[dtype1-128]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_clamp_position.py", "test": "TestClampPosition::test_normal[dtype1-128]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_clamp_position.py", "test": "TestClampPosition::test_normal[dtype1-255]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_clamp_position.py", "test": "TestClampPosition::test_normal[dtype1-255]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_clamp_position.py", "test": "TestClampPosition::test_normal[dtype1-256]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_clamp_position.py", "test": "TestClampPosition::test_normal[dtype1-256]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_clamp_position.py", "test": "TestClampPosition::test_normal[dtype1-1024]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_clamp_position.py", "test": "TestClampPosition::test_normal[dtype1-1024]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_clamp_position.py", "test": "TestClampPosition::test_normal[dtype1-4097]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_clamp_position.py", "test": "TestClampPosition::test_normal[dtype1-4097]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_clamp_position.py", "test": "TestClampPosition::test_zeros[dtype0-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_clamp_position.py", "test": "TestClampPosition::test_zeros[dtype0-1]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_clamp_position.py", "test": "TestClampPosition::test_zeros[dtype0-2]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_clamp_position.py", "test": "TestClampPosition::test_zeros[dtype0-2]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_clamp_position.py", "test": "TestClampPosition::test_zeros[dtype0-127]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_clamp_position.py", "test": "TestClampPosition::test_zeros[dtype0-127]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_clamp_position.py", "test": "TestClampPosition::test_zeros[dtype0-128]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_clamp_position.py", "test": "TestClampPosition::test_zeros[dtype0-128]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_clamp_position.py", "test": "TestClampPosition::test_zeros[dtype0-255]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_clamp_position.py", "test": "TestClampPosition::test_zeros[dtype0-255]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_clamp_position.py", "test": "TestClampPosition::test_zeros[dtype0-256]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_clamp_position.py", "test": "TestClampPosition::test_zeros[dtype0-256]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_clamp_position.py", "test": "TestClampPosition::test_zeros[dtype0-1024]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_clamp_position.py", "test": "TestClampPosition::test_zeros[dtype0-1024]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_clamp_position.py", "test": "TestClampPosition::test_zeros[dtype0-4097]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_clamp_position.py", "test": "TestClampPosition::test_zeros[dtype0-4097]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_clamp_position.py", "test": "TestClampPosition::test_zeros[dtype1-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_clamp_position.py", "test": "TestClampPosition::test_zeros[dtype1-1]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_clamp_position.py", "test": "TestClampPosition::test_zeros[dtype1-2]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_clamp_position.py", "test": "TestClampPosition::test_zeros[dtype1-2]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_clamp_position.py", "test": "TestClampPosition::test_zeros[dtype1-127]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_clamp_position.py", "test": "TestClampPosition::test_zeros[dtype1-127]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_clamp_position.py", "test": "TestClampPosition::test_zeros[dtype1-128]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_clamp_position.py", "test": "TestClampPosition::test_zeros[dtype1-128]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_clamp_position.py", "test": "TestClampPosition::test_zeros[dtype1-255]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_clamp_position.py", "test": "TestClampPosition::test_zeros[dtype1-255]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_clamp_position.py", "test": "TestClampPosition::test_zeros[dtype1-256]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_clamp_position.py", "test": "TestClampPosition::test_zeros[dtype1-256]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_clamp_position.py", "test": "TestClampPosition::test_zeros[dtype1-1024]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_clamp_position.py", "test": "TestClampPosition::test_zeros[dtype1-1024]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_clamp_position.py", "test": "TestClampPosition::test_zeros[dtype1-4097]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_clamp_position.py", "test": "TestClampPosition::test_zeros[dtype1-4097]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_clamp_position.py", "test": "TestClampPosition::test_ones[dtype0-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_clamp_position.py", "test": "TestClampPosition::test_ones[dtype0-1]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_clamp_position.py", "test": "TestClampPosition::test_ones[dtype0-2]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_clamp_position.py", "test": "TestClampPosition::test_ones[dtype0-2]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_clamp_position.py", "test": "TestClampPosition::test_ones[dtype0-127]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_clamp_position.py", "test": "TestClampPosition::test_ones[dtype0-127]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_clamp_position.py", "test": "TestClampPosition::test_ones[dtype0-128]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_clamp_position.py", "test": "TestClampPosition::test_ones[dtype0-128]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_clamp_position.py", "test": "TestClampPosition::test_ones[dtype0-255]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_clamp_position.py", "test": "TestClampPosition::test_ones[dtype0-255]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_clamp_position.py", "test": "TestClampPosition::test_ones[dtype0-256]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_clamp_position.py", "test": "TestClampPosition::test_ones[dtype0-256]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_clamp_position.py", "test": "TestClampPosition::test_ones[dtype0-1024]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_clamp_position.py", "test": "TestClampPosition::test_ones[dtype0-1024]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_clamp_position.py", "test": "TestClampPosition::test_ones[dtype0-4097]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_clamp_position.py", "test": "TestClampPosition::test_ones[dtype0-4097]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_clamp_position.py", "test": "TestClampPosition::test_ones[dtype1-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_clamp_position.py", "test": "TestClampPosition::test_ones[dtype1-1]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_clamp_position.py", "test": "TestClampPosition::test_ones[dtype1-2]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_clamp_position.py", "test": "TestClampPosition::test_ones[dtype1-2]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_clamp_position.py", "test": "TestClampPosition::test_ones[dtype1-127]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_clamp_position.py", "test": "TestClampPosition::test_ones[dtype1-127]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_clamp_position.py", "test": "TestClampPosition::test_ones[dtype1-128]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_clamp_position.py", "test": "TestClampPosition::test_ones[dtype1-128]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_clamp_position.py", "test": "TestClampPosition::test_ones[dtype1-255]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_clamp_position.py", "test": "TestClampPosition::test_ones[dtype1-255]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_clamp_position.py", "test": "TestClampPosition::test_ones[dtype1-256]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_clamp_position.py", "test": "TestClampPosition::test_ones[dtype1-256]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_clamp_position.py", "test": "TestClampPosition::test_ones[dtype1-1024]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_clamp_position.py", "test": "TestClampPosition::test_ones[dtype1-1024]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_clamp_position.py", "test": "TestClampPosition::test_ones[dtype1-4097]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_clamp_position.py", "test": "TestClampPosition::test_ones[dtype1-4097]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_clamp_position.py", "test": "TestClampPosition::test_mixed[dtype0-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_clamp_position.py", "test": "TestClampPosition::test_mixed[dtype0-1]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_clamp_position.py", "test": "TestClampPosition::test_mixed[dtype0-2]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_clamp_position.py", "test": "TestClampPosition::test_mixed[dtype0-2]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_clamp_position.py", "test": "TestClampPosition::test_mixed[dtype0-127]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_clamp_position.py", "test": "TestClampPosition::test_mixed[dtype0-127]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_clamp_position.py", "test": "TestClampPosition::test_mixed[dtype0-128]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_clamp_position.py", "test": "TestClampPosition::test_mixed[dtype0-128]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_clamp_position.py", "test": "TestClampPosition::test_mixed[dtype0-255]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_clamp_position.py", "test": "TestClampPosition::test_mixed[dtype0-255]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_clamp_position.py", "test": "TestClampPosition::test_mixed[dtype0-256]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_clamp_position.py", "test": "TestClampPosition::test_mixed[dtype0-256]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_clamp_position.py", "test": "TestClampPosition::test_mixed[dtype0-1024]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_clamp_position.py", "test": "TestClampPosition::test_mixed[dtype0-1024]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_clamp_position.py", "test": "TestClampPosition::test_mixed[dtype0-4097]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_clamp_position.py", "test": "TestClampPosition::test_mixed[dtype0-4097]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_clamp_position.py", "test": "TestClampPosition::test_mixed[dtype1-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_clamp_position.py", "test": "TestClampPosition::test_mixed[dtype1-1]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_clamp_position.py", "test": "TestClampPosition::test_mixed[dtype1-2]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_clamp_position.py", "test": "TestClampPosition::test_mixed[dtype1-2]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_clamp_position.py", "test": "TestClampPosition::test_mixed[dtype1-127]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_clamp_position.py", "test": "TestClampPosition::test_mixed[dtype1-127]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_clamp_position.py", "test": "TestClampPosition::test_mixed[dtype1-128]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_clamp_position.py", "test": "TestClampPosition::test_mixed[dtype1-128]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_clamp_position.py", "test": "TestClampPosition::test_mixed[dtype1-255]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_clamp_position.py", "test": "TestClampPosition::test_mixed[dtype1-255]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_clamp_position.py", "test": "TestClampPosition::test_mixed[dtype1-256]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_clamp_position.py", "test": "TestClampPosition::test_mixed[dtype1-256]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_clamp_position.py", "test": "TestClampPosition::test_mixed[dtype1-1024]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_clamp_position.py", "test": "TestClampPosition::test_mixed[dtype1-1024]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_clamp_position.py", "test": "TestClampPosition::test_mixed[dtype1-4097]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_clamp_position.py", "test": "TestClampPosition::test_mixed[dtype1-4097]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_clamp_position.py", "test": "test_native[dtype0]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_clamp_position.py", "test": "test_native[dtype0]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_clamp_position.py", "test": "test_native[dtype1]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_clamp_position.py", "test": "test_native[dtype1]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_clamp_position.py", "test": "test_public_dispatch[dtype0]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_clamp_position.py", "test": "test_public_dispatch[dtype0]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_clamp_position.py", "test": "test_public_dispatch[dtype1]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_clamp_position.py", "test": "test_public_dispatch[dtype1]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "file", "file": "test/registered/kernels/ops/attention/test_clamp_position.py", "sec": 10.7, "rss_mb": 1029}

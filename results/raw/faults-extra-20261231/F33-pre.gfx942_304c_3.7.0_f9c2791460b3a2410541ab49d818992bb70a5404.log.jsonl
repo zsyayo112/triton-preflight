@@ -1,0 +1,5 @@
+{"event": "begin", "file": "faults/cases/F33.py", "test": "test_bitmask[fp32]"}
+{"event": "test", "file": "faults/cases/F33.py", "test": "test_bitmask[fp32]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["362483007162fc18"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F33.py", "test": "test_bitmask[bf16]"}
+{"event": "test", "file": "faults/cases/F33.py", "test": "test_bitmask[bf16]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["8b5ec2f977e35f79"], "tried": [], "sec": 0.0}
+{"event": "file", "file": "faults/cases/F33.py", "sec": 1.2, "rss_mb": 935}

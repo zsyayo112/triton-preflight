@@ -1,0 +1,10 @@
+2026-12-31 15:45:21 gfx1151-3.5.1+rocm7.2.4.gita272dfa8 kernels/ops/memory/test_small_copy.py 退出码 0 用了 49 秒
+2026-12-31 15:46:51 gfx1151-3.5.1+rocm7.2.4.gita272dfa8 kernels/ops/kvcache/test_set_mla_kv_buffer.py 退出码 1 用了 90 秒
+2026-12-31 15:48:36 gfx1151-3.5.1+rocm7.2.4.gita272dfa8 kernels/ops/attention/test_kda_input_pack.py 退出码 1 用了 105 秒
+2026-12-31 15:56:35 gfx1151-3.5.1+rocm7.2.4.gita272dfa8 kernels/ops/attention/test_minimax_verify_topk_idx.py 退出码 1 用了 479 秒
+2026-12-31 15:56:59 gfx1151-3.6.0 kernels/ops/memory/test_small_copy.py 退出码 0 用了 24 秒
+2026-12-31 15:57:30 gfx1151-3.6.0 kernels/ops/kvcache/test_set_mla_kv_buffer.py 退出码 1 用了 31 秒
+2026-12-31 15:58:38 gfx1151-3.6.0 kernels/ops/attention/test_kda_input_pack.py 退出码 1 用了 68 秒
+2026-12-31 16:06:05 gfx1151-3.6.0 kernels/ops/attention/test_minimax_verify_topk_idx.py 退出码 1 用了 447 秒
+2026-12-31 16:10:06 gfx1151-3.6.0 unit/batch_invariant_ops/test_batch_invariant_ops.py 退出码 1 用了 241 秒
+停在这里：时间给了别的活，剩下的没重编

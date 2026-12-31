@@ -1,0 +1,19 @@
+{"event": "begin", "file": "F32.py", "test": "test_static_quant_fp8[bf16]"}
+{"event": "test", "file": "F32.py", "test": "test_static_quant_fp8[bf16]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["4882043a230d162b"], "tried": [], "sec": 4.4}
+{"event": "begin", "file": "F32.py", "test": "test_static_quant_fp8[fp32]"}
+{"event": "test", "file": "F32.py", "test": "test_static_quant_fp8[fp32]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["53f54a0c105b7984"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "F32.py", "test": "test_fp8_quantize"}
+{"event": "test", "file": "F32.py", "test": "test_fp8_quantize", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["e959e25097ddeae7"], "tried": [], "sec": 0.6}
+{"event": "begin", "file": "F32.py", "test": "test_per_tensor_quant_mla[bf16]"}
+{"event": "test", "file": "F32.py", "test": "test_per_tensor_quant_mla[bf16]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["7b44409389f7f95d", "5a0ed205ebca4684"], "tried": [], "sec": 1.0}
+{"event": "begin", "file": "F32.py", "test": "test_per_tensor_quant_mla[fp32]"}
+{"event": "test", "file": "F32.py", "test": "test_per_tensor_quant_mla[fp32]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["6aa843b2e97fbf10", "620d1991e5396525"], "tried": [], "sec": 0.5}
+{"event": "begin", "file": "F32.py", "test": "test_masked_mla[bf16]"}
+{"event": "test", "file": "F32.py", "test": "test_masked_mla[bf16]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["35b83f844c80e5f9"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "F32.py", "test": "test_masked_mla[fp32]"}
+{"event": "test", "file": "F32.py", "test": "test_masked_mla[fp32]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["15d0b6066b85a687"], "tried": [], "sec": 0.4}
+{"event": "begin", "file": "F32.py", "test": "test_hopper_moe[bf16]"}
+{"event": "test", "file": "F32.py", "test": "test_hopper_moe[bf16]", "outcome": "跑完", "why": null, "calls": 13, "new": 12, "launches": ["1b753f9ef2c2b5a7", "42bf05947d7383ba", "972d47580ec7b19b", "59c5a0751caa53ab", "1e21ca51d67b9e05", "0482d16dee0d3c95", "9cda3e6e8c19cfab", "2774220dfbfbe548", "9c010ebdcb347d94", "ef7ac7feb4464ab3", "cbf0ca1b56b9388f", "fea1f76351d24a28"], "tried": ["42bf05947d7383ba", "972d47580ec7b19b", "59c5a0751caa53ab", "1e21ca51d67b9e05", "0482d16dee0d3c95", "9cda3e6e8c19cfab", "2774220dfbfbe548", "9c010ebdcb347d94", "ef7ac7feb4464ab3", "cbf0ca1b56b9388f", "fea1f76351d24a28"], "sec": 12.9}
+{"event": "begin", "file": "F32.py", "test": "test_hopper_moe[fp32]"}
+{"event": "test", "file": "F32.py", "test": "test_hopper_moe[fp32]", "outcome": "跑完", "why": null, "calls": 13, "new": 12, "launches": ["f264fbf2b36cd6fe", "a992cd8ff80752fd", "c22f0a1db9a1e23b", "10596fdc8e6e0de0", "05f4049d956f031f", "55561ea9caf10e09", "e9f296f4ef09f425", "a28a50a9470662f9", "ee88dc63f8353d4d", "4575cf617e2456cd", "29ba2bff98513566", "b44b3ba27c8473ef"], "tried": ["a992cd8ff80752fd", "c22f0a1db9a1e23b", "10596fdc8e6e0de0", "05f4049d956f031f", "55561ea9caf10e09", "e9f296f4ef09f425", "a28a50a9470662f9", "ee88dc63f8353d4d", "4575cf617e2456cd", "29ba2bff98513566", "b44b3ba27c8473ef"], "sec": 8.2}
+{"event": "file", "file": "F32.py", "sec": 29.7, "rss_mb": 909}

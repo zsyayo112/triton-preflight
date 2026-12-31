@@ -1,0 +1,81 @@
+{"event": "begin", "file": "test/registered/kernels/ops/elementwise/test_sigmoid_gate_mul_broadcast.py", "test": "test_sigmoid_gate_mul_broadcast_correctness[shape0-dtype0]"}
+{"event": "at", "step": "编译", "launch": "b730d5919fd4984c", "kernel": "_sigmoid_gate_mul_broadcast_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "b730d5919fd4984c", "kernel": "_sigmoid_gate_mul_broadcast_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "b730d5919fd4984c", "kernel": "_sigmoid_gate_mul_broadcast_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/elementwise/test_sigmoid_gate_mul_broadcast.py", "test": "test_sigmoid_gate_mul_broadcast_correctness[shape0-dtype0]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["b730d5919fd4984c"], "tried": [], "sec": 1.6}
+{"event": "begin", "file": "test/registered/kernels/ops/elementwise/test_sigmoid_gate_mul_broadcast.py", "test": "test_sigmoid_gate_mul_broadcast_correctness[shape0-dtype1]"}
+{"event": "at", "step": "编译", "launch": "5503756f938b46a4", "kernel": "_sigmoid_gate_mul_broadcast_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "5503756f938b46a4", "kernel": "_sigmoid_gate_mul_broadcast_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "5503756f938b46a4", "kernel": "_sigmoid_gate_mul_broadcast_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/elementwise/test_sigmoid_gate_mul_broadcast.py", "test": "test_sigmoid_gate_mul_broadcast_correctness[shape0-dtype1]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["5503756f938b46a4"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/elementwise/test_sigmoid_gate_mul_broadcast.py", "test": "test_sigmoid_gate_mul_broadcast_correctness[shape0-dtype2]"}
+{"event": "at", "step": "编译", "launch": "55963e241c0f028e", "kernel": "_sigmoid_gate_mul_broadcast_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "55963e241c0f028e", "kernel": "_sigmoid_gate_mul_broadcast_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "55963e241c0f028e", "kernel": "_sigmoid_gate_mul_broadcast_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/elementwise/test_sigmoid_gate_mul_broadcast.py", "test": "test_sigmoid_gate_mul_broadcast_correctness[shape0-dtype2]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["55963e241c0f028e"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/elementwise/test_sigmoid_gate_mul_broadcast.py", "test": "test_sigmoid_gate_mul_broadcast_correctness[shape1-dtype0]"}
+{"event": "test", "file": "test/registered/kernels/ops/elementwise/test_sigmoid_gate_mul_broadcast.py", "test": "test_sigmoid_gate_mul_broadcast_correctness[shape1-dtype0]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["b730d5919fd4984c"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/elementwise/test_sigmoid_gate_mul_broadcast.py", "test": "test_sigmoid_gate_mul_broadcast_correctness[shape1-dtype1]"}
+{"event": "test", "file": "test/registered/kernels/ops/elementwise/test_sigmoid_gate_mul_broadcast.py", "test": "test_sigmoid_gate_mul_broadcast_correctness[shape1-dtype1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["5503756f938b46a4"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/elementwise/test_sigmoid_gate_mul_broadcast.py", "test": "test_sigmoid_gate_mul_broadcast_correctness[shape1-dtype2]"}
+{"event": "test", "file": "test/registered/kernels/ops/elementwise/test_sigmoid_gate_mul_broadcast.py", "test": "test_sigmoid_gate_mul_broadcast_correctness[shape1-dtype2]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["55963e241c0f028e"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/elementwise/test_sigmoid_gate_mul_broadcast.py", "test": "test_sigmoid_gate_mul_broadcast_correctness[shape2-dtype0]"}
+{"event": "test", "file": "test/registered/kernels/ops/elementwise/test_sigmoid_gate_mul_broadcast.py", "test": "test_sigmoid_gate_mul_broadcast_correctness[shape2-dtype0]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["b730d5919fd4984c"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/elementwise/test_sigmoid_gate_mul_broadcast.py", "test": "test_sigmoid_gate_mul_broadcast_correctness[shape2-dtype1]"}
+{"event": "test", "file": "test/registered/kernels/ops/elementwise/test_sigmoid_gate_mul_broadcast.py", "test": "test_sigmoid_gate_mul_broadcast_correctness[shape2-dtype1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["5503756f938b46a4"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/elementwise/test_sigmoid_gate_mul_broadcast.py", "test": "test_sigmoid_gate_mul_broadcast_correctness[shape2-dtype2]"}
+{"event": "test", "file": "test/registered/kernels/ops/elementwise/test_sigmoid_gate_mul_broadcast.py", "test": "test_sigmoid_gate_mul_broadcast_correctness[shape2-dtype2]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["55963e241c0f028e"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/elementwise/test_sigmoid_gate_mul_broadcast.py", "test": "test_sigmoid_gate_mul_broadcast_correctness[shape3-dtype0]"}
+{"event": "at", "step": "编译", "launch": "0d0d0092caf083ea", "kernel": "_sigmoid_gate_mul_broadcast_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "0d0d0092caf083ea", "kernel": "_sigmoid_gate_mul_broadcast_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "0d0d0092caf083ea", "kernel": "_sigmoid_gate_mul_broadcast_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/elementwise/test_sigmoid_gate_mul_broadcast.py", "test": "test_sigmoid_gate_mul_broadcast_correctness[shape3-dtype0]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["0d0d0092caf083ea"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/elementwise/test_sigmoid_gate_mul_broadcast.py", "test": "test_sigmoid_gate_mul_broadcast_correctness[shape3-dtype1]"}
+{"event": "at", "step": "编译", "launch": "0d287c63939ca0f0", "kernel": "_sigmoid_gate_mul_broadcast_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "0d287c63939ca0f0", "kernel": "_sigmoid_gate_mul_broadcast_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "0d287c63939ca0f0", "kernel": "_sigmoid_gate_mul_broadcast_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/elementwise/test_sigmoid_gate_mul_broadcast.py", "test": "test_sigmoid_gate_mul_broadcast_correctness[shape3-dtype1]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["0d287c63939ca0f0"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/elementwise/test_sigmoid_gate_mul_broadcast.py", "test": "test_sigmoid_gate_mul_broadcast_correctness[shape3-dtype2]"}
+{"event": "at", "step": "编译", "launch": "b41c98e1d98c997c", "kernel": "_sigmoid_gate_mul_broadcast_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "b41c98e1d98c997c", "kernel": "_sigmoid_gate_mul_broadcast_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "b41c98e1d98c997c", "kernel": "_sigmoid_gate_mul_broadcast_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/elementwise/test_sigmoid_gate_mul_broadcast.py", "test": "test_sigmoid_gate_mul_broadcast_correctness[shape3-dtype2]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["b41c98e1d98c997c"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/elementwise/test_sigmoid_gate_mul_broadcast.py", "test": "test_sigmoid_gate_mul_broadcast_correctness[shape4-dtype0]"}
+{"event": "at", "step": "编译", "launch": "6c791c80aa50db4f", "kernel": "_sigmoid_gate_mul_broadcast_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "6c791c80aa50db4f", "kernel": "_sigmoid_gate_mul_broadcast_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "6c791c80aa50db4f", "kernel": "_sigmoid_gate_mul_broadcast_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/elementwise/test_sigmoid_gate_mul_broadcast.py", "test": "test_sigmoid_gate_mul_broadcast_correctness[shape4-dtype0]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["6c791c80aa50db4f"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/elementwise/test_sigmoid_gate_mul_broadcast.py", "test": "test_sigmoid_gate_mul_broadcast_correctness[shape4-dtype1]"}
+{"event": "at", "step": "编译", "launch": "b362469936ccd381", "kernel": "_sigmoid_gate_mul_broadcast_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "b362469936ccd381", "kernel": "_sigmoid_gate_mul_broadcast_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "b362469936ccd381", "kernel": "_sigmoid_gate_mul_broadcast_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/elementwise/test_sigmoid_gate_mul_broadcast.py", "test": "test_sigmoid_gate_mul_broadcast_correctness[shape4-dtype1]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["b362469936ccd381"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/elementwise/test_sigmoid_gate_mul_broadcast.py", "test": "test_sigmoid_gate_mul_broadcast_correctness[shape4-dtype2]"}
+{"event": "at", "step": "编译", "launch": "9a40753b9d057c9e", "kernel": "_sigmoid_gate_mul_broadcast_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "9a40753b9d057c9e", "kernel": "_sigmoid_gate_mul_broadcast_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "9a40753b9d057c9e", "kernel": "_sigmoid_gate_mul_broadcast_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/elementwise/test_sigmoid_gate_mul_broadcast.py", "test": "test_sigmoid_gate_mul_broadcast_correctness[shape4-dtype2]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["9a40753b9d057c9e"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/elementwise/test_sigmoid_gate_mul_broadcast.py", "test": "test_sigmoid_gate_mul_broadcast_correctness[shape5-dtype0]"}
+{"event": "at", "step": "编译", "launch": "b9bd9196b69a2b16", "kernel": "_sigmoid_gate_mul_broadcast_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "b9bd9196b69a2b16", "kernel": "_sigmoid_gate_mul_broadcast_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "b9bd9196b69a2b16", "kernel": "_sigmoid_gate_mul_broadcast_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/elementwise/test_sigmoid_gate_mul_broadcast.py", "test": "test_sigmoid_gate_mul_broadcast_correctness[shape5-dtype0]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["b9bd9196b69a2b16"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/elementwise/test_sigmoid_gate_mul_broadcast.py", "test": "test_sigmoid_gate_mul_broadcast_correctness[shape5-dtype1]"}
+{"event": "at", "step": "编译", "launch": "12bfb3f2e26d44ca", "kernel": "_sigmoid_gate_mul_broadcast_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "12bfb3f2e26d44ca", "kernel": "_sigmoid_gate_mul_broadcast_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "12bfb3f2e26d44ca", "kernel": "_sigmoid_gate_mul_broadcast_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/elementwise/test_sigmoid_gate_mul_broadcast.py", "test": "test_sigmoid_gate_mul_broadcast_correctness[shape5-dtype1]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["12bfb3f2e26d44ca"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/elementwise/test_sigmoid_gate_mul_broadcast.py", "test": "test_sigmoid_gate_mul_broadcast_correctness[shape5-dtype2]"}
+{"event": "at", "step": "编译", "launch": "aa655167c188b1cd", "kernel": "_sigmoid_gate_mul_broadcast_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "aa655167c188b1cd", "kernel": "_sigmoid_gate_mul_broadcast_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "aa655167c188b1cd", "kernel": "_sigmoid_gate_mul_broadcast_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/elementwise/test_sigmoid_gate_mul_broadcast.py", "test": "test_sigmoid_gate_mul_broadcast_correctness[shape5-dtype2]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["aa655167c188b1cd"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/elementwise/test_sigmoid_gate_mul_broadcast.py", "test": "test_sigmoid_gate_mul_broadcast_does_not_modify_inputs[shape0]"}
+{"event": "test", "file": "test/registered/kernels/ops/elementwise/test_sigmoid_gate_mul_broadcast.py", "test": "test_sigmoid_gate_mul_broadcast_does_not_modify_inputs[shape0]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["b730d5919fd4984c"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/elementwise/test_sigmoid_gate_mul_broadcast.py", "test": "test_sigmoid_gate_mul_broadcast_does_not_modify_inputs[shape1]"}
+{"event": "test", "file": "test/registered/kernels/ops/elementwise/test_sigmoid_gate_mul_broadcast.py", "test": "test_sigmoid_gate_mul_broadcast_does_not_modify_inputs[shape1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["6c791c80aa50db4f"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/elementwise/test_sigmoid_gate_mul_broadcast.py", "test": "test_sigmoid_gate_mul_broadcast_output_dtype"}
+{"event": "test", "file": "test/registered/kernels/ops/elementwise/test_sigmoid_gate_mul_broadcast.py", "test": "test_sigmoid_gate_mul_broadcast_output_dtype", "outcome": "跑完", "why": null, "calls": 3, "new": 0, "launches": ["b730d5919fd4984c", "5503756f938b46a4", "55963e241c0f028e"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/elementwise/test_sigmoid_gate_mul_broadcast.py", "test": "test_sigmoid_gate_mul_broadcast_contiguous_output"}
+{"event": "test", "file": "test/registered/kernels/ops/elementwise/test_sigmoid_gate_mul_broadcast.py", "test": "test_sigmoid_gate_mul_broadcast_contiguous_output", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["b730d5919fd4984c"], "tried": [], "sec": 0.0}
+{"event": "file", "file": "test/registered/kernels/ops/elementwise/test_sigmoid_gate_mul_broadcast.py", "sec": 3.2, "rss_mb": 1026}

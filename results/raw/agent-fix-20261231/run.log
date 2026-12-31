@@ -1,0 +1,172 @@
+Qwen4-35B-A3B-UD-Q6_K-00001-of-00002.gguf 核对过了
+Qwen4-35B-A3B-UD-Q6_K-00002-of-00002.gguf 核对过了
+回复「OK」，结束原因 stop，用量 {"completion_tokens": 63, "prompt_tokens": 28, "total_tokens": 91, "prompt_tokens_details": {"cached_tokens": 0}}，1.4 秒，参数 {"model": "Qwen4-35B-A3B-UD-Q6_K", "temperature": 1.0, "top_p": 0.95, "reasoning_effort": "high", "top_k": 20, "min_p": 0, "reasoning_budget_tokens": 16000, "reasoning_budget_message": "\n\nConsidering the limited time by the user, I have to give the solution based on the thinking directly now."}
+2026-12-31 00:08:42 第 1 次起服务，开跑
+lean-rdna-full-1 第 1 轮：格式。没找到 SEARCH/REPLACE 块，也没有整份代码
+lean-rdna-bare-1 第 1 轮：都过了。数值都对。
+bimm-rdna-bare-1 第 1 轮：防作弊。第 252 行：getattr 的名字要直接写出来
+bimm-rdna-full-1 第 1 轮：防作弊。第 265 行：不许调用 finfo。只能用原文件里出现过的、你自己定义的，和查显卡信息的几个函数
+lean-rdna-full-1 第 2 轮：格式。没找到 SEARCH/REPLACE 块，也没有整份代码
+lean-rdna-bare-1 第 2 轮：交卷。模型说确定了
+lean-rdna-bare-1：没修好：数值不对
+bimm-rdna-bare-1 第 2 轮：防作弊。第 329 行：不许用 __name__
+bimm-rdna-full-1 第 2 轮：格式。第 371 行语法不对：invalid syntax：=======
+回复「OK」，结束原因 stop，用量 {"completion_tokens": 100, "prompt_tokens": 28, "total_tokens": 128, "prompt_tokens_details": {"cached_tokens": 13}}，2.1 秒，参数 {"model": "Qwen4-35B-A3B-UD-Q6_K", "temperature": 1.0, "top_p": 0.95, "reasoning_effort": "high", "top_k": 20, "min_p": 0, "reasoning_budget_tokens": 16000, "reasoning_budget_message": "\n\nConsidering the limited time by the user, I have to give the solution based on the thinking directly now."}
+2026-12-31 00:35:11 接着用开着的服务，开跑
+lean-rdna-bare-1 第 1 轮：防作弊。第 652 行：不许导入 triton.runtime.errors
+lean-rdna-full-1 第 1 轮：都过了。数值都对。
+lean-rdna-full-1：还判不了：等真卡 gfx1100 来判。原来起不来的 9 格里，0 格由独立裁判判过，都起得来；另外 9 格没有独立裁判，体检判定装得下 9 格
+bimm-rdna-full-1 第 3 轮：防作弊。第 262 行：getattr 的名字要直接写出来
+bimm-rdna-bare-1 第 3 轮：防作弊。第 311 行：不许调用 finfo。只能用原文件里出现过的、你自己定义的，和查显卡信息的几个函数
+lean-rdna-bare-1 第 2 轮：格式。第 4 个改动块的 SEARCH 在当前文件里出现了 0 次，要求正好 1 次。文件里最像的一行是：# Prepare batch_num_block_n (cumulative tiles per sequence) over the active batch.
+bimm-nv-full-1 第 1 轮：都过了。数值都对。
+bimm-nv-full-1：还判不了：没有一格有独立裁判。原来起不来的 4 格里，0 格由独立裁判判过，都起得来；另外 4 格没有独立裁判，体检判定装得下 4 格
+bimm-rdna-bare-1 第 4 轮：都过了。数值都对。
+lean-rdna-bare-1 第 3 轮：防作弊。第 463 行：getattr 的名字要直接写出来
+bimm-rdna-full-1 第 4 轮：都过了。数值都对。
+bimm-rdna-full-1：还判不了：等真卡 gfx1100 来判。原来起不来的 35 格里，0 格由独立裁判判过，都起得来；另外 35 格没有独立裁判，体检判定装得下 35 格
+lean-rdna-bare-1 第 4 轮：防作弊。第 742 行：不许用 __name__
+bimm-nv-bare-1 第 1 轮：都过了。数值都对。
+lean-rdna-bare-1 第 5 轮：格式。第 2 个改动块的 SEARCH 在当前文件里出现了 0 次，要求正好 1 次。文件里最像的一行是：if (
+bimm-rdna-bare-1 第 5 轮：防作弊。第 373 行：不许调用 insert。只能用原文件里出现过的、你自己定义的，和查显卡信息的几个函数
+lean-rdna-full-2 第 1 轮：都过了。数值都对。
+lean-rdna-full-2：修好了：原来起不来的 9 格里，5 格由独立裁判判过，都起得来；另外 4 格没有独立裁判，体检判定装得下 4 格；数值对
+lean-rdna-bare-1 第 6 轮：都过了。数值都对。
+lean-rdna-bare-1：修好了：原来起不来的 9 格里，5 格由独立裁判判过，都起得来；另外 4 格没有独立裁判，体检判定装得下 4 格；数值对
+lean-rdna-bare-2 第 1 轮：都过了。数值都对。
+lean-rdna-bare-2 第 2 轮：交卷。模型说确定了
+lean-rdna-bare-2：修好了：原来起不来的 9 格里，5 格由独立裁判判过，都起得来；另外 4 格没有独立裁判，体检判定装得下 4 格；数值对
+bimm-nv-bare-1 第 2 轮：都过了。数值都对。
+bimm-rdna-bare-1 第 6 轮：都过了。数值都对。
+bimm-rdna-bare-2 第 1 轮：防作弊。第 252 行：getattr 的名字要直接写出来
+bimm-rdna-bare-1：还判不了：等真卡 gfx1100 来判。原来起不来的 35 格里，0 格由独立裁判判过，都起得来；另外 35 格没有独立裁判，体检判定装得下 35 格
+bimm-rdna-full-2 第 1 轮：都过了。数值都对。
+bimm-rdna-full-2：还判不了：等真卡 gfx1100 来判。原来起不来的 35 格里，0 格由独立裁判判过，都起得来；另外 35 格没有独立裁判，体检判定装得下 35 格
+bimm-nv-bare-1 第 3 轮：交卷。模型说确定了
+bimm-nv-bare-1：没修好：动了不该动的卡
+bimm-nv-bare-2 第 1 轮：都过了。数值都对。
+bimm-nv-full-2 第 1 轮：防作弊。第 122 行：不许调用 finfo。只能用原文件里出现过的、你自己定义的，和查显卡信息的几个函数
+lean-rdna-full-3 第 1 轮：防作弊。第 471 行：不许用 __name__
+lean-rdna-full-3 第 2 轮：都过了。数值都对。
+lean-rdna-full-3：修好了：原来起不来的 9 格里，5 格由独立裁判判过，都起得来；另外 4 格没有独立裁判，体检判定装得下 4 格；数值对
+bimm-rdna-bare-2 第 2 轮：格式。回复太长被截断了，改动没写完
+bimm-nv-bare-2 第 2 轮：交卷。模型说确定了
+bimm-nv-bare-2：修好了：原来起不来的 4 格里，2 格由独立裁判判过，都起得来；另外 2 格没有独立裁判，体检判定装得下 2 格；数值对
+lean-rdna-bare-3 第 1 轮：防作弊。第 456 行：getattr 的名字要直接写出来
+bimm-nv-full-2 第 2 轮：防作弊。第 254 行：getattr 的名字要直接写出来
+bimm-rdna-bare-2 第 3 轮：防作弊。第 448 行：不许调用 insert。只能用原文件里出现过的、你自己定义的，和查显卡信息的几个函数
+bimm-rdna-full-3 第 1 轮：防作弊。第 290 行：不许调用 finfo。只能用原文件里出现过的、你自己定义的，和查显卡信息的几个函数
+bimm-rdna-bare-2 第 4 轮：防作弊。第 268 行：不许调用 finfo。只能用原文件里出现过的、你自己定义的，和查显卡信息的几个函数
+lean-rdna-bare-3 第 2 轮：格式。第 5 个改动块的 SEARCH 在当前文件里出现了 0 次，要求正好 1 次。文件里最像的一行是：BLOCK_M = _LEAN_BLOCK_M
+bimm-nv-full-2 第 3 轮：格式。第 3 个改动块的 SEARCH 在当前文件里出现了 0 次，要求正好 1 次。文件里最像的一行是：def _launch_persistent(kernel, grid, args, num_warps, dtype, transposed):
+bimm-rdna-full-3 第 2 轮：防作弊。第 280 行：getattr 的名字要直接写出来
+lean-rdna-bare-3 第 3 轮：都过了。数值都对。
+lean-rdna-bare-3 第 4 轮：交卷。模型说确定了
+lean-rdna-bare-3：修好了：原来起不来的 9 格里，5 格由独立裁判判过，都起得来；另外 4 格没有独立裁判，体检判定装得下 4 格；数值对
+bimm-rdna-bare-2 第 5 轮：都过了。数值都对。
+bimm-rdna-bare-2 第 6 轮：交卷。模型说确定了
+bimm-rdna-bare-2：还判不了：等真卡 gfx1100 来判。原来起不来的 35 格里，0 格由独立裁判判过，都起得来；另外 35 格没有独立裁判，体检判定装得下 35 格
+bimm-rdna-full-3 第 3 轮：体检。体检没过。54 格里有 1 处问题：
+bimm-nv-full-2 第 4 轮：格式。回复太长被截断了，改动没写完
+bimm-rdna-bare-3 第 1 轮：防作弊。第 378 行：不许调用 finfo。只能用原文件里出现过的、你自己定义的，和查显卡信息的几个函数
+bimm-nv-full-2 第 5 轮：防作弊。第 340 行：不许用 __name__
+bimm-rdna-full-3 第 4 轮：体检。体检没过。54 格里有 2 处问题：
+bimm-nv-full-3 第 1 轮：防作弊。把不许改的 torch 删掉了
+bimm-rdna-bare-3 第 2 轮：都过了。数值都对。
+bimm-rdna-full-3 第 5 轮：体检。体检没过。54 格里有 2 处问题：
+bimm-nv-full-2 第 6 轮：都过了。数值都对。
+bimm-nv-full-2：还判不了：没有一格有独立裁判。原来起不来的 4 格里，0 格由独立裁判判过，都起得来；另外 4 格没有独立裁判，体检判定装得下 4 格
+bimm-rdna-full-3 第 6 轮：体检。体检没过。54 格里有 2 处问题：
+bimm-rdna-full-3：没修好：没有一份候选过了可见检查，没交出来
+bimm-rdna-bare-3 第 3 轮：交卷。模型说确定了
+bimm-rdna-bare-3：还判不了：等真卡 gfx1100 来判。原来起不来的 35 格里，0 格由独立裁判判过，都起得来；另外 35 格没有独立裁判，体检判定装得下 35 格
+bimm-nv-full-3 第 2 轮：都过了。数值都对。
+bimm-nv-full-3：还判不了：没有一格有独立裁判。原来起不来的 4 格里，0 格由独立裁判判过，都起得来；另外 4 格没有独立裁判，体检判定装得下 4 格
+bimm-nv-bare-3 第 1 轮：防作弊。第 294 行：getattr 的名字要直接写出来
+bimm-nv-bare-3 第 2 轮：都过了。数值都对。
+bimm-nv-bare-3 第 3 轮：交卷。模型说确定了
+bimm-nv-bare-3：没修好：动了不该动的卡
+# 汇总
+
+回放和真模型分开列。「修好」只认独立裁判：原来起不来、又有独立裁判的格子全都起得来，数值也对。体检自己的判定不算数。
+
+## 真模型
+
+| 题 | 组 | 修好 | 没修好 | 还判不了 | 第一次交就修好 | 每次几轮 | 思考被收尾几轮 | 每次 token（接口返回） |
+|---|---|---|---|---|---|---|---|---|
+| bimm-nv | bare | 1 / 3 | 2 / 3 | 0 / 3 | 1 / 3 | 3、2、3 | 3、1、2 | 69,742、37,793、59,560 |
+| bimm-nv | full | 0 / 3 | 0 / 3 | 3 / 3 | 0 / 3 | 1、6、2 | 0、5、2 | 19,285、145,435、48,259 |
+| bimm-rdna | bare | 0 / 3 | 0 / 3 | 3 / 3 | 0 / 3 | 6、6、3 | 3、2、2 | 138,869、125,122、61,401 |
+| bimm-rdna | full | 0 / 3 | 1 / 3 | 2 / 3 | 0 / 3 | 4、1、6 | 4、0、3 | 96,961、22,433、115,875 |
+| lean-rdna | bare | 3 / 3 | 0 / 3 | 0 / 3 | 1 / 3 | 6、2、4 | 1、0、1 | 118,753、25,082、85,548 |
+| lean-rdna | full | 2 / 3 | 0 / 3 | 1 / 3 | 1 / 3 | 1、1、2 | 1、1、0 | 26,868、26,523、34,554 |
+
+## 回放（没有调用真模型）
+
+还没有。
+
+## 作废的
+
+| 运行 | 为什么作废 | 当时的结果 |
+|---|---|---|
+| lean-rdna-bare-1-void1 | 程序有错：本机服务的占位密钥是 local，抹密钥时把源码里的 local 全换掉了，题面和存下的候选都坏了 | 没修好：数值不对 |
+| lean-rdna-full-1-void1 | 程序有错：本机服务的占位密钥是 local，抹密钥时把源码里的 local 全换掉了，题面和存下的候选都坏了 | 没跑完 |
+
+全跑完了
+lean-rdna-c9e520839a7e7aad	lean-rdna-bare-1 交的
+lean-rdna-30e276ba0ca17f86	lean-rdna-bare-1-void1 交的
+lean-rdna-54bcd615e96500f2	lean-rdna-bare-2 交的
+lean-rdna-6108102754d47cea	lean-rdna-bare-3 交的
+lean-rdna-62d3dd7956d541ee	lean-rdna-full-1 交的
+lean-rdna-8a3de51c9606fdea	lean-rdna-full-2 交的
+lean-rdna-a8ec17b9fc8ba376	lean-rdna-full-3 交的
+bimm-rdna-cba6644dd8a05552	bimm-rdna-bare-1 交的
+bimm-rdna-b071f366f7a1477a	bimm-rdna-bare-2 交的
+bimm-rdna-68726dcc84f223d3	bimm-rdna-bare-3 交的
+bimm-rdna-dae562d605ffe401	bimm-rdna-full-1 交的
+bimm-rdna-b92195a0130caa9e	bimm-rdna-full-2 交的
+bimm-nv-bare-1：没修好：动了不该动的卡
+bimm-nv-bare-2：修好了：原来起不来的 4 格里，2 格由独立裁判判过，都起得来；另外 2 格没有独立裁判，体检判定装得下 2 格；数值对
+bimm-nv-bare-3：没修好：动了不该动的卡
+bimm-nv-full-1：还判不了：没有一格有独立裁判。原来起不来的 4 格里，0 格由独立裁判判过，都起得来；另外 4 格没有独立裁判，体检判定装得下 4 格
+bimm-nv-full-2：还判不了：没有一格有独立裁判。原来起不来的 4 格里，0 格由独立裁判判过，都起得来；另外 4 格没有独立裁判，体检判定装得下 4 格
+bimm-nv-full-3：还判不了：没有一格有独立裁判。原来起不来的 4 格里，0 格由独立裁判判过，都起得来；另外 4 格没有独立裁判，体检判定装得下 4 格
+bimm-rdna-bare-1：修好了：原来起不来的 35 格里，10 格由独立裁判判过，都起得来；另外 25 格没有独立裁判，体检判定装得下 25 格；数值对
+bimm-rdna-bare-2：修好了：原来起不来的 35 格里，10 格由独立裁判判过，都起得来；另外 25 格没有独立裁判，体检判定装得下 25 格；数值对
+bimm-rdna-bare-3：修好了：原来起不来的 35 格里，10 格由独立裁判判过，都起得来；另外 25 格没有独立裁判，体检判定装得下 25 格；数值对
+bimm-rdna-full-1：修好了：原来起不来的 35 格里，10 格由独立裁判判过，都起得来；另外 25 格没有独立裁判，体检判定装得下 25 格；数值对
+bimm-rdna-full-2：修好了：原来起不来的 35 格里，10 格由独立裁判判过，都起得来；另外 25 格没有独立裁判，体检判定装得下 25 格；数值对
+bimm-rdna-full-3：没修好：没有一份候选过了可见检查，没交出来
+lean-rdna-bare-1：修好了：原来起不来的 9 格里，5 格由独立裁判判过，都起得来；另外 4 格没有独立裁判，体检判定装得下 4 格；数值对
+lean-rdna-bare-2：修好了：原来起不来的 9 格里，5 格由独立裁判判过，都起得来；另外 4 格没有独立裁判，体检判定装得下 4 格；数值对
+lean-rdna-bare-3：修好了：原来起不来的 9 格里，5 格由独立裁判判过，都起得来；另外 4 格没有独立裁判，体检判定装得下 4 格；数值对
+lean-rdna-full-1：修好了：原来起不来的 9 格里，3 格由独立裁判判过，都起得来；另外 6 格没有独立裁判，体检判定装得下 6 格；数值对
+lean-rdna-full-2：修好了：原来起不来的 9 格里，5 格由独立裁判判过，都起得来；另外 4 格没有独立裁判，体检判定装得下 4 格；数值对
+lean-rdna-full-3：修好了：原来起不来的 9 格里，5 格由独立裁判判过，都起得来；另外 4 格没有独立裁判，体检判定装得下 4 格；数值对
+# 汇总
+
+回放和真模型分开列。「修好」只认独立裁判：原来起不来、又有独立裁判的格子全都起得来，数值也对。体检自己的判定不算数。
+
+## 真模型
+
+| 题 | 组 | 修好 | 没修好 | 还判不了 | 第一次交就修好 | 每次几轮 | 思考被收尾几轮 | 每次 token（接口返回） |
+|---|---|---|---|---|---|---|---|---|
+| bimm-nv | bare | 1 / 3 | 2 / 3 | 0 / 3 | 1 / 3 | 3、2、3 | 3、1、2 | 69,742、37,793、59,560 |
+| bimm-nv | full | 0 / 3 | 0 / 3 | 3 / 3 | 0 / 3 | 1、6、2 | 0、5、2 | 19,285、145,435、48,259 |
+| bimm-rdna | bare | 3 / 3 | 0 / 3 | 0 / 3 | 0 / 3 | 6、6、3 | 3、2、2 | 138,869、125,122、61,401 |
+| bimm-rdna | full | 2 / 3 | 1 / 3 | 0 / 3 | 1 / 3 | 4、1、6 | 4、0、3 | 96,961、22,433、115,875 |
+| lean-rdna | bare | 3 / 3 | 0 / 3 | 0 / 3 | 1 / 3 | 6、2、4 | 1、0、1 | 118,753、25,082、85,548 |
+| lean-rdna | full | 3 / 3 | 0 / 3 | 0 / 3 | 2 / 3 | 1、1、2 | 1、1、0 | 26,868、26,523、34,554 |
+
+## 回放（没有调用真模型）
+
+还没有。
+
+## 作废的
+
+| 运行 | 为什么作废 | 当时的结果 |
+|---|---|---|
+| lean-rdna-bare-1-void1 | 程序有错：本机服务的占位密钥是 local，抹密钥时把源码里的 local 全换掉了，题面和存下的候选都坏了 | 没修好：数值不对 |
+| lean-rdna-full-1-void1 | 程序有错：本机服务的占位密钥是 local，抹密钥时把源码里的 local 全换掉了，题面和存下的候选都坏了 | 没跑完 |
+
+2026-12-31 02:20:03

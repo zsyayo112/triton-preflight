@@ -1,0 +1,20 @@
+== 20261227 1 [('v1.0.1-rocm720-mi35x-20261227', '2026-12-27T12:57:25')] … [('v1.0.1-rocm720-mi35x-20261227', '2026-12-27T12:57:25')]
+v1.0.1-rocm720-mi35x-20261227 sha256:c811eaf32468cc9a6e150698be24fc82ac26bd8fc9b41994ef5383a722f72276 建于 2026-12-27T12:49:22.268436563Z 相关的层 [('b602a0a69460', 6), ('e48eac6a545b', 2), ('4f4fb700ef54', 0), ('809d96b427b5', 928), ('93f12e277437', 750), ('5324a779256f', 14), ('b26353a69431', 18), ('dcac50a1b2a8', 14), ('a2270e4e8e7e', 5), ('66cbceb41729', 677), ('1ee9e8ea6675', 338), ('4f4fb700ef54', 0), ('4f4fb700ef54', 0), ('382f257b96cb', 1593), ('323b9bdb2bf5', 423), ('4f4fb700ef54', 0)]
+   这一层看完 0 4 秒
+   323b9bdb2bf5 opt/venv/lib/python3.10/site-packages/.wh.triton-3.5.1+rocm7.2.0.gita272dfa8.dist-info
+   323b9bdb2bf5 opt/venv/lib/python3.10/site-packages/triton-3.7.0+amd.rocm7.2.0.git89002410.dist-info
+   323b9bdb2bf5 opt/venv/lib/python3.10/site-packages/triton-3.7.0+amd.rocm7.2.0.git89002410.dist-info/METADATA
+       ['Version: 3.7.0+amd.rocm7.2.0.git89002410']
+   323b9bdb2bf5 opt/venv/lib/python3.10/site-packages/triton_kernels-1.0.0+amd.rocm7.2.0.git89002410.dist-info
+   323b9bdb2bf5 opt/venv/lib/python3.10/site-packages/triton_kernels-1.0.0+amd.rocm7.2.0.git89002410.dist-info/METADATA
+       ['Version: 1.0.0+amd.rocm7.2.0.git89002410']
+   这一层看完 5 76 秒
+== 20260727 3 [('miles-rocm720-mi35x-20260727', '2026-07-27T13:25:03'), ('v0.5.16-rocm720-mi35x-20260727', '2026-07-27T15:46:40'), ('v0.5.16-rocm720-mi35x-20260727-aiter-mla-nanguard-gd4b8ce0c', '2026-07-28T10:06:13')] … [('v0.5.16-rocm720-mi35x-20260727', '2026-07-27T15:46:40'), ('v0.5.16-rocm720-mi35x-20260727-aiter-mla-nanguard-gd4b8ce0c', '2026-07-28T10:06:13')]
+miles-rocm720-mi35x-20260727 sha256:331a215fd0cb2e915a7fcb380713637a320c2125bb59d078dc5e7bc98f922645 建于 2026-07-27T13:23:32.116475177Z 相关的层 [('7235cab70dee', 5), ('29b82043041c', 2), ('ebd497feb91a', 646), ('ef06776cc0ae', 568), ('8277162bc30a', 25), ('80fc89ecd0c8', 1455), ('333df6560542', 23), ('9b0fbc90e194', 6), ('1e58a5db9044', 779), ('8eba5f3bba43', 1593), ('fe8497dfa2ce', 5091)]
+   fe8497dfa2ce opt/venv/lib/python3.10/site-packages/.wh.triton-3.5.1+rocm7.2.0.gita272dfa8.dist-info
+   fe8497dfa2ce opt/venv/lib/python3.10/site-packages/triton-3.6.0+git42270451.dist-info
+   fe8497dfa2ce opt/venv/lib/python3.10/site-packages/triton-3.6.0+git42270451.dist-info/METADATA
+       ['Version: 3.6.0+git42270451']
+   fe8497dfa2ce opt/venv/lib/python3.10/site-packages/triton_kernels-1.0.0.dist-info
+   fe8497dfa2ce opt/venv/lib/python3.10/site-packages/triton_kernels-1.0.0.dist-info/METADATA
+       ['Version: 1.0.0']

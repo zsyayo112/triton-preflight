@@ -1,0 +1,38 @@
+{"event": "begin", "file": "test/registered/kernels/ops/lora/test_moe_lora_down_b_into_base.py", "test": "test_into_base_matches_the_standalone_downb_plus_post_reorder[even-masked]"}
+{"event": "at", "step": "编译", "launch": "b515f8ed6f4996a4", "kernel": "_build_small_route_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "b515f8ed6f4996a4", "kernel": "_build_small_route_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "b515f8ed6f4996a4", "kernel": "_build_small_route_kernel"}
+{"event": "at", "step": "编译", "launch": "22bf2539fbfe6fd3", "kernel": "_grouped_lora_b_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "22bf2539fbfe6fd3", "kernel": "_grouped_lora_b_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "22bf2539fbfe6fd3", "kernel": "_grouped_lora_b_kernel"}
+{"event": "at", "step": "编译", "launch": "7eb52da1726d3ae7", "kernel": "post_reorder_deepgemm_triton_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "7eb52da1726d3ae7", "kernel": "post_reorder_deepgemm_triton_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "7eb52da1726d3ae7", "kernel": "post_reorder_deepgemm_triton_kernel"}
+{"event": "at", "step": "编译", "launch": "0947f9565d4e89ef", "kernel": "_down_b_into_base_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "0947f9565d4e89ef", "kernel": "_down_b_into_base_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "0947f9565d4e89ef", "kernel": "_down_b_into_base_kernel"}
+{"event": "at", "step": "编译", "launch": "54ae94af243d6491", "kernel": "post_reorder_deepgemm_triton_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "54ae94af243d6491", "kernel": "post_reorder_deepgemm_triton_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "54ae94af243d6491", "kernel": "post_reorder_deepgemm_triton_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/lora/test_moe_lora_down_b_into_base.py", "test": "test_into_base_matches_the_standalone_downb_plus_post_reorder[even-masked]", "outcome": "跑完", "why": null, "calls": 7, "new": 5, "launches": ["b515f8ed6f4996a4", "22bf2539fbfe6fd3", "7eb52da1726d3ae7", "0947f9565d4e89ef", "54ae94af243d6491"], "tried": [], "sec": 2.6}
+{"event": "begin", "file": "test/registered/kernels/ops/lora/test_moe_lora_down_b_into_base.py", "test": "test_into_base_matches_the_standalone_downb_plus_post_reorder[even-contiguous]"}
+{"event": "test", "file": "test/registered/kernels/ops/lora/test_moe_lora_down_b_into_base.py", "test": "test_into_base_matches_the_standalone_downb_plus_post_reorder[even-contiguous]", "outcome": "跑完", "why": null, "calls": 7, "new": 0, "launches": ["b515f8ed6f4996a4", "22bf2539fbfe6fd3", "7eb52da1726d3ae7", "0947f9565d4e89ef", "54ae94af243d6491"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/lora/test_moe_lora_down_b_into_base.py", "test": "test_into_base_matches_the_standalone_downb_plus_post_reorder[partial-masked]"}
+{"event": "at", "step": "编译", "launch": "0c0f662c1bcdc35b", "kernel": "_build_small_route_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "0c0f662c1bcdc35b", "kernel": "_build_small_route_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "0c0f662c1bcdc35b", "kernel": "_build_small_route_kernel"}
+{"event": "at", "step": "编译", "launch": "85ad48eecd5cc4f5", "kernel": "_grouped_lora_b_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "85ad48eecd5cc4f5", "kernel": "_grouped_lora_b_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "85ad48eecd5cc4f5", "kernel": "_grouped_lora_b_kernel"}
+{"event": "at", "step": "编译", "launch": "ddd63c54e4abf8f2", "kernel": "post_reorder_deepgemm_triton_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "ddd63c54e4abf8f2", "kernel": "post_reorder_deepgemm_triton_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "ddd63c54e4abf8f2", "kernel": "post_reorder_deepgemm_triton_kernel"}
+{"event": "at", "step": "编译", "launch": "e31d48f0fbaf1051", "kernel": "post_reorder_deepgemm_triton_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "e31d48f0fbaf1051", "kernel": "post_reorder_deepgemm_triton_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "e31d48f0fbaf1051", "kernel": "post_reorder_deepgemm_triton_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/lora/test_moe_lora_down_b_into_base.py", "test": "test_into_base_matches_the_standalone_downb_plus_post_reorder[partial-masked]", "outcome": "跑完", "why": null, "calls": 7, "new": 4, "launches": ["0c0f662c1bcdc35b", "85ad48eecd5cc4f5", "ddd63c54e4abf8f2", "0947f9565d4e89ef", "e31d48f0fbaf1051"], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "test/registered/kernels/ops/lora/test_moe_lora_down_b_into_base.py", "test": "test_into_base_matches_the_standalone_downb_plus_post_reorder[partial-contiguous]"}
+{"event": "test", "file": "test/registered/kernels/ops/lora/test_moe_lora_down_b_into_base.py", "test": "test_into_base_matches_the_standalone_downb_plus_post_reorder[partial-contiguous]", "outcome": "跑完", "why": null, "calls": 7, "new": 0, "launches": ["0c0f662c1bcdc35b", "85ad48eecd5cc4f5", "ddd63c54e4abf8f2", "0947f9565d4e89ef", "e31d48f0fbaf1051"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/lora/test_moe_lora_down_b_into_base.py", "test": "test_into_base_pipeline_replays_correctly_in_a_real_cuda_graph"}
+{"event": "test", "file": "test/registered/kernels/ops/lora/test_moe_lora_down_b_into_base.py", "test": "test_into_base_pipeline_replays_correctly_in_a_real_cuda_graph", "outcome": "跳过", "why": "Skipped: the runner-level oracle runs the CuTeDSL providers", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "file", "file": "test/registered/kernels/ops/lora/test_moe_lora_down_b_into_base.py", "sec": 8.0, "rss_mb": 1326}

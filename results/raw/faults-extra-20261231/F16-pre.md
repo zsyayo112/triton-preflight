@@ -1,0 +1,36 @@
+不同的启动 783 次：起得来 767，压线 1，起不来·内存 15，起不来·编译 0，没结论 0。
+起不来的里面有 15 次只在 triton.autotune 试档位时启动过：真卡上会被拒、换下一档，不会挂服务。表里标了「会跳过」。
+没结论占 0.0%。
+没有中断的用例。
+核心数按：gfx1100 = 48（真卡读数，见 sgl-project/sglang#48969）。
+
+| 算子 | 显卡 | Triton | SGLang | 启动 | 起得来 | 压线 | 起不来·内存 | 起不来·编译 | 没结论 | 最多要几字节 | 离上限 | 溢出最多 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| `_bmm_chunk_fwd_kernel` | gfx1100 | 3.6.0 | 607ec2575359ded10e44387b74d92d24b9368f5f | 77 | 64 |  | 13 |  |  | 196,608 | 超 131,072 | 2731 |
+| `_chunk_cumsum_fwd_kernel` | gfx1100 | 3.6.0 | 607ec2575359ded10e44387b74d92d24b9368f5f | 109 | 109 |  |  |  |  | 16,384 | 还剩 49,152 | 0 |
+| `_chunk_scan_fwd_kernel` | gfx1100 | 3.6.0 | 607ec2575359ded10e44387b74d92d24b9368f5f | 356 | 354 |  | 2 |  |  | 81,920 | 超 16,384 | 3359 |
+| `_chunk_state_fwd_kernel` | gfx1100 | 3.6.0 | 607ec2575359ded10e44387b74d92d24b9368f5f | 81 | 80 | 1 |  |  |  | 65,536 | 还剩 0 | 4211 |
+| `_chunk_state_varlen_kernel` | gfx1100 | 3.6.0 | 607ec2575359ded10e44387b74d92d24b9368f5f | 66 | 66 |  |  |  |  | 36,864 | 还剩 28,672 | 2041 |
+| `_state_passing_fwd_kernel` | gfx1100 | 3.6.0 | 607ec2575359ded10e44387b74d92d24b9368f5f | 94 | 94 |  |  |  |  | 2,048 | 还剩 63,488 | 0 |
+
+## 起不来、压线、没结论的
+
+| 算子 | 显卡 | Triton | 结论 | 要几字节 | 离上限 | 启动选项 | 说明 | 哪来的 |
+|---|---|---|---|---|---|---|---|---|
+| `_chunk_state_fwd_kernel` | gfx1100 | 3.6.0 | 压线 | 65,536 | 还剩 0 | num_warps=4 num_ctas=1 num_stages=4 |  | test/registered/layers/mamba/test_mamba_ssm_ssd.py::test_mamba_chunk_scan_single_example[seq_len_chunk_size0-128-3-itype0] |
+| `_bmm_chunk_fwd_kernel` | gfx1100 | 3.6.0 | 起不来·内存（会跳过） | 122,880 | 超 57,344 | num_warps=4 num_ctas=1 num_stages=4 | 要 122,880 字节，上限 65,536，超 57,344。越过上限的是 ssd_bmm.py:150 的缓冲 a 24,576（存 3 份，每份 64x32 f32）；ssd_bmm.py:156 的缓冲 b 98,304（存 3 份，每份 32x256 f32）。 | test/registered/layers/mamba/test_mamba_ssm_ssd.py::test_mamba_chunk_scan_cont_batch[seq_len_chunk_size_cases5-5-4-itype0] |
+| `_bmm_chunk_fwd_kernel` | gfx1100 | 3.6.0 | 起不来·内存（会跳过） | 98,304 | 超 32,768 | num_warps=4 num_ctas=1 num_stages=4 | 要 98,304 字节，上限 65,536，超 32,768。越过上限的是 ssd_bmm.py:156 的缓冲 b 49,152（存 3 份，每份 32x128 f32）。垫在下面的是 ssd_bmm.py:150 的缓冲 a 49,152（存 3 份，每份 128x32 f32）。 | test/registered/layers/mamba/test_mamba_ssm_ssd.py::test_mamba_chunk_scan_cont_batch[seq_len_chunk_size_cases5-5-4-itype0] |
+| `_bmm_chunk_fwd_kernel` | gfx1100 | 3.6.0 | 起不来·内存（会跳过） | 73,728 | 超 8,192 | num_warps=4 num_ctas=1 num_stages=4 | 要 73,728 字节，上限 65,536，超 8,192。越过上限的是 ssd_bmm.py:156 的缓冲 b 24,576（存 3 份，每份 32x64 f32）。垫在下面的是 ssd_bmm.py:150 的缓冲 a 49,152（存 3 份，每份 128x32 f32）。 | test/registered/layers/mamba/test_mamba_ssm_ssd.py::test_mamba_chunk_scan_cont_batch[seq_len_chunk_size_cases5-5-4-itype0] |
+| `_bmm_chunk_fwd_kernel` | gfx1100 | 3.6.0 | 起不来·内存（会跳过） | 73,728 | 超 8,192 | num_warps=4 num_ctas=1 num_stages=4 | 要 73,728 字节，上限 65,536，超 8,192。越过上限的是 ssd_bmm.py:150 的缓冲 a 24,576（存 3 份，每份 64x32 f32）。垫在下面的是 ssd_bmm.py:156 的缓冲 b 49,152（存 3 份，每份 32x128 f32）。 | test/registered/layers/mamba/test_mamba_ssm_ssd.py::test_mamba_chunk_scan_cont_batch[seq_len_chunk_size_cases5-5-4-itype0] |
+| `_bmm_chunk_fwd_kernel` | gfx1100 | 3.6.0 | 起不来·内存（会跳过） | 122,880 | 超 57,344 | num_warps=4 num_ctas=1 num_stages=4 | 要 122,880 字节，上限 65,536，超 57,344。越过上限的是 ssd_bmm.py:150 的缓冲 a 24,576（存 3 份，每份 64x32 f32）；ssd_bmm.py:156 的缓冲 b 98,304（存 3 份，每份 32x256 f32）。 | test/registered/layers/mamba/test_mamba_ssm_ssd.py::test_mamba_chunk_scan_cont_batch[seq_len_chunk_size_cases5-16-4-itype0] |
+| `_bmm_chunk_fwd_kernel` | gfx1100 | 3.6.0 | 起不来·内存（会跳过） | 98,304 | 超 32,768 | num_warps=4 num_ctas=1 num_stages=4 | 要 98,304 字节，上限 65,536，超 32,768。越过上限的是 ssd_bmm.py:156 的缓冲 b 49,152（存 3 份，每份 32x128 f32）。垫在下面的是 ssd_bmm.py:150 的缓冲 a 49,152（存 3 份，每份 128x32 f32）。 | test/registered/layers/mamba/test_mamba_ssm_ssd.py::test_mamba_chunk_scan_cont_batch[seq_len_chunk_size_cases5-16-4-itype0] |
+| `_bmm_chunk_fwd_kernel` | gfx1100 | 3.6.0 | 起不来·内存（会跳过） | 73,728 | 超 8,192 | num_warps=4 num_ctas=1 num_stages=4 | 要 73,728 字节，上限 65,536，超 8,192。越过上限的是 ssd_bmm.py:156 的缓冲 b 24,576（存 3 份，每份 32x64 f32）。垫在下面的是 ssd_bmm.py:150 的缓冲 a 49,152（存 3 份，每份 128x32 f32）。 | test/registered/layers/mamba/test_mamba_ssm_ssd.py::test_mamba_chunk_scan_cont_batch[seq_len_chunk_size_cases5-16-4-itype0] |
+| `_bmm_chunk_fwd_kernel` | gfx1100 | 3.6.0 | 起不来·内存（会跳过） | 73,728 | 超 8,192 | num_warps=4 num_ctas=1 num_stages=4 | 要 73,728 字节，上限 65,536，超 8,192。越过上限的是 ssd_bmm.py:150 的缓冲 a 24,576（存 3 份，每份 64x32 f32）。垫在下面的是 ssd_bmm.py:156 的缓冲 b 49,152（存 3 份，每份 32x128 f32）。 | test/registered/layers/mamba/test_mamba_ssm_ssd.py::test_mamba_chunk_scan_cont_batch[seq_len_chunk_size_cases5-16-4-itype0] |
+| `_bmm_chunk_fwd_kernel` | gfx1100 | 3.6.0 | 起不来·内存（会跳过） | 196,608 | 超 131,072 | num_warps=8 num_ctas=1 num_stages=3 | 要 196,608 字节，上限 65,536，超 131,072。越过上限的是 ssd_bmm.py:150 的缓冲 a 65,536（存 2 份，每份 128x64 f32）；ssd_bmm.py:156 的缓冲 b 131,072（存 2 份，每份 64x256 f32）。 | test/registered/layers/mamba/test_mamba_ssm_ssd.py::test_mamba_chunk_scan_cont_batch_prefill_chunking[seqlens0-256] |
+| `_bmm_chunk_fwd_kernel` | gfx1100 | 3.6.0 | 起不来·内存（会跳过） | 122,880 | 超 57,344 | num_warps=4 num_ctas=1 num_stages=4 | 要 122,880 字节，上限 65,536，超 57,344。越过上限的是 ssd_bmm.py:150 的缓冲 a 24,576（存 3 份，每份 64x32 f32）；ssd_bmm.py:156 的缓冲 b 98,304（存 3 份，每份 32x256 f32）。 | test/registered/layers/mamba/test_mamba_ssm_ssd.py::test_mamba_chunk_scan_cont_batch_prefill_chunking[seqlens0-256] |
+| `_bmm_chunk_fwd_kernel` | gfx1100 | 3.6.0 | 起不来·内存（会跳过） | 98,304 | 超 32,768 | num_warps=4 num_ctas=1 num_stages=4 | 要 98,304 字节，上限 65,536，超 32,768。越过上限的是 ssd_bmm.py:156 的缓冲 b 49,152（存 3 份，每份 32x128 f32）。垫在下面的是 ssd_bmm.py:150 的缓冲 a 49,152（存 3 份，每份 128x32 f32）。 | test/registered/layers/mamba/test_mamba_ssm_ssd.py::test_mamba_chunk_scan_cont_batch_prefill_chunking[seqlens0-256] |
+| `_bmm_chunk_fwd_kernel` | gfx1100 | 3.6.0 | 起不来·内存（会跳过） | 73,728 | 超 8,192 | num_warps=4 num_ctas=1 num_stages=4 | 要 73,728 字节，上限 65,536，超 8,192。越过上限的是 ssd_bmm.py:156 的缓冲 b 24,576（存 3 份，每份 32x64 f32）。垫在下面的是 ssd_bmm.py:150 的缓冲 a 49,152（存 3 份，每份 128x32 f32）。 | test/registered/layers/mamba/test_mamba_ssm_ssd.py::test_mamba_chunk_scan_cont_batch_prefill_chunking[seqlens0-256] |
+| `_bmm_chunk_fwd_kernel` | gfx1100 | 3.6.0 | 起不来·内存（会跳过） | 73,728 | 超 8,192 | num_warps=4 num_ctas=1 num_stages=4 | 要 73,728 字节，上限 65,536，超 8,192。越过上限的是 ssd_bmm.py:150 的缓冲 a 24,576（存 3 份，每份 64x32 f32）。垫在下面的是 ssd_bmm.py:156 的缓冲 b 49,152（存 3 份，每份 32x128 f32）。 | test/registered/layers/mamba/test_mamba_ssm_ssd.py::test_mamba_chunk_scan_cont_batch_prefill_chunking[seqlens0-256] |
+| `_chunk_scan_fwd_kernel` | gfx1100 | 3.6.0 | 起不来·内存（会跳过） | 81,920 | 超 16,384 | num_warps=4 num_ctas=1 num_stages=4 | 要 81,920 字节，上限 65,536，超 16,384。越过上限的是 ssd_chunk_scan.py:484 的缓冲 cb 32,768（存 1 份，每份 128x64 f32）。垫在下面的是 ssd_chunk_scan.py:487 的缓冲 x 49,152（存 3 份，每份 64x64 f32）。 | test/registered/layers/mamba/test_mamba_ssm_ssd.py::test_mamba_chunk_scan_cont_batch_prefill_chunking[seqlens0-256] |
+| `_chunk_scan_fwd_kernel` | gfx1100 | 3.6.0 | 起不来·内存（会跳过） | 81,920 | 超 16,384 | num_warps=4 num_ctas=1 num_stages=4 | 要 81,920 字节，上限 65,536，超 16,384。越过上限的是 ssd_chunk_scan.py:484 的缓冲 cb 32,768（存 1 份，每份 128x64 f32）。垫在下面的是 ssd_chunk_scan.py:487 的缓冲 x 49,152（存 3 份，每份 64x64 f32）。 | test/registered/layers/mamba/test_mamba_ssm_ssd.py::test_mamba_chunk_scan_cont_batch_prefill_chunking[seqlens0-256] |
+

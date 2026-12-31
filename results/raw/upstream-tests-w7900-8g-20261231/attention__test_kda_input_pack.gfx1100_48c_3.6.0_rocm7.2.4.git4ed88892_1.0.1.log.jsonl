@@ -1,0 +1,14 @@
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_kda_input_pack.py", "test": "TestKDAInputPack::test_cuda_graph_replays_current_values"}
+{"event": "at", "step": "编译", "launch": "cf1b6bdba0d8eb8e", "kernel": "_pack_kda_inputs"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_kda_input_pack.py", "test": "TestKDAInputPack::test_cuda_graph_replays_current_values", "outcome": "跑完", "why": null, "calls": 4, "new": 1, "launches": ["cf1b6bdba0d8eb8e"], "tried": [], "sec": 0.7}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_kda_input_pack.py", "test": "TestKDAInputPack::test_flashinfer_graph_adapter_replay"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_kda_input_pack.py", "test": "TestKDAInputPack::test_flashinfer_graph_adapter_replay", "outcome": "跳过", "why": "Skipped: FlashInfer KDA requires Blackwell", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_kda_input_pack.py", "test": "TestKDAInputPack::test_flashinfer_output_and_state"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_kda_input_pack.py", "test": "TestKDAInputPack::test_flashinfer_output_and_state", "outcome": "跳过", "why": "Skipped: FlashInfer KDA requires Blackwell", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_kda_input_pack.py", "test": "TestKDAInputPack::test_grouped_qkv_and_contiguous_inputs"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_kda_input_pack.py", "test": "TestKDAInputPack::test_grouped_qkv_and_contiguous_inputs", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_kda_input_pack.py", "test": "TestKDAInputPack::test_real_layout_bits_and_tails"}
+{"event": "at", "step": "编译", "launch": "3c6591f82f37b102", "kernel": "_pack_kda_inputs"}
+{"event": "at", "step": "编译", "launch": "cdb617272b15d86b", "kernel": "_pack_kda_inputs"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_kda_input_pack.py", "test": "TestKDAInputPack::test_real_layout_bits_and_tails", "outcome": "中断", "why": "OutOfMemoryError: HIP out of memory. Tried to allocate 384.00 MiB. GPU 0 has a total capacity of 47.98 GiB of which 0 bytes is free. 7.81 GiB allowed; Of the allocated memory 3.01 GiB is allocated by PyTorch, and 10.00 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting（test_kda_input_pack.py:34）", "calls": 3, "new": 2, "launches": ["3c6591f82f37b102", "cf1b6bdba0d8eb8e", "cdb617272b15d86b"], "tried": [], "sec": 0.1}
+{"event": "file", "file": "test/registered/kernels/ops/attention/test_kda_input_pack.py", "sec": 6.5, "rss_mb": 1246}

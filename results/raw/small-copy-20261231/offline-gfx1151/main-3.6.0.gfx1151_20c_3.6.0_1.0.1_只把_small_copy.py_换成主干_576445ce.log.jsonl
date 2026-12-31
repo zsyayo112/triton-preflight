@@ -1,0 +1,36 @@
+{"event": "begin", "file": "smallcopy/t/fill_inputs.py", "test": ""}
+{"event": "test", "file": "smallcopy/t/fill_inputs.py", "test": "", "outcome": "跑完", "why": null, "calls": 5, "new": 1, "launches": ["47fc6ccb11e1eb5a"], "tried": [], "sec": 1.0}
+{"event": "file", "file": "smallcopy/t/fill_inputs.py", "sec": 1.2, "rss_mb": 911}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_small_copy.py", "test": "TestSmallCopy::test_batch_size_compiles_one_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_small_copy.py", "test": "TestSmallCopy::test_batch_size_compiles_one_kernel", "outcome": "跑完", "why": null, "calls": 7, "new": 1, "launches": ["9237e812279af11b"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_small_copy.py", "test": "TestSmallCopy::test_bits"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_small_copy.py", "test": "TestSmallCopy::test_bits", "outcome": "跑完", "why": null, "calls": 8, "new": 1, "launches": ["eaeb21ea4e2cdef3"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_small_copy.py", "test": "TestSmallCopy::test_broadcast_and_negative_views"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_small_copy.py", "test": "TestSmallCopy::test_broadcast_and_negative_views", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["130aca6c87923949"], "tried": [], "sec": 0.3}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_small_copy.py", "test": "TestSmallCopy::test_cast_and_mrope_graph"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_small_copy.py", "test": "TestSmallCopy::test_cast_and_mrope_graph", "outcome": "跑完", "why": null, "calls": 8, "new": 1, "launches": ["0fbb95d848582ea0"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_small_copy.py", "test": "TestSmallCopy::test_dynamic_metadata_has_bounded_specializations"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_small_copy.py", "test": "TestSmallCopy::test_dynamic_metadata_has_bounded_specializations", "outcome": "跑完", "why": null, "calls": 137, "new": 0, "launches": ["0fbb95d848582ea0"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_small_copy.py", "test": "TestSmallCopy::test_fallbacks"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_small_copy.py", "test": "TestSmallCopy::test_fallbacks", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["aa4c47db9752ed1a"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_small_copy.py", "test": "TestSmallCopy::test_grouped_copy_fast_path_matches_the_copies"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_small_copy.py", "test": "TestSmallCopy::test_grouped_copy_fast_path_matches_the_copies", "outcome": "跑完", "why": null, "calls": 2, "new": 1, "launches": ["7a2314e20e9a4f19", "aa4c47db9752ed1a"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_small_copy.py", "test": "TestSmallFieldCopy::test_bits_match_reference_copy"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_small_copy.py", "test": "TestSmallFieldCopy::test_bits_match_reference_copy", "outcome": "跑完", "why": null, "calls": 16, "new": 2, "launches": ["7af597d099bd16ef", "7cf0d2dbd3503ac9"], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_small_copy.py", "test": "TestSmallFieldCopy::test_cached_plans_follow_each_call"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_small_copy.py", "test": "TestSmallFieldCopy::test_cached_plans_follow_each_call", "outcome": "跳过", "why": "Skipped: cached_small_field_copy is CUDA-only", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_small_copy.py", "test": "TestSmallFieldCopy::test_plan_reads_pinned_host_sources_only_when_allowed"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_small_copy.py", "test": "TestSmallFieldCopy::test_plan_reads_pinned_host_sources_only_when_allowed", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_small_copy.py", "test": "TestSmallFieldCopy::test_plan_refreshes_sources_and_revalidates"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_small_copy.py", "test": "TestSmallFieldCopy::test_plan_refreshes_sources_and_revalidates", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_small_copy.py", "test": "TestSmallFieldCopy::test_plan_with_cuda_default_device"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_small_copy.py", "test": "TestSmallFieldCopy::test_plan_with_cuda_default_device", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_small_copy.py", "test": "TestSmallFieldCopy::test_refusals_leave_destinations_untouched"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_small_copy.py", "test": "TestSmallFieldCopy::test_refusals_leave_destinations_untouched", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_small_copy.py", "test": "TestSmallFieldCopy::test_vec_launch_matches_default_bytes"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_small_copy.py", "test": "TestSmallFieldCopy::test_vec_launch_matches_default_bytes", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_small_copy.py", "test": "TestSmallFieldCopy::test_vec_launch_refusals_and_graph_replay"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_small_copy.py", "test": "TestSmallFieldCopy::test_vec_launch_refusals_and_graph_replay", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_small_copy.py", "test": "TestSmallFieldCopy::test_width_casts_rows_and_graph_replay"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_small_copy.py", "test": "TestSmallFieldCopy::test_width_casts_rows_and_graph_replay", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "file", "file": "test/registered/kernels/ops/memory/test_small_copy.py", "sec": 2.8, "rss_mb": 1013}

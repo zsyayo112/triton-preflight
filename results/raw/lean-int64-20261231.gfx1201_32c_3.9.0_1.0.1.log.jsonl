@@ -1,0 +1,2 @@
+{"event": "begin", "file": "case:lean:int64", "test": ""}
+{"event": "test", "file": "case:lean:int64", "test": "", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["a598d9aeaada4ea5"], "sec": 1.2}

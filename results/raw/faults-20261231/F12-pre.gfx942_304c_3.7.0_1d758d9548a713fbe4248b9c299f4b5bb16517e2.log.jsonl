@@ -1,0 +1,21 @@
+{"event": "begin", "file": "faults/cases/F12.py", "test": "test_muse_spark_dense[8192-4096-64]"}
+{"event": "test", "file": "faults/cases/F12.py", "test": "test_muse_spark_dense[8192-4096-64]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["b9db5ae994dc467c"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F12.py", "test": "test_muse_spark_dense[8192-4096-128]"}
+{"event": "test", "file": "faults/cases/F12.py", "test": "test_muse_spark_dense[8192-4096-128]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["adb1b5f1427ab1b8", "335fd522a5053c94"], "tried": [], "sec": 0.3}
+{"event": "begin", "file": "faults/cases/F12.py", "test": "test_muse_spark_dense[4608-8192-64]"}
+{"event": "test", "file": "faults/cases/F12.py", "test": "test_muse_spark_dense[4608-8192-64]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["a360e28d206b91bf", "9603e783cdc7f74b"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "faults/cases/F12.py", "test": "test_muse_spark_dense[4608-8192-128]"}
+{"event": "test", "file": "faults/cases/F12.py", "test": "test_muse_spark_dense[4608-8192-128]", "outcome": "跑完", "why": null, "calls": 2, "new": 1, "launches": ["a7721b0f7ce0b99c", "9603e783cdc7f74b"], "tried": [], "sec": 0.3}
+{"event": "begin", "file": "faults/cases/F12.py", "test": "test_muse_spark_dense[8192-2048-64]"}
+{"event": "test", "file": "faults/cases/F12.py", "test": "test_muse_spark_dense[8192-2048-64]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["ab47cb138a138485"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F12.py", "test": "test_muse_spark_dense[8192-2048-128]"}
+{"event": "test", "file": "faults/cases/F12.py", "test": "test_muse_spark_dense[8192-2048-128]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["71a6d52cf086cf5b"], "tried": [], "sec": 0.3}
+{"event": "begin", "file": "faults/cases/F12.py", "test": "test_muse_spark_dense[8192-1024-64]"}
+{"event": "test", "file": "faults/cases/F12.py", "test": "test_muse_spark_dense[8192-1024-64]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["44dbee6cee450a02"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F12.py", "test": "test_muse_spark_dense[8192-1024-128]"}
+{"event": "test", "file": "faults/cases/F12.py", "test": "test_muse_spark_dense[8192-1024-128]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["0ea1d5b45f99d5a5"], "tried": [], "sec": 0.3}
+{"event": "begin", "file": "faults/cases/F12.py", "test": "test_muse_spark_dense[4096-8192-64]"}
+{"event": "test", "file": "faults/cases/F12.py", "test": "test_muse_spark_dense[4096-8192-64]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["0425b9abb40fc4c8", "c44bf7310388d1d8"], "tried": [], "sec": 0.3}
+{"event": "begin", "file": "faults/cases/F12.py", "test": "test_muse_spark_dense[4096-8192-128]"}
+{"event": "test", "file": "faults/cases/F12.py", "test": "test_muse_spark_dense[4096-8192-128]", "outcome": "跑完", "why": null, "calls": 2, "new": 1, "launches": ["a854565115df67c1", "9603e783cdc7f74b"], "tried": [], "sec": 0.0}
+{"event": "file", "file": "faults/cases/F12.py", "sec": 2.8, "rss_mb": 848}

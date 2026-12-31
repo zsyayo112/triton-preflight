@@ -1,0 +1,15 @@
+{"event": "begin", "file": "test/registered/kernels/ops/attention/minicpm_sala/test_get_block_table.py", "test": "test_get_block_table_supports_tp_local_head_group"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/minicpm_sala/test_get_block_table.py", "test": "test_get_block_table_supports_tp_local_head_group", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 5.1}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/minicpm_sala/test_get_block_table.py", "test": "test_get_block_table_blockwise_golden[96]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/minicpm_sala/test_get_block_table.py", "test": "test_get_block_table_blockwise_golden[96]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 4.3}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/minicpm_sala/test_get_block_table.py", "test": "test_get_block_table_blockwise_golden[128]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/minicpm_sala/test_get_block_table.py", "test": "test_get_block_table_blockwise_golden[128]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 4.3}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/minicpm_sala/test_get_block_table.py", "test": "test_get_block_table_strategies_match_reference[96]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/minicpm_sala/test_get_block_table.py", "test": "test_get_block_table_strategies_match_reference[96]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/minicpm_sala/test_get_block_table.py", "test": "test_get_block_table_strategies_match_reference[128]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/minicpm_sala/test_get_block_table.py", "test": "test_get_block_table_strategies_match_reference[128]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/minicpm_sala/test_get_block_table.py", "test": "test_get_block_table_supports_configured_layout[10-32]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/minicpm_sala/test_get_block_table.py", "test": "test_get_block_table_supports_configured_layout[10-32]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 4.1}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/minicpm_sala/test_get_block_table.py", "test": "test_get_block_table_supports_configured_layout[7-128]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/minicpm_sala/test_get_block_table.py", "test": "test_get_block_table_supports_configured_layout[7-128]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 4.1}
+{"event": "file", "file": "test/registered/kernels/ops/attention/minicpm_sala/test_get_block_table.py", "sec": 23.8, "rss_mb": 1115}

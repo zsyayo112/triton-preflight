@@ -1,0 +1,13 @@
+{"event": "begin", "file": "test/registered/kernels/ops/layernorm/test_gemma_rmsnorm_round_sum.py", "test": "test_gemma_fused_add_rmsnorm_matches_eager[1]"}
+{"event": "at", "step": "编译", "launch": "6cbea19fa75ac986", "kernel": "_gemma_fused_add_rmsnorm_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "6cbea19fa75ac986", "kernel": "_gemma_fused_add_rmsnorm_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "6cbea19fa75ac986", "kernel": "_gemma_fused_add_rmsnorm_kernel"}
+{"event": "at", "step": "编译", "launch": "f40eeea67f810ef0", "kernel": "_gemma_rmsnorm_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "f40eeea67f810ef0", "kernel": "_gemma_rmsnorm_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "f40eeea67f810ef0", "kernel": "_gemma_rmsnorm_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/layernorm/test_gemma_rmsnorm_round_sum.py", "test": "test_gemma_fused_add_rmsnorm_matches_eager[1]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["6cbea19fa75ac986", "f40eeea67f810ef0"], "tried": [], "sec": 1.9}
+{"event": "begin", "file": "test/registered/kernels/ops/layernorm/test_gemma_rmsnorm_round_sum.py", "test": "test_gemma_fused_add_rmsnorm_matches_eager[8]"}
+{"event": "test", "file": "test/registered/kernels/ops/layernorm/test_gemma_rmsnorm_round_sum.py", "test": "test_gemma_fused_add_rmsnorm_matches_eager[8]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["6cbea19fa75ac986", "f40eeea67f810ef0"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/layernorm/test_gemma_rmsnorm_round_sum.py", "test": "test_gemma_fused_add_rmsnorm_matches_eager[300]"}
+{"event": "test", "file": "test/registered/kernels/ops/layernorm/test_gemma_rmsnorm_round_sum.py", "test": "test_gemma_fused_add_rmsnorm_matches_eager[300]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["6cbea19fa75ac986", "f40eeea67f810ef0"], "tried": [], "sec": 0.0}
+{"event": "file", "file": "test/registered/kernels/ops/layernorm/test_gemma_rmsnorm_round_sum.py", "sec": 2.7, "rss_mb": 1074}

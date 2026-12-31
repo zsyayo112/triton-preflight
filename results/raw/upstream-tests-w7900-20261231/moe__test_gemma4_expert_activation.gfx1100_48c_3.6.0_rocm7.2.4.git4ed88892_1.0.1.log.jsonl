@@ -1,0 +1,15 @@
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_gemma4_expert_activation.py", "test": "TestGemma4ExpertActivation::test_expert_activation_matches_checkpoint"}
+{"event": "at", "step": "编译", "launch": "f116345ecf436796", "kernel": "fused_moe_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "f116345ecf436796", "kernel": "fused_moe_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "f116345ecf436796", "kernel": "fused_moe_kernel"}
+{"event": "at", "step": "编译", "launch": "490c6d1f4e0f41a3", "kernel": "fused_moe_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "490c6d1f4e0f41a3", "kernel": "fused_moe_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "490c6d1f4e0f41a3", "kernel": "fused_moe_kernel"}
+{"event": "at", "step": "编译", "launch": "5219063bd884007b", "kernel": "fused_moe_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "5219063bd884007b", "kernel": "fused_moe_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "5219063bd884007b", "kernel": "fused_moe_kernel"}
+{"event": "at", "step": "编译", "launch": "8f30d8c13824d0d4", "kernel": "fused_moe_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "8f30d8c13824d0d4", "kernel": "fused_moe_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "8f30d8c13824d0d4", "kernel": "fused_moe_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_gemma4_expert_activation.py", "test": "TestGemma4ExpertActivation::test_expert_activation_matches_checkpoint", "outcome": "跑完", "why": null, "calls": 8, "new": 4, "launches": ["f116345ecf436796", "490c6d1f4e0f41a3", "5219063bd884007b", "8f30d8c13824d0d4"], "tried": [], "sec": 4.8}
+{"event": "file", "file": "test/registered/kernels/ops/moe/test_gemma4_expert_activation.py", "sec": 11.4, "rss_mb": 1364}

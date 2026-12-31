@@ -1,0 +1,5 @@
+{"event": "begin", "file": "F36.py", "test": "test_quant[1]"}
+{"event": "test", "file": "F36.py", "test": "test_quant[1]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["4224175faa8280f3"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "F36.py", "test": "test_quant[4096]"}
+{"event": "test", "file": "F36.py", "test": "test_quant[4096]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["4224175faa8280f3"], "tried": [], "sec": 0.5}
+{"event": "file", "file": "F36.py", "sec": 2.6, "rss_mb": 821}

@@ -1,0 +1,78 @@
+[
+ {
+  "编号": "F04-1",
+  "显卡": "sm_89",
+  "型号": "L40",
+  "代码版本": "6487ef64c659fe1b1c10743a37f6377f70044ecd（2024-09 的 main，原文贴的代码行就是这个提交），旧路径 python/sglang/srt/layers/extend_attention.py",
+  "Triton版本": {
+   "版本": "3.0.0",
+   "来源": "按依赖推的（torch 2.4）"
+  },
+  "触发条件": "neuralmagic/DeepSeek-Coder-V2-Instruct-FP8，--enable-mla --quantization fp8 --kv-cache-dtype fp8_e5m2 --disable-radix --tp 8 --trust-remote-code；Lq=576、Lv=512，第一次预填就挂",
+  "链接": [
+   "#1285"
+  ],
+  "算子文件": "python/sglang/srt/layers/attention/triton_ops/extend_attention.py",
+  "算子函数": "_fwd_kernel",
+  "入口函数": "extend_attention_fwd",
+  "类型": "共享内存超限",
+  "修后提交": "75b656488a6418c14421611132ea0b4bc10e993d"
+ },
+ {
+  "编号": "F08-1",
+  "显卡": "sm_120",
+  "型号": "RTX PRO 6000 Blackwell",
+  "代码版本": "2026-12 的 main（官方 dev 镜像），原文没写提交；可以用 366a593e089431f6def282786a45ded313cdfcbd（#53989 的父提交）",
+  "Triton版本": {
+   "版本": "3.8.0",
+   "来源": "按依赖推的（torch 2.14.1）"
+  },
+  "触发条件": "--mm-attention-backend triton_attn，视觉头维 256；头维 128 及以下能跑",
+  "链接": [
+   "#53989"
+  ],
+  "算子文件": "python/sglang/kernels/ops/attention/prefill_attention.py",
+  "算子函数": "_fwd_kernel",
+  "入口函数": "context_attention_fwd（由 python/sglang/srt/layers/attention/vision.py 的 VisionTritonAttention 调）",
+  "类型": "共享内存超限",
+  "修后提交": "0be4816eaafb09624afde8b80aa6c55abfcaaaed"
+ },
+ {
+  "编号": "F08-2",
+  "显卡": "sm_120",
+  "型号": "RTX 5060 Laptop",
+  "代码版本": "366a593e089431f6def282786a45ded313cdfcbd（#53989 的父提交）",
+  "Triton版本": {
+   "版本": "3.8.0",
+   "来源": "按依赖推的（原文 torch 2.14.1+cu130）"
+  },
+  "触发条件": "直接调 VisionTritonAttention：bfloat16、16 个头、头维 256、非因果；一整段长序列和 258 段 × 64 token 都挂。同样条件头维 64 / 96 / 128 能跑",
+  "链接": [
+   "#53989"
+  ],
+  "算子文件": "python/sglang/kernels/ops/attention/prefill_attention.py",
+  "算子函数": "_fwd_kernel",
+  "入口函数": "context_attention_fwd（由 python/sglang/srt/layers/attention/vision.py 的 VisionTritonAttention 调）",
+  "类型": "共享内存超限",
+  "修后提交": "0be4816eaafb09624afde8b80aa6c55abfcaaaed"
+ },
+ {
+  "编号": "F08-3",
+  "显卡": "sm_120",
+  "型号": "RTX 5090",
+  "代码版本": "8c7ec05287904d88854d9fb5bcbe1a5181282b5e（#38142 的父提交）",
+  "Triton版本": {
+   "版本": "3.7.1",
+   "来源": "按依赖推的（原文 torch 2.13+cu130）"
+  },
+  "触发条件": "跑 test_triton_attention_kernels.py，原文没说是哪几条用例",
+  "链接": [
+   "#38142"
+  ],
+  "算子文件": "python/sglang/kernels/ops/attention/prefill_attention.py",
+  "算子函数": "_fwd_kernel",
+  "入口函数": "context_attention_fwd（由 python/sglang/srt/layers/attention/vision.py 的 VisionTritonAttention 调）",
+  "类型": "共享内存超限",
+  "修后提交": "0be4816eaafb09624afde8b80aa6c55abfcaaaed"
+ }
+]

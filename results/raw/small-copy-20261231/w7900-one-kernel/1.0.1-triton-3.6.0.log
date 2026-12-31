@@ -1,0 +1,6 @@
+解码，1 路 过了 | 进 try_small_copy 1 次 [True] {'input_ids': True, 'positions': True, 'out_cache_loc': True, 'req_pool_indices': True, 'seq_lens': True, 'seq_lens_cpu': True}
+解码，4 路 过了 | 进 try_small_copy 1 次 [True] {'input_ids': True, 'positions': True, 'out_cache_loc': True, 'req_pool_indices': True, 'seq_lens': True, 'seq_lens_cpu': True}
+解码，16 路 过了 | 进 try_small_copy 1 次 [True] {'input_ids': True, 'positions': True, 'out_cache_loc': True, 'req_pool_indices': True, 'seq_lens': True, 'seq_lens_cpu': True}
+提示词 1 路 100 个 token 过了 | 进 try_small_copy 1 次 [True] {'input_ids': True, 'positions': True, 'out_cache_loc': True, 'req_pool_indices': True, 'seq_lens': True, 'seq_lens_cpu': True}
+提示词 4 路 2048 个 token 过了 | 进 try_small_copy 1 次 [True] {'input_ids': True, 'positions': True, 'out_cache_loc': True, 'req_pool_indices': True, 'seq_lens': True, 'seq_lens_cpu': True}
+AMD Radeon Graphics gfx1100 Triton 3.6.0+rocm7.2.4.git4ed88892 显存 2 MB

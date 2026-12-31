@@ -1,0 +1,46 @@
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_kda_replayssm_ring_ragged.py", "test": "test_ragged_full_commit[square]"}
+{"event": "at", "step": "编译", "launch": "f6a6892f53574196", "kernel": "fused_sigmoid_gating_delta_rule_update_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "f6a6892f53574196", "kernel": "fused_sigmoid_gating_delta_rule_update_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "f6a6892f53574196", "kernel": "fused_sigmoid_gating_delta_rule_update_kernel"}
+{"event": "at", "step": "编译", "launch": "5aba70b047505101", "kernel": "kda_replayssm_exact_fold_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "5aba70b047505101", "kernel": "kda_replayssm_exact_fold_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "5aba70b047505101", "kernel": "kda_replayssm_exact_fold_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_kda_replayssm_ring_ragged.py", "test": "test_ragged_full_commit[square]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["f6a6892f53574196", "5aba70b047505101"], "tried": [], "sec": 1.5}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_kda_replayssm_ring_ragged.py", "test": "test_ragged_full_commit[k3-tp8]"}
+{"event": "at", "step": "编译", "launch": "84b27d77a7db96dd", "kernel": "fused_sigmoid_gating_delta_rule_update_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "84b27d77a7db96dd", "kernel": "fused_sigmoid_gating_delta_rule_update_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "84b27d77a7db96dd", "kernel": "fused_sigmoid_gating_delta_rule_update_kernel"}
+{"event": "at", "step": "编译", "launch": "1338783f7fee8a8e", "kernel": "kda_replayssm_exact_fold_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "1338783f7fee8a8e", "kernel": "kda_replayssm_exact_fold_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "1338783f7fee8a8e", "kernel": "kda_replayssm_exact_fold_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_kda_replayssm_ring_ragged.py", "test": "test_ragged_full_commit[k3-tp8]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["84b27d77a7db96dd", "1338783f7fee8a8e"], "tried": [], "sec": 0.5}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_kda_replayssm_ring_ragged.py", "test": "test_ragged_full_commit[gqa4]"}
+{"event": "at", "step": "编译", "launch": "b40ab60681e78065", "kernel": "fused_sigmoid_gating_delta_rule_update_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "b40ab60681e78065", "kernel": "fused_sigmoid_gating_delta_rule_update_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "b40ab60681e78065", "kernel": "fused_sigmoid_gating_delta_rule_update_kernel"}
+{"event": "at", "step": "编译", "launch": "1e389fedf22464e8", "kernel": "kda_replayssm_exact_fold_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "1e389fedf22464e8", "kernel": "kda_replayssm_exact_fold_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "1e389fedf22464e8", "kernel": "kda_replayssm_exact_fold_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_kda_replayssm_ring_ragged.py", "test": "test_ragged_full_commit[gqa4]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["b40ab60681e78065", "1e389fedf22464e8"], "tried": [], "sec": 0.5}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_kda_replayssm_ring_ragged.py", "test": "test_ragged_partial_commit[square]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_kda_replayssm_ring_ragged.py", "test": "test_ragged_partial_commit[square]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["f6a6892f53574196", "5aba70b047505101"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_kda_replayssm_ring_ragged.py", "test": "test_ragged_partial_commit[k3-tp8]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_kda_replayssm_ring_ragged.py", "test": "test_ragged_partial_commit[k3-tp8]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["84b27d77a7db96dd", "1338783f7fee8a8e"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_kda_replayssm_ring_ragged.py", "test": "test_ragged_partial_commit[gqa4]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_kda_replayssm_ring_ragged.py", "test": "test_ragged_partial_commit[gqa4]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["b40ab60681e78065", "1e389fedf22464e8"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_kda_replayssm_ring_ragged.py", "test": "test_ragged_pad_slot"}
+{"event": "at", "step": "编译", "launch": "1422ce95f9059852", "kernel": "fused_sigmoid_gating_delta_rule_update_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "1422ce95f9059852", "kernel": "fused_sigmoid_gating_delta_rule_update_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "1422ce95f9059852", "kernel": "fused_sigmoid_gating_delta_rule_update_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_kda_replayssm_ring_ragged.py", "test": "test_ragged_pad_slot", "outcome": "跑完", "why": null, "calls": 2, "new": 1, "launches": ["1422ce95f9059852", "5aba70b047505101"], "tried": [], "sec": 0.3}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_kda_replayssm_ring_ragged.py", "test": "test_replay_clears_padding_without_changing_valid_rows[gdn]"}
+{"event": "at", "step": "编译", "launch": "8288c43a208326f1", "kernel": "fused_sigmoid_gating_delta_rule_update_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "8288c43a208326f1", "kernel": "fused_sigmoid_gating_delta_rule_update_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "8288c43a208326f1", "kernel": "fused_sigmoid_gating_delta_rule_update_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_kda_replayssm_ring_ragged.py", "test": "test_replay_clears_padding_without_changing_valid_rows[gdn]", "outcome": "跑完", "why": null, "calls": 5, "new": 1, "launches": ["8288c43a208326f1"], "tried": [], "sec": 0.7}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_kda_replayssm_ring_ragged.py", "test": "test_replay_clears_padding_without_changing_valid_rows[kda]"}
+{"event": "at", "step": "编译", "launch": "6171cc1a2cb41eb2", "kernel": "fused_sigmoid_gating_delta_rule_update_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "6171cc1a2cb41eb2", "kernel": "fused_sigmoid_gating_delta_rule_update_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "6171cc1a2cb41eb2", "kernel": "fused_sigmoid_gating_delta_rule_update_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_kda_replayssm_ring_ragged.py", "test": "test_replay_clears_padding_without_changing_valid_rows[kda]", "outcome": "跑完", "why": null, "calls": 5, "new": 1, "launches": ["6171cc1a2cb41eb2"], "tried": [], "sec": 0.4}
+{"event": "file", "file": "test/registered/kernels/ops/attention/test_kda_replayssm_ring_ragged.py", "sec": 5.6, "rss_mb": 1195}

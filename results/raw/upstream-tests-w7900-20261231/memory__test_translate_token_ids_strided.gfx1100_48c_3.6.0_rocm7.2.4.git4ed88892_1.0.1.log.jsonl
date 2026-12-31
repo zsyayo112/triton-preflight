@@ -1,0 +1,39 @@
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_translate_token_ids_strided.py", "test": "TestTranslateTokenIdsStrided::test_a_column_slice_reads_the_same_ids_as_its_contiguous_copy"}
+{"event": "at", "step": "编译", "launch": "dca27711cda3bd7b", "kernel": "translate_token_ids_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "dca27711cda3bd7b", "kernel": "translate_token_ids_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "dca27711cda3bd7b", "kernel": "translate_token_ids_kernel"}
+{"event": "at", "step": "编译", "launch": "33f199ca5e1d48a7", "kernel": "translate_token_ids_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "33f199ca5e1d48a7", "kernel": "translate_token_ids_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "33f199ca5e1d48a7", "kernel": "translate_token_ids_kernel"}
+{"event": "at", "step": "编译", "launch": "e203b8c52e752144", "kernel": "translate_token_ids_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "e203b8c52e752144", "kernel": "translate_token_ids_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "e203b8c52e752144", "kernel": "translate_token_ids_kernel"}
+{"event": "at", "step": "编译", "launch": "e249fc5b9697d859", "kernel": "translate_token_ids_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "e249fc5b9697d859", "kernel": "translate_token_ids_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "e249fc5b9697d859", "kernel": "translate_token_ids_kernel"}
+{"event": "at", "step": "编译", "launch": "8889e266c30ccfbf", "kernel": "translate_token_ids_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "8889e266c30ccfbf", "kernel": "translate_token_ids_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "8889e266c30ccfbf", "kernel": "translate_token_ids_kernel"}
+{"event": "at", "step": "编译", "launch": "f7b96d1d2903fa72", "kernel": "translate_token_ids_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "f7b96d1d2903fa72", "kernel": "translate_token_ids_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "f7b96d1d2903fa72", "kernel": "translate_token_ids_kernel"}
+{"event": "at", "step": "编译", "launch": "e5b6f064fcb22f57", "kernel": "translate_token_ids_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "e5b6f064fcb22f57", "kernel": "translate_token_ids_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "e5b6f064fcb22f57", "kernel": "translate_token_ids_kernel"}
+{"event": "at", "step": "编译", "launch": "fd8430e8fdf58993", "kernel": "translate_token_ids_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "fd8430e8fdf58993", "kernel": "translate_token_ids_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "fd8430e8fdf58993", "kernel": "translate_token_ids_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_translate_token_ids_strided.py", "test": "TestTranslateTokenIdsStrided::test_a_column_slice_reads_the_same_ids_as_its_contiguous_copy", "outcome": "跑完", "why": null, "calls": 8, "new": 8, "launches": ["dca27711cda3bd7b", "33f199ca5e1d48a7", "e203b8c52e752144", "e249fc5b9697d859", "8889e266c30ccfbf", "f7b96d1d2903fa72", "e5b6f064fcb22f57", "fd8430e8fdf58993"], "tried": [], "sec": 1.9}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_translate_token_ids_strided.py", "test": "TestTranslateTokenIdsStrided::test_a_column_stride_above_one_is_honoured"}
+{"event": "at", "step": "编译", "launch": "5b5f943720b0332f", "kernel": "translate_token_ids_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "5b5f943720b0332f", "kernel": "translate_token_ids_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "5b5f943720b0332f", "kernel": "translate_token_ids_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_translate_token_ids_strided.py", "test": "TestTranslateTokenIdsStrided::test_a_column_stride_above_one_is_honoured", "outcome": "跑完", "why": null, "calls": 2, "new": 1, "launches": ["5b5f943720b0332f", "33f199ca5e1d48a7"], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_translate_token_ids_strided.py", "test": "TestTranslateTokenIdsStrided::test_out_takes_its_own_row_stride_and_leaves_its_neighbours_alone"}
+{"event": "at", "step": "编译", "launch": "4ca0d7310c4cc66f", "kernel": "translate_token_ids_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "4ca0d7310c4cc66f", "kernel": "translate_token_ids_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "4ca0d7310c4cc66f", "kernel": "translate_token_ids_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_translate_token_ids_strided.py", "test": "TestTranslateTokenIdsStrided::test_out_takes_its_own_row_stride_and_leaves_its_neighbours_alone", "outcome": "跑完", "why": null, "calls": 2, "new": 1, "launches": ["4ca0d7310c4cc66f", "f7b96d1d2903fa72"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_translate_token_ids_strided.py", "test": "TestTranslateTokenIdsStrided::test_the_cpu_reference_agrees_on_the_same_strided_input"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_translate_token_ids_strided.py", "test": "TestTranslateTokenIdsStrided::test_the_cpu_reference_agrees_on_the_same_strided_input", "outcome": "跑完", "why": null, "calls": 4, "new": 0, "launches": ["dca27711cda3bd7b", "e203b8c52e752144", "8889e266c30ccfbf", "e5b6f064fcb22f57"], "tried": [], "sec": 0.0}
+{"event": "file", "file": "test/registered/kernels/ops/memory/test_translate_token_ids_strided.py", "sec": 3.4, "rss_mb": 1056}

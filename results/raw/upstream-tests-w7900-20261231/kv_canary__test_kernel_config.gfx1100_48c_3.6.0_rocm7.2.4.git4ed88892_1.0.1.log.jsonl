@@ -1,0 +1,21 @@
+{"event": "begin", "file": "test/registered/kernels/ops/kv_canary/test_kernel_config.py", "test": "test_verify_byte_equal_across_repeated_launches_10x"}
+{"event": "test", "file": "test/registered/kernels/ops/kv_canary/test_kernel_config.py", "test": "test_verify_byte_equal_across_repeated_launches_10x", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 5.7}
+{"event": "begin", "file": "test/registered/kernels/ops/kv_canary/test_kernel_config.py", "test": "test_write_byte_equal_across_repeated_launches_10x"}
+{"event": "test", "file": "test/registered/kernels/ops/kv_canary/test_kernel_config.py", "test": "test_write_byte_equal_across_repeated_launches_10x", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 5.6}
+{"event": "begin", "file": "test/registered/kernels/ops/kv_canary/test_kernel_config.py", "test": "test_plan_byte_equal_across_repeated_launches_10x"}
+{"event": "at", "step": "编译", "launch": "22af8230d64d41bc", "kernel": "_plan_offsets_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "22af8230d64d41bc", "kernel": "_plan_offsets_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "22af8230d64d41bc", "kernel": "_plan_offsets_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/kv_canary/test_kernel_config.py", "test": "test_plan_byte_equal_across_repeated_launches_10x", "outcome": "跑完", "why": null, "calls": 10, "new": 1, "launches": ["22af8230d64d41bc"], "tried": [], "sec": 6.1}
+{"event": "begin", "file": "test/registered/kernels/ops/kv_canary/test_kernel_config.py", "test": "test_verify_multi_launch_100x_counter_linear"}
+{"event": "test", "file": "test/registered/kernels/ops/kv_canary/test_kernel_config.py", "test": "test_verify_multi_launch_100x_counter_linear", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/kv_canary/test_kernel_config.py", "test": "test_verify_check_disabled_byte_equal"}
+{"event": "test", "file": "test/registered/kernels/ops/kv_canary/test_kernel_config.py", "test": "test_verify_check_disabled_byte_equal", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 5.0}
+{"event": "begin", "file": "test/registered/kernels/ops/kv_canary/test_kernel_config.py", "test": "test_plan_per_req_present_or_absent[False]"}
+{"event": "at", "step": "编译", "launch": "e9c188ae570de9d3", "kernel": "_plan_offsets_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "e9c188ae570de9d3", "kernel": "_plan_offsets_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "e9c188ae570de9d3", "kernel": "_plan_offsets_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/kv_canary/test_kernel_config.py", "test": "test_plan_per_req_present_or_absent[False]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["e9c188ae570de9d3"], "tried": [], "sec": 0.4}
+{"event": "begin", "file": "test/registered/kernels/ops/kv_canary/test_kernel_config.py", "test": "test_plan_per_req_present_or_absent[True]"}
+{"event": "test", "file": "test/registered/kernels/ops/kv_canary/test_kernel_config.py", "test": "test_plan_per_req_present_or_absent[True]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["22af8230d64d41bc"], "tried": [], "sec": 0.0}
+{"event": "file", "file": "test/registered/kernels/ops/kv_canary/test_kernel_config.py", "sec": 25.1, "rss_mb": 1092}

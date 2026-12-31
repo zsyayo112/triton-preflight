@@ -1,0 +1,241 @@
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_masked_rows_and_group_tail[False-None-7168]"}
+{"event": "at", "step": "编译", "launch": "4c90f7d8133f6913", "kernel": "_fp8_per_token_quant_to_per_tensor_quant_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "4c90f7d8133f6913", "kernel": "_fp8_per_token_quant_to_per_tensor_quant_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "4c90f7d8133f6913", "kernel": "_fp8_per_token_quant_to_per_tensor_quant_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_masked_rows_and_group_tail[False-None-7168]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["4c90f7d8133f6913"], "tried": [], "sec": 1.2}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_masked_rows_and_group_tail[False-None-3584]"}
+{"event": "at", "step": "编译", "launch": "65ededceee73b5fd", "kernel": "_fp8_per_token_quant_to_per_tensor_quant_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "65ededceee73b5fd", "kernel": "_fp8_per_token_quant_to_per_tensor_quant_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "65ededceee73b5fd", "kernel": "_fp8_per_token_quant_to_per_tensor_quant_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_masked_rows_and_group_tail[False-None-3584]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["65ededceee73b5fd"], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_masked_rows_and_group_tail[False-None-1152]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_masked_rows_and_group_tail[False-None-1152]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["65ededceee73b5fd"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_masked_rows_and_group_tail[False-4-7168]"}
+{"event": "at", "step": "编译", "launch": "ab8adc1bc04ff25b", "kernel": "_fp8_per_token_quant_to_per_tensor_quant_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "ab8adc1bc04ff25b", "kernel": "_fp8_per_token_quant_to_per_tensor_quant_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "ab8adc1bc04ff25b", "kernel": "_fp8_per_token_quant_to_per_tensor_quant_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_masked_rows_and_group_tail[False-4-7168]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["ab8adc1bc04ff25b"], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_masked_rows_and_group_tail[False-4-3584]"}
+{"event": "at", "step": "编译", "launch": "46f8e3524b2a0f03", "kernel": "_fp8_per_token_quant_to_per_tensor_quant_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "46f8e3524b2a0f03", "kernel": "_fp8_per_token_quant_to_per_tensor_quant_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "46f8e3524b2a0f03", "kernel": "_fp8_per_token_quant_to_per_tensor_quant_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_masked_rows_and_group_tail[False-4-3584]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["46f8e3524b2a0f03"], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_masked_rows_and_group_tail[False-4-1152]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_masked_rows_and_group_tail[False-4-1152]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["46f8e3524b2a0f03"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_masked_rows_and_group_tail[False-64-7168]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_masked_rows_and_group_tail[False-64-7168]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["4c90f7d8133f6913"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_masked_rows_and_group_tail[False-64-3584]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_masked_rows_and_group_tail[False-64-3584]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["65ededceee73b5fd"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_masked_rows_and_group_tail[False-64-1152]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_masked_rows_and_group_tail[False-64-1152]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["65ededceee73b5fd"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_masked_rows_and_group_tail[True-None-7168]"}
+{"event": "at", "step": "编译", "launch": "b761ed95a8444bc0", "kernel": "_fp8_per_token_quant_to_per_tensor_quant_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "b761ed95a8444bc0", "kernel": "_fp8_per_token_quant_to_per_tensor_quant_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "b761ed95a8444bc0", "kernel": "_fp8_per_token_quant_to_per_tensor_quant_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_masked_rows_and_group_tail[True-None-7168]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["b761ed95a8444bc0"], "tried": [], "sec": 0.4}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_masked_rows_and_group_tail[True-None-3584]"}
+{"event": "at", "step": "编译", "launch": "c9c0654d6fb18ffa", "kernel": "_fp8_per_token_quant_to_per_tensor_quant_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "c9c0654d6fb18ffa", "kernel": "_fp8_per_token_quant_to_per_tensor_quant_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "c9c0654d6fb18ffa", "kernel": "_fp8_per_token_quant_to_per_tensor_quant_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_masked_rows_and_group_tail[True-None-3584]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["c9c0654d6fb18ffa"], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_masked_rows_and_group_tail[True-None-1152]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_masked_rows_and_group_tail[True-None-1152]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["c9c0654d6fb18ffa"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_masked_rows_and_group_tail[True-4-7168]"}
+{"event": "at", "step": "编译", "launch": "7ddc1ff52b24a39d", "kernel": "_fp8_per_token_quant_to_per_tensor_quant_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "7ddc1ff52b24a39d", "kernel": "_fp8_per_token_quant_to_per_tensor_quant_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "7ddc1ff52b24a39d", "kernel": "_fp8_per_token_quant_to_per_tensor_quant_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_masked_rows_and_group_tail[True-4-7168]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["7ddc1ff52b24a39d"], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_masked_rows_and_group_tail[True-4-3584]"}
+{"event": "at", "step": "编译", "launch": "4dd38997e4376388", "kernel": "_fp8_per_token_quant_to_per_tensor_quant_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "4dd38997e4376388", "kernel": "_fp8_per_token_quant_to_per_tensor_quant_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "4dd38997e4376388", "kernel": "_fp8_per_token_quant_to_per_tensor_quant_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_masked_rows_and_group_tail[True-4-3584]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["4dd38997e4376388"], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_masked_rows_and_group_tail[True-4-1152]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_masked_rows_and_group_tail[True-4-1152]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["4dd38997e4376388"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_masked_rows_and_group_tail[True-64-7168]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_masked_rows_and_group_tail[True-64-7168]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["b761ed95a8444bc0"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_masked_rows_and_group_tail[True-64-3584]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_masked_rows_and_group_tail[True-64-3584]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["c9c0654d6fb18ffa"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_masked_rows_and_group_tail[True-64-1152]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_masked_rows_and_group_tail[True-64-1152]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["c9c0654d6fb18ffa"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_many_experts[40-32]"}
+{"event": "at", "step": "编译", "launch": "63d83b01227eccd1", "kernel": "_fp8_per_token_quant_to_per_tensor_quant_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "63d83b01227eccd1", "kernel": "_fp8_per_token_quant_to_per_tensor_quant_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "63d83b01227eccd1", "kernel": "_fp8_per_token_quant_to_per_tensor_quant_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_many_experts[40-32]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["63d83b01227eccd1"], "tried": [], "sec": 0.4}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_many_experts[128-16]"}
+{"event": "at", "step": "编译", "launch": "8cef059171f29c46", "kernel": "_fp8_per_token_quant_to_per_tensor_quant_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "8cef059171f29c46", "kernel": "_fp8_per_token_quant_to_per_tensor_quant_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "8cef059171f29c46", "kernel": "_fp8_per_token_quant_to_per_tensor_quant_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_many_experts[128-16]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["8cef059171f29c46"], "tried": [], "sec": 0.6}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_every_launch_geometry_agrees[0-1-7168-1]"}
+{"event": "at", "step": "编译", "launch": "69a3917b53bb22e8", "kernel": "_fp8_per_token_quant_to_per_tensor_quant_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "69a3917b53bb22e8", "kernel": "_fp8_per_token_quant_to_per_tensor_quant_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "69a3917b53bb22e8", "kernel": "_fp8_per_token_quant_to_per_tensor_quant_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_every_launch_geometry_agrees[0-1-7168-1]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["69a3917b53bb22e8"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_every_launch_geometry_agrees[0-1-7168-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_every_launch_geometry_agrees[0-1-7168-8]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["b761ed95a8444bc0"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_every_launch_geometry_agrees[0-1-7168-16]"}
+{"event": "at", "step": "编译", "launch": "8416448db42a9852", "kernel": "_fp8_per_token_quant_to_per_tensor_quant_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "8416448db42a9852", "kernel": "_fp8_per_token_quant_to_per_tensor_quant_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "8416448db42a9852", "kernel": "_fp8_per_token_quant_to_per_tensor_quant_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_every_launch_geometry_agrees[0-1-7168-16]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["8416448db42a9852"], "tried": [], "sec": 0.3}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_every_launch_geometry_agrees[0-1-7168-32]"}
+{"event": "at", "step": "编译", "launch": "6c926f7d0ee7fc8a", "kernel": "_fp8_per_token_quant_to_per_tensor_quant_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "6c926f7d0ee7fc8a", "kernel": "_fp8_per_token_quant_to_per_tensor_quant_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "6c926f7d0ee7fc8a", "kernel": "_fp8_per_token_quant_to_per_tensor_quant_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_every_launch_geometry_agrees[0-1-7168-32]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["6c926f7d0ee7fc8a"], "tried": [], "sec": 0.5}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_every_launch_geometry_agrees[0-1-3584-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_every_launch_geometry_agrees[0-1-3584-1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["69a3917b53bb22e8"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_every_launch_geometry_agrees[0-1-3584-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_every_launch_geometry_agrees[0-1-3584-8]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["c9c0654d6fb18ffa"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_every_launch_geometry_agrees[0-1-3584-16]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_every_launch_geometry_agrees[0-1-3584-16]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["8416448db42a9852"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_every_launch_geometry_agrees[0-1-3584-32]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_every_launch_geometry_agrees[0-1-3584-32]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["6c926f7d0ee7fc8a"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_every_launch_geometry_agrees[0-4-7168-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_every_launch_geometry_agrees[0-4-7168-1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["69a3917b53bb22e8"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_every_launch_geometry_agrees[0-4-7168-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_every_launch_geometry_agrees[0-4-7168-8]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["b761ed95a8444bc0"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_every_launch_geometry_agrees[0-4-7168-16]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_every_launch_geometry_agrees[0-4-7168-16]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["8416448db42a9852"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_every_launch_geometry_agrees[0-4-7168-32]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_every_launch_geometry_agrees[0-4-7168-32]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["6c926f7d0ee7fc8a"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_every_launch_geometry_agrees[0-4-3584-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_every_launch_geometry_agrees[0-4-3584-1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["69a3917b53bb22e8"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_every_launch_geometry_agrees[0-4-3584-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_every_launch_geometry_agrees[0-4-3584-8]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["c9c0654d6fb18ffa"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_every_launch_geometry_agrees[0-4-3584-16]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_every_launch_geometry_agrees[0-4-3584-16]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["8416448db42a9852"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_every_launch_geometry_agrees[0-4-3584-32]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_every_launch_geometry_agrees[0-4-3584-32]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["6c926f7d0ee7fc8a"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_every_launch_geometry_agrees[0-32-7168-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_every_launch_geometry_agrees[0-32-7168-1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["69a3917b53bb22e8"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_every_launch_geometry_agrees[0-32-7168-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_every_launch_geometry_agrees[0-32-7168-8]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["b761ed95a8444bc0"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_every_launch_geometry_agrees[0-32-7168-16]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_every_launch_geometry_agrees[0-32-7168-16]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["8416448db42a9852"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_every_launch_geometry_agrees[0-32-7168-32]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_every_launch_geometry_agrees[0-32-7168-32]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["6c926f7d0ee7fc8a"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_every_launch_geometry_agrees[0-32-3584-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_every_launch_geometry_agrees[0-32-3584-1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["69a3917b53bb22e8"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_every_launch_geometry_agrees[0-32-3584-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_every_launch_geometry_agrees[0-32-3584-8]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["c9c0654d6fb18ffa"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_every_launch_geometry_agrees[0-32-3584-16]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_every_launch_geometry_agrees[0-32-3584-16]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["8416448db42a9852"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_every_launch_geometry_agrees[0-32-3584-32]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_every_launch_geometry_agrees[0-32-3584-32]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["6c926f7d0ee7fc8a"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_every_launch_geometry_agrees[4-1-7168-1]"}
+{"event": "at", "step": "编译", "launch": "1ba05ec00c49085a", "kernel": "_fp8_per_token_quant_to_per_tensor_quant_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "1ba05ec00c49085a", "kernel": "_fp8_per_token_quant_to_per_tensor_quant_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "1ba05ec00c49085a", "kernel": "_fp8_per_token_quant_to_per_tensor_quant_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_every_launch_geometry_agrees[4-1-7168-1]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["1ba05ec00c49085a"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_every_launch_geometry_agrees[4-1-7168-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_every_launch_geometry_agrees[4-1-7168-8]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["7ddc1ff52b24a39d"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_every_launch_geometry_agrees[4-1-7168-16]"}
+{"event": "at", "step": "编译", "launch": "bcaddb6dc37a139e", "kernel": "_fp8_per_token_quant_to_per_tensor_quant_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "bcaddb6dc37a139e", "kernel": "_fp8_per_token_quant_to_per_tensor_quant_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "bcaddb6dc37a139e", "kernel": "_fp8_per_token_quant_to_per_tensor_quant_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_every_launch_geometry_agrees[4-1-7168-16]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["bcaddb6dc37a139e"], "tried": [], "sec": 0.4}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_every_launch_geometry_agrees[4-1-7168-32]"}
+{"event": "at", "step": "编译", "launch": "269cce584a1a257e", "kernel": "_fp8_per_token_quant_to_per_tensor_quant_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "269cce584a1a257e", "kernel": "_fp8_per_token_quant_to_per_tensor_quant_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "269cce584a1a257e", "kernel": "_fp8_per_token_quant_to_per_tensor_quant_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_every_launch_geometry_agrees[4-1-7168-32]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["269cce584a1a257e"], "tried": [], "sec": 0.6}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_every_launch_geometry_agrees[4-1-3584-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_every_launch_geometry_agrees[4-1-3584-1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["1ba05ec00c49085a"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_every_launch_geometry_agrees[4-1-3584-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_every_launch_geometry_agrees[4-1-3584-8]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["4dd38997e4376388"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_every_launch_geometry_agrees[4-1-3584-16]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_every_launch_geometry_agrees[4-1-3584-16]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["bcaddb6dc37a139e"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_every_launch_geometry_agrees[4-1-3584-32]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_every_launch_geometry_agrees[4-1-3584-32]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["269cce584a1a257e"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_every_launch_geometry_agrees[4-4-7168-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_every_launch_geometry_agrees[4-4-7168-1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["1ba05ec00c49085a"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_every_launch_geometry_agrees[4-4-7168-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_every_launch_geometry_agrees[4-4-7168-8]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["7ddc1ff52b24a39d"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_every_launch_geometry_agrees[4-4-7168-16]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_every_launch_geometry_agrees[4-4-7168-16]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["bcaddb6dc37a139e"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_every_launch_geometry_agrees[4-4-7168-32]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_every_launch_geometry_agrees[4-4-7168-32]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["269cce584a1a257e"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_every_launch_geometry_agrees[4-4-3584-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_every_launch_geometry_agrees[4-4-3584-1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["1ba05ec00c49085a"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_every_launch_geometry_agrees[4-4-3584-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_every_launch_geometry_agrees[4-4-3584-8]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["4dd38997e4376388"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_every_launch_geometry_agrees[4-4-3584-16]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_every_launch_geometry_agrees[4-4-3584-16]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["bcaddb6dc37a139e"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_every_launch_geometry_agrees[4-4-3584-32]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_every_launch_geometry_agrees[4-4-3584-32]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["269cce584a1a257e"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_every_launch_geometry_agrees[4-32-7168-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_every_launch_geometry_agrees[4-32-7168-1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["1ba05ec00c49085a"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_every_launch_geometry_agrees[4-32-7168-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_every_launch_geometry_agrees[4-32-7168-8]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["7ddc1ff52b24a39d"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_every_launch_geometry_agrees[4-32-7168-16]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_every_launch_geometry_agrees[4-32-7168-16]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["bcaddb6dc37a139e"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_every_launch_geometry_agrees[4-32-7168-32]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_every_launch_geometry_agrees[4-32-7168-32]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["269cce584a1a257e"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_every_launch_geometry_agrees[4-32-3584-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_every_launch_geometry_agrees[4-32-3584-1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["1ba05ec00c49085a"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_every_launch_geometry_agrees[4-32-3584-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_every_launch_geometry_agrees[4-32-3584-8]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["4dd38997e4376388"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_every_launch_geometry_agrees[4-32-3584-16]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_every_launch_geometry_agrees[4-32-3584-16]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["bcaddb6dc37a139e"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_every_launch_geometry_agrees[4-32-3584-32]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_every_launch_geometry_agrees[4-32-3584-32]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["269cce584a1a257e"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_every_launch_geometry_agrees[48-1-7168-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_every_launch_geometry_agrees[48-1-7168-1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["69a3917b53bb22e8"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_every_launch_geometry_agrees[48-1-7168-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_every_launch_geometry_agrees[48-1-7168-8]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["b761ed95a8444bc0"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_every_launch_geometry_agrees[48-1-7168-16]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_every_launch_geometry_agrees[48-1-7168-16]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["8416448db42a9852"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_every_launch_geometry_agrees[48-1-7168-32]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_every_launch_geometry_agrees[48-1-7168-32]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["6c926f7d0ee7fc8a"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_every_launch_geometry_agrees[48-1-3584-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_every_launch_geometry_agrees[48-1-3584-1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["69a3917b53bb22e8"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_every_launch_geometry_agrees[48-1-3584-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_every_launch_geometry_agrees[48-1-3584-8]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["c9c0654d6fb18ffa"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_every_launch_geometry_agrees[48-1-3584-16]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_every_launch_geometry_agrees[48-1-3584-16]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["8416448db42a9852"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_every_launch_geometry_agrees[48-1-3584-32]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_every_launch_geometry_agrees[48-1-3584-32]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["6c926f7d0ee7fc8a"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_every_launch_geometry_agrees[48-4-7168-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_every_launch_geometry_agrees[48-4-7168-1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["69a3917b53bb22e8"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_every_launch_geometry_agrees[48-4-7168-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_every_launch_geometry_agrees[48-4-7168-8]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["b761ed95a8444bc0"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_every_launch_geometry_agrees[48-4-7168-16]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_every_launch_geometry_agrees[48-4-7168-16]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["8416448db42a9852"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_every_launch_geometry_agrees[48-4-7168-32]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_every_launch_geometry_agrees[48-4-7168-32]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["6c926f7d0ee7fc8a"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_every_launch_geometry_agrees[48-4-3584-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_every_launch_geometry_agrees[48-4-3584-1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["69a3917b53bb22e8"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_every_launch_geometry_agrees[48-4-3584-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_every_launch_geometry_agrees[48-4-3584-8]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["c9c0654d6fb18ffa"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_every_launch_geometry_agrees[48-4-3584-16]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_every_launch_geometry_agrees[48-4-3584-16]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["8416448db42a9852"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_every_launch_geometry_agrees[48-4-3584-32]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_every_launch_geometry_agrees[48-4-3584-32]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["6c926f7d0ee7fc8a"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_every_launch_geometry_agrees[48-32-7168-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_every_launch_geometry_agrees[48-32-7168-1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["69a3917b53bb22e8"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_every_launch_geometry_agrees[48-32-7168-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_every_launch_geometry_agrees[48-32-7168-8]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["b761ed95a8444bc0"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_every_launch_geometry_agrees[48-32-7168-16]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_every_launch_geometry_agrees[48-32-7168-16]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["8416448db42a9852"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_every_launch_geometry_agrees[48-32-7168-32]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_every_launch_geometry_agrees[48-32-7168-32]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["6c926f7d0ee7fc8a"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_every_launch_geometry_agrees[48-32-3584-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_every_launch_geometry_agrees[48-32-3584-1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["69a3917b53bb22e8"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_every_launch_geometry_agrees[48-32-3584-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_every_launch_geometry_agrees[48-32-3584-8]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["c9c0654d6fb18ffa"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_every_launch_geometry_agrees[48-32-3584-16]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_every_launch_geometry_agrees[48-32-3584-16]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["8416448db42a9852"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_every_launch_geometry_agrees[48-32-3584-32]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_every_launch_geometry_agrees[48-32-3584-32]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["6c926f7d0ee7fc8a"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_experts_with_no_rows_are_skipped[masked0]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_experts_with_no_rows_are_skipped[masked0]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["4dd38997e4376388"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_experts_with_no_rows_are_skipped[masked1]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_experts_with_no_rows_are_skipped[masked1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["4dd38997e4376388"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_experts_with_no_rows_are_skipped[masked2]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_experts_with_no_rows_are_skipped[masked2]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["4dd38997e4376388"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_experts_with_no_rows_are_skipped[masked3]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "test": "test_experts_with_no_rows_are_skipped[masked3]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["4dd38997e4376388"], "tried": [], "sec": 0.0}
+{"event": "file", "file": "test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py", "sec": 8.4, "rss_mb": 999}

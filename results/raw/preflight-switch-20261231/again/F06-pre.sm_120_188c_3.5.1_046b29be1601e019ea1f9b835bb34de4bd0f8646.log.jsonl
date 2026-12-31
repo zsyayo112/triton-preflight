@@ -1,0 +1,5 @@
+{"event": "begin", "file": "F06.py", "test": "test_extend_attention[head256]"}
+{"event": "test", "file": "F06.py", "test": "test_extend_attention[head256]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["5d45b5980220c6e1", "9fc18465b36c61a8"], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "F06.py", "test": "test_extend_attention[mla]"}
+{"event": "test", "file": "F06.py", "test": "test_extend_attention[mla]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["cf1745a410b1e7c4", "37d6dee8af1b1b40"], "tried": [], "sec": 7.3}
+{"event": "file", "file": "F06.py", "sec": 12.0, "rss_mb": 739}

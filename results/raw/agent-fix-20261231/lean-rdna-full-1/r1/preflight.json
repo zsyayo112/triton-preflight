@@ -1,0 +1,812 @@
+[
+ {
+  "gpu": "gfx1201",
+  "triton": "3.9.0",
+  "case": "fp16:28x4:int32",
+  "launches": [
+   {
+    "kernel": "_lean_attention_decode_kernel",
+    "consts": {
+     "kv_group_num": 7,
+     "NUM_HEAD_BLOCKS": 1,
+     "ROWS_PER_XCD": 4,
+     "BLOCK_DMODEL": 128,
+     "BLOCK_DPE": 0,
+     "BLOCK_DV": 128,
+     "BLOCK_M": 16,
+     "BLOCK_N": 64,
+     "PAGE_SIZE": 1,
+     "XCD_REMAP": false,
+     "NUM_XCDS": 1,
+     "batch_size": 16,
+     "total_programs": 32,
+     "num_query_heads": 28,
+     "num_rows": 4,
+     "xcd_programs": 32,
+     "Lk": 128,
+     "Lv": 128
+    },
+    "opts": {
+     "num_warps": 4,
+     "num_stages": 2
+    },
+    "shared": 32768,
+    "margin": 32768,
+    "verdict": "起得来",
+    "vgpr_spill": 21,
+    "sgpr_spill": 13,
+    "matmul": [
+     "v_wmma_f32_16x16x16_f16"
+    ],
+    "insts": 3364
+   }
+  ],
+  "shared": 32768,
+  "limit": 65536,
+  "margin": 32768,
+  "why": null,
+  "tried": [
+   [
+    2,
+    32768
+   ]
+  ],
+  "verdict": "起得来"
+ },
+ {
+  "gpu": "gfx1201",
+  "triton": "3.9.0",
+  "case": "fp16:16x8:int32",
+  "launches": [
+   {
+    "kernel": "_lean_attention_decode_kernel",
+    "consts": {
+     "kv_group_num": 2,
+     "NUM_HEAD_BLOCKS": 1,
+     "ROWS_PER_XCD": 1,
+     "BLOCK_DMODEL": 128,
+     "BLOCK_DPE": 0,
+     "BLOCK_DV": 128,
+     "BLOCK_M": 16,
+     "BLOCK_N": 64,
+     "PAGE_SIZE": 1,
+     "XCD_REMAP": true,
+     "NUM_XCDS": 8,
+     "batch_size": 16,
+     "total_programs": 32,
+     "num_query_heads": 16,
+     "num_rows": 8,
+     "xcd_programs": 4,
+     "Lk": 128,
+     "Lv": 128
+    },
+    "opts": {
+     "num_warps": 4,
+     "num_stages": 2
+    },
+    "shared": 32768,
+    "margin": 32768,
+    "verdict": "起得来",
+    "vgpr_spill": 21,
+    "sgpr_spill": 16,
+    "matmul": [
+     "v_wmma_f32_16x16x16_f16"
+    ],
+    "insts": 3383
+   }
+  ],
+  "shared": 32768,
+  "limit": 65536,
+  "margin": 32768,
+  "why": null,
+  "tried": [
+   [
+    2,
+    32768
+   ]
+  ],
+  "verdict": "起得来"
+ },
+ {
+  "gpu": "gfx1201",
+  "triton": "3.9.0",
+  "case": "bf16:16x8:int64",
+  "launches": [
+   {
+    "kernel": "_lean_attention_decode_kernel",
+    "consts": {
+     "kv_group_num": 2,
+     "NUM_HEAD_BLOCKS": 1,
+     "ROWS_PER_XCD": 1,
+     "BLOCK_DMODEL": 128,
+     "BLOCK_DPE": 0,
+     "BLOCK_DV": 128,
+     "BLOCK_M": 16,
+     "BLOCK_N": 64,
+     "PAGE_SIZE": 1,
+     "XCD_REMAP": true,
+     "NUM_XCDS": 8,
+     "batch_size": 16,
+     "total_programs": 32,
+     "num_query_heads": 16,
+     "num_rows": 8,
+     "xcd_programs": 4,
+     "Lk": 128,
+     "Lv": 128
+    },
+    "opts": {
+     "num_warps": 4,
+     "num_stages": 2
+    },
+    "shared": 32768,
+    "margin": 32768,
+    "verdict": "起得来",
+    "vgpr_spill": 19,
+    "sgpr_spill": 16,
+    "matmul": [
+     "v_wmma_f32_16x16x16_bf16"
+    ],
+    "insts": 3862
+   }
+  ],
+  "shared": 32768,
+  "limit": 65536,
+  "margin": 32768,
+  "why": null,
+  "tried": [
+   [
+    2,
+    32768
+   ]
+  ],
+  "verdict": "起得来"
+ },
+ {
+  "gpu": "gfx1100",
+  "triton": "3.6.0",
+  "case": "fp16:28x4:int32",
+  "launches": [
+   {
+    "kernel": "_lean_attention_decode_kernel",
+    "consts": {
+     "kv_group_num": 7,
+     "NUM_HEAD_BLOCKS": 1,
+     "ROWS_PER_XCD": 4,
+     "BLOCK_DMODEL": 128,
+     "BLOCK_DPE": 0,
+     "BLOCK_DV": 128,
+     "BLOCK_M": 16,
+     "BLOCK_N": 64,
+     "PAGE_SIZE": 1,
+     "XCD_REMAP": false,
+     "NUM_XCDS": 1,
+     "batch_size": 16,
+     "total_programs": 48,
+     "num_query_heads": 28,
+     "num_rows": 4,
+     "xcd_programs": 48,
+     "Lk": 128,
+     "Lv": 128
+    },
+    "opts": {
+     "num_warps": 4,
+     "num_stages": 2
+    },
+    "shared": 32768,
+    "margin": 32768,
+    "verdict": "起得来",
+    "vgpr_spill": 24,
+    "sgpr_spill": 27,
+    "matmul": [
+     "v_wmma_f32_16x16x16_f16"
+    ],
+    "insts": 3970
+   }
+  ],
+  "shared": 32768,
+  "limit": 65536,
+  "margin": 32768,
+  "why": null,
+  "tried": [
+   [
+    2,
+    32768
+   ]
+  ],
+  "verdict": "起得来"
+ },
+ {
+  "gpu": "gfx1100",
+  "triton": "3.6.0",
+  "case": "fp16:16x8:int32",
+  "launches": [
+   {
+    "kernel": "_lean_attention_decode_kernel",
+    "consts": {
+     "kv_group_num": 2,
+     "NUM_HEAD_BLOCKS": 1,
+     "ROWS_PER_XCD": 1,
+     "BLOCK_DMODEL": 128,
+     "BLOCK_DPE": 0,
+     "BLOCK_DV": 128,
+     "BLOCK_M": 16,
+     "BLOCK_N": 64,
+     "PAGE_SIZE": 1,
+     "XCD_REMAP": true,
+     "NUM_XCDS": 8,
+     "batch_size": 16,
+     "total_programs": 48,
+     "num_query_heads": 16,
+     "num_rows": 8,
+     "xcd_programs": 6,
+     "Lk": 128,
+     "Lv": 128
+    },
+    "opts": {
+     "num_warps": 4,
+     "num_stages": 2
+    },
+    "shared": 32768,
+    "margin": 32768,
+    "verdict": "起得来",
+    "vgpr_spill": 24,
+    "sgpr_spill": 29,
+    "matmul": [
+     "v_wmma_f32_16x16x16_f16"
+    ],
+    "insts": 4015
+   }
+  ],
+  "shared": 32768,
+  "limit": 65536,
+  "margin": 32768,
+  "why": null,
+  "tried": [
+   [
+    2,
+    32768
+   ]
+  ],
+  "verdict": "起得来"
+ },
+ {
+  "gpu": "gfx1100",
+  "triton": "3.6.0",
+  "case": "bf16:16x8:int64",
+  "launches": [
+   {
+    "kernel": "_lean_attention_decode_kernel",
+    "consts": {
+     "kv_group_num": 2,
+     "NUM_HEAD_BLOCKS": 1,
+     "ROWS_PER_XCD": 1,
+     "BLOCK_DMODEL": 128,
+     "BLOCK_DPE": 0,
+     "BLOCK_DV": 128,
+     "BLOCK_M": 16,
+     "BLOCK_N": 64,
+     "PAGE_SIZE": 1,
+     "XCD_REMAP": true,
+     "NUM_XCDS": 8,
+     "batch_size": 16,
+     "total_programs": 48,
+     "num_query_heads": 16,
+     "num_rows": 8,
+     "xcd_programs": 6,
+     "Lk": 128,
+     "Lv": 128
+    },
+    "opts": {
+     "num_warps": 4,
+     "num_stages": 2
+    },
+    "shared": 32768,
+    "margin": 32768,
+    "verdict": "起得来",
+    "vgpr_spill": 24,
+    "sgpr_spill": 29,
+    "matmul": [
+     "v_wmma_f32_16x16x16_bf16"
+    ],
+    "insts": 4554
+   }
+  ],
+  "shared": 32768,
+  "limit": 65536,
+  "margin": 32768,
+  "why": null,
+  "tried": [
+   [
+    2,
+    32768
+   ]
+  ],
+  "verdict": "起得来"
+ },
+ {
+  "gpu": "gfx1151",
+  "triton": "3.9.0",
+  "case": "fp16:28x4:int32",
+  "launches": [
+   {
+    "kernel": "_lean_attention_decode_kernel",
+    "consts": {
+     "kv_group_num": 7,
+     "NUM_HEAD_BLOCKS": 1,
+     "ROWS_PER_XCD": 4,
+     "BLOCK_DMODEL": 128,
+     "BLOCK_DPE": 0,
+     "BLOCK_DV": 128,
+     "BLOCK_M": 16,
+     "BLOCK_N": 64,
+     "PAGE_SIZE": 1,
+     "XCD_REMAP": false,
+     "NUM_XCDS": 1,
+     "batch_size": 16,
+     "total_programs": 20,
+     "num_query_heads": 28,
+     "num_rows": 4,
+     "xcd_programs": 20,
+     "Lk": 128,
+     "Lv": 128
+    },
+    "opts": {
+     "num_warps": 4,
+     "num_stages": 2
+    },
+    "shared": 32768,
+    "margin": 32768,
+    "verdict": "起得来",
+    "vgpr_spill": 160,
+    "sgpr_spill": 7,
+    "matmul": [
+     "v_wmma_f32_16x16x16_f16"
+    ],
+    "insts": 4459
+   }
+  ],
+  "shared": 32768,
+  "limit": 65536,
+  "margin": 32768,
+  "why": null,
+  "tried": [
+   [
+    2,
+    32768
+   ]
+  ],
+  "verdict": "起得来"
+ },
+ {
+  "gpu": "gfx1151",
+  "triton": "3.9.0",
+  "case": "fp16:16x8:int32",
+  "launches": [
+   {
+    "kernel": "_lean_attention_decode_kernel",
+    "consts": {
+     "kv_group_num": 2,
+     "NUM_HEAD_BLOCKS": 1,
+     "ROWS_PER_XCD": 1,
+     "BLOCK_DMODEL": 128,
+     "BLOCK_DPE": 0,
+     "BLOCK_DV": 128,
+     "BLOCK_M": 16,
+     "BLOCK_N": 64,
+     "PAGE_SIZE": 1,
+     "XCD_REMAP": true,
+     "NUM_XCDS": 8,
+     "batch_size": 16,
+     "total_programs": 16,
+     "num_query_heads": 16,
+     "num_rows": 8,
+     "xcd_programs": 2,
+     "Lk": 128,
+     "Lv": 128
+    },
+    "opts": {
+     "num_warps": 4,
+     "num_stages": 2
+    },
+    "shared": 32768,
+    "margin": 32768,
+    "verdict": "起得来",
+    "vgpr_spill": 160,
+    "sgpr_spill": 10,
+    "matmul": [
+     "v_wmma_f32_16x16x16_f16"
+    ],
+    "insts": 4478
+   }
+  ],
+  "shared": 32768,
+  "limit": 65536,
+  "margin": 32768,
+  "why": null,
+  "tried": [
+   [
+    2,
+    32768
+   ]
+  ],
+  "verdict": "起得来"
+ },
+ {
+  "gpu": "gfx1151",
+  "triton": "3.9.0",
+  "case": "bf16:16x8:int64",
+  "launches": [
+   {
+    "kernel": "_lean_attention_decode_kernel",
+    "consts": {
+     "kv_group_num": 2,
+     "NUM_HEAD_BLOCKS": 1,
+     "ROWS_PER_XCD": 1,
+     "BLOCK_DMODEL": 128,
+     "BLOCK_DPE": 0,
+     "BLOCK_DV": 128,
+     "BLOCK_M": 16,
+     "BLOCK_N": 64,
+     "PAGE_SIZE": 1,
+     "XCD_REMAP": true,
+     "NUM_XCDS": 8,
+     "batch_size": 16,
+     "total_programs": 16,
+     "num_query_heads": 16,
+     "num_rows": 8,
+     "xcd_programs": 2,
+     "Lk": 128,
+     "Lv": 128
+    },
+    "opts": {
+     "num_warps": 4,
+     "num_stages": 2
+    },
+    "shared": 32768,
+    "margin": 32768,
+    "verdict": "起得来",
+    "vgpr_spill": 152,
+    "sgpr_spill": 10,
+    "matmul": [
+     "v_wmma_f32_16x16x16_bf16"
+    ],
+    "insts": 4913
+   }
+  ],
+  "shared": 32768,
+  "limit": 65536,
+  "margin": 32768,
+  "why": null,
+  "tried": [
+   [
+    2,
+    32768
+   ]
+  ],
+  "verdict": "起得来"
+ },
+ {
+  "gpu": "gfx942",
+  "triton": "3.9.0",
+  "case": "fp16:28x4:int32",
+  "launches": [
+   {
+    "kernel": "_lean_attention_decode_kernel",
+    "consts": {
+     "kv_group_num": 7,
+     "NUM_HEAD_BLOCKS": 1,
+     "ROWS_PER_XCD": 4,
+     "BLOCK_DMODEL": 128,
+     "BLOCK_DPE": 0,
+     "BLOCK_DV": 128,
+     "BLOCK_M": 16,
+     "BLOCK_N": 128,
+     "PAGE_SIZE": 1,
+     "XCD_REMAP": false,
+     "NUM_XCDS": 1,
+     "batch_size": 16,
+     "total_programs": 304,
+     "num_query_heads": 28,
+     "num_rows": 4,
+     "xcd_programs": 304,
+     "Lk": 128,
+     "Lv": 128
+    },
+    "opts": {
+     "num_warps": 4,
+     "num_stages": 2
+    },
+    "shared": 65536,
+    "margin": 0,
+    "verdict": "压线",
+    "vgpr_spill": 0,
+    "sgpr_spill": 65,
+    "matmul": [
+     "v_mfma_f32_16x16x16_f16"
+    ],
+    "insts": 3305
+   }
+  ],
+  "shared": 65536,
+  "limit": 65536,
+  "margin": 0,
+  "why": null,
+  "tried": [
+   [
+    2,
+    65536
+   ]
+  ],
+  "verdict": "压线"
+ },
+ {
+  "gpu": "gfx942",
+  "triton": "3.9.0",
+  "case": "fp16:16x8:int32",
+  "launches": [
+   {
+    "kernel": "_lean_attention_decode_kernel",
+    "consts": {
+     "kv_group_num": 2,
+     "NUM_HEAD_BLOCKS": 1,
+     "ROWS_PER_XCD": 1,
+     "BLOCK_DMODEL": 128,
+     "BLOCK_DPE": 0,
+     "BLOCK_DV": 128,
+     "BLOCK_M": 16,
+     "BLOCK_N": 128,
+     "PAGE_SIZE": 1,
+     "XCD_REMAP": true,
+     "NUM_XCDS": 8,
+     "batch_size": 16,
+     "total_programs": 304,
+     "num_query_heads": 16,
+     "num_rows": 8,
+     "xcd_programs": 38,
+     "Lk": 128,
+     "Lv": 128
+    },
+    "opts": {
+     "num_warps": 4,
+     "num_stages": 2
+    },
+    "shared": 65536,
+    "margin": 0,
+    "verdict": "压线",
+    "vgpr_spill": 0,
+    "sgpr_spill": 70,
+    "matmul": [
+     "v_mfma_f32_16x16x16_f16"
+    ],
+    "insts": 3312
+   }
+  ],
+  "shared": 65536,
+  "limit": 65536,
+  "margin": 0,
+  "why": null,
+  "tried": [
+   [
+    2,
+    65536
+   ]
+  ],
+  "verdict": "压线"
+ },
+ {
+  "gpu": "gfx942",
+  "triton": "3.9.0",
+  "case": "bf16:16x8:int64",
+  "launches": [
+   {
+    "kernel": "_lean_attention_decode_kernel",
+    "consts": {
+     "kv_group_num": 2,
+     "NUM_HEAD_BLOCKS": 1,
+     "ROWS_PER_XCD": 1,
+     "BLOCK_DMODEL": 128,
+     "BLOCK_DPE": 0,
+     "BLOCK_DV": 128,
+     "BLOCK_M": 16,
+     "BLOCK_N": 128,
+     "PAGE_SIZE": 1,
+     "XCD_REMAP": true,
+     "NUM_XCDS": 8,
+     "batch_size": 16,
+     "total_programs": 304,
+     "num_query_heads": 16,
+     "num_rows": 8,
+     "xcd_programs": 38,
+     "Lk": 128,
+     "Lv": 128
+    },
+    "opts": {
+     "num_warps": 4,
+     "num_stages": 2
+    },
+    "shared": 65536,
+    "margin": 0,
+    "verdict": "压线",
+    "vgpr_spill": 0,
+    "sgpr_spill": 67,
+    "matmul": [
+     "v_mfma_f32_16x16x16_bf16"
+    ],
+    "insts": 3586
+   }
+  ],
+  "shared": 65536,
+  "limit": 65536,
+  "margin": 0,
+  "why": null,
+  "tried": [
+   [
+    2,
+    65536
+   ]
+  ],
+  "verdict": "压线"
+ },
+ {
+  "gpu": "gfx950",
+  "triton": "3.9.0",
+  "case": "fp16:28x4:int32",
+  "launches": [
+   {
+    "kernel": "_lean_attention_decode_kernel",
+    "consts": {
+     "kv_group_num": 7,
+     "NUM_HEAD_BLOCKS": 1,
+     "ROWS_PER_XCD": 4,
+     "BLOCK_DMODEL": 128,
+     "BLOCK_DPE": 0,
+     "BLOCK_DV": 128,
+     "BLOCK_M": 16,
+     "BLOCK_N": 128,
+     "PAGE_SIZE": 1,
+     "XCD_REMAP": false,
+     "NUM_XCDS": 1,
+     "batch_size": 16,
+     "total_programs": 256,
+     "num_query_heads": 28,
+     "num_rows": 4,
+     "xcd_programs": 256,
+     "Lk": 128,
+     "Lv": 128
+    },
+    "opts": {
+     "num_warps": 4,
+     "num_stages": 2
+    },
+    "shared": 135104,
+    "margin": 28736,
+    "verdict": "起得来",
+    "vgpr_spill": 0,
+    "sgpr_spill": 73,
+    "matmul": [
+     "v_mfma_f32_16x16x32_f16"
+    ],
+    "insts": 2761
+   }
+  ],
+  "shared": 135104,
+  "limit": 163840,
+  "margin": 28736,
+  "why": null,
+  "tried": [
+   [
+    2,
+    135104
+   ]
+  ],
+  "verdict": "起得来"
+ },
+ {
+  "gpu": "gfx950",
+  "triton": "3.9.0",
+  "case": "fp16:16x8:int32",
+  "launches": [
+   {
+    "kernel": "_lean_attention_decode_kernel",
+    "consts": {
+     "kv_group_num": 2,
+     "NUM_HEAD_BLOCKS": 1,
+     "ROWS_PER_XCD": 1,
+     "BLOCK_DMODEL": 128,
+     "BLOCK_DPE": 0,
+     "BLOCK_DV": 128,
+     "BLOCK_M": 16,
+     "BLOCK_N": 128,
+     "PAGE_SIZE": 1,
+     "XCD_REMAP": true,
+     "NUM_XCDS": 8,
+     "batch_size": 16,
+     "total_programs": 256,
+     "num_query_heads": 16,
+     "num_rows": 8,
+     "xcd_programs": 32,
+     "Lk": 128,
+     "Lv": 128
+    },
+    "opts": {
+     "num_warps": 4,
+     "num_stages": 2
+    },
+    "shared": 135104,
+    "margin": 28736,
+    "verdict": "起得来",
+    "vgpr_spill": 0,
+    "sgpr_spill": 80,
+    "matmul": [
+     "v_mfma_f32_16x16x32_f16"
+    ],
+    "insts": 2782
+   }
+  ],
+  "shared": 135104,
+  "limit": 163840,
+  "margin": 28736,
+  "why": null,
+  "tried": [
+   [
+    2,
+    135104
+   ]
+  ],
+  "verdict": "起得来"
+ },
+ {
+  "gpu": "gfx950",
+  "triton": "3.9.0",
+  "case": "bf16:16x8:int64",
+  "launches": [
+   {
+    "kernel": "_lean_attention_decode_kernel",
+    "consts": {
+     "kv_group_num": 2,
+     "NUM_HEAD_BLOCKS": 1,
+     "ROWS_PER_XCD": 1,
+     "BLOCK_DMODEL": 128,
+     "BLOCK_DPE": 0,
+     "BLOCK_DV": 128,
+     "BLOCK_M": 16,
+     "BLOCK_N": 128,
+     "PAGE_SIZE": 1,
+     "XCD_REMAP": true,
+     "NUM_XCDS": 8,
+     "batch_size": 16,
+     "total_programs": 256,
+     "num_query_heads": 16,
+     "num_rows": 8,
+     "xcd_programs": 32,
+     "Lk": 128,
+     "Lv": 128
+    },
+    "opts": {
+     "num_warps": 4,
+     "num_stages": 2
+    },
+    "shared": 135104,
+    "margin": 28736,
+    "verdict": "起得来",
+    "vgpr_spill": 0,
+    "sgpr_spill": 80,
+    "matmul": [
+     "v_mfma_f32_16x16x32_bf16"
+    ],
+    "insts": 2778
+   }
+  ],
+  "shared": 135104,
+  "limit": 163840,
+  "margin": 28736,
+  "why": null,
+  "tried": [
+   [
+    2,
+    135104
+   ]
+  ],
+  "verdict": "起得来"
+ }
+]

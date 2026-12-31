@@ -1,0 +1,137 @@
+{"event": "begin", "file": "test/registered/kernels/ops/embeddings/test_engram_gather.py", "test": "test_engram_gather_decodes_packed_mxfp4_bit_exactly"}
+{"event": "at", "step": "编译", "launch": "173e11f15aa646b0", "kernel": "_engram_gather_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "173e11f15aa646b0", "kernel": "_engram_gather_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "173e11f15aa646b0", "kernel": "_engram_gather_kernel"}
+{"event": "at", "step": "编译", "launch": "2d52a374c4bbe100", "kernel": "_engram_gather_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "2d52a374c4bbe100", "kernel": "_engram_gather_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "2d52a374c4bbe100", "kernel": "_engram_gather_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/embeddings/test_engram_gather.py", "test": "test_engram_gather_decodes_packed_mxfp4_bit_exactly", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["173e11f15aa646b0", "2d52a374c4bbe100"], "tried": [], "sec": 1.5}
+{"event": "begin", "file": "test/registered/kernels/ops/embeddings/test_engram_gather.py", "test": "test_engram_gather_peer_decodes_packed_mxfp4"}
+{"event": "at", "step": "编译", "launch": "ced311a7ff326df6", "kernel": "_engram_gather_peer_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "ced311a7ff326df6", "kernel": "_engram_gather_peer_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "ced311a7ff326df6", "kernel": "_engram_gather_peer_kernel"}
+{"event": "at", "step": "编译", "launch": "63fdc0974e10d3c6", "kernel": "_engram_gather_peer_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "63fdc0974e10d3c6", "kernel": "_engram_gather_peer_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "63fdc0974e10d3c6", "kernel": "_engram_gather_peer_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/embeddings/test_engram_gather.py", "test": "test_engram_gather_peer_decodes_packed_mxfp4", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["ced311a7ff326df6", "63fdc0974e10d3c6"], "tried": [], "sec": 0.5}
+{"event": "begin", "file": "test/registered/kernels/ops/embeddings/test_engram_gather.py", "test": "test_engram_gather_rows_per_program_bit_exact[False-False-2]"}
+{"event": "at", "step": "编译", "launch": "9d588684e2f777ff", "kernel": "_engram_gather_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "9d588684e2f777ff", "kernel": "_engram_gather_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "9d588684e2f777ff", "kernel": "_engram_gather_kernel"}
+{"event": "at", "step": "编译", "launch": "0dc520bbaf077cee", "kernel": "_engram_gather_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "0dc520bbaf077cee", "kernel": "_engram_gather_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "0dc520bbaf077cee", "kernel": "_engram_gather_kernel"}
+{"event": "at", "step": "编译", "launch": "cff38fc7b5a5e0a2", "kernel": "_engram_gather_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "cff38fc7b5a5e0a2", "kernel": "_engram_gather_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "cff38fc7b5a5e0a2", "kernel": "_engram_gather_kernel"}
+{"event": "at", "step": "编译", "launch": "9361ade96fc87939", "kernel": "_engram_gather_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "9361ade96fc87939", "kernel": "_engram_gather_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "9361ade96fc87939", "kernel": "_engram_gather_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/embeddings/test_engram_gather.py", "test": "test_engram_gather_rows_per_program_bit_exact[False-False-2]", "outcome": "跑完", "why": null, "calls": 12, "new": 4, "launches": ["9d588684e2f777ff", "0dc520bbaf077cee", "cff38fc7b5a5e0a2", "9361ade96fc87939"], "tried": [], "sec": 0.6}
+{"event": "begin", "file": "test/registered/kernels/ops/embeddings/test_engram_gather.py", "test": "test_engram_gather_rows_per_program_bit_exact[False-False-8]"}
+{"event": "at", "step": "编译", "launch": "beab6a0589ef0f1c", "kernel": "_engram_gather_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "beab6a0589ef0f1c", "kernel": "_engram_gather_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "beab6a0589ef0f1c", "kernel": "_engram_gather_kernel"}
+{"event": "at", "step": "编译", "launch": "ee34025f25da6984", "kernel": "_engram_gather_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "ee34025f25da6984", "kernel": "_engram_gather_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "ee34025f25da6984", "kernel": "_engram_gather_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/embeddings/test_engram_gather.py", "test": "test_engram_gather_rows_per_program_bit_exact[False-False-8]", "outcome": "跑完", "why": null, "calls": 12, "new": 2, "launches": ["beab6a0589ef0f1c", "0dc520bbaf077cee", "ee34025f25da6984", "9361ade96fc87939"], "tried": [], "sec": 0.3}
+{"event": "begin", "file": "test/registered/kernels/ops/embeddings/test_engram_gather.py", "test": "test_engram_gather_rows_per_program_bit_exact[False-False-16]"}
+{"event": "at", "step": "编译", "launch": "2e9564d2e5b9da4e", "kernel": "_engram_gather_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "2e9564d2e5b9da4e", "kernel": "_engram_gather_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "2e9564d2e5b9da4e", "kernel": "_engram_gather_kernel"}
+{"event": "at", "step": "编译", "launch": "2a6ddde4b5bb15a7", "kernel": "_engram_gather_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "2a6ddde4b5bb15a7", "kernel": "_engram_gather_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "2a6ddde4b5bb15a7", "kernel": "_engram_gather_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/embeddings/test_engram_gather.py", "test": "test_engram_gather_rows_per_program_bit_exact[False-False-16]", "outcome": "跑完", "why": null, "calls": 12, "new": 2, "launches": ["2e9564d2e5b9da4e", "0dc520bbaf077cee", "2a6ddde4b5bb15a7", "9361ade96fc87939"], "tried": [], "sec": 0.6}
+{"event": "begin", "file": "test/registered/kernels/ops/embeddings/test_engram_gather.py", "test": "test_engram_gather_rows_per_program_bit_exact[False-True-2]"}
+{"event": "at", "step": "编译", "launch": "9e9a47dd66f3942a", "kernel": "_engram_gather_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "9e9a47dd66f3942a", "kernel": "_engram_gather_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "9e9a47dd66f3942a", "kernel": "_engram_gather_kernel"}
+{"event": "at", "step": "编译", "launch": "bdce91fa9d50a217", "kernel": "_engram_gather_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "bdce91fa9d50a217", "kernel": "_engram_gather_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "bdce91fa9d50a217", "kernel": "_engram_gather_kernel"}
+{"event": "at", "step": "编译", "launch": "0619767af3dd6734", "kernel": "_engram_gather_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "0619767af3dd6734", "kernel": "_engram_gather_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "0619767af3dd6734", "kernel": "_engram_gather_kernel"}
+{"event": "at", "step": "编译", "launch": "6523b3dc36963f81", "kernel": "_engram_gather_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "6523b3dc36963f81", "kernel": "_engram_gather_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "6523b3dc36963f81", "kernel": "_engram_gather_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/embeddings/test_engram_gather.py", "test": "test_engram_gather_rows_per_program_bit_exact[False-True-2]", "outcome": "跑完", "why": null, "calls": 12, "new": 4, "launches": ["9e9a47dd66f3942a", "bdce91fa9d50a217", "0619767af3dd6734", "6523b3dc36963f81"], "tried": [], "sec": 0.4}
+{"event": "begin", "file": "test/registered/kernels/ops/embeddings/test_engram_gather.py", "test": "test_engram_gather_rows_per_program_bit_exact[False-True-8]"}
+{"event": "at", "step": "编译", "launch": "c8eb3dea07ea07fa", "kernel": "_engram_gather_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "c8eb3dea07ea07fa", "kernel": "_engram_gather_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "c8eb3dea07ea07fa", "kernel": "_engram_gather_kernel"}
+{"event": "at", "step": "编译", "launch": "aefcca8ce9eb71d1", "kernel": "_engram_gather_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "aefcca8ce9eb71d1", "kernel": "_engram_gather_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "aefcca8ce9eb71d1", "kernel": "_engram_gather_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/embeddings/test_engram_gather.py", "test": "test_engram_gather_rows_per_program_bit_exact[False-True-8]", "outcome": "跑完", "why": null, "calls": 12, "new": 2, "launches": ["c8eb3dea07ea07fa", "bdce91fa9d50a217", "aefcca8ce9eb71d1", "6523b3dc36963f81"], "tried": [], "sec": 0.3}
+{"event": "begin", "file": "test/registered/kernels/ops/embeddings/test_engram_gather.py", "test": "test_engram_gather_rows_per_program_bit_exact[False-True-16]"}
+{"event": "at", "step": "编译", "launch": "be6088ce4e51d1c8", "kernel": "_engram_gather_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "be6088ce4e51d1c8", "kernel": "_engram_gather_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "be6088ce4e51d1c8", "kernel": "_engram_gather_kernel"}
+{"event": "at", "step": "编译", "launch": "4fbc0cda2e852237", "kernel": "_engram_gather_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "4fbc0cda2e852237", "kernel": "_engram_gather_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "4fbc0cda2e852237", "kernel": "_engram_gather_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/embeddings/test_engram_gather.py", "test": "test_engram_gather_rows_per_program_bit_exact[False-True-16]", "outcome": "跑完", "why": null, "calls": 12, "new": 2, "launches": ["be6088ce4e51d1c8", "bdce91fa9d50a217", "4fbc0cda2e852237", "6523b3dc36963f81"], "tried": [], "sec": 0.4}
+{"event": "begin", "file": "test/registered/kernels/ops/embeddings/test_engram_gather.py", "test": "test_engram_gather_rows_per_program_bit_exact[True-False-2]"}
+{"event": "at", "step": "编译", "launch": "495a3afc22b239c8", "kernel": "_engram_gather_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "495a3afc22b239c8", "kernel": "_engram_gather_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "495a3afc22b239c8", "kernel": "_engram_gather_kernel"}
+{"event": "at", "step": "编译", "launch": "a8a186a8a4cac39f", "kernel": "_engram_gather_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "a8a186a8a4cac39f", "kernel": "_engram_gather_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "a8a186a8a4cac39f", "kernel": "_engram_gather_kernel"}
+{"event": "at", "step": "编译", "launch": "76da101edba88e03", "kernel": "_engram_gather_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "76da101edba88e03", "kernel": "_engram_gather_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "76da101edba88e03", "kernel": "_engram_gather_kernel"}
+{"event": "at", "step": "编译", "launch": "b3389e60d18077b5", "kernel": "_engram_gather_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "b3389e60d18077b5", "kernel": "_engram_gather_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "b3389e60d18077b5", "kernel": "_engram_gather_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/embeddings/test_engram_gather.py", "test": "test_engram_gather_rows_per_program_bit_exact[True-False-2]", "outcome": "跑完", "why": null, "calls": 12, "new": 4, "launches": ["495a3afc22b239c8", "a8a186a8a4cac39f", "76da101edba88e03", "b3389e60d18077b5"], "tried": [], "sec": 1.0}
+{"event": "begin", "file": "test/registered/kernels/ops/embeddings/test_engram_gather.py", "test": "test_engram_gather_rows_per_program_bit_exact[True-False-8]"}
+{"event": "at", "step": "编译", "launch": "688d851d7a8e06d5", "kernel": "_engram_gather_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "688d851d7a8e06d5", "kernel": "_engram_gather_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "688d851d7a8e06d5", "kernel": "_engram_gather_kernel"}
+{"event": "at", "step": "编译", "launch": "75e663f83a65c0c1", "kernel": "_engram_gather_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "75e663f83a65c0c1", "kernel": "_engram_gather_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "75e663f83a65c0c1", "kernel": "_engram_gather_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/embeddings/test_engram_gather.py", "test": "test_engram_gather_rows_per_program_bit_exact[True-False-8]", "outcome": "跑完", "why": null, "calls": 12, "new": 2, "launches": ["688d851d7a8e06d5", "a8a186a8a4cac39f", "75e663f83a65c0c1", "b3389e60d18077b5"], "tried": [], "sec": 0.4}
+{"event": "begin", "file": "test/registered/kernels/ops/embeddings/test_engram_gather.py", "test": "test_engram_gather_rows_per_program_bit_exact[True-False-16]"}
+{"event": "at", "step": "编译", "launch": "c927f74c4e19a212", "kernel": "_engram_gather_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "c927f74c4e19a212", "kernel": "_engram_gather_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "c927f74c4e19a212", "kernel": "_engram_gather_kernel"}
+{"event": "at", "step": "编译", "launch": "1c5006b98e2b56d5", "kernel": "_engram_gather_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "1c5006b98e2b56d5", "kernel": "_engram_gather_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "1c5006b98e2b56d5", "kernel": "_engram_gather_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/embeddings/test_engram_gather.py", "test": "test_engram_gather_rows_per_program_bit_exact[True-False-16]", "outcome": "跑完", "why": null, "calls": 12, "new": 2, "launches": ["c927f74c4e19a212", "a8a186a8a4cac39f", "1c5006b98e2b56d5", "b3389e60d18077b5"], "tried": [], "sec": 0.6}
+{"event": "begin", "file": "test/registered/kernels/ops/embeddings/test_engram_gather.py", "test": "test_engram_gather_rows_per_program_bit_exact[True-True-2]"}
+{"event": "at", "step": "编译", "launch": "d7a8ef6d68822ffc", "kernel": "_engram_gather_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "d7a8ef6d68822ffc", "kernel": "_engram_gather_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "d7a8ef6d68822ffc", "kernel": "_engram_gather_kernel"}
+{"event": "at", "step": "编译", "launch": "4008c5e2de5c409d", "kernel": "_engram_gather_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "4008c5e2de5c409d", "kernel": "_engram_gather_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "4008c5e2de5c409d", "kernel": "_engram_gather_kernel"}
+{"event": "at", "step": "编译", "launch": "194612f9a7e77e41", "kernel": "_engram_gather_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "194612f9a7e77e41", "kernel": "_engram_gather_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "194612f9a7e77e41", "kernel": "_engram_gather_kernel"}
+{"event": "at", "step": "编译", "launch": "fc3398f25d1a2c0e", "kernel": "_engram_gather_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "fc3398f25d1a2c0e", "kernel": "_engram_gather_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "fc3398f25d1a2c0e", "kernel": "_engram_gather_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/embeddings/test_engram_gather.py", "test": "test_engram_gather_rows_per_program_bit_exact[True-True-2]", "outcome": "跑完", "why": null, "calls": 12, "new": 4, "launches": ["d7a8ef6d68822ffc", "4008c5e2de5c409d", "194612f9a7e77e41", "fc3398f25d1a2c0e"], "tried": [], "sec": 0.3}
+{"event": "begin", "file": "test/registered/kernels/ops/embeddings/test_engram_gather.py", "test": "test_engram_gather_rows_per_program_bit_exact[True-True-8]"}
+{"event": "at", "step": "编译", "launch": "539655435da4150b", "kernel": "_engram_gather_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "539655435da4150b", "kernel": "_engram_gather_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "539655435da4150b", "kernel": "_engram_gather_kernel"}
+{"event": "at", "step": "编译", "launch": "7e62b57ab6940199", "kernel": "_engram_gather_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "7e62b57ab6940199", "kernel": "_engram_gather_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "7e62b57ab6940199", "kernel": "_engram_gather_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/embeddings/test_engram_gather.py", "test": "test_engram_gather_rows_per_program_bit_exact[True-True-8]", "outcome": "跑完", "why": null, "calls": 12, "new": 2, "launches": ["539655435da4150b", "4008c5e2de5c409d", "7e62b57ab6940199", "fc3398f25d1a2c0e"], "tried": [], "sec": 0.3}
+{"event": "begin", "file": "test/registered/kernels/ops/embeddings/test_engram_gather.py", "test": "test_engram_gather_rows_per_program_bit_exact[True-True-16]"}
+{"event": "at", "step": "编译", "launch": "e80e816bd3eb3fef", "kernel": "_engram_gather_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "e80e816bd3eb3fef", "kernel": "_engram_gather_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "e80e816bd3eb3fef", "kernel": "_engram_gather_kernel"}
+{"event": "at", "step": "编译", "launch": "fc206abb5a8a468b", "kernel": "_engram_gather_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "fc206abb5a8a468b", "kernel": "_engram_gather_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "fc206abb5a8a468b", "kernel": "_engram_gather_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/embeddings/test_engram_gather.py", "test": "test_engram_gather_rows_per_program_bit_exact[True-True-16]", "outcome": "跑完", "why": null, "calls": 12, "new": 2, "launches": ["e80e816bd3eb3fef", "4008c5e2de5c409d", "fc206abb5a8a468b", "fc3398f25d1a2c0e"], "tried": [], "sec": 0.4}
+{"event": "file", "file": "test/registered/kernels/ops/embeddings/test_engram_gather.py", "sec": 8.5, "rss_mb": 1399}

@@ -1,0 +1,758 @@
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_k_renorm_probs[10-111-1]"}
+{"event": "at", "step": "编译", "launch": "068ec15e056b9d60", "kernel": "_mask_and_partial_sum_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "068ec15e056b9d60", "kernel": "_mask_and_partial_sum_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "068ec15e056b9d60", "kernel": "_mask_and_partial_sum_kernel"}
+{"event": "at", "step": "编译", "launch": "43c784aa2c8df5ad", "kernel": "_normalize_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "43c784aa2c8df5ad", "kernel": "_normalize_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "43c784aa2c8df5ad", "kernel": "_normalize_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_k_renorm_probs[10-111-1]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["068ec15e056b9d60", "43c784aa2c8df5ad"], "tried": [], "sec": 1.4}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_k_renorm_probs[10-111-99]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_k_renorm_probs[10-111-99]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["068ec15e056b9d60", "43c784aa2c8df5ad"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_k_renorm_probs[10-111-989]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_k_renorm_probs[10-111-989]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["068ec15e056b9d60", "43c784aa2c8df5ad"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_k_renorm_probs[10-32000-1]"}
+{"event": "at", "step": "编译", "launch": "f8e27bfdfb3cb9c8", "kernel": "_mask_and_partial_sum_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "f8e27bfdfb3cb9c8", "kernel": "_mask_and_partial_sum_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "f8e27bfdfb3cb9c8", "kernel": "_mask_and_partial_sum_kernel"}
+{"event": "at", "step": "编译", "launch": "6ce3e4a86fe6b654", "kernel": "_normalize_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "6ce3e4a86fe6b654", "kernel": "_normalize_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "6ce3e4a86fe6b654", "kernel": "_normalize_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_k_renorm_probs[10-32000-1]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["f8e27bfdfb3cb9c8", "6ce3e4a86fe6b654"], "tried": [], "sec": 0.9}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_k_renorm_probs[10-32000-99]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_k_renorm_probs[10-32000-99]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["f8e27bfdfb3cb9c8", "6ce3e4a86fe6b654"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_k_renorm_probs[10-32000-989]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_k_renorm_probs[10-32000-989]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["f8e27bfdfb3cb9c8", "6ce3e4a86fe6b654"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_k_renorm_probs[10-128256-1]"}
+{"event": "at", "step": "编译", "launch": "9b87c5557c2981d4", "kernel": "_mask_and_partial_sum_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "9b87c5557c2981d4", "kernel": "_mask_and_partial_sum_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "9b87c5557c2981d4", "kernel": "_mask_and_partial_sum_kernel"}
+{"event": "at", "step": "编译", "launch": "f046223a87ba4217", "kernel": "_normalize_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "f046223a87ba4217", "kernel": "_normalize_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "f046223a87ba4217", "kernel": "_normalize_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_k_renorm_probs[10-128256-1]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["9b87c5557c2981d4", "f046223a87ba4217"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_k_renorm_probs[10-128256-99]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_k_renorm_probs[10-128256-99]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["9b87c5557c2981d4", "f046223a87ba4217"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_k_renorm_probs[10-128256-989]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_k_renorm_probs[10-128256-989]", "outcome": "中断", "why": "OutOfMemoryError: HIP out of memory. Tried to allocate 968.00 MiB. GPU 0 has a total capacity of 47.98 GiB of which 538.00 MiB is free. 2.44 GiB allowed; Of the allocated memory 2.36 GiB is allocated by PyTorch, and 0 bytes is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try settin（test_renorm.py:61）", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_k_renorm_probs[100-111-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_k_renorm_probs[100-111-1]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["068ec15e056b9d60", "43c784aa2c8df5ad"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_k_renorm_probs[100-111-99]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_k_renorm_probs[100-111-99]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["068ec15e056b9d60", "43c784aa2c8df5ad"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_k_renorm_probs[100-111-989]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_k_renorm_probs[100-111-989]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["068ec15e056b9d60", "43c784aa2c8df5ad"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_k_renorm_probs[100-32000-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_k_renorm_probs[100-32000-1]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["f8e27bfdfb3cb9c8", "6ce3e4a86fe6b654"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_k_renorm_probs[100-32000-99]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_k_renorm_probs[100-32000-99]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["f8e27bfdfb3cb9c8", "6ce3e4a86fe6b654"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_k_renorm_probs[100-32000-989]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_k_renorm_probs[100-32000-989]", "outcome": "中断", "why": "OutOfMemoryError: HIP out of memory. Tried to allocate 364.00 MiB. GPU 0 has a total capacity of 47.98 GiB of which 534.00 MiB is free. 2.44 GiB allowed; Of the allocated memory 2.36 GiB is allocated by PyTorch, and 5.26 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setti（renorm_triton.py:312）", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_k_renorm_probs[100-128256-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_k_renorm_probs[100-128256-1]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["9b87c5557c2981d4", "f046223a87ba4217"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_k_renorm_probs[100-128256-99]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_k_renorm_probs[100-128256-99]", "outcome": "中断", "why": "OutOfMemoryError: HIP out of memory. Tried to allocate 150.00 MiB. GPU 0 has a total capacity of 47.98 GiB of which 528.00 MiB is free. 2.44 GiB allowed; Of the allocated memory 2.24 GiB is allocated by PyTorch, and 124.53 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try set（test_renorm.py:61）", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_k_renorm_probs[100-128256-989]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_k_renorm_probs[100-128256-989]", "outcome": "中断", "why": "OutOfMemoryError: HIP out of memory. Tried to allocate 968.00 MiB. GPU 0 has a total capacity of 47.98 GiB of which 530.00 MiB is free. 2.44 GiB allowed; Of the allocated memory 1.51 GiB is allocated by PyTorch, and 871.25 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try set（test_renorm.py:61）", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_k_renorm_probs[500-111-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_k_renorm_probs[500-111-1]", "outcome": "跳过", "why": "Skipped: k should be less than vocab_size", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_k_renorm_probs[500-111-99]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_k_renorm_probs[500-111-99]", "outcome": "跳过", "why": "Skipped: k should be less than vocab_size", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_k_renorm_probs[500-111-989]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_k_renorm_probs[500-111-989]", "outcome": "跳过", "why": "Skipped: k should be less than vocab_size", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_k_renorm_probs[500-32000-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_k_renorm_probs[500-32000-1]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["f8e27bfdfb3cb9c8", "6ce3e4a86fe6b654"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_k_renorm_probs[500-32000-99]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_k_renorm_probs[500-32000-99]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["f8e27bfdfb3cb9c8", "6ce3e4a86fe6b654"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_k_renorm_probs[500-32000-989]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_k_renorm_probs[500-32000-989]", "outcome": "中断", "why": "OutOfMemoryError: HIP out of memory. Tried to allocate 242.00 MiB. GPU 0 has a total capacity of 47.98 GiB of which 524.00 MiB is free. 2.44 GiB allowed; Of the allocated memory 2.22 GiB is allocated by PyTorch, and 149.84 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try set（renorm_triton.py:312）", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_k_renorm_probs[500-128256-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_k_renorm_probs[500-128256-1]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["9b87c5557c2981d4", "f046223a87ba4217"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_k_renorm_probs[500-128256-99]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_k_renorm_probs[500-128256-99]", "outcome": "中断", "why": "OutOfMemoryError: HIP out of memory. Tried to allocate 98.00 MiB. GPU 0 has a total capacity of 47.98 GiB of which 522.00 MiB is free. 2.44 GiB allowed; Of the allocated memory 2.20 GiB is allocated by PyTorch, and 172.97 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try sett（test_renorm.py:61）", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_k_renorm_probs[500-128256-989]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_k_renorm_probs[500-128256-989]", "outcome": "中断", "why": "OutOfMemoryError: HIP out of memory. Tried to allocate 484.00 MiB. GPU 0 has a total capacity of 47.98 GiB of which 522.00 MiB is free. 2.44 GiB allowed; Of the allocated memory 1.96 GiB is allocated by PyTorch, and 415.15 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try set（test_renorm.py:59）", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs[0.1-111-1]"}
+{"event": "at", "step": "编译", "launch": "1d371f51f201da51", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "1d371f51f201da51", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "1d371f51f201da51", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "编译", "launch": "255da75372709543", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "255da75372709543", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "255da75372709543", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "编译", "launch": "d12db712e611d674", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "d12db712e611d674", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "d12db712e611d674", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "编译", "launch": "f9347d818d7ff9c2", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "f9347d818d7ff9c2", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "f9347d818d7ff9c2", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "编译", "launch": "7193baf85fe7489f", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "7193baf85fe7489f", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "7193baf85fe7489f", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "编译", "launch": "fa02d8bab43c8fd8", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "fa02d8bab43c8fd8", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "fa02d8bab43c8fd8", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "编译", "launch": "93716a553748710f", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "93716a553748710f", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "93716a553748710f", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "编译", "launch": "456527da9f20e2c2", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "456527da9f20e2c2", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "456527da9f20e2c2", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "编译", "launch": "f9027d25ba5ba041", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "f9027d25ba5ba041", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "f9027d25ba5ba041", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "编译", "launch": "d1ce16f0b9b608b9", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "d1ce16f0b9b608b9", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "d1ce16f0b9b608b9", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "编译", "launch": "982c16a1cab71143", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "982c16a1cab71143", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "982c16a1cab71143", "kernel": "_top_p_pass_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs[0.1-111-1]", "outcome": "跑完", "why": null, "calls": 11, "new": 11, "launches": ["1d371f51f201da51", "255da75372709543", "d12db712e611d674", "f9347d818d7ff9c2", "7193baf85fe7489f", "fa02d8bab43c8fd8", "93716a553748710f", "456527da9f20e2c2", "f9027d25ba5ba041", "d1ce16f0b9b608b9", "982c16a1cab71143"], "tried": [], "sec": 1.7}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs[0.1-111-99]"}
+{"event": "at", "step": "编译", "launch": "30b995b7e173e9cc", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "30b995b7e173e9cc", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "30b995b7e173e9cc", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "编译", "launch": "e4ddd7d54f1406e6", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "e4ddd7d54f1406e6", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "e4ddd7d54f1406e6", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "编译", "launch": "a1d6808c263df216", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "a1d6808c263df216", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "a1d6808c263df216", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "编译", "launch": "f1ef5815b70b4e0b", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "f1ef5815b70b4e0b", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "f1ef5815b70b4e0b", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "编译", "launch": "f46f3c7f9621bcc4", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "f46f3c7f9621bcc4", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "f46f3c7f9621bcc4", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "编译", "launch": "388266736e283538", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "388266736e283538", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "388266736e283538", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "编译", "launch": "6afbc492c9cb1224", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "6afbc492c9cb1224", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "6afbc492c9cb1224", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "编译", "launch": "af5b93ce0bf8f19e", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "af5b93ce0bf8f19e", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "af5b93ce0bf8f19e", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "编译", "launch": "80bd529ca094352a", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "80bd529ca094352a", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "80bd529ca094352a", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "编译", "launch": "afd1f375b58a8197", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "afd1f375b58a8197", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "afd1f375b58a8197", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "编译", "launch": "6a1eaa77d6522a0d", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "6a1eaa77d6522a0d", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "6a1eaa77d6522a0d", "kernel": "_top_p_pass_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs[0.1-111-99]", "outcome": "跑完", "why": null, "calls": 11, "new": 11, "launches": ["30b995b7e173e9cc", "e4ddd7d54f1406e6", "a1d6808c263df216", "f1ef5815b70b4e0b", "f46f3c7f9621bcc4", "388266736e283538", "6afbc492c9cb1224", "af5b93ce0bf8f19e", "80bd529ca094352a", "afd1f375b58a8197", "6a1eaa77d6522a0d"], "tried": [], "sec": 1.7}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs[0.1-111-989]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs[0.1-111-989]", "outcome": "跑完", "why": null, "calls": 11, "new": 0, "launches": ["30b995b7e173e9cc", "e4ddd7d54f1406e6", "a1d6808c263df216", "f1ef5815b70b4e0b", "f46f3c7f9621bcc4", "388266736e283538", "6afbc492c9cb1224", "af5b93ce0bf8f19e", "80bd529ca094352a", "afd1f375b58a8197", "6a1eaa77d6522a0d"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs[0.1-32000-1]"}
+{"event": "at", "step": "编译", "launch": "1a66f089416483f4", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "1a66f089416483f4", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "1a66f089416483f4", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "编译", "launch": "b100fda00cd47a3d", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "b100fda00cd47a3d", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "b100fda00cd47a3d", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "编译", "launch": "ae759b070478ba8e", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "ae759b070478ba8e", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "ae759b070478ba8e", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "编译", "launch": "14fd18749ea68fe6", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "14fd18749ea68fe6", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "14fd18749ea68fe6", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "编译", "launch": "ae7cd5c1ab152e35", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "ae7cd5c1ab152e35", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "ae7cd5c1ab152e35", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "编译", "launch": "90e701cc571b13b0", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "90e701cc571b13b0", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "90e701cc571b13b0", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "编译", "launch": "8c3a0f63a51800e9", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "8c3a0f63a51800e9", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "8c3a0f63a51800e9", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "编译", "launch": "c9a721cee4d5590c", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "c9a721cee4d5590c", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "c9a721cee4d5590c", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "编译", "launch": "d0dbddb9f4a2f1f9", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "d0dbddb9f4a2f1f9", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "d0dbddb9f4a2f1f9", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "编译", "launch": "d5c8a3398dca3c7d", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "d5c8a3398dca3c7d", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "d5c8a3398dca3c7d", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "编译", "launch": "e699a7e4f3cf1376", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "e699a7e4f3cf1376", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "e699a7e4f3cf1376", "kernel": "_top_p_pass_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs[0.1-32000-1]", "outcome": "跑完", "why": null, "calls": 11, "new": 11, "launches": ["1a66f089416483f4", "b100fda00cd47a3d", "ae759b070478ba8e", "14fd18749ea68fe6", "ae7cd5c1ab152e35", "90e701cc571b13b0", "8c3a0f63a51800e9", "c9a721cee4d5590c", "d0dbddb9f4a2f1f9", "d5c8a3398dca3c7d", "e699a7e4f3cf1376"], "tried": [], "sec": 1.9}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs[0.1-32000-99]"}
+{"event": "at", "step": "编译", "launch": "107b6981bce885fd", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "107b6981bce885fd", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "107b6981bce885fd", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "编译", "launch": "43e45cb63e2a0213", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "43e45cb63e2a0213", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "43e45cb63e2a0213", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "编译", "launch": "4272e82cd90ffa93", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "4272e82cd90ffa93", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "4272e82cd90ffa93", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "编译", "launch": "d10349e5b1cb6072", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "d10349e5b1cb6072", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "d10349e5b1cb6072", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "编译", "launch": "d334855c2717893b", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "d334855c2717893b", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "d334855c2717893b", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "编译", "launch": "a2bc5df8ecae109d", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "a2bc5df8ecae109d", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "a2bc5df8ecae109d", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "编译", "launch": "32b63ffb69372dbe", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "32b63ffb69372dbe", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "32b63ffb69372dbe", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "编译", "launch": "5a974d769a7d55f9", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "5a974d769a7d55f9", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "5a974d769a7d55f9", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "编译", "launch": "e31563ad93402507", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "e31563ad93402507", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "e31563ad93402507", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "编译", "launch": "882c7bdd0af6bf7a", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "882c7bdd0af6bf7a", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "882c7bdd0af6bf7a", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "编译", "launch": "9eebf3862a0a264d", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "9eebf3862a0a264d", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "9eebf3862a0a264d", "kernel": "_top_p_pass_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs[0.1-32000-99]", "outcome": "跑完", "why": null, "calls": 11, "new": 11, "launches": ["107b6981bce885fd", "43e45cb63e2a0213", "4272e82cd90ffa93", "d10349e5b1cb6072", "d334855c2717893b", "a2bc5df8ecae109d", "32b63ffb69372dbe", "5a974d769a7d55f9", "e31563ad93402507", "882c7bdd0af6bf7a", "9eebf3862a0a264d"], "tried": [], "sec": 1.7}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs[0.1-32000-989]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs[0.1-32000-989]", "outcome": "跑完", "why": null, "calls": 11, "new": 0, "launches": ["107b6981bce885fd", "43e45cb63e2a0213", "4272e82cd90ffa93", "d10349e5b1cb6072", "d334855c2717893b", "a2bc5df8ecae109d", "32b63ffb69372dbe", "5a974d769a7d55f9", "e31563ad93402507", "882c7bdd0af6bf7a", "9eebf3862a0a264d"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs[0.1-128256-1]"}
+{"event": "at", "step": "编译", "launch": "2bab05ef2ebfe598", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "2bab05ef2ebfe598", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "2bab05ef2ebfe598", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "编译", "launch": "1a5b83a7a3376bfe", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "1a5b83a7a3376bfe", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "1a5b83a7a3376bfe", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "编译", "launch": "6f52cddd58e80a3e", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "6f52cddd58e80a3e", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "6f52cddd58e80a3e", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "编译", "launch": "2c9d00162aec29c4", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "2c9d00162aec29c4", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "2c9d00162aec29c4", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "编译", "launch": "a647a67dd99182ee", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "a647a67dd99182ee", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "a647a67dd99182ee", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "编译", "launch": "8fe34985c224131a", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "8fe34985c224131a", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "8fe34985c224131a", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "编译", "launch": "9a2f48b65cab9e13", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "9a2f48b65cab9e13", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "9a2f48b65cab9e13", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "编译", "launch": "8c75c938760a5a10", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "8c75c938760a5a10", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "8c75c938760a5a10", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "编译", "launch": "755c902c55a37dc6", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "755c902c55a37dc6", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "755c902c55a37dc6", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "编译", "launch": "b0f86e039e850b3e", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "b0f86e039e850b3e", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "b0f86e039e850b3e", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "编译", "launch": "1563176767c57b0b", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "1563176767c57b0b", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "1563176767c57b0b", "kernel": "_top_p_pass_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs[0.1-128256-1]", "outcome": "跑完", "why": null, "calls": 11, "new": 11, "launches": ["2bab05ef2ebfe598", "1a5b83a7a3376bfe", "6f52cddd58e80a3e", "2c9d00162aec29c4", "a647a67dd99182ee", "8fe34985c224131a", "9a2f48b65cab9e13", "8c75c938760a5a10", "755c902c55a37dc6", "b0f86e039e850b3e", "1563176767c57b0b"], "tried": [], "sec": 1.5}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs[0.1-128256-99]"}
+{"event": "at", "step": "编译", "launch": "b5da6adf41348639", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "b5da6adf41348639", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "b5da6adf41348639", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "编译", "launch": "740c53fe6348ac42", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "740c53fe6348ac42", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "740c53fe6348ac42", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "编译", "launch": "d7c9dd54b3eb27ee", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "d7c9dd54b3eb27ee", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "d7c9dd54b3eb27ee", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "编译", "launch": "b0616c8a3687140c", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "b0616c8a3687140c", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "b0616c8a3687140c", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "编译", "launch": "881cafe2cb9691b8", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "881cafe2cb9691b8", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "881cafe2cb9691b8", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "编译", "launch": "8c38ab8d9ea6f76b", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "8c38ab8d9ea6f76b", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "8c38ab8d9ea6f76b", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "编译", "launch": "c5246c797aaa00d4", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "c5246c797aaa00d4", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "c5246c797aaa00d4", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "编译", "launch": "dea90e4cbfb5dee9", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "dea90e4cbfb5dee9", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "dea90e4cbfb5dee9", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "编译", "launch": "41ce04e033b130b1", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "41ce04e033b130b1", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "41ce04e033b130b1", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "编译", "launch": "499ea002a6ae9630", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "499ea002a6ae9630", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "499ea002a6ae9630", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "编译", "launch": "6f845ad0049615a2", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "6f845ad0049615a2", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "6f845ad0049615a2", "kernel": "_top_p_pass_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs[0.1-128256-99]", "outcome": "跑完", "why": null, "calls": 11, "new": 11, "launches": ["b5da6adf41348639", "740c53fe6348ac42", "d7c9dd54b3eb27ee", "b0616c8a3687140c", "881cafe2cb9691b8", "8c38ab8d9ea6f76b", "c5246c797aaa00d4", "dea90e4cbfb5dee9", "41ce04e033b130b1", "499ea002a6ae9630", "6f845ad0049615a2"], "tried": [], "sec": 1.6}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs[0.1-128256-989]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs[0.1-128256-989]", "outcome": "中断", "why": "OutOfMemoryError: HIP out of memory. Tried to allocate 968.00 MiB. GPU 0 has a total capacity of 47.98 GiB of which 5.69 GiB is free. 2.44 GiB allowed; Of the allocated memory 1.51 GiB is allocated by PyTorch, and 871.25 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setti（test_renorm.py:95）", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs[0.5-111-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs[0.5-111-1]", "outcome": "跑完", "why": null, "calls": 11, "new": 0, "launches": ["1d371f51f201da51", "255da75372709543", "d12db712e611d674", "f9347d818d7ff9c2", "7193baf85fe7489f", "fa02d8bab43c8fd8", "93716a553748710f", "456527da9f20e2c2", "f9027d25ba5ba041", "d1ce16f0b9b608b9", "982c16a1cab71143"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs[0.5-111-99]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs[0.5-111-99]", "outcome": "跑完", "why": null, "calls": 11, "new": 0, "launches": ["30b995b7e173e9cc", "e4ddd7d54f1406e6", "a1d6808c263df216", "f1ef5815b70b4e0b", "f46f3c7f9621bcc4", "388266736e283538", "6afbc492c9cb1224", "af5b93ce0bf8f19e", "80bd529ca094352a", "afd1f375b58a8197", "6a1eaa77d6522a0d"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs[0.5-111-989]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs[0.5-111-989]", "outcome": "跑完", "why": null, "calls": 11, "new": 0, "launches": ["30b995b7e173e9cc", "e4ddd7d54f1406e6", "a1d6808c263df216", "f1ef5815b70b4e0b", "f46f3c7f9621bcc4", "388266736e283538", "6afbc492c9cb1224", "af5b93ce0bf8f19e", "80bd529ca094352a", "afd1f375b58a8197", "6a1eaa77d6522a0d"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs[0.5-32000-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs[0.5-32000-1]", "outcome": "跑完", "why": null, "calls": 11, "new": 0, "launches": ["1a66f089416483f4", "b100fda00cd47a3d", "ae759b070478ba8e", "14fd18749ea68fe6", "ae7cd5c1ab152e35", "90e701cc571b13b0", "8c3a0f63a51800e9", "c9a721cee4d5590c", "d0dbddb9f4a2f1f9", "d5c8a3398dca3c7d", "e699a7e4f3cf1376"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs[0.5-32000-99]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs[0.5-32000-99]", "outcome": "跑完", "why": null, "calls": 11, "new": 0, "launches": ["107b6981bce885fd", "43e45cb63e2a0213", "4272e82cd90ffa93", "d10349e5b1cb6072", "d334855c2717893b", "a2bc5df8ecae109d", "32b63ffb69372dbe", "5a974d769a7d55f9", "e31563ad93402507", "882c7bdd0af6bf7a", "9eebf3862a0a264d"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs[0.5-32000-989]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs[0.5-32000-989]", "outcome": "跑完", "why": null, "calls": 11, "new": 0, "launches": ["107b6981bce885fd", "43e45cb63e2a0213", "4272e82cd90ffa93", "d10349e5b1cb6072", "d334855c2717893b", "a2bc5df8ecae109d", "32b63ffb69372dbe", "5a974d769a7d55f9", "e31563ad93402507", "882c7bdd0af6bf7a", "9eebf3862a0a264d"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs[0.5-128256-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs[0.5-128256-1]", "outcome": "跑完", "why": null, "calls": 11, "new": 0, "launches": ["2bab05ef2ebfe598", "1a5b83a7a3376bfe", "6f52cddd58e80a3e", "2c9d00162aec29c4", "a647a67dd99182ee", "8fe34985c224131a", "9a2f48b65cab9e13", "8c75c938760a5a10", "755c902c55a37dc6", "b0f86e039e850b3e", "1563176767c57b0b"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs[0.5-128256-99]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs[0.5-128256-99]", "outcome": "跑完", "why": null, "calls": 11, "new": 0, "launches": ["b5da6adf41348639", "740c53fe6348ac42", "d7c9dd54b3eb27ee", "b0616c8a3687140c", "881cafe2cb9691b8", "8c38ab8d9ea6f76b", "c5246c797aaa00d4", "dea90e4cbfb5dee9", "41ce04e033b130b1", "499ea002a6ae9630", "6f845ad0049615a2"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs[0.5-128256-989]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs[0.5-128256-989]", "outcome": "中断", "why": "OutOfMemoryError: HIP out of memory. Tried to allocate 484.00 MiB. GPU 0 has a total capacity of 47.98 GiB of which 5.69 GiB is free. 2.44 GiB allowed; Of the allocated memory 1.99 GiB is allocated by PyTorch, and 387.13 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setti（test_renorm.py:95）", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs[0.9-111-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs[0.9-111-1]", "outcome": "跑完", "why": null, "calls": 11, "new": 0, "launches": ["1d371f51f201da51", "255da75372709543", "d12db712e611d674", "f9347d818d7ff9c2", "7193baf85fe7489f", "fa02d8bab43c8fd8", "93716a553748710f", "456527da9f20e2c2", "f9027d25ba5ba041", "d1ce16f0b9b608b9", "982c16a1cab71143"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs[0.9-111-99]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs[0.9-111-99]", "outcome": "跑完", "why": null, "calls": 11, "new": 0, "launches": ["30b995b7e173e9cc", "e4ddd7d54f1406e6", "a1d6808c263df216", "f1ef5815b70b4e0b", "f46f3c7f9621bcc4", "388266736e283538", "6afbc492c9cb1224", "af5b93ce0bf8f19e", "80bd529ca094352a", "afd1f375b58a8197", "6a1eaa77d6522a0d"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs[0.9-111-989]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs[0.9-111-989]", "outcome": "跑完", "why": null, "calls": 11, "new": 0, "launches": ["30b995b7e173e9cc", "e4ddd7d54f1406e6", "a1d6808c263df216", "f1ef5815b70b4e0b", "f46f3c7f9621bcc4", "388266736e283538", "6afbc492c9cb1224", "af5b93ce0bf8f19e", "80bd529ca094352a", "afd1f375b58a8197", "6a1eaa77d6522a0d"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs[0.9-32000-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs[0.9-32000-1]", "outcome": "跑完", "why": null, "calls": 11, "new": 0, "launches": ["1a66f089416483f4", "b100fda00cd47a3d", "ae759b070478ba8e", "14fd18749ea68fe6", "ae7cd5c1ab152e35", "90e701cc571b13b0", "8c3a0f63a51800e9", "c9a721cee4d5590c", "d0dbddb9f4a2f1f9", "d5c8a3398dca3c7d", "e699a7e4f3cf1376"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs[0.9-32000-99]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs[0.9-32000-99]", "outcome": "跑完", "why": null, "calls": 11, "new": 0, "launches": ["107b6981bce885fd", "43e45cb63e2a0213", "4272e82cd90ffa93", "d10349e5b1cb6072", "d334855c2717893b", "a2bc5df8ecae109d", "32b63ffb69372dbe", "5a974d769a7d55f9", "e31563ad93402507", "882c7bdd0af6bf7a", "9eebf3862a0a264d"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs[0.9-32000-989]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs[0.9-32000-989]", "outcome": "跑完", "why": null, "calls": 11, "new": 0, "launches": ["107b6981bce885fd", "43e45cb63e2a0213", "4272e82cd90ffa93", "d10349e5b1cb6072", "d334855c2717893b", "a2bc5df8ecae109d", "32b63ffb69372dbe", "5a974d769a7d55f9", "e31563ad93402507", "882c7bdd0af6bf7a", "9eebf3862a0a264d"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs[0.9-128256-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs[0.9-128256-1]", "outcome": "跑完", "why": null, "calls": 11, "new": 0, "launches": ["2bab05ef2ebfe598", "1a5b83a7a3376bfe", "6f52cddd58e80a3e", "2c9d00162aec29c4", "a647a67dd99182ee", "8fe34985c224131a", "9a2f48b65cab9e13", "8c75c938760a5a10", "755c902c55a37dc6", "b0f86e039e850b3e", "1563176767c57b0b"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs[0.9-128256-99]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs[0.9-128256-99]", "outcome": "跑完", "why": null, "calls": 11, "new": 0, "launches": ["b5da6adf41348639", "740c53fe6348ac42", "d7c9dd54b3eb27ee", "b0616c8a3687140c", "881cafe2cb9691b8", "8c38ab8d9ea6f76b", "c5246c797aaa00d4", "dea90e4cbfb5dee9", "41ce04e033b130b1", "499ea002a6ae9630", "6f845ad0049615a2"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs[0.9-128256-989]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs[0.9-128256-989]", "outcome": "中断", "why": "OutOfMemoryError: HIP out of memory. Tried to allocate 484.00 MiB. GPU 0 has a total capacity of 47.98 GiB of which 5.69 GiB is free. 2.44 GiB allowed; Of the allocated memory 1.99 GiB is allocated by PyTorch, and 387.13 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setti（test_renorm.py:95）", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_peaked[False-2.0-33-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_peaked[False-2.0-33-1]", "outcome": "跑完", "why": null, "calls": 11, "new": 0, "launches": ["1d371f51f201da51", "255da75372709543", "d12db712e611d674", "f9347d818d7ff9c2", "7193baf85fe7489f", "fa02d8bab43c8fd8", "93716a553748710f", "456527da9f20e2c2", "f9027d25ba5ba041", "d1ce16f0b9b608b9", "982c16a1cab71143"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_peaked[False-2.0-33-48]"}
+{"event": "at", "step": "编译", "launch": "49ee84137600b008", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "49ee84137600b008", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "49ee84137600b008", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "编译", "launch": "053b4100917e3278", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "053b4100917e3278", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "053b4100917e3278", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "编译", "launch": "2a901e99c04f3495", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "2a901e99c04f3495", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "2a901e99c04f3495", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "编译", "launch": "cedae5218556d466", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "cedae5218556d466", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "cedae5218556d466", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "编译", "launch": "eb5474a030c7f3b5", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "eb5474a030c7f3b5", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "eb5474a030c7f3b5", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "编译", "launch": "8ca7f44a96506d3e", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "8ca7f44a96506d3e", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "8ca7f44a96506d3e", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "编译", "launch": "0befd235c9e523d4", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "0befd235c9e523d4", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "0befd235c9e523d4", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "编译", "launch": "821fb44ca8b45fd7", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "821fb44ca8b45fd7", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "821fb44ca8b45fd7", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "编译", "launch": "8d0c3a8879ee65e4", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "8d0c3a8879ee65e4", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "8d0c3a8879ee65e4", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "编译", "launch": "4df202ec1559e323", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "4df202ec1559e323", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "4df202ec1559e323", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "编译", "launch": "a359c44a8c6aa2d6", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "a359c44a8c6aa2d6", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "a359c44a8c6aa2d6", "kernel": "_top_p_pass_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_peaked[False-2.0-33-48]", "outcome": "跑完", "why": null, "calls": 11, "new": 11, "launches": ["49ee84137600b008", "053b4100917e3278", "2a901e99c04f3495", "cedae5218556d466", "eb5474a030c7f3b5", "8ca7f44a96506d3e", "0befd235c9e523d4", "821fb44ca8b45fd7", "8d0c3a8879ee65e4", "4df202ec1559e323", "a359c44a8c6aa2d6"], "tried": [], "sec": 1.5}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_peaked[False-2.0-33-384]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_peaked[False-2.0-33-384]", "outcome": "跑完", "why": null, "calls": 11, "new": 0, "launches": ["49ee84137600b008", "053b4100917e3278", "2a901e99c04f3495", "cedae5218556d466", "eb5474a030c7f3b5", "8ca7f44a96506d3e", "0befd235c9e523d4", "821fb44ca8b45fd7", "8d0c3a8879ee65e4", "4df202ec1559e323", "a359c44a8c6aa2d6"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_peaked[False-2.0-4096-1]"}
+{"event": "at", "step": "编译", "launch": "e58fa9555875ddfe", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "e58fa9555875ddfe", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "e58fa9555875ddfe", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "编译", "launch": "f5dd20518553dfee", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "f5dd20518553dfee", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "f5dd20518553dfee", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "编译", "launch": "ea10ec627c696e0b", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "ea10ec627c696e0b", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "ea10ec627c696e0b", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "编译", "launch": "c5c35843a4df13fd", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "c5c35843a4df13fd", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "c5c35843a4df13fd", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "编译", "launch": "c055798e143b2286", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "c055798e143b2286", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "c055798e143b2286", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "编译", "launch": "027393e6e4df0784", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "027393e6e4df0784", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "027393e6e4df0784", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "编译", "launch": "9ec66012d3935e51", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "9ec66012d3935e51", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "9ec66012d3935e51", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "编译", "launch": "c28ed0c39cbe439c", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "c28ed0c39cbe439c", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "c28ed0c39cbe439c", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "编译", "launch": "41f2be3900075e2c", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "41f2be3900075e2c", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "41f2be3900075e2c", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "编译", "launch": "4069fdd387833498", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "4069fdd387833498", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "4069fdd387833498", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "编译", "launch": "7eaac4c477ca608d", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "7eaac4c477ca608d", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "7eaac4c477ca608d", "kernel": "_top_p_pass_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_peaked[False-2.0-4096-1]", "outcome": "跑完", "why": null, "calls": 11, "new": 11, "launches": ["e58fa9555875ddfe", "f5dd20518553dfee", "ea10ec627c696e0b", "c5c35843a4df13fd", "c055798e143b2286", "027393e6e4df0784", "9ec66012d3935e51", "c28ed0c39cbe439c", "41f2be3900075e2c", "4069fdd387833498", "7eaac4c477ca608d"], "tried": [], "sec": 1.4}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_peaked[False-2.0-4096-48]"}
+{"event": "at", "step": "编译", "launch": "18743f82a644d589", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "18743f82a644d589", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "18743f82a644d589", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "编译", "launch": "103ed83657367595", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "103ed83657367595", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "103ed83657367595", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "编译", "launch": "9e7bf2f9d21a77dd", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "9e7bf2f9d21a77dd", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "9e7bf2f9d21a77dd", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "编译", "launch": "4fedf4532849205c", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "4fedf4532849205c", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "4fedf4532849205c", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "编译", "launch": "558e51a2fc0bd205", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "558e51a2fc0bd205", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "558e51a2fc0bd205", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "编译", "launch": "a39d78a3fa543576", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "a39d78a3fa543576", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "a39d78a3fa543576", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "编译", "launch": "4bb8fa57d82938ac", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "4bb8fa57d82938ac", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "4bb8fa57d82938ac", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "编译", "launch": "ef394f944f817994", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "ef394f944f817994", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "ef394f944f817994", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "编译", "launch": "a0d560b5a7a15a6a", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "a0d560b5a7a15a6a", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "a0d560b5a7a15a6a", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "编译", "launch": "568965b2b93338ea", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "568965b2b93338ea", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "568965b2b93338ea", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "编译", "launch": "b1f79a7888283f66", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "b1f79a7888283f66", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "b1f79a7888283f66", "kernel": "_top_p_pass_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_peaked[False-2.0-4096-48]", "outcome": "跑完", "why": null, "calls": 11, "new": 11, "launches": ["18743f82a644d589", "103ed83657367595", "9e7bf2f9d21a77dd", "4fedf4532849205c", "558e51a2fc0bd205", "a39d78a3fa543576", "4bb8fa57d82938ac", "ef394f944f817994", "a0d560b5a7a15a6a", "568965b2b93338ea", "b1f79a7888283f66"], "tried": [], "sec": 1.4}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_peaked[False-2.0-4096-384]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_peaked[False-2.0-4096-384]", "outcome": "跑完", "why": null, "calls": 11, "new": 0, "launches": ["18743f82a644d589", "103ed83657367595", "9e7bf2f9d21a77dd", "4fedf4532849205c", "558e51a2fc0bd205", "a39d78a3fa543576", "4bb8fa57d82938ac", "ef394f944f817994", "a0d560b5a7a15a6a", "568965b2b93338ea", "b1f79a7888283f66"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_peaked[False-2.0-154880-1]"}
+{"event": "at", "step": "编译", "launch": "3ecd34c4ac37f488", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "3ecd34c4ac37f488", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "3ecd34c4ac37f488", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "编译", "launch": "9f9db165a94773fa", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "9f9db165a94773fa", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "9f9db165a94773fa", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "编译", "launch": "44bac6a2e88229ae", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "44bac6a2e88229ae", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "44bac6a2e88229ae", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "编译", "launch": "f6185f5dbac336ea", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "f6185f5dbac336ea", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "f6185f5dbac336ea", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "编译", "launch": "270884222b3acd82", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "270884222b3acd82", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "270884222b3acd82", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "编译", "launch": "ee89d60c98c25a1d", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "ee89d60c98c25a1d", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "ee89d60c98c25a1d", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "编译", "launch": "215c1c45e51508ae", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "215c1c45e51508ae", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "215c1c45e51508ae", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "编译", "launch": "eea0fd5766ccf9ee", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "eea0fd5766ccf9ee", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "eea0fd5766ccf9ee", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "编译", "launch": "0dd212f34ae04b20", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "0dd212f34ae04b20", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "0dd212f34ae04b20", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "编译", "launch": "2a6d692da195dcb1", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "2a6d692da195dcb1", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "2a6d692da195dcb1", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "编译", "launch": "6544965d0497ba6f", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "6544965d0497ba6f", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "6544965d0497ba6f", "kernel": "_top_p_pass_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_peaked[False-2.0-154880-1]", "outcome": "跑完", "why": null, "calls": 11, "new": 11, "launches": ["3ecd34c4ac37f488", "9f9db165a94773fa", "44bac6a2e88229ae", "f6185f5dbac336ea", "270884222b3acd82", "ee89d60c98c25a1d", "215c1c45e51508ae", "eea0fd5766ccf9ee", "0dd212f34ae04b20", "2a6d692da195dcb1", "6544965d0497ba6f"], "tried": [], "sec": 1.8}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_peaked[False-2.0-154880-48]"}
+{"event": "at", "step": "编译", "launch": "5cf6274b9e0dbcb2", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "5cf6274b9e0dbcb2", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "5cf6274b9e0dbcb2", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "编译", "launch": "2ebc649bd772ffac", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "2ebc649bd772ffac", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "2ebc649bd772ffac", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "编译", "launch": "5a10bc485baaf284", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "5a10bc485baaf284", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "5a10bc485baaf284", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "编译", "launch": "f234820068237b68", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "f234820068237b68", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "f234820068237b68", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "编译", "launch": "88d3b1aaa87813b3", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "88d3b1aaa87813b3", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "88d3b1aaa87813b3", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "编译", "launch": "d0a874f9eb8e1267", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "d0a874f9eb8e1267", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "d0a874f9eb8e1267", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "编译", "launch": "cddae250eda3afd7", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "cddae250eda3afd7", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "cddae250eda3afd7", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "编译", "launch": "7c68bb84c7acc4ca", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "7c68bb84c7acc4ca", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "7c68bb84c7acc4ca", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "编译", "launch": "316059f2213e7a5e", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "316059f2213e7a5e", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "316059f2213e7a5e", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "编译", "launch": "ad16adce794a18aa", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "ad16adce794a18aa", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "ad16adce794a18aa", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "编译", "launch": "2a55f7329ede5f71", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "2a55f7329ede5f71", "kernel": "_top_p_pass_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "2a55f7329ede5f71", "kernel": "_top_p_pass_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_peaked[False-2.0-154880-48]", "outcome": "跑完", "why": null, "calls": 11, "new": 11, "launches": ["5cf6274b9e0dbcb2", "2ebc649bd772ffac", "5a10bc485baaf284", "f234820068237b68", "88d3b1aaa87813b3", "d0a874f9eb8e1267", "cddae250eda3afd7", "7c68bb84c7acc4ca", "316059f2213e7a5e", "ad16adce794a18aa", "2a55f7329ede5f71"], "tried": [], "sec": 1.7}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_peaked[False-2.0-154880-384]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_peaked[False-2.0-154880-384]", "outcome": "中断", "why": "OutOfMemoryError: HIP out of memory. Tried to allocate 682.00 MiB. GPU 0 has a total capacity of 47.98 GiB of which 5.24 GiB is free. 2.44 GiB allowed; Of the allocated memory 1.55 GiB is allocated by PyTorch, and 833.87 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setti（test_renorm.py:128）", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_peaked[False-8.0-33-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_peaked[False-8.0-33-1]", "outcome": "跑完", "why": null, "calls": 11, "new": 0, "launches": ["1d371f51f201da51", "255da75372709543", "d12db712e611d674", "f9347d818d7ff9c2", "7193baf85fe7489f", "fa02d8bab43c8fd8", "93716a553748710f", "456527da9f20e2c2", "f9027d25ba5ba041", "d1ce16f0b9b608b9", "982c16a1cab71143"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_peaked[False-8.0-33-48]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_peaked[False-8.0-33-48]", "outcome": "跑完", "why": null, "calls": 11, "new": 0, "launches": ["49ee84137600b008", "053b4100917e3278", "2a901e99c04f3495", "cedae5218556d466", "eb5474a030c7f3b5", "8ca7f44a96506d3e", "0befd235c9e523d4", "821fb44ca8b45fd7", "8d0c3a8879ee65e4", "4df202ec1559e323", "a359c44a8c6aa2d6"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_peaked[False-8.0-33-384]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_peaked[False-8.0-33-384]", "outcome": "跑完", "why": null, "calls": 11, "new": 0, "launches": ["49ee84137600b008", "053b4100917e3278", "2a901e99c04f3495", "cedae5218556d466", "eb5474a030c7f3b5", "8ca7f44a96506d3e", "0befd235c9e523d4", "821fb44ca8b45fd7", "8d0c3a8879ee65e4", "4df202ec1559e323", "a359c44a8c6aa2d6"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_peaked[False-8.0-4096-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_peaked[False-8.0-4096-1]", "outcome": "跑完", "why": null, "calls": 11, "new": 0, "launches": ["e58fa9555875ddfe", "f5dd20518553dfee", "ea10ec627c696e0b", "c5c35843a4df13fd", "c055798e143b2286", "027393e6e4df0784", "9ec66012d3935e51", "c28ed0c39cbe439c", "41f2be3900075e2c", "4069fdd387833498", "7eaac4c477ca608d"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_peaked[False-8.0-4096-48]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_peaked[False-8.0-4096-48]", "outcome": "跑完", "why": null, "calls": 11, "new": 0, "launches": ["18743f82a644d589", "103ed83657367595", "9e7bf2f9d21a77dd", "4fedf4532849205c", "558e51a2fc0bd205", "a39d78a3fa543576", "4bb8fa57d82938ac", "ef394f944f817994", "a0d560b5a7a15a6a", "568965b2b93338ea", "b1f79a7888283f66"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_peaked[False-8.0-4096-384]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_peaked[False-8.0-4096-384]", "outcome": "跑完", "why": null, "calls": 11, "new": 0, "launches": ["18743f82a644d589", "103ed83657367595", "9e7bf2f9d21a77dd", "4fedf4532849205c", "558e51a2fc0bd205", "a39d78a3fa543576", "4bb8fa57d82938ac", "ef394f944f817994", "a0d560b5a7a15a6a", "568965b2b93338ea", "b1f79a7888283f66"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_peaked[False-8.0-154880-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_peaked[False-8.0-154880-1]", "outcome": "跑完", "why": null, "calls": 11, "new": 0, "launches": ["3ecd34c4ac37f488", "9f9db165a94773fa", "44bac6a2e88229ae", "f6185f5dbac336ea", "270884222b3acd82", "ee89d60c98c25a1d", "215c1c45e51508ae", "eea0fd5766ccf9ee", "0dd212f34ae04b20", "2a6d692da195dcb1", "6544965d0497ba6f"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_peaked[False-8.0-154880-48]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_peaked[False-8.0-154880-48]", "outcome": "跑完", "why": null, "calls": 11, "new": 0, "launches": ["5cf6274b9e0dbcb2", "2ebc649bd772ffac", "5a10bc485baaf284", "f234820068237b68", "88d3b1aaa87813b3", "d0a874f9eb8e1267", "cddae250eda3afd7", "7c68bb84c7acc4ca", "316059f2213e7a5e", "ad16adce794a18aa", "2a55f7329ede5f71"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_peaked[False-8.0-154880-384]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_peaked[False-8.0-154880-384]", "outcome": "中断", "why": "OutOfMemoryError: HIP out of memory. Tried to allocate 682.00 MiB. GPU 0 has a total capacity of 47.98 GiB of which 5.24 GiB is free. 2.44 GiB allowed; Of the allocated memory 1.55 GiB is allocated by PyTorch, and 833.87 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setti（test_renorm.py:128）", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_peaked[True-2.0-33-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_peaked[True-2.0-33-1]", "outcome": "跑完", "why": null, "calls": 11, "new": 0, "launches": ["1d371f51f201da51", "255da75372709543", "d12db712e611d674", "f9347d818d7ff9c2", "7193baf85fe7489f", "fa02d8bab43c8fd8", "93716a553748710f", "456527da9f20e2c2", "f9027d25ba5ba041", "d1ce16f0b9b608b9", "982c16a1cab71143"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_peaked[True-2.0-33-48]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_peaked[True-2.0-33-48]", "outcome": "跑完", "why": null, "calls": 11, "new": 0, "launches": ["49ee84137600b008", "053b4100917e3278", "2a901e99c04f3495", "cedae5218556d466", "eb5474a030c7f3b5", "8ca7f44a96506d3e", "0befd235c9e523d4", "821fb44ca8b45fd7", "8d0c3a8879ee65e4", "4df202ec1559e323", "a359c44a8c6aa2d6"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_peaked[True-2.0-33-384]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_peaked[True-2.0-33-384]", "outcome": "跑完", "why": null, "calls": 11, "new": 0, "launches": ["49ee84137600b008", "053b4100917e3278", "2a901e99c04f3495", "cedae5218556d466", "eb5474a030c7f3b5", "8ca7f44a96506d3e", "0befd235c9e523d4", "821fb44ca8b45fd7", "8d0c3a8879ee65e4", "4df202ec1559e323", "a359c44a8c6aa2d6"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_peaked[True-2.0-4096-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_peaked[True-2.0-4096-1]", "outcome": "跑完", "why": null, "calls": 11, "new": 0, "launches": ["e58fa9555875ddfe", "f5dd20518553dfee", "ea10ec627c696e0b", "c5c35843a4df13fd", "c055798e143b2286", "027393e6e4df0784", "9ec66012d3935e51", "c28ed0c39cbe439c", "41f2be3900075e2c", "4069fdd387833498", "7eaac4c477ca608d"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_peaked[True-2.0-4096-48]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_peaked[True-2.0-4096-48]", "outcome": "跑完", "why": null, "calls": 11, "new": 0, "launches": ["18743f82a644d589", "103ed83657367595", "9e7bf2f9d21a77dd", "4fedf4532849205c", "558e51a2fc0bd205", "a39d78a3fa543576", "4bb8fa57d82938ac", "ef394f944f817994", "a0d560b5a7a15a6a", "568965b2b93338ea", "b1f79a7888283f66"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_peaked[True-2.0-4096-384]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_peaked[True-2.0-4096-384]", "outcome": "跑完", "why": null, "calls": 11, "new": 0, "launches": ["18743f82a644d589", "103ed83657367595", "9e7bf2f9d21a77dd", "4fedf4532849205c", "558e51a2fc0bd205", "a39d78a3fa543576", "4bb8fa57d82938ac", "ef394f944f817994", "a0d560b5a7a15a6a", "568965b2b93338ea", "b1f79a7888283f66"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_peaked[True-2.0-154880-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_peaked[True-2.0-154880-1]", "outcome": "跑完", "why": null, "calls": 11, "new": 0, "launches": ["3ecd34c4ac37f488", "9f9db165a94773fa", "44bac6a2e88229ae", "f6185f5dbac336ea", "270884222b3acd82", "ee89d60c98c25a1d", "215c1c45e51508ae", "eea0fd5766ccf9ee", "0dd212f34ae04b20", "2a6d692da195dcb1", "6544965d0497ba6f"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_peaked[True-2.0-154880-48]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_peaked[True-2.0-154880-48]", "outcome": "跑完", "why": null, "calls": 11, "new": 0, "launches": ["5cf6274b9e0dbcb2", "2ebc649bd772ffac", "5a10bc485baaf284", "f234820068237b68", "88d3b1aaa87813b3", "d0a874f9eb8e1267", "cddae250eda3afd7", "7c68bb84c7acc4ca", "316059f2213e7a5e", "ad16adce794a18aa", "2a55f7329ede5f71"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_peaked[True-2.0-154880-384]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_peaked[True-2.0-154880-384]", "outcome": "中断", "why": "OutOfMemoryError: HIP out of memory. Tried to allocate 682.00 MiB. GPU 0 has a total capacity of 47.98 GiB of which 5.22 GiB is free. 2.44 GiB allowed; Of the allocated memory 1.99 GiB is allocated by PyTorch, and 380.12 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setti（test_renorm.py:128）", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_peaked[True-8.0-33-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_peaked[True-8.0-33-1]", "outcome": "跑完", "why": null, "calls": 11, "new": 0, "launches": ["1d371f51f201da51", "255da75372709543", "d12db712e611d674", "f9347d818d7ff9c2", "7193baf85fe7489f", "fa02d8bab43c8fd8", "93716a553748710f", "456527da9f20e2c2", "f9027d25ba5ba041", "d1ce16f0b9b608b9", "982c16a1cab71143"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_peaked[True-8.0-33-48]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_peaked[True-8.0-33-48]", "outcome": "跑完", "why": null, "calls": 11, "new": 0, "launches": ["49ee84137600b008", "053b4100917e3278", "2a901e99c04f3495", "cedae5218556d466", "eb5474a030c7f3b5", "8ca7f44a96506d3e", "0befd235c9e523d4", "821fb44ca8b45fd7", "8d0c3a8879ee65e4", "4df202ec1559e323", "a359c44a8c6aa2d6"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_peaked[True-8.0-33-384]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_peaked[True-8.0-33-384]", "outcome": "跑完", "why": null, "calls": 11, "new": 0, "launches": ["49ee84137600b008", "053b4100917e3278", "2a901e99c04f3495", "cedae5218556d466", "eb5474a030c7f3b5", "8ca7f44a96506d3e", "0befd235c9e523d4", "821fb44ca8b45fd7", "8d0c3a8879ee65e4", "4df202ec1559e323", "a359c44a8c6aa2d6"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_peaked[True-8.0-4096-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_peaked[True-8.0-4096-1]", "outcome": "跑完", "why": null, "calls": 11, "new": 0, "launches": ["e58fa9555875ddfe", "f5dd20518553dfee", "ea10ec627c696e0b", "c5c35843a4df13fd", "c055798e143b2286", "027393e6e4df0784", "9ec66012d3935e51", "c28ed0c39cbe439c", "41f2be3900075e2c", "4069fdd387833498", "7eaac4c477ca608d"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_peaked[True-8.0-4096-48]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_peaked[True-8.0-4096-48]", "outcome": "跑完", "why": null, "calls": 11, "new": 0, "launches": ["18743f82a644d589", "103ed83657367595", "9e7bf2f9d21a77dd", "4fedf4532849205c", "558e51a2fc0bd205", "a39d78a3fa543576", "4bb8fa57d82938ac", "ef394f944f817994", "a0d560b5a7a15a6a", "568965b2b93338ea", "b1f79a7888283f66"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_peaked[True-8.0-4096-384]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_peaked[True-8.0-4096-384]", "outcome": "跑完", "why": null, "calls": 11, "new": 0, "launches": ["18743f82a644d589", "103ed83657367595", "9e7bf2f9d21a77dd", "4fedf4532849205c", "558e51a2fc0bd205", "a39d78a3fa543576", "4bb8fa57d82938ac", "ef394f944f817994", "a0d560b5a7a15a6a", "568965b2b93338ea", "b1f79a7888283f66"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_peaked[True-8.0-154880-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_peaked[True-8.0-154880-1]", "outcome": "跑完", "why": null, "calls": 11, "new": 0, "launches": ["3ecd34c4ac37f488", "9f9db165a94773fa", "44bac6a2e88229ae", "f6185f5dbac336ea", "270884222b3acd82", "ee89d60c98c25a1d", "215c1c45e51508ae", "eea0fd5766ccf9ee", "0dd212f34ae04b20", "2a6d692da195dcb1", "6544965d0497ba6f"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_peaked[True-8.0-154880-48]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_peaked[True-8.0-154880-48]", "outcome": "跑完", "why": null, "calls": 11, "new": 0, "launches": ["5cf6274b9e0dbcb2", "2ebc649bd772ffac", "5a10bc485baaf284", "f234820068237b68", "88d3b1aaa87813b3", "d0a874f9eb8e1267", "cddae250eda3afd7", "7c68bb84c7acc4ca", "316059f2213e7a5e", "ad16adce794a18aa", "2a55f7329ede5f71"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_peaked[True-8.0-154880-384]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_peaked[True-8.0-154880-384]", "outcome": "中断", "why": "OutOfMemoryError: HIP out of memory. Tried to allocate 682.00 MiB. GPU 0 has a total capacity of 47.98 GiB of which 5.22 GiB is free. 2.44 GiB allowed; Of the allocated memory 1.55 GiB is allocated by PyTorch, and 833.87 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setti（test_renorm.py:128）", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[1e-07-0.0-4096-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[1e-07-0.0-4096-1]", "outcome": "跑完", "why": null, "calls": 11, "new": 0, "launches": ["e58fa9555875ddfe", "f5dd20518553dfee", "ea10ec627c696e0b", "c5c35843a4df13fd", "c055798e143b2286", "027393e6e4df0784", "9ec66012d3935e51", "c28ed0c39cbe439c", "41f2be3900075e2c", "4069fdd387833498", "7eaac4c477ca608d"], "tried": [], "sec": 0.4}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[1e-07-0.0-4096-48]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[1e-07-0.0-4096-48]", "outcome": "跑完", "why": null, "calls": 11, "new": 0, "launches": ["18743f82a644d589", "103ed83657367595", "9e7bf2f9d21a77dd", "4fedf4532849205c", "558e51a2fc0bd205", "a39d78a3fa543576", "4bb8fa57d82938ac", "ef394f944f817994", "a0d560b5a7a15a6a", "568965b2b93338ea", "b1f79a7888283f66"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[1e-07-0.0-154880-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[1e-07-0.0-154880-1]", "outcome": "跑完", "why": null, "calls": 11, "new": 0, "launches": ["3ecd34c4ac37f488", "9f9db165a94773fa", "44bac6a2e88229ae", "f6185f5dbac336ea", "270884222b3acd82", "ee89d60c98c25a1d", "215c1c45e51508ae", "eea0fd5766ccf9ee", "0dd212f34ae04b20", "2a6d692da195dcb1", "6544965d0497ba6f"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[1e-07-0.0-154880-48]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[1e-07-0.0-154880-48]", "outcome": "跑完", "why": null, "calls": 11, "new": 0, "launches": ["5cf6274b9e0dbcb2", "2ebc649bd772ffac", "5a10bc485baaf284", "f234820068237b68", "88d3b1aaa87813b3", "d0a874f9eb8e1267", "cddae250eda3afd7", "7c68bb84c7acc4ca", "316059f2213e7a5e", "ad16adce794a18aa", "2a55f7329ede5f71"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[1e-07-0.01-4096-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[1e-07-0.01-4096-1]", "outcome": "跑完", "why": null, "calls": 11, "new": 0, "launches": ["e58fa9555875ddfe", "f5dd20518553dfee", "ea10ec627c696e0b", "c5c35843a4df13fd", "c055798e143b2286", "027393e6e4df0784", "9ec66012d3935e51", "c28ed0c39cbe439c", "41f2be3900075e2c", "4069fdd387833498", "7eaac4c477ca608d"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[1e-07-0.01-4096-48]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[1e-07-0.01-4096-48]", "outcome": "跑完", "why": null, "calls": 11, "new": 0, "launches": ["18743f82a644d589", "103ed83657367595", "9e7bf2f9d21a77dd", "4fedf4532849205c", "558e51a2fc0bd205", "a39d78a3fa543576", "4bb8fa57d82938ac", "ef394f944f817994", "a0d560b5a7a15a6a", "568965b2b93338ea", "b1f79a7888283f66"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[1e-07-0.01-154880-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[1e-07-0.01-154880-1]", "outcome": "跑完", "why": null, "calls": 11, "new": 0, "launches": ["3ecd34c4ac37f488", "9f9db165a94773fa", "44bac6a2e88229ae", "f6185f5dbac336ea", "270884222b3acd82", "ee89d60c98c25a1d", "215c1c45e51508ae", "eea0fd5766ccf9ee", "0dd212f34ae04b20", "2a6d692da195dcb1", "6544965d0497ba6f"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[1e-07-0.01-154880-48]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[1e-07-0.01-154880-48]", "outcome": "跑完", "why": null, "calls": 11, "new": 0, "launches": ["5cf6274b9e0dbcb2", "2ebc649bd772ffac", "5a10bc485baaf284", "f234820068237b68", "88d3b1aaa87813b3", "d0a874f9eb8e1267", "cddae250eda3afd7", "7c68bb84c7acc4ca", "316059f2213e7a5e", "ad16adce794a18aa", "2a55f7329ede5f71"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[1e-07-1.0-4096-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[1e-07-1.0-4096-1]", "outcome": "跑完", "why": null, "calls": 11, "new": 0, "launches": ["e58fa9555875ddfe", "f5dd20518553dfee", "ea10ec627c696e0b", "c5c35843a4df13fd", "c055798e143b2286", "027393e6e4df0784", "9ec66012d3935e51", "c28ed0c39cbe439c", "41f2be3900075e2c", "4069fdd387833498", "7eaac4c477ca608d"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[1e-07-1.0-4096-48]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[1e-07-1.0-4096-48]", "outcome": "跑完", "why": null, "calls": 11, "new": 0, "launches": ["18743f82a644d589", "103ed83657367595", "9e7bf2f9d21a77dd", "4fedf4532849205c", "558e51a2fc0bd205", "a39d78a3fa543576", "4bb8fa57d82938ac", "ef394f944f817994", "a0d560b5a7a15a6a", "568965b2b93338ea", "b1f79a7888283f66"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[1e-07-1.0-154880-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[1e-07-1.0-154880-1]", "outcome": "跑完", "why": null, "calls": 11, "new": 0, "launches": ["3ecd34c4ac37f488", "9f9db165a94773fa", "44bac6a2e88229ae", "f6185f5dbac336ea", "270884222b3acd82", "ee89d60c98c25a1d", "215c1c45e51508ae", "eea0fd5766ccf9ee", "0dd212f34ae04b20", "2a6d692da195dcb1", "6544965d0497ba6f"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[1e-07-1.0-154880-48]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[1e-07-1.0-154880-48]", "outcome": "跑完", "why": null, "calls": 11, "new": 0, "launches": ["5cf6274b9e0dbcb2", "2ebc649bd772ffac", "5a10bc485baaf284", "f234820068237b68", "88d3b1aaa87813b3", "d0a874f9eb8e1267", "cddae250eda3afd7", "7c68bb84c7acc4ca", "316059f2213e7a5e", "ad16adce794a18aa", "2a55f7329ede5f71"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[1e-07-4.0-4096-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[1e-07-4.0-4096-1]", "outcome": "跑完", "why": null, "calls": 11, "new": 0, "launches": ["e58fa9555875ddfe", "f5dd20518553dfee", "ea10ec627c696e0b", "c5c35843a4df13fd", "c055798e143b2286", "027393e6e4df0784", "9ec66012d3935e51", "c28ed0c39cbe439c", "41f2be3900075e2c", "4069fdd387833498", "7eaac4c477ca608d"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[1e-07-4.0-4096-48]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[1e-07-4.0-4096-48]", "outcome": "跑完", "why": null, "calls": 11, "new": 0, "launches": ["18743f82a644d589", "103ed83657367595", "9e7bf2f9d21a77dd", "4fedf4532849205c", "558e51a2fc0bd205", "a39d78a3fa543576", "4bb8fa57d82938ac", "ef394f944f817994", "a0d560b5a7a15a6a", "568965b2b93338ea", "b1f79a7888283f66"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[1e-07-4.0-154880-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[1e-07-4.0-154880-1]", "outcome": "跑完", "why": null, "calls": 11, "new": 0, "launches": ["3ecd34c4ac37f488", "9f9db165a94773fa", "44bac6a2e88229ae", "f6185f5dbac336ea", "270884222b3acd82", "ee89d60c98c25a1d", "215c1c45e51508ae", "eea0fd5766ccf9ee", "0dd212f34ae04b20", "2a6d692da195dcb1", "6544965d0497ba6f"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[1e-07-4.0-154880-48]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[1e-07-4.0-154880-48]", "outcome": "跑完", "why": null, "calls": 11, "new": 0, "launches": ["5cf6274b9e0dbcb2", "2ebc649bd772ffac", "5a10bc485baaf284", "f234820068237b68", "88d3b1aaa87813b3", "d0a874f9eb8e1267", "cddae250eda3afd7", "7c68bb84c7acc4ca", "316059f2213e7a5e", "ad16adce794a18aa", "2a55f7329ede5f71"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[1e-05-0.0-4096-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[1e-05-0.0-4096-1]", "outcome": "跑完", "why": null, "calls": 11, "new": 0, "launches": ["e58fa9555875ddfe", "f5dd20518553dfee", "ea10ec627c696e0b", "c5c35843a4df13fd", "c055798e143b2286", "027393e6e4df0784", "9ec66012d3935e51", "c28ed0c39cbe439c", "41f2be3900075e2c", "4069fdd387833498", "7eaac4c477ca608d"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[1e-05-0.0-4096-48]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[1e-05-0.0-4096-48]", "outcome": "跑完", "why": null, "calls": 11, "new": 0, "launches": ["18743f82a644d589", "103ed83657367595", "9e7bf2f9d21a77dd", "4fedf4532849205c", "558e51a2fc0bd205", "a39d78a3fa543576", "4bb8fa57d82938ac", "ef394f944f817994", "a0d560b5a7a15a6a", "568965b2b93338ea", "b1f79a7888283f66"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[1e-05-0.0-154880-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[1e-05-0.0-154880-1]", "outcome": "跑完", "why": null, "calls": 11, "new": 0, "launches": ["3ecd34c4ac37f488", "9f9db165a94773fa", "44bac6a2e88229ae", "f6185f5dbac336ea", "270884222b3acd82", "ee89d60c98c25a1d", "215c1c45e51508ae", "eea0fd5766ccf9ee", "0dd212f34ae04b20", "2a6d692da195dcb1", "6544965d0497ba6f"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[1e-05-0.0-154880-48]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[1e-05-0.0-154880-48]", "outcome": "跑完", "why": null, "calls": 11, "new": 0, "launches": ["5cf6274b9e0dbcb2", "2ebc649bd772ffac", "5a10bc485baaf284", "f234820068237b68", "88d3b1aaa87813b3", "d0a874f9eb8e1267", "cddae250eda3afd7", "7c68bb84c7acc4ca", "316059f2213e7a5e", "ad16adce794a18aa", "2a55f7329ede5f71"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[1e-05-0.01-4096-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[1e-05-0.01-4096-1]", "outcome": "跑完", "why": null, "calls": 11, "new": 0, "launches": ["e58fa9555875ddfe", "f5dd20518553dfee", "ea10ec627c696e0b", "c5c35843a4df13fd", "c055798e143b2286", "027393e6e4df0784", "9ec66012d3935e51", "c28ed0c39cbe439c", "41f2be3900075e2c", "4069fdd387833498", "7eaac4c477ca608d"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[1e-05-0.01-4096-48]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[1e-05-0.01-4096-48]", "outcome": "跑完", "why": null, "calls": 11, "new": 0, "launches": ["18743f82a644d589", "103ed83657367595", "9e7bf2f9d21a77dd", "4fedf4532849205c", "558e51a2fc0bd205", "a39d78a3fa543576", "4bb8fa57d82938ac", "ef394f944f817994", "a0d560b5a7a15a6a", "568965b2b93338ea", "b1f79a7888283f66"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[1e-05-0.01-154880-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[1e-05-0.01-154880-1]", "outcome": "跑完", "why": null, "calls": 11, "new": 0, "launches": ["3ecd34c4ac37f488", "9f9db165a94773fa", "44bac6a2e88229ae", "f6185f5dbac336ea", "270884222b3acd82", "ee89d60c98c25a1d", "215c1c45e51508ae", "eea0fd5766ccf9ee", "0dd212f34ae04b20", "2a6d692da195dcb1", "6544965d0497ba6f"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[1e-05-0.01-154880-48]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[1e-05-0.01-154880-48]", "outcome": "跑完", "why": null, "calls": 11, "new": 0, "launches": ["5cf6274b9e0dbcb2", "2ebc649bd772ffac", "5a10bc485baaf284", "f234820068237b68", "88d3b1aaa87813b3", "d0a874f9eb8e1267", "cddae250eda3afd7", "7c68bb84c7acc4ca", "316059f2213e7a5e", "ad16adce794a18aa", "2a55f7329ede5f71"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[1e-05-1.0-4096-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[1e-05-1.0-4096-1]", "outcome": "跑完", "why": null, "calls": 11, "new": 0, "launches": ["e58fa9555875ddfe", "f5dd20518553dfee", "ea10ec627c696e0b", "c5c35843a4df13fd", "c055798e143b2286", "027393e6e4df0784", "9ec66012d3935e51", "c28ed0c39cbe439c", "41f2be3900075e2c", "4069fdd387833498", "7eaac4c477ca608d"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[1e-05-1.0-4096-48]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[1e-05-1.0-4096-48]", "outcome": "跑完", "why": null, "calls": 11, "new": 0, "launches": ["18743f82a644d589", "103ed83657367595", "9e7bf2f9d21a77dd", "4fedf4532849205c", "558e51a2fc0bd205", "a39d78a3fa543576", "4bb8fa57d82938ac", "ef394f944f817994", "a0d560b5a7a15a6a", "568965b2b93338ea", "b1f79a7888283f66"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[1e-05-1.0-154880-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[1e-05-1.0-154880-1]", "outcome": "跑完", "why": null, "calls": 11, "new": 0, "launches": ["3ecd34c4ac37f488", "9f9db165a94773fa", "44bac6a2e88229ae", "f6185f5dbac336ea", "270884222b3acd82", "ee89d60c98c25a1d", "215c1c45e51508ae", "eea0fd5766ccf9ee", "0dd212f34ae04b20", "2a6d692da195dcb1", "6544965d0497ba6f"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[1e-05-1.0-154880-48]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[1e-05-1.0-154880-48]", "outcome": "跑完", "why": null, "calls": 11, "new": 0, "launches": ["5cf6274b9e0dbcb2", "2ebc649bd772ffac", "5a10bc485baaf284", "f234820068237b68", "88d3b1aaa87813b3", "d0a874f9eb8e1267", "cddae250eda3afd7", "7c68bb84c7acc4ca", "316059f2213e7a5e", "ad16adce794a18aa", "2a55f7329ede5f71"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[1e-05-4.0-4096-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[1e-05-4.0-4096-1]", "outcome": "跑完", "why": null, "calls": 11, "new": 0, "launches": ["e58fa9555875ddfe", "f5dd20518553dfee", "ea10ec627c696e0b", "c5c35843a4df13fd", "c055798e143b2286", "027393e6e4df0784", "9ec66012d3935e51", "c28ed0c39cbe439c", "41f2be3900075e2c", "4069fdd387833498", "7eaac4c477ca608d"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[1e-05-4.0-4096-48]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[1e-05-4.0-4096-48]", "outcome": "跑完", "why": null, "calls": 11, "new": 0, "launches": ["18743f82a644d589", "103ed83657367595", "9e7bf2f9d21a77dd", "4fedf4532849205c", "558e51a2fc0bd205", "a39d78a3fa543576", "4bb8fa57d82938ac", "ef394f944f817994", "a0d560b5a7a15a6a", "568965b2b93338ea", "b1f79a7888283f66"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[1e-05-4.0-154880-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[1e-05-4.0-154880-1]", "outcome": "跑完", "why": null, "calls": 11, "new": 0, "launches": ["3ecd34c4ac37f488", "9f9db165a94773fa", "44bac6a2e88229ae", "f6185f5dbac336ea", "270884222b3acd82", "ee89d60c98c25a1d", "215c1c45e51508ae", "eea0fd5766ccf9ee", "0dd212f34ae04b20", "2a6d692da195dcb1", "6544965d0497ba6f"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[1e-05-4.0-154880-48]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[1e-05-4.0-154880-48]", "outcome": "跑完", "why": null, "calls": 11, "new": 0, "launches": ["5cf6274b9e0dbcb2", "2ebc649bd772ffac", "5a10bc485baaf284", "f234820068237b68", "88d3b1aaa87813b3", "d0a874f9eb8e1267", "cddae250eda3afd7", "7c68bb84c7acc4ca", "316059f2213e7a5e", "ad16adce794a18aa", "2a55f7329ede5f71"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[0.0001-0.0-4096-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[0.0001-0.0-4096-1]", "outcome": "跑完", "why": null, "calls": 11, "new": 0, "launches": ["e58fa9555875ddfe", "f5dd20518553dfee", "ea10ec627c696e0b", "c5c35843a4df13fd", "c055798e143b2286", "027393e6e4df0784", "9ec66012d3935e51", "c28ed0c39cbe439c", "41f2be3900075e2c", "4069fdd387833498", "7eaac4c477ca608d"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[0.0001-0.0-4096-48]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[0.0001-0.0-4096-48]", "outcome": "跑完", "why": null, "calls": 11, "new": 0, "launches": ["18743f82a644d589", "103ed83657367595", "9e7bf2f9d21a77dd", "4fedf4532849205c", "558e51a2fc0bd205", "a39d78a3fa543576", "4bb8fa57d82938ac", "ef394f944f817994", "a0d560b5a7a15a6a", "568965b2b93338ea", "b1f79a7888283f66"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[0.0001-0.0-154880-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[0.0001-0.0-154880-1]", "outcome": "跑完", "why": null, "calls": 11, "new": 0, "launches": ["3ecd34c4ac37f488", "9f9db165a94773fa", "44bac6a2e88229ae", "f6185f5dbac336ea", "270884222b3acd82", "ee89d60c98c25a1d", "215c1c45e51508ae", "eea0fd5766ccf9ee", "0dd212f34ae04b20", "2a6d692da195dcb1", "6544965d0497ba6f"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[0.0001-0.0-154880-48]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[0.0001-0.0-154880-48]", "outcome": "跑完", "why": null, "calls": 11, "new": 0, "launches": ["5cf6274b9e0dbcb2", "2ebc649bd772ffac", "5a10bc485baaf284", "f234820068237b68", "88d3b1aaa87813b3", "d0a874f9eb8e1267", "cddae250eda3afd7", "7c68bb84c7acc4ca", "316059f2213e7a5e", "ad16adce794a18aa", "2a55f7329ede5f71"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[0.0001-0.01-4096-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[0.0001-0.01-4096-1]", "outcome": "跑完", "why": null, "calls": 11, "new": 0, "launches": ["e58fa9555875ddfe", "f5dd20518553dfee", "ea10ec627c696e0b", "c5c35843a4df13fd", "c055798e143b2286", "027393e6e4df0784", "9ec66012d3935e51", "c28ed0c39cbe439c", "41f2be3900075e2c", "4069fdd387833498", "7eaac4c477ca608d"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[0.0001-0.01-4096-48]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[0.0001-0.01-4096-48]", "outcome": "跑完", "why": null, "calls": 11, "new": 0, "launches": ["18743f82a644d589", "103ed83657367595", "9e7bf2f9d21a77dd", "4fedf4532849205c", "558e51a2fc0bd205", "a39d78a3fa543576", "4bb8fa57d82938ac", "ef394f944f817994", "a0d560b5a7a15a6a", "568965b2b93338ea", "b1f79a7888283f66"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[0.0001-0.01-154880-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[0.0001-0.01-154880-1]", "outcome": "跑完", "why": null, "calls": 11, "new": 0, "launches": ["3ecd34c4ac37f488", "9f9db165a94773fa", "44bac6a2e88229ae", "f6185f5dbac336ea", "270884222b3acd82", "ee89d60c98c25a1d", "215c1c45e51508ae", "eea0fd5766ccf9ee", "0dd212f34ae04b20", "2a6d692da195dcb1", "6544965d0497ba6f"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[0.0001-0.01-154880-48]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[0.0001-0.01-154880-48]", "outcome": "跑完", "why": null, "calls": 11, "new": 0, "launches": ["5cf6274b9e0dbcb2", "2ebc649bd772ffac", "5a10bc485baaf284", "f234820068237b68", "88d3b1aaa87813b3", "d0a874f9eb8e1267", "cddae250eda3afd7", "7c68bb84c7acc4ca", "316059f2213e7a5e", "ad16adce794a18aa", "2a55f7329ede5f71"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[0.0001-1.0-4096-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[0.0001-1.0-4096-1]", "outcome": "跑完", "why": null, "calls": 11, "new": 0, "launches": ["e58fa9555875ddfe", "f5dd20518553dfee", "ea10ec627c696e0b", "c5c35843a4df13fd", "c055798e143b2286", "027393e6e4df0784", "9ec66012d3935e51", "c28ed0c39cbe439c", "41f2be3900075e2c", "4069fdd387833498", "7eaac4c477ca608d"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[0.0001-1.0-4096-48]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[0.0001-1.0-4096-48]", "outcome": "跑完", "why": null, "calls": 11, "new": 0, "launches": ["18743f82a644d589", "103ed83657367595", "9e7bf2f9d21a77dd", "4fedf4532849205c", "558e51a2fc0bd205", "a39d78a3fa543576", "4bb8fa57d82938ac", "ef394f944f817994", "a0d560b5a7a15a6a", "568965b2b93338ea", "b1f79a7888283f66"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[0.0001-1.0-154880-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[0.0001-1.0-154880-1]", "outcome": "跑完", "why": null, "calls": 11, "new": 0, "launches": ["3ecd34c4ac37f488", "9f9db165a94773fa", "44bac6a2e88229ae", "f6185f5dbac336ea", "270884222b3acd82", "ee89d60c98c25a1d", "215c1c45e51508ae", "eea0fd5766ccf9ee", "0dd212f34ae04b20", "2a6d692da195dcb1", "6544965d0497ba6f"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[0.0001-1.0-154880-48]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[0.0001-1.0-154880-48]", "outcome": "跑完", "why": null, "calls": 11, "new": 0, "launches": ["5cf6274b9e0dbcb2", "2ebc649bd772ffac", "5a10bc485baaf284", "f234820068237b68", "88d3b1aaa87813b3", "d0a874f9eb8e1267", "cddae250eda3afd7", "7c68bb84c7acc4ca", "316059f2213e7a5e", "ad16adce794a18aa", "2a55f7329ede5f71"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[0.0001-4.0-4096-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[0.0001-4.0-4096-1]", "outcome": "跑完", "why": null, "calls": 11, "new": 0, "launches": ["e58fa9555875ddfe", "f5dd20518553dfee", "ea10ec627c696e0b", "c5c35843a4df13fd", "c055798e143b2286", "027393e6e4df0784", "9ec66012d3935e51", "c28ed0c39cbe439c", "41f2be3900075e2c", "4069fdd387833498", "7eaac4c477ca608d"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[0.0001-4.0-4096-48]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[0.0001-4.0-4096-48]", "outcome": "跑完", "why": null, "calls": 11, "new": 0, "launches": ["18743f82a644d589", "103ed83657367595", "9e7bf2f9d21a77dd", "4fedf4532849205c", "558e51a2fc0bd205", "a39d78a3fa543576", "4bb8fa57d82938ac", "ef394f944f817994", "a0d560b5a7a15a6a", "568965b2b93338ea", "b1f79a7888283f66"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[0.0001-4.0-154880-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[0.0001-4.0-154880-1]", "outcome": "跑完", "why": null, "calls": 11, "new": 0, "launches": ["3ecd34c4ac37f488", "9f9db165a94773fa", "44bac6a2e88229ae", "f6185f5dbac336ea", "270884222b3acd82", "ee89d60c98c25a1d", "215c1c45e51508ae", "eea0fd5766ccf9ee", "0dd212f34ae04b20", "2a6d692da195dcb1", "6544965d0497ba6f"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[0.0001-4.0-154880-48]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[0.0001-4.0-154880-48]", "outcome": "跑完", "why": null, "calls": 11, "new": 0, "launches": ["5cf6274b9e0dbcb2", "2ebc649bd772ffac", "5a10bc485baaf284", "f234820068237b68", "88d3b1aaa87813b3", "d0a874f9eb8e1267", "cddae250eda3afd7", "7c68bb84c7acc4ca", "316059f2213e7a5e", "ad16adce794a18aa", "2a55f7329ede5f71"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[0.01-0.0-4096-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[0.01-0.0-4096-1]", "outcome": "跑完", "why": null, "calls": 11, "new": 0, "launches": ["e58fa9555875ddfe", "f5dd20518553dfee", "ea10ec627c696e0b", "c5c35843a4df13fd", "c055798e143b2286", "027393e6e4df0784", "9ec66012d3935e51", "c28ed0c39cbe439c", "41f2be3900075e2c", "4069fdd387833498", "7eaac4c477ca608d"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[0.01-0.0-4096-48]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[0.01-0.0-4096-48]", "outcome": "跑完", "why": null, "calls": 11, "new": 0, "launches": ["18743f82a644d589", "103ed83657367595", "9e7bf2f9d21a77dd", "4fedf4532849205c", "558e51a2fc0bd205", "a39d78a3fa543576", "4bb8fa57d82938ac", "ef394f944f817994", "a0d560b5a7a15a6a", "568965b2b93338ea", "b1f79a7888283f66"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[0.01-0.0-154880-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[0.01-0.0-154880-1]", "outcome": "跑完", "why": null, "calls": 11, "new": 0, "launches": ["3ecd34c4ac37f488", "9f9db165a94773fa", "44bac6a2e88229ae", "f6185f5dbac336ea", "270884222b3acd82", "ee89d60c98c25a1d", "215c1c45e51508ae", "eea0fd5766ccf9ee", "0dd212f34ae04b20", "2a6d692da195dcb1", "6544965d0497ba6f"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[0.01-0.0-154880-48]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[0.01-0.0-154880-48]", "outcome": "跑完", "why": null, "calls": 11, "new": 0, "launches": ["5cf6274b9e0dbcb2", "2ebc649bd772ffac", "5a10bc485baaf284", "f234820068237b68", "88d3b1aaa87813b3", "d0a874f9eb8e1267", "cddae250eda3afd7", "7c68bb84c7acc4ca", "316059f2213e7a5e", "ad16adce794a18aa", "2a55f7329ede5f71"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[0.01-0.01-4096-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[0.01-0.01-4096-1]", "outcome": "跑完", "why": null, "calls": 11, "new": 0, "launches": ["e58fa9555875ddfe", "f5dd20518553dfee", "ea10ec627c696e0b", "c5c35843a4df13fd", "c055798e143b2286", "027393e6e4df0784", "9ec66012d3935e51", "c28ed0c39cbe439c", "41f2be3900075e2c", "4069fdd387833498", "7eaac4c477ca608d"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[0.01-0.01-4096-48]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[0.01-0.01-4096-48]", "outcome": "跑完", "why": null, "calls": 11, "new": 0, "launches": ["18743f82a644d589", "103ed83657367595", "9e7bf2f9d21a77dd", "4fedf4532849205c", "558e51a2fc0bd205", "a39d78a3fa543576", "4bb8fa57d82938ac", "ef394f944f817994", "a0d560b5a7a15a6a", "568965b2b93338ea", "b1f79a7888283f66"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[0.01-0.01-154880-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[0.01-0.01-154880-1]", "outcome": "跑完", "why": null, "calls": 11, "new": 0, "launches": ["3ecd34c4ac37f488", "9f9db165a94773fa", "44bac6a2e88229ae", "f6185f5dbac336ea", "270884222b3acd82", "ee89d60c98c25a1d", "215c1c45e51508ae", "eea0fd5766ccf9ee", "0dd212f34ae04b20", "2a6d692da195dcb1", "6544965d0497ba6f"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[0.01-0.01-154880-48]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[0.01-0.01-154880-48]", "outcome": "跑完", "why": null, "calls": 11, "new": 0, "launches": ["5cf6274b9e0dbcb2", "2ebc649bd772ffac", "5a10bc485baaf284", "f234820068237b68", "88d3b1aaa87813b3", "d0a874f9eb8e1267", "cddae250eda3afd7", "7c68bb84c7acc4ca", "316059f2213e7a5e", "ad16adce794a18aa", "2a55f7329ede5f71"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[0.01-1.0-4096-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[0.01-1.0-4096-1]", "outcome": "跑完", "why": null, "calls": 11, "new": 0, "launches": ["e58fa9555875ddfe", "f5dd20518553dfee", "ea10ec627c696e0b", "c5c35843a4df13fd", "c055798e143b2286", "027393e6e4df0784", "9ec66012d3935e51", "c28ed0c39cbe439c", "41f2be3900075e2c", "4069fdd387833498", "7eaac4c477ca608d"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[0.01-1.0-4096-48]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[0.01-1.0-4096-48]", "outcome": "跑完", "why": null, "calls": 11, "new": 0, "launches": ["18743f82a644d589", "103ed83657367595", "9e7bf2f9d21a77dd", "4fedf4532849205c", "558e51a2fc0bd205", "a39d78a3fa543576", "4bb8fa57d82938ac", "ef394f944f817994", "a0d560b5a7a15a6a", "568965b2b93338ea", "b1f79a7888283f66"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[0.01-1.0-154880-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[0.01-1.0-154880-1]", "outcome": "跑完", "why": null, "calls": 11, "new": 0, "launches": ["3ecd34c4ac37f488", "9f9db165a94773fa", "44bac6a2e88229ae", "f6185f5dbac336ea", "270884222b3acd82", "ee89d60c98c25a1d", "215c1c45e51508ae", "eea0fd5766ccf9ee", "0dd212f34ae04b20", "2a6d692da195dcb1", "6544965d0497ba6f"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[0.01-1.0-154880-48]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[0.01-1.0-154880-48]", "outcome": "跑完", "why": null, "calls": 11, "new": 0, "launches": ["5cf6274b9e0dbcb2", "2ebc649bd772ffac", "5a10bc485baaf284", "f234820068237b68", "88d3b1aaa87813b3", "d0a874f9eb8e1267", "cddae250eda3afd7", "7c68bb84c7acc4ca", "316059f2213e7a5e", "ad16adce794a18aa", "2a55f7329ede5f71"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[0.01-4.0-4096-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[0.01-4.0-4096-1]", "outcome": "跑完", "why": null, "calls": 11, "new": 0, "launches": ["e58fa9555875ddfe", "f5dd20518553dfee", "ea10ec627c696e0b", "c5c35843a4df13fd", "c055798e143b2286", "027393e6e4df0784", "9ec66012d3935e51", "c28ed0c39cbe439c", "41f2be3900075e2c", "4069fdd387833498", "7eaac4c477ca608d"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[0.01-4.0-4096-48]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[0.01-4.0-4096-48]", "outcome": "跑完", "why": null, "calls": 11, "new": 0, "launches": ["18743f82a644d589", "103ed83657367595", "9e7bf2f9d21a77dd", "4fedf4532849205c", "558e51a2fc0bd205", "a39d78a3fa543576", "4bb8fa57d82938ac", "ef394f944f817994", "a0d560b5a7a15a6a", "568965b2b93338ea", "b1f79a7888283f66"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[0.01-4.0-154880-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[0.01-4.0-154880-1]", "outcome": "跑完", "why": null, "calls": 11, "new": 0, "launches": ["3ecd34c4ac37f488", "9f9db165a94773fa", "44bac6a2e88229ae", "f6185f5dbac336ea", "270884222b3acd82", "ee89d60c98c25a1d", "215c1c45e51508ae", "eea0fd5766ccf9ee", "0dd212f34ae04b20", "2a6d692da195dcb1", "6544965d0497ba6f"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[0.01-4.0-154880-48]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[0.01-4.0-154880-48]", "outcome": "跑完", "why": null, "calls": 11, "new": 0, "launches": ["5cf6274b9e0dbcb2", "2ebc649bd772ffac", "5a10bc485baaf284", "f234820068237b68", "88d3b1aaa87813b3", "d0a874f9eb8e1267", "cddae250eda3afd7", "7c68bb84c7acc4ca", "316059f2213e7a5e", "ad16adce794a18aa", "2a55f7329ede5f71"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[0.5-0.0-4096-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[0.5-0.0-4096-1]", "outcome": "跑完", "why": null, "calls": 11, "new": 0, "launches": ["e58fa9555875ddfe", "f5dd20518553dfee", "ea10ec627c696e0b", "c5c35843a4df13fd", "c055798e143b2286", "027393e6e4df0784", "9ec66012d3935e51", "c28ed0c39cbe439c", "41f2be3900075e2c", "4069fdd387833498", "7eaac4c477ca608d"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[0.5-0.0-4096-48]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[0.5-0.0-4096-48]", "outcome": "跑完", "why": null, "calls": 11, "new": 0, "launches": ["18743f82a644d589", "103ed83657367595", "9e7bf2f9d21a77dd", "4fedf4532849205c", "558e51a2fc0bd205", "a39d78a3fa543576", "4bb8fa57d82938ac", "ef394f944f817994", "a0d560b5a7a15a6a", "568965b2b93338ea", "b1f79a7888283f66"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[0.5-0.0-154880-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[0.5-0.0-154880-1]", "outcome": "跑完", "why": null, "calls": 11, "new": 0, "launches": ["3ecd34c4ac37f488", "9f9db165a94773fa", "44bac6a2e88229ae", "f6185f5dbac336ea", "270884222b3acd82", "ee89d60c98c25a1d", "215c1c45e51508ae", "eea0fd5766ccf9ee", "0dd212f34ae04b20", "2a6d692da195dcb1", "6544965d0497ba6f"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[0.5-0.0-154880-48]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[0.5-0.0-154880-48]", "outcome": "跑完", "why": null, "calls": 11, "new": 0, "launches": ["5cf6274b9e0dbcb2", "2ebc649bd772ffac", "5a10bc485baaf284", "f234820068237b68", "88d3b1aaa87813b3", "d0a874f9eb8e1267", "cddae250eda3afd7", "7c68bb84c7acc4ca", "316059f2213e7a5e", "ad16adce794a18aa", "2a55f7329ede5f71"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[0.5-0.01-4096-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[0.5-0.01-4096-1]", "outcome": "跑完", "why": null, "calls": 11, "new": 0, "launches": ["e58fa9555875ddfe", "f5dd20518553dfee", "ea10ec627c696e0b", "c5c35843a4df13fd", "c055798e143b2286", "027393e6e4df0784", "9ec66012d3935e51", "c28ed0c39cbe439c", "41f2be3900075e2c", "4069fdd387833498", "7eaac4c477ca608d"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[0.5-0.01-4096-48]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[0.5-0.01-4096-48]", "outcome": "跑完", "why": null, "calls": 11, "new": 0, "launches": ["18743f82a644d589", "103ed83657367595", "9e7bf2f9d21a77dd", "4fedf4532849205c", "558e51a2fc0bd205", "a39d78a3fa543576", "4bb8fa57d82938ac", "ef394f944f817994", "a0d560b5a7a15a6a", "568965b2b93338ea", "b1f79a7888283f66"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[0.5-0.01-154880-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[0.5-0.01-154880-1]", "outcome": "跑完", "why": null, "calls": 11, "new": 0, "launches": ["3ecd34c4ac37f488", "9f9db165a94773fa", "44bac6a2e88229ae", "f6185f5dbac336ea", "270884222b3acd82", "ee89d60c98c25a1d", "215c1c45e51508ae", "eea0fd5766ccf9ee", "0dd212f34ae04b20", "2a6d692da195dcb1", "6544965d0497ba6f"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[0.5-0.01-154880-48]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[0.5-0.01-154880-48]", "outcome": "跑完", "why": null, "calls": 11, "new": 0, "launches": ["5cf6274b9e0dbcb2", "2ebc649bd772ffac", "5a10bc485baaf284", "f234820068237b68", "88d3b1aaa87813b3", "d0a874f9eb8e1267", "cddae250eda3afd7", "7c68bb84c7acc4ca", "316059f2213e7a5e", "ad16adce794a18aa", "2a55f7329ede5f71"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[0.5-1.0-4096-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[0.5-1.0-4096-1]", "outcome": "跑完", "why": null, "calls": 11, "new": 0, "launches": ["e58fa9555875ddfe", "f5dd20518553dfee", "ea10ec627c696e0b", "c5c35843a4df13fd", "c055798e143b2286", "027393e6e4df0784", "9ec66012d3935e51", "c28ed0c39cbe439c", "41f2be3900075e2c", "4069fdd387833498", "7eaac4c477ca608d"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[0.5-1.0-4096-48]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[0.5-1.0-4096-48]", "outcome": "跑完", "why": null, "calls": 11, "new": 0, "launches": ["18743f82a644d589", "103ed83657367595", "9e7bf2f9d21a77dd", "4fedf4532849205c", "558e51a2fc0bd205", "a39d78a3fa543576", "4bb8fa57d82938ac", "ef394f944f817994", "a0d560b5a7a15a6a", "568965b2b93338ea", "b1f79a7888283f66"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[0.5-1.0-154880-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[0.5-1.0-154880-1]", "outcome": "跑完", "why": null, "calls": 11, "new": 0, "launches": ["3ecd34c4ac37f488", "9f9db165a94773fa", "44bac6a2e88229ae", "f6185f5dbac336ea", "270884222b3acd82", "ee89d60c98c25a1d", "215c1c45e51508ae", "eea0fd5766ccf9ee", "0dd212f34ae04b20", "2a6d692da195dcb1", "6544965d0497ba6f"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[0.5-1.0-154880-48]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[0.5-1.0-154880-48]", "outcome": "跑完", "why": null, "calls": 11, "new": 0, "launches": ["5cf6274b9e0dbcb2", "2ebc649bd772ffac", "5a10bc485baaf284", "f234820068237b68", "88d3b1aaa87813b3", "d0a874f9eb8e1267", "cddae250eda3afd7", "7c68bb84c7acc4ca", "316059f2213e7a5e", "ad16adce794a18aa", "2a55f7329ede5f71"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[0.5-4.0-4096-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[0.5-4.0-4096-1]", "outcome": "跑完", "why": null, "calls": 11, "new": 0, "launches": ["e58fa9555875ddfe", "f5dd20518553dfee", "ea10ec627c696e0b", "c5c35843a4df13fd", "c055798e143b2286", "027393e6e4df0784", "9ec66012d3935e51", "c28ed0c39cbe439c", "41f2be3900075e2c", "4069fdd387833498", "7eaac4c477ca608d"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[0.5-4.0-4096-48]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[0.5-4.0-4096-48]", "outcome": "跑完", "why": null, "calls": 11, "new": 0, "launches": ["18743f82a644d589", "103ed83657367595", "9e7bf2f9d21a77dd", "4fedf4532849205c", "558e51a2fc0bd205", "a39d78a3fa543576", "4bb8fa57d82938ac", "ef394f944f817994", "a0d560b5a7a15a6a", "568965b2b93338ea", "b1f79a7888283f66"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[0.5-4.0-154880-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[0.5-4.0-154880-1]", "outcome": "跑完", "why": null, "calls": 11, "new": 0, "launches": ["3ecd34c4ac37f488", "9f9db165a94773fa", "44bac6a2e88229ae", "f6185f5dbac336ea", "270884222b3acd82", "ee89d60c98c25a1d", "215c1c45e51508ae", "eea0fd5766ccf9ee", "0dd212f34ae04b20", "2a6d692da195dcb1", "6544965d0497ba6f"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[0.5-4.0-154880-48]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[0.5-4.0-154880-48]", "outcome": "跑完", "why": null, "calls": 11, "new": 0, "launches": ["5cf6274b9e0dbcb2", "2ebc649bd772ffac", "5a10bc485baaf284", "f234820068237b68", "88d3b1aaa87813b3", "d0a874f9eb8e1267", "cddae250eda3afd7", "7c68bb84c7acc4ca", "316059f2213e7a5e", "ad16adce794a18aa", "2a55f7329ede5f71"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[0.95-0.0-4096-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[0.95-0.0-4096-1]", "outcome": "跑完", "why": null, "calls": 11, "new": 0, "launches": ["e58fa9555875ddfe", "f5dd20518553dfee", "ea10ec627c696e0b", "c5c35843a4df13fd", "c055798e143b2286", "027393e6e4df0784", "9ec66012d3935e51", "c28ed0c39cbe439c", "41f2be3900075e2c", "4069fdd387833498", "7eaac4c477ca608d"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[0.95-0.0-4096-48]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[0.95-0.0-4096-48]", "outcome": "跑完", "why": null, "calls": 11, "new": 0, "launches": ["18743f82a644d589", "103ed83657367595", "9e7bf2f9d21a77dd", "4fedf4532849205c", "558e51a2fc0bd205", "a39d78a3fa543576", "4bb8fa57d82938ac", "ef394f944f817994", "a0d560b5a7a15a6a", "568965b2b93338ea", "b1f79a7888283f66"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[0.95-0.0-154880-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[0.95-0.0-154880-1]", "outcome": "跑完", "why": null, "calls": 11, "new": 0, "launches": ["3ecd34c4ac37f488", "9f9db165a94773fa", "44bac6a2e88229ae", "f6185f5dbac336ea", "270884222b3acd82", "ee89d60c98c25a1d", "215c1c45e51508ae", "eea0fd5766ccf9ee", "0dd212f34ae04b20", "2a6d692da195dcb1", "6544965d0497ba6f"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[0.95-0.0-154880-48]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[0.95-0.0-154880-48]", "outcome": "跑完", "why": null, "calls": 11, "new": 0, "launches": ["5cf6274b9e0dbcb2", "2ebc649bd772ffac", "5a10bc485baaf284", "f234820068237b68", "88d3b1aaa87813b3", "d0a874f9eb8e1267", "cddae250eda3afd7", "7c68bb84c7acc4ca", "316059f2213e7a5e", "ad16adce794a18aa", "2a55f7329ede5f71"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[0.95-0.01-4096-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[0.95-0.01-4096-1]", "outcome": "跑完", "why": null, "calls": 11, "new": 0, "launches": ["e58fa9555875ddfe", "f5dd20518553dfee", "ea10ec627c696e0b", "c5c35843a4df13fd", "c055798e143b2286", "027393e6e4df0784", "9ec66012d3935e51", "c28ed0c39cbe439c", "41f2be3900075e2c", "4069fdd387833498", "7eaac4c477ca608d"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[0.95-0.01-4096-48]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[0.95-0.01-4096-48]", "outcome": "跑完", "why": null, "calls": 11, "new": 0, "launches": ["18743f82a644d589", "103ed83657367595", "9e7bf2f9d21a77dd", "4fedf4532849205c", "558e51a2fc0bd205", "a39d78a3fa543576", "4bb8fa57d82938ac", "ef394f944f817994", "a0d560b5a7a15a6a", "568965b2b93338ea", "b1f79a7888283f66"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[0.95-0.01-154880-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[0.95-0.01-154880-1]", "outcome": "跑完", "why": null, "calls": 11, "new": 0, "launches": ["3ecd34c4ac37f488", "9f9db165a94773fa", "44bac6a2e88229ae", "f6185f5dbac336ea", "270884222b3acd82", "ee89d60c98c25a1d", "215c1c45e51508ae", "eea0fd5766ccf9ee", "0dd212f34ae04b20", "2a6d692da195dcb1", "6544965d0497ba6f"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[0.95-0.01-154880-48]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[0.95-0.01-154880-48]", "outcome": "跑完", "why": null, "calls": 11, "new": 0, "launches": ["5cf6274b9e0dbcb2", "2ebc649bd772ffac", "5a10bc485baaf284", "f234820068237b68", "88d3b1aaa87813b3", "d0a874f9eb8e1267", "cddae250eda3afd7", "7c68bb84c7acc4ca", "316059f2213e7a5e", "ad16adce794a18aa", "2a55f7329ede5f71"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[0.95-1.0-4096-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[0.95-1.0-4096-1]", "outcome": "跑完", "why": null, "calls": 11, "new": 0, "launches": ["e58fa9555875ddfe", "f5dd20518553dfee", "ea10ec627c696e0b", "c5c35843a4df13fd", "c055798e143b2286", "027393e6e4df0784", "9ec66012d3935e51", "c28ed0c39cbe439c", "41f2be3900075e2c", "4069fdd387833498", "7eaac4c477ca608d"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[0.95-1.0-4096-48]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[0.95-1.0-4096-48]", "outcome": "跑完", "why": null, "calls": 11, "new": 0, "launches": ["18743f82a644d589", "103ed83657367595", "9e7bf2f9d21a77dd", "4fedf4532849205c", "558e51a2fc0bd205", "a39d78a3fa543576", "4bb8fa57d82938ac", "ef394f944f817994", "a0d560b5a7a15a6a", "568965b2b93338ea", "b1f79a7888283f66"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[0.95-1.0-154880-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[0.95-1.0-154880-1]", "outcome": "跑完", "why": null, "calls": 11, "new": 0, "launches": ["3ecd34c4ac37f488", "9f9db165a94773fa", "44bac6a2e88229ae", "f6185f5dbac336ea", "270884222b3acd82", "ee89d60c98c25a1d", "215c1c45e51508ae", "eea0fd5766ccf9ee", "0dd212f34ae04b20", "2a6d692da195dcb1", "6544965d0497ba6f"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[0.95-1.0-154880-48]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[0.95-1.0-154880-48]", "outcome": "跑完", "why": null, "calls": 11, "new": 0, "launches": ["5cf6274b9e0dbcb2", "2ebc649bd772ffac", "5a10bc485baaf284", "f234820068237b68", "88d3b1aaa87813b3", "d0a874f9eb8e1267", "cddae250eda3afd7", "7c68bb84c7acc4ca", "316059f2213e7a5e", "ad16adce794a18aa", "2a55f7329ede5f71"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[0.95-4.0-4096-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[0.95-4.0-4096-1]", "outcome": "跑完", "why": null, "calls": 11, "new": 0, "launches": ["e58fa9555875ddfe", "f5dd20518553dfee", "ea10ec627c696e0b", "c5c35843a4df13fd", "c055798e143b2286", "027393e6e4df0784", "9ec66012d3935e51", "c28ed0c39cbe439c", "41f2be3900075e2c", "4069fdd387833498", "7eaac4c477ca608d"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[0.95-4.0-4096-48]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[0.95-4.0-4096-48]", "outcome": "跑完", "why": null, "calls": 11, "new": 0, "launches": ["18743f82a644d589", "103ed83657367595", "9e7bf2f9d21a77dd", "4fedf4532849205c", "558e51a2fc0bd205", "a39d78a3fa543576", "4bb8fa57d82938ac", "ef394f944f817994", "a0d560b5a7a15a6a", "568965b2b93338ea", "b1f79a7888283f66"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[0.95-4.0-154880-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[0.95-4.0-154880-1]", "outcome": "跑完", "why": null, "calls": 11, "new": 0, "launches": ["3ecd34c4ac37f488", "9f9db165a94773fa", "44bac6a2e88229ae", "f6185f5dbac336ea", "270884222b3acd82", "ee89d60c98c25a1d", "215c1c45e51508ae", "eea0fd5766ccf9ee", "0dd212f34ae04b20", "2a6d692da195dcb1", "6544965d0497ba6f"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[0.95-4.0-154880-48]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_support_and_sum[0.95-4.0-154880-48]", "outcome": "跑完", "why": null, "calls": 11, "new": 0, "launches": ["5cf6274b9e0dbcb2", "2ebc649bd772ffac", "5a10bc485baaf284", "f234820068237b68", "88d3b1aaa87813b3", "d0a874f9eb8e1267", "cddae250eda3afd7", "7c68bb84c7acc4ca", "316059f2213e7a5e", "ad16adce794a18aa", "2a55f7329ede5f71"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_is_deterministic[256-128256]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_p_renorm_probs_is_deterministic[256-128256]", "outcome": "跳过", "why": "Skipped: CUDA-only: exercises the flashinfer dispatch", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_k_renorm_probs_is_deterministic[256-128256-40]"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "test": "test_top_k_renorm_probs_is_deterministic[256-128256-40]", "outcome": "跳过", "why": "Skipped: CUDA-only: exercises the flashinfer dispatch", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "file", "file": "test/registered/kernels/ops/sampling/test_renorm.py", "sec": 27.7, "rss_mb": 1823}

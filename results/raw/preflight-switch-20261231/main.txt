@@ -1,0 +1,52 @@
+F23 pre ac20f5cb2c 3.9.0 gfx950 @test/registered/kernels/ops/moe/test_gluon_moe_gfx950.py,test/registered/kernels/ops/attention/test_minimax_nvfp4_sparse_decode.py --jobs 3
+F23 post 25d3a62f41 3.9.0 gfx950 @test/registered/kernels/ops/moe/test_gluon_moe_gfx950.py,test/registered/kernels/ops/attention/test_minimax_nvfp4_sparse_decode.py --jobs 3
+F01 pre-120 cedb43d522 3.6.0 sm_120 @test/registered/moe/test_triton_moe_channel_fp8_kernel.py
+F01 post-120 fc27ce0666 3.6.0 sm_120 @test/registered/moe/test_triton_moe_channel_fp8_kernel.py
+F01 pre-121 cedb43d522 3.6.0 sm_121 @test/registered/moe/test_triton_moe_channel_fp8_kernel.py
+F01 post-121 fc27ce0666 3.6.0 sm_121 @test/registered/moe/test_triton_moe_channel_fp8_kernel.py
+F01 pre-89 cedb43d522 3.6.0 sm_89 @test/registered/moe/test_triton_moe_channel_fp8_kernel.py
+F01 post-89 fc27ce0666 3.6.0 sm_89 @test/registered/moe/test_triton_moe_channel_fp8_kernel.py
+F03 pre 3dc9ff3ce8 3.1.0 sm_89
+F03 post 21463e321a 3.1.0 sm_89
+F04 pre 0f52fb55ec 3.1.0 sm_89
+F04 post 75b656488a 3.1.0 sm_89
+F05 pre d89c0e4b7e 3.1.0 sm_86
+F05 post 45fdf1f7f3 3.1.0 sm_86
+F06 pre 046b29be16 3.5.1 sm_120
+F06 post 632c7afa8c 3.5.1 sm_120
+F07 pre-86 9d91aa7eed 3.8.0 sm_86
+F07 post-86 519d67a929 3.8.0 sm_86
+F07 pre-89 9d91aa7eed 3.8.0 sm_89
+F07 post-89 519d67a929 3.8.0 sm_89
+F07 pre-120 9d91aa7eed 3.8.0 sm_120
+F07 post-120 519d67a929 3.8.0 sm_120
+F08 pre 573c075fef 3.6.0 sm_120
+F08 post 0be4816eaa 3.6.0 sm_120
+F09 pre 08fc290f48 3.8.0 gfx942 @test/registered/amd/test_minimax_indexer_cp.py
+F09 post 51f7ea84c7 3.8.0 gfx942 @test/registered/amd/test_minimax_indexer_cp.py
+F10 pre e7808030a7 3.8.0 gfx942
+F10 post 75b1acbc8f 3.8.0 gfx942
+F11 pre 51e977b071 3.8.0 gfx942
+F11 post 67c2e8ef00 3.8.0 gfx942
+F12 pre 1d758d9548 3.7.0 gfx942
+F12 post 231d4622e5 3.7.0 gfx942
+F14 pre-120 8396d60a14 3.8.0 sm_120 @test/registered/kernels/ops/moe/test_moe_preprocess.py
+F14 post-120 3ea2a17224 3.8.0 sm_120 @test/registered/kernels/ops/moe/test_moe_preprocess.py
+F14 pre-121 8396d60a14 3.8.0 sm_121 @test/registered/kernels/ops/moe/test_moe_preprocess.py
+F14 post-121 3ea2a17224 3.8.0 sm_121 @test/registered/kernels/ops/moe/test_moe_preprocess.py
+F24 pre 434a5904af 3.7.0 gfx950
+F24 post ad53c99c1b 3.7.0 gfx950
+F25 pre 08b9ec6c1d 3.9.0+gitaad2a60d sm_90
+F25 post faa56e2b5c 3.9.0+gitaad2a60d sm_90
+F17 pre 8361561c24 3.6.0+git42270451 gfx942 @test/registered/unit/mem_cache/test_store_cache_4d.py
+F17 post 8eaffdf382 3.7.0 gfx942 @test/registered/unit/mem_cache/test_store_cache_4d.py
+F19 pre a2b589fdf8 3.6.0 gfx950
+F19 post 0f06dd2994 3.6.0 gfx950
+F22 pre-300 1baa9e6cf9 3.2.0 gfx942 --card-name AMD%Instinct%MI300X
+F22 post-300 11eea69e70 3.2.0 gfx942 --card-name AMD%Instinct%MI300X
+F22 pre-325 1baa9e6cf9 3.2.0 gfx942 --card-name AMD%Instinct%MI325X
+F22 post-325 11eea69e70 3.2.0 gfx942 --card-name AMD%Instinct%MI325X
+F22 pre-radeon 1baa9e6cf9 3.2.0 gfx942 --card-name AMD%Radeon%Graphics
+F22 post-radeon 11eea69e70 3.2.0 gfx942 --card-name AMD%Radeon%Graphics
+F24 pre-amd 434a5904af 3.7.0+amd.rocm7.2.0.git89002410 gfx950
+F24 post-amd ad53c99c1b 3.7.0+amd.rocm7.2.0.git89002410 gfx950

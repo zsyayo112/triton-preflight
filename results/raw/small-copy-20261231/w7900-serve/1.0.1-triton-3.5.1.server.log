@@ -1,0 +1,36 @@
+/var/tmp/preflight-scan2/preflight-truth/sglang/sglang/launch_server.py:60: UserWarning: 'python -m sglang.launch_server' is still supported, but 'sglang serve' is the recommended entrypoint.
+  Example: sglang serve --model-path <model> [options]
+  warnings.warn(
+[aiter] merge tuned file under model_configs/ and configs/ /opt/venv/lib/python3.12/site-packages/aiter/configs/a8w8_bpreshuffle_tuned_gemm.csv:/opt/venv/lib/python3.12/site-packages/aiter/configs/model_configs/a8w8_bpreshuffle_tuned_gemm_dsv3.csv
+[2026-12-31 05:06:14] merge tuned file under model_configs/ and configs/ /opt/venv/lib/python3.12/site-packages/aiter/configs/a8w8_bpreshuffle_tuned_gemm.csv:/opt/venv/lib/python3.12/site-packages/aiter/configs/model_configs/a8w8_bpreshuffle_tuned_gemm_dsv3.csv
+[aiter] merge tuned file under model_configs/ and configs/ /opt/venv/lib/python3.12/site-packages/aiter/configs/a8w8_blockscale_tuned_gemm.csv:/opt/venv/lib/python3.12/site-packages/aiter/configs/model_configs/a8w8_blockscale_tuned_gemm_ds_v3.csv
+[2026-12-31 05:06:14] merge tuned file under model_configs/ and configs/ /opt/venv/lib/python3.12/site-packages/aiter/configs/a8w8_blockscale_tuned_gemm.csv:/opt/venv/lib/python3.12/site-packages/aiter/configs/model_configs/a8w8_blockscale_tuned_gemm_ds_v3.csv
+[aiter] merge tuned file under model_configs/ and configs/ /opt/venv/lib/python3.12/site-packages/aiter/configs/a8w8_blockscale_bpreshuffle_tuned_gemm.csv:/opt/venv/lib/python3.12/site-packages/aiter/configs/model_configs/a8w8_blockscale_bpreshuffle_tuned_gemm_dsv3.csv
+[2026-12-31 05:06:14] merge tuned file under model_configs/ and configs/ /opt/venv/lib/python3.12/site-packages/aiter/configs/a8w8_blockscale_bpreshuffle_tuned_gemm.csv:/opt/venv/lib/python3.12/site-packages/aiter/configs/model_configs/a8w8_blockscale_bpreshuffle_tuned_gemm_dsv3.csv
+[aiter] import [module_aiter_enum] under /opt/venv/lib/python3.12/site-packages/aiter/jit/module_aiter_enum.so
+[2026-12-31 05:06:15] import [module_aiter_enum] under /opt/venv/lib/python3.12/site-packages/aiter/jit/module_aiter_enum.so
+[2026-12-31 05:06:18] kill_process_tree called: parent_pid=939628, include_parent=False, pid=939628
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/var/tmp/preflight-scan2/preflight-truth/sglang/sglang/launch_server.py", line 73, in <module>
+    run_server(server_args)
+  File "/var/tmp/preflight-scan2/preflight-truth/sglang/sglang/launch_server.py", line 54, in run_server
+    from sglang.srt.entrypoints.http_server import launch_server
+  File "/var/tmp/preflight-scan2/preflight-truth/sglang/sglang/srt/entrypoints/http_server.py", line 98, in <module>
+    from sglang.srt.entrypoints.engine import (
+  File "/var/tmp/preflight-scan2/preflight-truth/sglang/sglang/srt/entrypoints/engine.py", line 72, in <module>
+    from sglang.srt.managers.data_parallel_controller import (
+  File "/var/tmp/preflight-scan2/preflight-truth/sglang/sglang/srt/managers/data_parallel_controller.py", line 59, in <module>
+    from sglang.srt.managers.scheduler import run_scheduler_process
+  File "/var/tmp/preflight-scan2/preflight-truth/sglang/sglang/srt/managers/scheduler.py", line 115, in <module>
+    from sglang.srt.disaggregation.encoder.receiver import create_mm_receiver
+  File "/var/tmp/preflight-scan2/preflight-truth/sglang/sglang/srt/disaggregation/encoder/receiver.py", line 37, in <module>
+    from sglang.srt.managers.multimodal_processor import get_mm_processor, import_processors
+  File "/var/tmp/preflight-scan2/preflight-truth/sglang/sglang/srt/managers/multimodal_processor.py", line 13, in <module>
+    from sglang.srt.multimodal.token_space_mm_process.serving_processor import (
+  File "/var/tmp/preflight-scan2/preflight-truth/sglang/sglang/srt/multimodal/token_space_mm_process/serving_processor.py", line 10, in <module>
+    from sglang.srt.multimodal.exact_gpu_image_preprocess import (
+  File "/var/tmp/preflight-scan2/preflight-truth/sglang/sglang/srt/multimodal/exact_gpu_image_preprocess.py", line 32, in <module>
+    from transformers.models.glm5_next import image_processing_glm5_next as glm5_next
+ModuleNotFoundError: No module named 'transformers.models.glm5_next'

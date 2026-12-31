@@ -1,0 +1,5 @@
+{"event": "begin", "file": "faults/cases/F20.py", "test": "test_deepseek_v3[w13]"}
+{"event": "test", "file": "faults/cases/F20.py", "test": "test_deepseek_v3[w13]", "outcome": "跑完", "why": null, "calls": 3, "new": 3, "launches": ["47be3c3edc971ee3", "925d8722919de361", "0359d146cc7bbb35"], "tried": [], "sec": 1.2}
+{"event": "begin", "file": "faults/cases/F20.py", "test": "test_deepseek_v3[w2]"}
+{"event": "test", "file": "faults/cases/F20.py", "test": "test_deepseek_v3[w2]", "outcome": "跑完", "why": null, "calls": 3, "new": 1, "launches": ["47be3c3edc971ee3", "925d8722919de361", "5d67c27858189d3b"], "tried": [], "sec": 0.2}
+{"event": "file", "file": "faults/cases/F20.py", "sec": 5.4, "rss_mb": 1007}

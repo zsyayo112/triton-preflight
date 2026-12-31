@@ -1,0 +1,21 @@
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_pad_expert_counts.py", "test": "TestPadExpertCounts::test_matches_eager"}
+{"event": "at", "step": "编译", "launch": "cdac3aeea75d1a06", "kernel": "_pad_expert_counts_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "cdac3aeea75d1a06", "kernel": "_pad_expert_counts_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "cdac3aeea75d1a06", "kernel": "_pad_expert_counts_kernel"}
+{"event": "at", "step": "编译", "launch": "ca1219574af2f959", "kernel": "_pad_expert_counts_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "ca1219574af2f959", "kernel": "_pad_expert_counts_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "ca1219574af2f959", "kernel": "_pad_expert_counts_kernel"}
+{"event": "at", "step": "编译", "launch": "b68aca1c43c73122", "kernel": "_pad_expert_counts_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "b68aca1c43c73122", "kernel": "_pad_expert_counts_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "b68aca1c43c73122", "kernel": "_pad_expert_counts_kernel"}
+{"event": "at", "step": "编译", "launch": "b83f91f5a6788bd8", "kernel": "_pad_expert_counts_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "b83f91f5a6788bd8", "kernel": "_pad_expert_counts_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "b83f91f5a6788bd8", "kernel": "_pad_expert_counts_kernel"}
+{"event": "at", "step": "编译", "launch": "bb498faaa741f233", "kernel": "_pad_expert_counts_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "bb498faaa741f233", "kernel": "_pad_expert_counts_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "bb498faaa741f233", "kernel": "_pad_expert_counts_kernel"}
+{"event": "at", "step": "编译", "launch": "6f465bbdad6d5fe2", "kernel": "_pad_expert_counts_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "6f465bbdad6d5fe2", "kernel": "_pad_expert_counts_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "6f465bbdad6d5fe2", "kernel": "_pad_expert_counts_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_pad_expert_counts.py", "test": "TestPadExpertCounts::test_matches_eager", "outcome": "跑完", "why": null, "calls": 6, "new": 6, "launches": ["cdac3aeea75d1a06", "ca1219574af2f959", "b68aca1c43c73122", "b83f91f5a6788bd8", "bb498faaa741f233", "6f465bbdad6d5fe2"], "tried": [], "sec": 1.2}
+{"event": "file", "file": "test/registered/kernels/ops/moe/test_pad_expert_counts.py", "sec": 7.0, "rss_mb": 1275}

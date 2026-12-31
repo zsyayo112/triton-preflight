@@ -1,0 +1,36 @@
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_aten_head_rmsnorm.py", "test": "test_aten_head_rmsnorm_matches_rocm_rms_norm[False-shape0]"}
+{"event": "at", "step": "编译", "launch": "8582fa31a80287a7", "kernel": "_aten_head_rmsnorm_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "8582fa31a80287a7", "kernel": "_aten_head_rmsnorm_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "8582fa31a80287a7", "kernel": "_aten_head_rmsnorm_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_aten_head_rmsnorm.py", "test": "test_aten_head_rmsnorm_matches_rocm_rms_norm[False-shape0]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["8582fa31a80287a7"], "tried": [], "sec": 0.9}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_aten_head_rmsnorm.py", "test": "test_aten_head_rmsnorm_matches_rocm_rms_norm[False-shape1]"}
+{"event": "at", "step": "编译", "launch": "3ac4d36a3fc58bde", "kernel": "_aten_head_rmsnorm_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "3ac4d36a3fc58bde", "kernel": "_aten_head_rmsnorm_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "3ac4d36a3fc58bde", "kernel": "_aten_head_rmsnorm_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_aten_head_rmsnorm.py", "test": "test_aten_head_rmsnorm_matches_rocm_rms_norm[False-shape1]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["3ac4d36a3fc58bde"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_aten_head_rmsnorm.py", "test": "test_aten_head_rmsnorm_matches_rocm_rms_norm[False-shape2]"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_aten_head_rmsnorm.py", "test": "test_aten_head_rmsnorm_matches_rocm_rms_norm[False-shape2]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["3ac4d36a3fc58bde"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_aten_head_rmsnorm.py", "test": "test_aten_head_rmsnorm_matches_rocm_rms_norm[True-shape0]"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_aten_head_rmsnorm.py", "test": "test_aten_head_rmsnorm_matches_rocm_rms_norm[True-shape0]", "outcome": "中断", "why": "OutOfMemoryError: HIP out of memory. Tried to allocate 678.00 MiB. GPU 0 has a total capacity of 47.98 GiB of which 9.18 GiB is free. 2.44 GiB allowed; Of the allocated memory 2.32 GiB is allocated by PyTorch, and 2.88 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting（test_aten_head_rmsnorm.py:40）", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_aten_head_rmsnorm.py", "test": "test_aten_head_rmsnorm_matches_rocm_rms_norm[True-shape1]"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_aten_head_rmsnorm.py", "test": "test_aten_head_rmsnorm_matches_rocm_rms_norm[True-shape1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["3ac4d36a3fc58bde"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_aten_head_rmsnorm.py", "test": "test_aten_head_rmsnorm_matches_rocm_rms_norm[True-shape2]"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_aten_head_rmsnorm.py", "test": "test_aten_head_rmsnorm_matches_rocm_rms_norm[True-shape2]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["3ac4d36a3fc58bde"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_aten_head_rmsnorm.py", "test": "test_aten_head_rmsnorm_rope_matches_rms_norm_then_rotary_embedding[96]"}
+{"event": "at", "step": "编译", "launch": "267ac89a8b0265d8", "kernel": "_aten_head_rmsnorm_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "267ac89a8b0265d8", "kernel": "_aten_head_rmsnorm_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "267ac89a8b0265d8", "kernel": "_aten_head_rmsnorm_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_aten_head_rmsnorm.py", "test": "test_aten_head_rmsnorm_rope_matches_rms_norm_then_rotary_embedding[96]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["267ac89a8b0265d8"], "tried": [], "sec": 0.5}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_aten_head_rmsnorm.py", "test": "test_aten_head_rmsnorm_rope_matches_rms_norm_then_rotary_embedding[128]"}
+{"event": "at", "step": "编译", "launch": "5a23d2927fd3b965", "kernel": "_aten_head_rmsnorm_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "5a23d2927fd3b965", "kernel": "_aten_head_rmsnorm_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "5a23d2927fd3b965", "kernel": "_aten_head_rmsnorm_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_aten_head_rmsnorm.py", "test": "test_aten_head_rmsnorm_rope_matches_rms_norm_then_rotary_embedding[128]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["5a23d2927fd3b965"], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_aten_head_rmsnorm.py", "test": "test_aten_head_rmsnorm_rope_matches_rms_norm_then_rotary_embedding[64]"}
+{"event": "at", "step": "编译", "launch": "328feddc11023a97", "kernel": "_aten_head_rmsnorm_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "328feddc11023a97", "kernel": "_aten_head_rmsnorm_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "328feddc11023a97", "kernel": "_aten_head_rmsnorm_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_aten_head_rmsnorm.py", "test": "test_aten_head_rmsnorm_rope_matches_rms_norm_then_rotary_embedding[64]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["328feddc11023a97"], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_aten_head_rmsnorm.py", "test": "test_aten_head_rmsnorm_guards"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_aten_head_rmsnorm.py", "test": "test_aten_head_rmsnorm_guards", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "file", "file": "test/registered/kernels/ops/diffusion/test_aten_head_rmsnorm.py", "sec": 2.6, "rss_mb": 1084}

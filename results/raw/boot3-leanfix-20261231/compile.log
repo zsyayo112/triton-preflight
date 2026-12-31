@@ -1,0 +1,19 @@
+[aiter] merge tuned file under model_configs/ and configs/ /opt/venv/lib/python3.12/site-packages/aiter/configs/a8w8_bpreshuffle_tuned_gemm.csv:/opt/venv/lib/python3.12/site-packages/aiter/configs/model_configs/a8w8_bpreshuffle_tuned_gemm_dsv3.csv
+[aiter] merge tuned file under model_configs/ and configs/ /opt/venv/lib/python3.12/site-packages/aiter/configs/a8w8_blockscale_tuned_gemm.csv:/opt/venv/lib/python3.12/site-packages/aiter/configs/model_configs/a8w8_blockscale_tuned_gemm_ds_v3.csv
+[aiter] merge tuned file under model_configs/ and configs/ /opt/venv/lib/python3.12/site-packages/aiter/configs/a8w8_blockscale_bpreshuffle_tuned_gemm.csv:/opt/venv/lib/python3.12/site-packages/aiter/configs/model_configs/a8w8_blockscale_bpreshuffle_tuned_gemm_dsv3.csv
+[aiter] import [module_aiter_enum] under /opt/venv/lib/python3.12/site-packages/aiter/jit/module_aiter_enum.so
+编译 16x8 grouped 0.3 秒 
+编译 16x8 grouped_again 0.0 秒 
+编译 16x8 lean_orig 2.0 秒 
+编译 16x8 lean_n128_w8_x1 0.0 秒 
+编译 16x8 lean_s1 0.9 秒 
+编译 28x4 grouped 0.0 秒 
+编译 28x4 grouped_again 0.0 秒 
+编译 28x4 lean_orig 1.6 秒 
+编译 28x4 lean_n128_w8_x1 0.0 秒 
+编译 28x4 lean_s1 1.1 秒 
+编译 32x8 grouped 0.0 秒 
+编译 32x8 grouped_again 0.0 秒 
+编译 32x8 lean_orig 1.7 秒 
+编译 32x8 lean_n128_w8_x1 0.0 秒 
+编译 32x8 lean_s1 0.9 秒 

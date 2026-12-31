@@ -1,0 +1,142 @@
+[
+ {
+  "gpu": "gfx1100",
+  "triton": "3.6.0",
+  "case": "32x8x128:32768:16",
+  "launches": [],
+  "shared": null,
+  "limit": 65536,
+  "margin": null,
+  "why": "NameError: name '_fwd_split_kernel' is not defined\ncandidate.py:310 _fwd_split_kernel[(m_blocks, head_num, split_count)](",
+  "tried": [],
+  "verdict": "启动代码报错"
+ },
+ {
+  "gpu": "gfx1100",
+  "triton": "3.6.0",
+  "case": "32x8x128:32768:64",
+  "launches": [],
+  "shared": null,
+  "limit": 65536,
+  "margin": null,
+  "why": "NameError: name '_fwd_split_kernel' is not defined\ncandidate.py:310 _fwd_split_kernel[(m_blocks, head_num, split_count)](",
+  "tried": [],
+  "verdict": "启动代码报错"
+ },
+ {
+  "gpu": "gfx1100",
+  "triton": "3.6.0",
+  "case": "32x8x128:32768:256",
+  "launches": [
+   {
+    "kernel": "_fwd_kernel",
+    "consts": {
+     "Lq": 128,
+     "Lv": 128,
+     "BLOCK_DMODEL": 128,
+     "BLOCK_DV": 128,
+     "BLOCK_M": 64,
+     "BLOCK_N": 64,
+     "USE_COMPACT_TILE_GRID": false
+    },
+    "opts": {
+     "num_warps": 4,
+     "num_stages": 1,
+     "waves_per_eu": 1,
+     "matrix_instr_nonkdim": 16,
+     "kpack": 2
+    },
+    "shared": 16384,
+    "margin": 49152,
+    "verdict": "起得来",
+    "vgpr_spill": 106,
+    "sgpr_spill": 7,
+    "matmul": [
+     "v_wmma_f32_16x16x16_bf16"
+    ],
+    "insts": 6337
+   }
+  ],
+  "shared": 16384,
+  "limit": 65536,
+  "margin": 49152,
+  "why": null,
+  "tried": [
+   [
+    1,
+    16384
+   ]
+  ],
+  "verdict": "起得来"
+ },
+ {
+  "gpu": "gfx1100",
+  "triton": "3.6.0",
+  "case": "24x4x256:4096:64",
+  "launches": [],
+  "shared": null,
+  "limit": 65536,
+  "margin": null,
+  "why": "NameError: name '_fwd_split_kernel' is not defined\ncandidate.py:310 _fwd_split_kernel[(m_blocks, head_num, split_count)](",
+  "tried": [],
+  "verdict": "启动代码报错"
+ },
+ {
+  "gpu": "gfx1100",
+  "triton": "3.6.0",
+  "case": "28x4x128:4096:64",
+  "launches": [],
+  "shared": null,
+  "limit": 65536,
+  "margin": null,
+  "why": "NameError: name '_fwd_split_kernel' is not defined\ncandidate.py:310 _fwd_split_kernel[(m_blocks, head_num, split_count)](",
+  "tried": [],
+  "verdict": "启动代码报错"
+ },
+ {
+  "gpu": "gfx1100",
+  "triton": "3.6.0",
+  "case": "32x8x128:4096:64:4",
+  "launches": [
+   {
+    "kernel": "_fwd_kernel",
+    "consts": {
+     "Lq": 128,
+     "Lv": 128,
+     "BLOCK_DMODEL": 128,
+     "BLOCK_DV": 128,
+     "BLOCK_M": 64,
+     "BLOCK_N": 64,
+     "USE_COMPACT_TILE_GRID": false
+    },
+    "opts": {
+     "num_warps": 4,
+     "num_stages": 1,
+     "waves_per_eu": 1,
+     "matrix_instr_nonkdim": 16,
+     "kpack": 2
+    },
+    "shared": 16384,
+    "margin": 49152,
+    "verdict": "起得来",
+    "vgpr_spill": 106,
+    "sgpr_spill": 7,
+    "matmul": [
+     "v_wmma_f32_16x16x16_bf16"
+    ],
+    "insts": 6337
+   }
+  ],
+  "shared": 16384,
+  "limit": 65536,
+  "margin": 49152,
+  "why": null,
+  "tried": [
+   [
+    1,
+    16384
+   ]
+  ],
+  "verdict": "起得来"
+ }
+]

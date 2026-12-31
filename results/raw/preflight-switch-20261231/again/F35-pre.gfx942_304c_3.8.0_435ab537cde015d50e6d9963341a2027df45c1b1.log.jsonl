@@ -1,0 +1,19 @@
+{"event": "begin", "file": "F35.py", "test": "TestMagi2FusedRouter::test_declines_what_it_cannot_route"}
+{"event": "test", "file": "F35.py", "test": "TestMagi2FusedRouter::test_declines_what_it_cannot_route", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "F35.py", "test": "TestMagi2FusedRouter::test_matches_the_torch_router"}
+{"event": "test", "file": "F35.py", "test": "TestMagi2FusedRouter::test_matches_the_torch_router", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["56d91b351be3bf90"], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "F35.py", "test": "TestMagi2MoeQualityGate::test_paths_by_request"}
+{"event": "test", "file": "F35.py", "test": "TestMagi2MoeQualityGate::test_paths_by_request", "outcome": "跑完", "why": null, "calls": 12, "new": 6, "launches": ["0ad82aa9d7220807", "f9e5843419e59403", "5d1fa23cec6821f9", "99ad594125b30878", "def4b0b8b5e61cb4", "3d728ff9a1caa297"], "tried": [], "sec": 7.6}
+{"event": "begin", "file": "F35.py", "test": "TestMagi2MoeQualityGate::test_ranked_module_matches_the_reference"}
+{"event": "test", "file": "F35.py", "test": "TestMagi2MoeQualityGate::test_ranked_module_matches_the_reference", "outcome": "跑完", "why": null, "calls": 6, "new": 1, "launches": ["56d91b351be3bf90", "f9e5843419e59403", "a19a953b7a738054", "99ad594125b30878", "def4b0b8b5e61cb4", "3d728ff9a1caa297"], "tried": [], "sec": 0.8}
+{"event": "begin", "file": "F35.py", "test": "TestMagi2MoeRanked::test_head_dim_128"}
+{"event": "test", "file": "F35.py", "test": "TestMagi2MoeRanked::test_head_dim_128", "outcome": "跑完", "why": null, "calls": 5, "new": 4, "launches": ["f9e5843419e59403", "873c4afa316b74a0", "47bec9d490f233fe", "475a670805ae3755", "8a2add258c640cec"], "tried": [], "sec": 2.1}
+{"event": "begin", "file": "F35.py", "test": "TestMagi2MoeRanked::test_matches_the_fp32_reference"}
+{"event": "test", "file": "F35.py", "test": "TestMagi2MoeRanked::test_matches_the_fp32_reference", "outcome": "跑完", "why": null, "calls": 15, "new": 1, "launches": ["f9e5843419e59403", "a19a953b7a738054", "99ad594125b30878", "def4b0b8b5e61cb4", "3d728ff9a1caa297", "0dc9aad7af3cac44", "5d1fa23cec6821f9"], "tried": [], "sec": 3.5}
+{"event": "begin", "file": "F35.py", "test": "TestMagi2MoeRanked::test_past_the_align_limit"}
+{"event": "test", "file": "F35.py", "test": "TestMagi2MoeRanked::test_past_the_align_limit", "outcome": "跑完", "why": null, "calls": 5, "new": 3, "launches": ["23016bc0445d93de", "873c4afa316b74a0", "2ae2a11b1adaca60", "06696ea2d43d55ef", "8a2add258c640cec"], "tried": [], "sec": 11.0}
+{"event": "begin", "file": "F35.py", "test": "TestMagi2MoeRanked::test_rank_order_within_an_expert_does_not_change_the_bits"}
+{"event": "test", "file": "F35.py", "test": "TestMagi2MoeRanked::test_rank_order_within_an_expert_does_not_change_the_bits", "outcome": "跑完", "why": null, "calls": 10, "new": 0, "launches": ["f9e5843419e59403", "a19a953b7a738054", "99ad594125b30878", "def4b0b8b5e61cb4", "3d728ff9a1caa297"], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "F35.py", "test": "test_gate_then_launch"}
+{"event": "test", "file": "F35.py", "test": "test_gate_then_launch", "outcome": "跑完", "why": null, "calls": 5, "new": 0, "launches": ["f9e5843419e59403", "a19a953b7a738054", "99ad594125b30878", "def4b0b8b5e61cb4", "3d728ff9a1caa297"], "tried": [], "sec": 0.1}
+{"event": "file", "file": "F35.py", "sec": 27.5, "rss_mb": 843}

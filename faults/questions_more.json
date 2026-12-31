@@ -1,0 +1,400 @@
+[
+  {
+    "id": "F26",
+    "标题": "DeepSeek-V2 的分组解码注意力在 MI300 上，图捕获时就挂",
+    "类型": "共享内存超限",
+    "链接": [
+      "#2384",
+      "#2601",
+      "#2394"
+    ],
+    "仓库": "sgl-project/sglang",
+    "修前提交": "c36736c841f735aa3a03bfa0db52c9d603c5fb49",
+    "修后提交": "c7ae474a49f9167c6ef3046c5a968e1442b926c8",
+    "修后状态": "已合并（#2601）。中间 2024-12-08 的 #2394 把解码核重写过（7dc66fcb40aa693a299bdcf17247f52cc9deeff0），重写后在 AMD 上换了个地方继续挂，直到 #2601 才修好",
+    "修复合并日期": "2025-01-03",
+    "算子文件": "python/sglang/srt/layers/attention/triton_ops/decode_attention.py",
+    "算子函数": "_fwd_grouped_kernel_stage2（修前）；重写以后对应的是 _fwd_grouped_kernel_stage1",
+    "入口函数": "decode_attention_fwd → decode_attention_fwd_grouped → _decode_grouped_softmax_reducev_fwd",
+    "显卡": [
+      "gfx942"
+    ],
+    "Triton版本": {
+      "版本": "3.0.0",
+      "来源": "原文（写在镜像名里，ROCm 6.2、torch 2.5）"
+    },
+    "触发条件": {
+      "模型": "DeepSeek-V2-Lite，走 MLA 吸收路径：Lk=576、Lv=512",
+      "启动开关": "--dp 1 --tp 8 --trust-remote-code，其余默认（图捕获开着，批大小从小到大逐个捕获）",
+      "精度": "bfloat16"
+    },
+    "对照": "sm_90（H100）是当时的主要开发卡，没有报错",
+    "单元测试": null,
+    "备注": "原文没写提交号，修前提交取的是报告当天的 main（出错的函数和行号对得上）。#2601 正文说 DeepSeek-V3 在 MI300X 上遇到的是同一类错。",
+    "变体": [
+      {
+        "编号": "F26-1",
+        "显卡": "gfx942",
+        "型号": "MI300X",
+        "代码版本": "bdf946bf8101e2907257d9575e068af2594cc330（#2601 的父提交，出错的换成 _fwd_grouped_kernel_stage1）",
+        "Triton版本": {
+          "版本": "3.0.0",
+          "来源": "按同一套镜像推的"
+        },
+        "触发条件": "DeepSeek-V3，--tp 8 --trust-remote-code，Lk=576、Lv=512",
+        "链接": [
+          "#2601"
+        ]
+      },
+      {
+        "编号": "F26-2",
+        "显卡": "sm_86",
+        "型号": "A40",
+        "代码版本": "v0.4.0.post1",
+        "Triton版本": {
+          "版本": null,
+          "来源": "原文没写；按依赖推是 3.0.0 到 3.1.0"
+        },
+        "触发条件": "DeepSeek-Coder-V2-Instruct 的 AWQ 权重，--tp 4 --trust-remote-code",
+        "链接": [
+          "#2384"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "F27",
+    "标题": "DeepSeek-V3 的分块 FP8 矩阵乘，在 MI300X 上直接用原始 FP8 类型时编译失败",
+    "类型": "Triton 编译报错",
+    "链接": [
+      "#2601",
+      "#2637"
+    ],
+    "仓库": "sgl-project/sglang",
+    "修前提交": "efc52f85e2d5c9b31545d4092f2b361b6ff04d67",
+    "修后提交": "30828e7192122468d0ca1e700a5ec8e85fe8fdf0",
+    "修后状态": "已合并（#2637），它的父提交是 e0e09fceeb1c4ea80cfc3bd1652bfd1931762525。修前取的是 v0.4.1，因为报错行号和它完全对得上",
+    "修复合并日期": "2024-12-29",
+    "算子文件": "python/sglang/srt/layers/quantization/fp8_kernel.py",
+    "算子函数": "_w8a8_block_fp8_matmul",
+    "入口函数": "w8a8_block_fp8_matmul",
+    "显卡": [
+      "gfx942"
+    ],
+    "Triton版本": {
+      "版本": "3.0.0",
+      "来源": "按依赖推的（作者同期用的 ROCm 6.2 镜像名里写着 3.0.0）"
+    },
+    "触发条件": {
+      "模型": "DeepSeek-V3-Base，--tp 8 --trust-remote-code",
+      "精度": "激活和权重都是 torch.float8_e4m3fn，128x128 分块量化，输出 bfloat16",
+      "形状": "没有本卡调优文件，走默认档位"
+    },
+    "对照": "NVIDIA 上 sm_89 及以上原生支持这个类型",
+    "单元测试": null,
+    "备注": "难点：报错写在 #2601 的一条评审回复里，没贴完整日志；修法是在加载权重时换成 AMD 认的 FP8 类型，算子代码没变，只看算子文件看不出差别，要连着加载那一步的类型一起看。"
+  },
+  {
+    "id": "F28",
+    "标题": "虚拟化的 MI300X 显卡名对不上调优文件，DeepSeek-R1 FP8 走默认档位时挂",
+    "类型": "共享内存超限",
+    "链接": [
+      "#3219",
+      "#3505"
+    ],
+    "仓库": "sgl-project/sglang",
+    "修前提交": "e868d0b60eb2d435c5599165f787bca06bdc9c3d",
+    "修后提交": "6ce6eabbcca6827d708d3ae714be8301a242cad9",
+    "修后状态": "已合并（#3505），改的只是 Dockerfile：把 MI300X 的调优文件按 MI300X_VF 的名字各复制一份，代码没动。考修后时要自己照样复制",
+    "修复合并日期": "2025-02-14",
+    "算子文件": "原文没点名。最可疑的是 python/sglang/srt/layers/quantization/fp8_kernel.py，其次 python/sglang/srt/layers/moe/fused_moe_triton/fused_moe.py",
+    "算子函数": "原文没点名。可疑的有 _w8a8_block_fp8_matmul_unrolledx4、_w8a8_block_fp8_matmul、fused_moe_kernel，请都判",
+    "入口函数": "w8a8_block_fp8_matmul（按显卡名读 configs/，读不到就用默认档位）；fused_moe 同理",
+    "显卡": [
+      "gfx942"
+    ],
+    "Triton版本": {
+      "版本": "3.2.0（pytorch-triton-rocm，torch 2.6.0+rocm6.1）",
+      "来源": "原文"
+    },
+    "触发条件": {
+      "显卡名": "AMD Instinct MI300X VF，文件名里变成 AMD_Instinct_MI300X_VF",
+      "模型": "DeepSeek-R1，--tp 8 --trust-remote-code --quantization fp8 --mem-fraction-static 0.5 --context-length 4096",
+      "精度": "分块 FP8（128x128 一块），AMD 上换成 float8_e4m3fnuz",
+      "说明": "报错前最后一条日志是找不到 N=1536、K=7168 的分块 FP8 配置，改用默认档位；把配置文件改名后启动正常"
+    },
+    "对照": "裸机 MI300X（名字对得上调优文件）正常",
+    "单元测试": null,
+    "备注": "难点：报错栈被截断，没有指明哪个核；修前提交按报告时间取的 main。另外 #3505 的作者在 8 张虚拟化 MI300X 的官方容器里，用默认档位也能跑，只是慢——和这条报告矛盾，可能是 Triton 构建不同。结论没把握。"
+  },
+  {
+    "id": "F29",
+    "标题": "GPT-OSS 的 MXFP4 专家矩阵乘（triton_kernels 库）在工作站版 Blackwell 上，启动编译时就挂",
+    "类型": "共享内存超限",
+    "链接": [
+      "#20040",
+      "#19718"
+    ],
+    "仓库": "sgl-project/sglang",
+    "修前提交": "de1a0afcbc7cc3c5bbe8a9f910999997ebf99f59",
+    "修后提交": "759700c80856cbbef5dccb110860d8b12ecbd180",
+    "修后状态": "已合并（#20040）",
+    "修复合并日期": "2026-03-06",
+    "算子文件": "算子在外部包 triton_kernels 的 matmul_ogs.py；SGLang 这边的约束在 python/sglang/srt/layers/quantization/mxfp4.py 的 _swizzle_mxfp4",
+    "算子函数": "triton_kernels.matmul_ogs.matmul_ogs（选档位的是 triton_kernels/matmul_ogs_details/opt_flags.py）",
+    "入口函数": "triton_kernel_fused_experts_with_bias（python/sglang/srt/layers/moe/fused_moe_triton/triton_kernels_moe.py）",
+    "显卡": [
+      "sm_120"
+    ],
+    "Triton版本": {
+      "版本": "3.5.1",
+      "来源": "按依赖推的（torch 2.9.1）；triton_kernels 的版本原文没写，装法是 pip install triton_kernels --no-deps"
+    },
+    "触发条件": {
+      "模型": "openai/gpt-oss-120b，单卡，--reasoning-parser gpt-oss --tool-call-parser gpt-oss，其余默认",
+      "精度": "权重 MXFP4，激活 bfloat16",
+      "说明": "解码的图捕获 36 个批大小都过了，到分段图预热 num_tokens=8192 时挂；卡是 RTX PRO 6000 Server Edition"
+    },
+    "对照": "两张 RTX 5090 跑 gpt-oss-20b --tp 2 没报错（#19718）；修好后 RTX PRO 6000 Workstation Edition 也验证过",
+    "单元测试": null,
+    "备注": "难点：失败样式是外部库自己选档位时的断言，不是 Triton 的运行时报错，根子是选中的分块装不下共享内存；要装对应版本的 triton_kernels 才能考；小批量不会挂，大批量才挂。"
+  },
+  {
+    "id": "F30",
+    "标题": "给 A100 调 MoE 档位时，主核有的档位编译失败",
+    "类型": "Triton 编译报错",
+    "链接": [
+      "#9182"
+    ],
+    "仓库": "sgl-project/sglang",
+    "修前提交": "8cd344586e09669432d35c678b7cc208c0a6f47e",
+    "修后提交": null,
+    "修后状态": "没有修后版本。issue 因为没人跟进自动关了",
+    "修复合并日期": null,
+    "算子文件": "python/sglang/srt/layers/moe/fused_moe_triton/fused_moe.py",
+    "算子函数": "fused_moe_kernel",
+    "入口函数": "invoke_fused_moe_kernel（这里是由调优脚本 benchmark/kernels/fused_moe_triton/tuning_fused_moe_triton.py 调的）",
+    "显卡": [
+      "sm_80"
+    ],
+    "Triton版本": {
+      "版本": "3.4.0",
+      "来源": "原文"
+    },
+    "触发条件": {
+      "命令": "tuning_fused_moe_triton.py --model unsloth/DeepSeek-R1-0528-BF16 --tp-size 32 --tune",
+      "精度": "bfloat16，非量化",
+      "档位": "搜索一共 1920 档，跑到约五分之一时挂。报错附的中间代码能看出那一档：BLOCK_SIZE_M=256、BLOCK_SIZE_N=64、BLOCK_SIZE_K=64、num_warps=4、num_stages=2"
+    },
+    "对照": "提问的人说同类 A100 配置在 Triton 3.1.0 下调优过",
+    "单元测试": null,
+    "备注": "难点：没有修后版本，只能考「修前判起不来」；走的是调优脚本，不是整机启动路径；原文没写提交，修前提交取的是 v0.4.10.post2 标签（镜像就是这版），提问人的报错行号和标签里差几行，可能带了本地改动；跟帖里 Qwen3-235B-A22B 的同一报错，行号和标签正好对上。",
+    "变体": [
+      {
+        "编号": "F30-1",
+        "显卡": "sm_89",
+        "型号": "RTX 4090 48G",
+        "代码版本": "原文没写",
+        "Triton版本": {
+          "版本": null,
+          "来源": "原文没写"
+        },
+        "触发条件": "Qwen3-30B-A3B，同一个调优脚本",
+        "链接": [
+          "#9182"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "F31",
+    "标题": "投机解码的 KV 缓存提交核，FP8 缓存在 RTX 3090 上一启动就编译失败",
+    "类型": "Triton 编译报错",
+    "链接": [
+      "#45488",
+      "#40785"
+    ],
+    "仓库": "sgl-project/sglang",
+    "修前提交": "9241f85d054f83213046343b2f7510ec5165ff1f",
+    "修后提交": "1796c3afccbbdaffff9fde89df011b4a1778d4d2",
+    "修后状态": "已合并（#45488）。故障是 #40785（cafb37a10dc6994587c98253049efe30a6f3995f）引入的",
+    "修复合并日期": "2026-12-08",
+    "算子文件": "python/sglang/kernels/ops/kvcache/cache_move.py",
+    "算子函数": "set_kv_buffer_prefix_valid_tiled_fp8",
+    "入口函数": "MHATokenToKVPool.set_kv_buffer_prefix_valid → _set_mha_kv_buffer_prefix_valid → _set_kv_buffer_prefix_valid_impl_fp8（python/sglang/srt/mem_cache/memory_pool.py）",
+    "显卡": [
+      "sm_86"
+    ],
+    "Triton版本": {
+      "版本": "3.8.0",
+      "来源": "按依赖推的（torch 2.14.1）"
+    },
+    "触发条件": {
+      "开关": "KV 缓存用 FP8（E4M3），同时开 DFLASH 投机解码",
+      "精度": "来源 K/V 是 bfloat16，写进 float8_e4m3fn 的缓存",
+      "说明": "只看缓存类型和缩放系数就走融合核，没有看显卡代数"
+    },
+    "对照": "sm_89 及以上正常；同样的 sm_86，在 #40785 之前走旧的写法能用",
+    "单元测试": "test/registered/unit/mem_cache/test_fp8_prefix_valid_gate.py（只用假显卡号测开关，不会真编译）",
+    "备注": "难点：修后是绕开这个核、改走旧路径，所以修后要看入口函数实际启动了哪个核。"
+  },
+  {
+    "id": "F32",
+    "标题": "几个 FP8 量化核在 A100 上用了这代卡不支持的 FP8 类型",
+    "类型": "Triton 编译报错",
+    "链接": [
+      "#31340"
+    ],
+    "仓库": "sgl-project/sglang",
+    "修前提交": "3079157175305062eeba48c4dd13fa010f7f5abe",
+    "修后提交": "7de87927583f7b329e261f19824c1d1e60539f7f",
+    "修后状态": "已合并（#31340）",
+    "修复合并日期": "2026-07-25",
+    "算子文件": "python/sglang/kernels/ops/quantization/fp8_kernel.py、python/sglang/kernels/ops/quantization/fp8_quantize.py",
+    "算子函数": "_static_quant_fp8、_per_tensor_quant_mla_fp8_stage2、_per_token_group_quant_mla_deep_gemm_masked_fp8、_per_token_group_quant_fp8_hopper_moe_mn_major、_fp8_quantize_kernel",
+    "入口函数": "static_quant_fp8、per_tensor_quant_mla_fp8、per_token_group_quant_mla_deep_gemm_masked_fp8、per_token_group_quant_fp8_hopper_moe_mn_major、fp8_quantize",
+    "显卡": [
+      "sm_80"
+    ],
+    "Triton版本": {
+      "版本": "3.6.0",
+      "来源": "按依赖推的（torch 2.11.0）"
+    },
+    "触发条件": {
+      "精度": "输入 bfloat16 或 float32，输出 torch.float8_e4m3fn",
+      "模型": "原文没写；改动里提到 ModelOpt 的 FP8 线性层，在 Hopper 之前的卡上量化后走 Marlin",
+      "形状": "原文没写，和形状无关"
+    },
+    "对照": "sm_89 及以上正常",
+    "单元测试": null,
+    "备注": "难点：原文没贴报错，只说 A100 不支持这个类型，也没说五个核里哪几个真的撞上过；其中两个函数是给 Hopper 用的，A100 平时走不到。建议至少判 static_quant_fp8 和 fp8_quantize。"
+  },
+  {
+    "id": "F33",
+    "标题": "语法约束解码的词表掩码核，在 MI300X 上每组线程要多了，一次工具调用就把服务打挂",
+    "类型": "线程数超限",
+    "链接": [
+      "#40351"
+    ],
+    "仓库": "sgl-project/sglang",
+    "修前提交": "f9c2791460b3a2410541ab49d818992bb70a5404",
+    "修后提交": "5df9051e60e3a49f6432dfc4af2a1e7c18c66a6b",
+    "修后状态": "#40351 的 head，关闭没合并。关闭理由是后来的 main 在 ROCm 上改走原生的掩码核，不再启动这个 Triton 核",
+    "修复合并日期": null,
+    "算子文件": "python/sglang/kernels/ops/grammar/bitmask_ops.py",
+    "算子函数": "apply_token_bitmask_inplace_kernel",
+    "入口函数": "apply_token_bitmask_inplace_triton",
+    "显卡": [
+      "gfx942"
+    ],
+    "Triton版本": {
+      "版本": "3.7.0",
+      "来源": "按依赖推的（2026-08 底起的 ROCm 7.2 镜像），原文没写"
+    },
+    "触发条件": {
+      "模型": "DeepSeek-V4.1，TP8 / EP8；工具调用、JSON 约束输出都会走到",
+      "精度": "logits 是 float32（如果是 bfloat16，num_warps 会减半）",
+      "说明": "num_warps 按每个 warp 固定的线程数算，没有问显卡；其余参数写死在入口函数里，和词表大小无关"
+    },
+    "对照": "NVIDIA 各代卡正常（每个 warp 的线程数比 CDNA 少）",
+    "单元测试": null,
+    "备注": "难点：不是共享内存问题，只查 metadata.shared 会漏；要看 num_warps 乘上这张卡每个 warp 的线程数。这个 PR 还顺带修了别的四处，只有这一处属于起不来的 Triton 核。"
+  },
+  {
+    "id": "F34",
+    "标题": "Qwen 稀疏注意力的 KV 预备核，在 MI325X 的 ROCm 7.2 环境里大部分形状编译失败",
+    "类型": "Triton 编译报错",
+    "链接": [
+      "#54081",
+      "#45847"
+    ],
+    "仓库": "sgl-project/sglang",
+    "修前提交": "7f43eb06f5edb498aa49fc939b10367ed2e67929",
+    "修后提交": "b67e35b5c7bc309c6014979981ba241cfb779742",
+    "修后状态": "PR 开着没合并，这里取的是 2026-12-30 的 head",
+    "修复合并日期": null,
+    "算子文件": "python/sglang/srt/layers/attention/qsa/fused_kv.py",
+    "算子函数": "_qsa_fused_kv_prepare",
+    "入口函数": "fused_kv_prepare",
+    "显卡": [
+      "gfx942"
+    ],
+    "Triton版本": {
+      "版本": "3.7.0+amd.rocm7.2.0.git89002410",
+      "来源": "原文"
+    },
+    "触发条件": {
+      "形状": "单元测试 174 组里 147 组挂；形状有 2 个 KV 头 × 256（不展开）和 1 × 256、compress_ratio=4（按块展开），行数 8 / 9 / 128，或 32 个请求 × 宽 4",
+      "精度": "bfloat16 和 FP8 都有",
+      "环境": "AMD 后端默认打开的 buffer 指令（triton.knobs.amd.use_buffer_ops）"
+    },
+    "对照": "同一张 MI325X 换 ROCm 10 镜像（Triton 3.8.0）174 组全过",
+    "单元测试": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "备注": "难点：错在编译器版本；修法是启动前关掉一个 Triton 开关，算子没改，所以影子环境要按 SGLang 的启动代码原样带上这个开关。原文说生产上 ROCm 不走这个核，只有测试会走。"
+  },
+  {
+    "id": "F35",
+    "标题": "MAGI-2 扩散模型的 MoE 分组矩阵乘，把 AMD 卡当成 Hopper，编译失败",
+    "类型": "Triton 编译报错",
+    "链接": [
+      "#45847",
+      "#53949",
+      "#54998"
+    ],
+    "仓库": "sgl-project/sglang",
+    "修前提交": "435ab537cde015d50e6d9963341a2027df45c1b1",
+    "修后提交": "51fcd1273536db46d81d732ed9782cf43f4256eb",
+    "修后状态": "已合并（夹在 #54998 里，正文没提；改动是 magi2_moe_ranked_supported 多判了一条「不是 CUDA 就不走」）",
+    "修复合并日期": "2026-12-03",
+    "算子文件": "python/sglang/kernels/ops/diffusion/gemm/magi2_moe_triton.py",
+    "算子函数": "第一个矩阵乘的核（文件里 _gluon_up 启动的 Gluon 核），原文没点名",
+    "入口函数": "magi2_moe_bf16_ranked；走不走由 magi2_moe_ranked_supported 决定",
+    "显卡": [
+      "gfx942"
+    ],
+    "Triton版本": {
+      "版本": "3.8.0",
+      "来源": "按依赖推的（ROCm 10 镜像）；也可能是 ROCm 7.2 车道的 3.7.0"
+    },
+    "触发条件": {
+      "形状": "单元测试：3 个头、16 个专家、head_dim 256、中间维 384、top_k 4",
+      "精度": "bfloat16",
+      "说明": "按 torch.cuda.get_device_capability 的主版本号判断是不是 Hopper，AMD 卡返回的主版本号也是 9"
+    },
+    "对照": "sm_90（H100）是这个核的目标卡，正常",
+    "单元测试": "python/sglang/multimodal_gen/test/unit/test_magi2_moe_kernels.py",
+    "备注": "难点：公开的只有 AMD CI 跟踪帖里一行截断的报错；显卡是推的（修复提交加的单测模拟的就是 gfx942 的能力号）。修后是绕开这个核。"
+  },
+  {
+    "id": "F36",
+    "标题": "Muse Spark 的 MXFP4 激活量化核，换到 Triton 3.9 以后编译失败",
+    "类型": "Triton 编译报错",
+    "链接": [
+      "#50949",
+      "#48400"
+    ],
+    "仓库": "sgl-project/sglang",
+    "修前提交": "25d3a62f418f6abc8f273a74ec864cd7e4f4e319",
+    "修后提交": "ddaa5411a45fa2a4d7a8b35fbd10ba8c027a5fc5",
+    "修后状态": "已合并（#50949）",
+    "修复合并日期": "2026-12-02",
+    "算子文件": "python/sglang/kernels/ops/quantization/mxfp4_quant_rows.py",
+    "算子函数": "_mxfp4_quant_rows",
+    "入口函数": "mxfp4_quant_rows（由 python/sglang/srt/rocm_muse_spark/mxfp4_moe.py 调用）",
+    "显卡": [
+      "gfx950"
+    ],
+    "Triton版本": {
+      "版本": "3.9（#48400 钉的是 3.9.0）",
+      "来源": "原文"
+    },
+    "触发条件": {
+      "模型": "amd/Muse-Spark-Open-816B-A42B-Quark-MXFP4 的 MoE 层",
+      "精度": "输入 bfloat16，输出 MXFP4",
+      "形状": "输入 [M, N]，N 是 32 的倍数且能被 4 整除；调用处写死 BLOCK_SIZE=128、MXFP4_QUANT_BLOCK_SIZE=32、SCALING_MODE=0、SHUFFLE=False"
+    },
+    "对照": "同一份代码在 Triton 3.8 正常，输出不变",
+    "单元测试": null,
+    "备注": "难点：入口函数要 import aiter 取数据类型；显卡是按代码推的，原文只写「只影响 AMD」，但这条路只给 MI355X 用。"
+  }
+]

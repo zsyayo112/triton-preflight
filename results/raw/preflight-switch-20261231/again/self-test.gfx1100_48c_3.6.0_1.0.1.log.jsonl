@@ -1,0 +1,6 @@
+{"event": "begin", "file": "case:extend:bf16@matrix_instr_nonkdim=16", "test": ""}
+{"event": "test", "file": "case:extend:bf16@matrix_instr_nonkdim=16", "test": "", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["771f62d0386e0db3"], "tried": [], "sec": 0.3}
+{"event": "begin", "file": "case:extend:bf16@matrix_instr_nonkdim=32", "test": ""}
+{"event": "test", "file": "case:extend:bf16@matrix_instr_nonkdim=32", "test": "", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["9921db40951a6542"], "tried": [], "sec": 5.7}
+{"event": "begin", "file": "case:inputs", "test": ""}
+{"event": "test", "file": "case:inputs", "test": "", "outcome": "跑完", "why": null, "calls": 5, "new": 5, "launches": ["fe59d9b9c2cdbb86", "66ac6eae21a247b1", "d0ac0a00d4861d89", "1893bdcdb8991a54", "a0fd512e821b9646"], "tried": [], "sec": 131.0}

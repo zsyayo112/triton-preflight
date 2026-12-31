@@ -1,0 +1,14 @@
+{
+ "title": "带历史 KV 缓存的注意力预填充，在 W7900 上提速",
+ "source": "SGLang 1.0.1 的 extend_attention.py，裁成一个文件，出处写在 before.py 开头",
+ "driver": "extend",
+ "say": "下面这个文件是 SGLang 的注意力预填充内核。多轮对话里，历史已经在 KV 缓存里，每来一句新话就调用一次：每个新 token 看全部历史，再看排在自己前面的新 token。请让它在这张显卡上跑得更快，结果不许变差。",
+ "open": true,
+ "editable": [],
+ "entries": ["extend_attention_fwd"],
+ "keep": [],
+ "targets": [{"gpu": "gfx1100", "triton": "3.6.0"}],
+ "cases": ["32x8x128:32768:16", "32x8x128:32768:64", "32x8x128:32768:256", "24x4x256:4096:64", "28x4x128:4096:64", "32x8x128:4096:64:4"],
+ "practice": 3,
+ "budget": {"rounds": 10, "tokens": 400000, "reply": 24000}
+}

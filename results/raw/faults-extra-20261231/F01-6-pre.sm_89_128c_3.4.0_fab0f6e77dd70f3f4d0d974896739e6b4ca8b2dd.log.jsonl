@@ -1,0 +1,5 @@
+{"event": "begin", "file": "faults/cases/F01_6.py", "test": "test_glm_4_5v[64]"}
+{"event": "test", "file": "faults/cases/F01_6.py", "test": "test_glm_4_5v[64]", "outcome": "跑完", "why": null, "calls": 3, "new": 3, "launches": ["1b327c49e354a5df", "fb76209d8bf799b6", "10bc0a4a67a2d9fa"], "tried": [], "sec": 3.2}
+{"event": "begin", "file": "faults/cases/F01_6.py", "test": "test_glm_4_5v[2048]"}
+{"event": "test", "file": "faults/cases/F01_6.py", "test": "test_glm_4_5v[2048]", "outcome": "跑完", "why": null, "calls": 3, "new": 2, "launches": ["2e07fa8bfeefbaea", "c1bcf9b6227892d5", "10bc0a4a67a2d9fa"], "tried": [], "sec": 1.3}
+{"event": "file", "file": "faults/cases/F01_6.py", "sec": 5.8, "rss_mb": 1472}

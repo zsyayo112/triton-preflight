@@ -1,0 +1,21 @@
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_msa_v1_decode_plan.py", "test": "TestMSAV1DecodePlanUpdate::test_decode_at_full_context_spans_eight_page_blocks"}
+{"event": "at", "step": "编译", "launch": "752e34496cc2fc90", "kernel": "_msa_v1_decode_plan_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "752e34496cc2fc90", "kernel": "_msa_v1_decode_plan_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "752e34496cc2fc90", "kernel": "_msa_v1_decode_plan_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_msa_v1_decode_plan.py", "test": "TestMSAV1DecodePlanUpdate::test_decode_at_full_context_spans_eight_page_blocks", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["752e34496cc2fc90"], "tried": [], "sec": 1.2}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_msa_v1_decode_plan.py", "test": "TestMSAV1DecodePlanUpdate::test_three_chunk_verify_with_a_one_page_tail_block"}
+{"event": "at", "step": "编译", "launch": "35cfafb11df5a92f", "kernel": "_msa_v1_decode_plan_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "35cfafb11df5a92f", "kernel": "_msa_v1_decode_plan_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "35cfafb11df5a92f", "kernel": "_msa_v1_decode_plan_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_msa_v1_decode_plan.py", "test": "TestMSAV1DecodePlanUpdate::test_three_chunk_verify_with_a_one_page_tail_block", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["35cfafb11df5a92f"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_msa_v1_decode_plan.py", "test": "TestMSAV1DecodePlanUpdate::test_two_chunk_verify_without_flashinfer_lengths"}
+{"event": "at", "step": "编译", "launch": "a9c5be60885aedb8", "kernel": "_msa_v1_decode_plan_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "a9c5be60885aedb8", "kernel": "_msa_v1_decode_plan_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "a9c5be60885aedb8", "kernel": "_msa_v1_decode_plan_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_msa_v1_decode_plan.py", "test": "TestMSAV1DecodePlanUpdate::test_two_chunk_verify_without_flashinfer_lengths", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["a9c5be60885aedb8"], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_msa_v1_decode_plan.py", "test": "TestMSAV1DecodePlanUpdate::test_verify_crossing_the_request_and_query_row_tiles"}
+{"event": "at", "step": "编译", "launch": "fa6cd89197ec7963", "kernel": "_msa_v1_decode_plan_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "fa6cd89197ec7963", "kernel": "_msa_v1_decode_plan_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "fa6cd89197ec7963", "kernel": "_msa_v1_decode_plan_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_msa_v1_decode_plan.py", "test": "TestMSAV1DecodePlanUpdate::test_verify_crossing_the_request_and_query_row_tiles", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["fa6cd89197ec7963"], "tried": [], "sec": 0.1}
+{"event": "file", "file": "test/registered/kernels/ops/attention/test_msa_v1_decode_plan.py", "sec": 7.8, "rss_mb": 1336}

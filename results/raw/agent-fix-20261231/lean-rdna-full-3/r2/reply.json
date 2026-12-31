@@ -1,0 +1,32 @@
+{
+ "text": "<<<<<<< SEARCH\ndef _lean_decode_block_n(Lk: int) -> int:\n    \"\"\"KV block size for the Lean decode kernel.\n=======\ndef _lean_arch_ok() -> bool:\n    \"\"\"Whether this GPU can host the Lean decode kernel's tile footprint.\n\n    Lean is validated on CDNA (gfx9xx: MI300X/MI350X). RDNA parts\n    (gfx10xx/gfx11xx/gfx12xx, e.g. W7900, Strix Halo, R9700) expose only\n    64 KiB of LDS per block, which the Lean tiles exceed at launch time\n    (OutOfResources); on those we fall back to the standard SplitK kernel.\n    \"\"\"\n    try:\n        arch = torch.cuda.get_device_properties(0).gcnArchName\n    except Exception:\n        return False\n    return arch.startswith(\"gfx9\")\n\n\ndef _lean_decode_block_n(Lk: int) -> int:\n    \"\"\"KV block size for the Lean decode kernel.\n>>>>>>> REPLACE\n\n<<<<<<< SEARCH\n    if (\n        _is_hip\n        and _lean_head_dim_ok(k_buffer.shape[-1], v_buffer.shape[-1])\n        and _should_use_lean_decode(\n=======\n    if (\n        _is_hip\n        and _lean_arch_ok()\n        and _lean_head_dim_ok(k_buffer.shape[-1], v_buffer.shape[-1])\n        and _should_use_lean_decode(\n>>>>>>> REPLACE",
+ "usage": {
+  "completion_tokens": 3069,
+  "prompt_tokens": 9728,
+  "total_tokens": 12797,
+  "prompt_tokens_details": {
+   "cached_tokens": 9137
+  }
+ },
+ "finish": "stop",
+ "model": "Qwen4-35B-A3B-UD-Q6_K",
+ "sec": 75.8,
+ "broken": 0,
+ "system": "你是写显卡算子的工程师，在改 SGLang 的 Triton 代码。只交改动，解释最多三句话。",
+ "seed": 70392582,
+ "max_tokens": 24000,
+ "think": 10042,
+ "capped": false,
+ "sent": 33993,
+ "bytes": 45555,
+ "ask": {
+  "model": "Qwen4-35B-A3B-UD-Q6_K",
+  "temperature": 1.0,
+  "top_p": 0.95,
+  "reasoning_effort": "high",
+  "top_k": 20,
+  "min_p": 0,
+  "reasoning_budget_tokens": 16000,
+  "reasoning_budget_message": "\n\nConsidering the limited time by the user, I have to give the solution based on the thinking directly now."
+ }
+}

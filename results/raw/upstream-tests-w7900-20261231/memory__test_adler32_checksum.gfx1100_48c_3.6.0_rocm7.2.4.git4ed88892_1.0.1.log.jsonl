@@ -1,0 +1,15 @@
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_adler32_checksum.py", "test": "TestAdler32::test_strided_large_items"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_adler32_checksum.py", "test": "TestAdler32::test_strided_large_items", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 4.8}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_adler32_checksum.py", "test": "TestAdler32::test_strided_many_items"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_adler32_checksum.py", "test": "TestAdler32::test_strided_many_items", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_adler32_checksum.py", "test": "TestAdler32::test_strided_multi_tensor_different_strides"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_adler32_checksum.py", "test": "TestAdler32::test_strided_multi_tensor_different_strides", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_adler32_checksum.py", "test": "TestAdler32::test_strided_single_tensor"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_adler32_checksum.py", "test": "TestAdler32::test_strided_single_tensor", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_adler32_checksum.py", "test": "TestAdler32::test_whole_dtypes"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_adler32_checksum.py", "test": "TestAdler32::test_whole_dtypes", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_adler32_checksum.py", "test": "TestAdler32::test_whole_single_element"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_adler32_checksum.py", "test": "TestAdler32::test_whole_single_element", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_adler32_checksum.py", "test": "TestAdler32::test_whole_small"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_adler32_checksum.py", "test": "TestAdler32::test_whole_small", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "file", "file": "test/registered/kernels/ops/memory/test_adler32_checksum.py", "sec": 6.7, "rss_mb": 1001}

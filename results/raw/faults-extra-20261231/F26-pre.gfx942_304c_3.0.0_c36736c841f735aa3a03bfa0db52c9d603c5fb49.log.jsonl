@@ -1,0 +1,5 @@
+{"event": "begin", "file": "faults/cases/F26.py", "test": "test_v2_lite[1]"}
+{"event": "test", "file": "faults/cases/F26.py", "test": "test_v2_lite[1]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["07bce17e900cb312", "72381f792dff5d2e"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F26.py", "test": "test_v2_lite[8]"}
+{"event": "test", "file": "faults/cases/F26.py", "test": "test_v2_lite[8]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["07bce17e900cb312", "72381f792dff5d2e"], "tried": [], "sec": 0.0}
+{"event": "file", "file": "faults/cases/F26.py", "sec": 1.9, "rss_mb": 766}

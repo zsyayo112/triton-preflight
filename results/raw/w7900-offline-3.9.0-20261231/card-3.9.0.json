@@ -1,0 +1,8 @@
+{
+ "gpu": "gfx1100",
+ "name": "Radeon PRO W7900",
+ "cores": 48,
+ "limit": 65536,
+ "triton": "3.9.0",
+ "note": "没碰真卡，照显卡表填的"
+}

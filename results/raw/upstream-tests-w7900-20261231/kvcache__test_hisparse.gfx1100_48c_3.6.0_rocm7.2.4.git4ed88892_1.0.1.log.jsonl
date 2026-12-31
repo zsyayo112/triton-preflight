@@ -1,0 +1,61 @@
+{"event": "begin", "file": "test/registered/kernels/ops/kvcache/test_hisparse.py", "test": "test_transfer_cache_dsv4_mla_copies_paged_token"}
+{"event": "test", "file": "test/registered/kernels/ops/kvcache/test_hisparse.py", "test": "test_transfer_cache_dsv4_mla_copies_paged_token", "outcome": "跳过", "why": "Skipped: DSV4 paged-layout HiSparse test is CUDA-only.", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/kvcache/test_hisparse.py", "test": "test_dsv4_swap_in_reads_paged_host_layout"}
+{"event": "test", "file": "test/registered/kernels/ops/kvcache/test_hisparse.py", "test": "test_dsv4_swap_in_reads_paged_host_layout", "outcome": "跳过", "why": "Skipped: DSV4 paged-layout HiSparse test is CUDA-only.", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/kvcache/test_hisparse.py", "test": "test_load_cache_to_device_buffer_fast_path[seq_lens_dtype0]"}
+{"event": "test", "file": "test/registered/kernels/ops/kvcache/test_hisparse.py", "test": "test_load_cache_to_device_buffer_fast_path[seq_lens_dtype0]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 5.4}
+{"event": "begin", "file": "test/registered/kernels/ops/kvcache/test_hisparse.py", "test": "test_load_cache_to_device_buffer_fast_path[seq_lens_dtype1]"}
+{"event": "test", "file": "test/registered/kernels/ops/kvcache/test_hisparse.py", "test": "test_load_cache_to_device_buffer_fast_path[seq_lens_dtype1]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/kvcache/test_hisparse.py", "test": "test_load_cache_to_device_buffer_fast_path_overwrites_stale_output"}
+{"event": "test", "file": "test/registered/kernels/ops/kvcache/test_hisparse.py", "test": "test_load_cache_to_device_buffer_fast_path_overwrites_stale_output", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 5.2}
+{"event": "begin", "file": "test/registered/kernels/ops/kvcache/test_hisparse.py", "test": "test_load_cache_to_device_buffer_hits_newest_and_updates_lru"}
+{"event": "test", "file": "test/registered/kernels/ops/kvcache/test_hisparse.py", "test": "test_load_cache_to_device_buffer_hits_newest_and_updates_lru", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/kvcache/test_hisparse.py", "test": "test_load_blocks_to_device_buffer_mha_handles_partial_newest_block"}
+{"event": "test", "file": "test/registered/kernels/ops/kvcache/test_hisparse.py", "test": "test_load_blocks_to_device_buffer_mha_handles_partial_newest_block", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 5.2}
+{"event": "begin", "file": "test/registered/kernels/ops/kvcache/test_hisparse.py", "test": "test_load_cache_to_device_buffer_miss_uses_updated_lru_slot"}
+{"event": "test", "file": "test/registered/kernels/ops/kvcache/test_hisparse.py", "test": "test_load_cache_to_device_buffer_miss_uses_updated_lru_slot", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 10.2}
+{"event": "begin", "file": "test/registered/kernels/ops/kvcache/test_hisparse.py", "test": "test_load_cache_to_device_buffer_miss_copy_is_byte_exact[256-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/kvcache/test_hisparse.py", "test": "test_load_cache_to_device_buffer_miss_copy_is_byte_exact[256-4]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 5.1}
+{"event": "begin", "file": "test/registered/kernels/ops/kvcache/test_hisparse.py", "test": "test_load_cache_to_device_buffer_miss_copy_is_byte_exact[257-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/kvcache/test_hisparse.py", "test": "test_load_cache_to_device_buffer_miss_copy_is_byte_exact[257-4]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 5.1}
+{"event": "begin", "file": "test/registered/kernels/ops/kvcache/test_hisparse.py", "test": "test_load_cache_to_device_buffer_miss_copy_is_byte_exact[258-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/kvcache/test_hisparse.py", "test": "test_load_cache_to_device_buffer_miss_copy_is_byte_exact[258-4]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 5.1}
+{"event": "begin", "file": "test/registered/kernels/ops/kvcache/test_hisparse.py", "test": "test_load_cache_to_device_buffer_miss_copy_is_byte_exact[260-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/kvcache/test_hisparse.py", "test": "test_load_cache_to_device_buffer_miss_copy_is_byte_exact[260-4]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 5.2}
+{"event": "begin", "file": "test/registered/kernels/ops/kvcache/test_hisparse.py", "test": "test_load_cache_to_device_buffer_miss_copy_is_byte_exact[257-5]"}
+{"event": "test", "file": "test/registered/kernels/ops/kvcache/test_hisparse.py", "test": "test_load_cache_to_device_buffer_miss_copy_is_byte_exact[257-5]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/kvcache/test_hisparse.py", "test": "test_load_cache_to_device_buffer_miss_copy_is_byte_exact[5-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/kvcache/test_hisparse.py", "test": "test_load_cache_to_device_buffer_miss_copy_is_byte_exact[5-4]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 5.1}
+{"event": "begin", "file": "test/registered/kernels/ops/kvcache/test_hisparse.py", "test": "test_load_cache_to_device_buffer_multiple_misses_copy_all_slots"}
+{"event": "test", "file": "test/registered/kernels/ops/kvcache/test_hisparse.py", "test": "test_load_cache_to_device_buffer_multiple_misses_copy_all_slots", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/kvcache/test_hisparse.py", "test": "test_pass_through_returns_pool_slots_without_copying"}
+{"event": "test", "file": "test/registered/kernels/ops/kvcache/test_hisparse.py", "test": "test_pass_through_returns_pool_slots_without_copying", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 5.2}
+{"event": "begin", "file": "test/registered/kernels/ops/kvcache/test_hisparse.py", "test": "test_pass_through_mixes_all_three_sources"}
+{"event": "test", "file": "test/registered/kernels/ops/kvcache/test_hisparse.py", "test": "test_pass_through_mixes_all_three_sources", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/kvcache/test_hisparse.py", "test": "test_pass_through_masks_a_lane_the_selector_left_unfilled"}
+{"event": "test", "file": "test/registered/kernels/ops/kvcache/test_hisparse.py", "test": "test_pass_through_masks_a_lane_the_selector_left_unfilled", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/kvcache/test_hisparse.py", "test": "test_late_bound_host_binding_matches_the_direct_tensor[False]"}
+{"event": "test", "file": "test/registered/kernels/ops/kvcache/test_hisparse.py", "test": "test_late_bound_host_binding_matches_the_direct_tensor[False]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 5.1}
+{"event": "begin", "file": "test/registered/kernels/ops/kvcache/test_hisparse.py", "test": "test_late_bound_host_binding_matches_the_direct_tensor[True]"}
+{"event": "test", "file": "test/registered/kernels/ops/kvcache/test_hisparse.py", "test": "test_late_bound_host_binding_matches_the_direct_tensor[True]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/kvcache/test_hisparse.py", "test": "test_late_bound_host_binding_honours_a_wider_row_stride"}
+{"event": "test", "file": "test/registered/kernels/ops/kvcache/test_hisparse.py", "test": "test_late_bound_host_binding_honours_a_wider_row_stride", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/kvcache/test_hisparse.py", "test": "test_many_misses_copy_byte_exact_through_a_strided_host[164-960]"}
+{"event": "test", "file": "test/registered/kernels/ops/kvcache/test_hisparse.py", "test": "test_many_misses_copy_byte_exact_through_a_strided_host[164-960]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 5.3}
+{"event": "begin", "file": "test/registered/kernels/ops/kvcache/test_hisparse.py", "test": "test_many_misses_copy_byte_exact_through_a_strided_host[288-256]"}
+{"event": "test", "file": "test/registered/kernels/ops/kvcache/test_hisparse.py", "test": "test_many_misses_copy_byte_exact_through_a_strided_host[288-256]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 5.1}
+{"event": "begin", "file": "test/registered/kernels/ops/kvcache/test_hisparse.py", "test": "test_many_misses_copy_byte_exact_through_a_strided_host[6-256]"}
+{"event": "test", "file": "test/registered/kernels/ops/kvcache/test_hisparse.py", "test": "test_many_misses_copy_byte_exact_through_a_strided_host[6-256]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 5.2}
+{"event": "begin", "file": "test/registered/kernels/ops/kvcache/test_hisparse.py", "test": "test_graph_replay_reads_updated_host_binding"}
+{"event": "test", "file": "test/registered/kernels/ops/kvcache/test_hisparse.py", "test": "test_graph_replay_reads_updated_host_binding", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/kvcache/test_hisparse.py", "test": "test_pass_through_skips_the_short_sequence_fast_path"}
+{"event": "test", "file": "test/registered/kernels/ops/kvcache/test_hisparse.py", "test": "test_pass_through_skips_the_short_sequence_fast_path", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 5.1}
+{"event": "begin", "file": "test/registered/kernels/ops/kvcache/test_hisparse.py", "test": "test_load_cache_to_device_buffer_batched_with_padding"}
+{"event": "test", "file": "test/registered/kernels/ops/kvcache/test_hisparse.py", "test": "test_load_cache_to_device_buffer_batched_with_padding", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/kvcache/test_hisparse.py", "test": "test_load_cache_to_device_buffer_dsv4_mla_miss_copy_layout"}
+{"event": "test", "file": "test/registered/kernels/ops/kvcache/test_hisparse.py", "test": "test_load_cache_to_device_buffer_dsv4_mla_miss_copy_layout", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 5.2}
+{"event": "begin", "file": "test/registered/kernels/ops/kvcache/test_hisparse.py", "test": "test_load_cache_to_device_buffer_dsv4_fused_copy_multi_miss"}
+{"event": "test", "file": "test/registered/kernels/ops/kvcache/test_hisparse.py", "test": "test_load_cache_to_device_buffer_dsv4_fused_copy_multi_miss", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 5.1}
+{"event": "begin", "file": "test/registered/kernels/ops/kvcache/test_hisparse.py", "test": "test_load_cache_to_device_buffer_rocm_large_lru_writeback"}
+{"event": "test", "file": "test/registered/kernels/ops/kvcache/test_hisparse.py", "test": "test_load_cache_to_device_buffer_rocm_large_lru_writeback", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 5.5}
+{"event": "file", "file": "test/registered/kernels/ops/kvcache/test_hisparse.py", "sec": 100.1, "rss_mb": 1034}

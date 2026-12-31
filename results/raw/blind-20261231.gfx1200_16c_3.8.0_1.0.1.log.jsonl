@@ -1,0 +1,72 @@
+{"event": "begin", "file": "case:matmul:bf16:C:8x2048x1024", "test": ""}
+{"event": "test", "file": "case:matmul:bf16:C:8x2048x1024", "test": "", "outcome": "跑完", "why": null, "calls": 3, "new": 3, "launches": ["a1c7825bbdd953cf", "a5f58a45caf2b19a", "faa43a09ab4aa13b"], "sec": 5.3}
+{"event": "begin", "file": "case:matmul:bf16:C:257x4096x2560", "test": ""}
+{"event": "test", "file": "case:matmul:bf16:C:257x4096x2560", "test": "", "outcome": "跑完", "why": null, "calls": 3, "new": 0, "launches": ["a1c7825bbdd953cf", "a5f58a45caf2b19a", "faa43a09ab4aa13b"], "sec": 0.0}
+{"event": "begin", "file": "case:matmul:bf16:T:8x2048x1024", "test": ""}
+{"event": "test", "file": "case:matmul:bf16:T:8x2048x1024", "test": "", "outcome": "跑完", "why": null, "calls": 3, "new": 3, "launches": ["80ab69c3ea35b827", "c320fad6fc560cd9", "f824b9739585960f"], "sec": 3.7}
+{"event": "begin", "file": "case:matmul:bf16:T:257x4096x2560", "test": ""}
+{"event": "test", "file": "case:matmul:bf16:T:257x4096x2560", "test": "", "outcome": "跑完", "why": null, "calls": 3, "new": 0, "launches": ["80ab69c3ea35b827", "c320fad6fc560cd9", "f824b9739585960f"], "sec": 0.0}
+{"event": "begin", "file": "case:matmul:fp16:C:8x2048x1024", "test": ""}
+{"event": "test", "file": "case:matmul:fp16:C:8x2048x1024", "test": "", "outcome": "跑完", "why": null, "calls": 3, "new": 3, "launches": ["d67a3436770b6467", "cc6c178411ea27eb", "40452fa4bd73c840"], "sec": 7.0}
+{"event": "begin", "file": "case:matmul:fp16:C:257x4096x2560", "test": ""}
+{"event": "test", "file": "case:matmul:fp16:C:257x4096x2560", "test": "", "outcome": "跑完", "why": null, "calls": 3, "new": 0, "launches": ["d67a3436770b6467", "cc6c178411ea27eb", "40452fa4bd73c840"], "sec": 0.0}
+{"event": "begin", "file": "case:matmul:fp16:T:8x2048x1024", "test": ""}
+{"event": "test", "file": "case:matmul:fp16:T:8x2048x1024", "test": "", "outcome": "跑完", "why": null, "calls": 3, "new": 3, "launches": ["0664b06efb8a50e2", "2c0ea4aae641e1d1", "2da3fb2d2f202731"], "sec": 5.2}
+{"event": "begin", "file": "case:matmul:fp16:T:257x4096x2560", "test": ""}
+{"event": "test", "file": "case:matmul:fp16:T:257x4096x2560", "test": "", "outcome": "跑完", "why": null, "calls": 3, "new": 0, "launches": ["0664b06efb8a50e2", "2c0ea4aae641e1d1", "2da3fb2d2f202731"], "sec": 0.0}
+{"event": "begin", "file": "case:matmul:fp32:C:8x2048x1024", "test": ""}
+{"event": "test", "file": "case:matmul:fp32:C:8x2048x1024", "test": "", "outcome": "跑完", "why": null, "calls": 3, "new": 3, "launches": ["5df9eb5dd69640e0", "b714d088f61af6e5", "a18447aa781e6f33"], "sec": 12.6}
+{"event": "begin", "file": "case:matmul:fp32:C:257x4096x2560", "test": ""}
+{"event": "test", "file": "case:matmul:fp32:C:257x4096x2560", "test": "", "outcome": "跑完", "why": null, "calls": 3, "new": 0, "launches": ["5df9eb5dd69640e0", "b714d088f61af6e5", "a18447aa781e6f33"], "sec": 0.0}
+{"event": "begin", "file": "case:matmul:fp32:T:8x2048x1024", "test": ""}
+{"event": "test", "file": "case:matmul:fp32:T:8x2048x1024", "test": "", "outcome": "跑完", "why": null, "calls": 3, "new": 3, "launches": ["b3facd584a8b01cc", "dfd0a455ccbef126", "b07771d386ffbbe6"], "sec": 13.1}
+{"event": "begin", "file": "case:matmul:fp32:T:257x4096x2560", "test": ""}
+{"event": "test", "file": "case:matmul:fp32:T:257x4096x2560", "test": "", "outcome": "跑完", "why": null, "calls": 3, "new": 0, "launches": ["b3facd584a8b01cc", "dfd0a455ccbef126", "b07771d386ffbbe6"], "sec": 0.0}
+{"event": "begin", "file": "case:bmm:bf16:C:1x8x2048x1024", "test": ""}
+{"event": "test", "file": "case:bmm:bf16:C:1x8x2048x1024", "test": "", "outcome": "跑完", "why": null, "calls": 3, "new": 3, "launches": ["fefc2304b655e309", "3bd72a735f7d8c36", "8751ee256f8455ae"], "sec": 10.9}
+{"event": "begin", "file": "case:bmm:bf16:C:2x8x2048x1024", "test": ""}
+{"event": "test", "file": "case:bmm:bf16:C:2x8x2048x1024", "test": "", "outcome": "跑完", "why": null, "calls": 3, "new": 3, "launches": ["9ea6dcbb1e4478e9", "be457eff59f7571b", "d31826967413c301"], "sec": 3.8}
+{"event": "begin", "file": "case:bmm:bf16:C:1x257x4096x2560", "test": ""}
+{"event": "test", "file": "case:bmm:bf16:C:1x257x4096x2560", "test": "", "outcome": "跑完", "why": null, "calls": 3, "new": 0, "launches": ["fefc2304b655e309", "3bd72a735f7d8c36", "8751ee256f8455ae"], "sec": 0.0}
+{"event": "begin", "file": "case:bmm:bf16:C:2x257x4096x2560", "test": ""}
+{"event": "test", "file": "case:bmm:bf16:C:2x257x4096x2560", "test": "", "outcome": "跑完", "why": null, "calls": 3, "new": 0, "launches": ["9ea6dcbb1e4478e9", "be457eff59f7571b", "d31826967413c301"], "sec": 0.0}
+{"event": "begin", "file": "case:bmm:bf16:T:1x8x2048x1024", "test": ""}
+{"event": "test", "file": "case:bmm:bf16:T:1x8x2048x1024", "test": "", "outcome": "跑完", "why": null, "calls": 3, "new": 3, "launches": ["5d413429ee736e2c", "15f89da8f3bc35db", "32a3dfa76962fa2d"], "sec": 6.9}
+{"event": "begin", "file": "case:bmm:bf16:T:2x8x2048x1024", "test": ""}
+{"event": "test", "file": "case:bmm:bf16:T:2x8x2048x1024", "test": "", "outcome": "跑完", "why": null, "calls": 3, "new": 3, "launches": ["0cd99b9f97250000", "c81a72ae1586e5dc", "2c372164457e2afa"], "sec": 4.4}
+{"event": "begin", "file": "case:bmm:bf16:T:1x257x4096x2560", "test": ""}
+{"event": "test", "file": "case:bmm:bf16:T:1x257x4096x2560", "test": "", "outcome": "跑完", "why": null, "calls": 3, "new": 0, "launches": ["5d413429ee736e2c", "15f89da8f3bc35db", "32a3dfa76962fa2d"], "sec": 0.0}
+{"event": "begin", "file": "case:bmm:bf16:T:2x257x4096x2560", "test": ""}
+{"event": "test", "file": "case:bmm:bf16:T:2x257x4096x2560", "test": "", "outcome": "跑完", "why": null, "calls": 3, "new": 0, "launches": ["0cd99b9f97250000", "c81a72ae1586e5dc", "2c372164457e2afa"], "sec": 0.0}
+{"event": "begin", "file": "case:bmm:fp16:C:1x8x2048x1024", "test": ""}
+{"event": "test", "file": "case:bmm:fp16:C:1x8x2048x1024", "test": "", "outcome": "跑完", "why": null, "calls": 3, "new": 3, "launches": ["840d670d49f0e666", "d9527e7b79ead974", "057da0f9e365f0e3"], "sec": 10.8}
+{"event": "begin", "file": "case:bmm:fp16:C:2x8x2048x1024", "test": ""}
+{"event": "test", "file": "case:bmm:fp16:C:2x8x2048x1024", "test": "", "outcome": "跑完", "why": null, "calls": 3, "new": 3, "launches": ["8d9e56792664a211", "2c08aad30942214e", "f0576ad576d11b93"], "sec": 11.1}
+{"event": "begin", "file": "case:bmm:fp16:C:1x257x4096x2560", "test": ""}
+{"event": "test", "file": "case:bmm:fp16:C:1x257x4096x2560", "test": "", "outcome": "跑完", "why": null, "calls": 3, "new": 0, "launches": ["840d670d49f0e666", "d9527e7b79ead974", "057da0f9e365f0e3"], "sec": 0.0}
+{"event": "begin", "file": "case:bmm:fp16:C:2x257x4096x2560", "test": ""}
+{"event": "test", "file": "case:bmm:fp16:C:2x257x4096x2560", "test": "", "outcome": "跑完", "why": null, "calls": 3, "new": 0, "launches": ["8d9e56792664a211", "2c08aad30942214e", "f0576ad576d11b93"], "sec": 0.0}
+{"event": "begin", "file": "case:bmm:fp16:T:1x8x2048x1024", "test": ""}
+{"event": "test", "file": "case:bmm:fp16:T:1x8x2048x1024", "test": "", "outcome": "跑完", "why": null, "calls": 3, "new": 3, "launches": ["1db6a77d327722dd", "2103c81319656062", "2a2d276792517cb8"], "sec": 14.4}
+{"event": "begin", "file": "case:bmm:fp16:T:2x8x2048x1024", "test": ""}
+{"event": "test", "file": "case:bmm:fp16:T:2x8x2048x1024", "test": "", "outcome": "跑完", "why": null, "calls": 3, "new": 3, "launches": ["e37a6708c78157f3", "1c426bb1676f82d1", "dc1ebbaccc482f61"], "sec": 7.1}
+{"event": "begin", "file": "case:bmm:fp16:T:1x257x4096x2560", "test": ""}
+{"event": "test", "file": "case:bmm:fp16:T:1x257x4096x2560", "test": "", "outcome": "跑完", "why": null, "calls": 3, "new": 0, "launches": ["1db6a77d327722dd", "2103c81319656062", "2a2d276792517cb8"], "sec": 0.0}
+{"event": "begin", "file": "case:bmm:fp16:T:2x257x4096x2560", "test": ""}
+{"event": "test", "file": "case:bmm:fp16:T:2x257x4096x2560", "test": "", "outcome": "跑完", "why": null, "calls": 3, "new": 0, "launches": ["e37a6708c78157f3", "1c426bb1676f82d1", "dc1ebbaccc482f61"], "sec": 0.0}
+{"event": "begin", "file": "case:bmm:fp32:C:1x8x2048x1024", "test": ""}
+{"event": "test", "file": "case:bmm:fp32:C:1x8x2048x1024", "test": "", "outcome": "跑完", "why": null, "calls": 3, "new": 3, "launches": ["a83c6ba6f1bca5bf", "77d7a152d7984d53", "2ad6262a7cc16cf2"], "sec": 13.0}
+{"event": "begin", "file": "case:bmm:fp32:C:2x8x2048x1024", "test": ""}
+{"event": "test", "file": "case:bmm:fp32:C:2x8x2048x1024", "test": "", "outcome": "跑完", "why": null, "calls": 3, "new": 3, "launches": ["b50101f8119a809f", "ccb1dc0a7ff3f13c", "3a5fdb30731cb516"], "sec": 12.5}
+{"event": "begin", "file": "case:bmm:fp32:C:1x257x4096x2560", "test": ""}
+{"event": "test", "file": "case:bmm:fp32:C:1x257x4096x2560", "test": "", "outcome": "跑完", "why": null, "calls": 3, "new": 0, "launches": ["a83c6ba6f1bca5bf", "77d7a152d7984d53", "2ad6262a7cc16cf2"], "sec": 0.0}
+{"event": "begin", "file": "case:bmm:fp32:C:2x257x4096x2560", "test": ""}
+{"event": "test", "file": "case:bmm:fp32:C:2x257x4096x2560", "test": "", "outcome": "跑完", "why": null, "calls": 3, "new": 0, "launches": ["b50101f8119a809f", "ccb1dc0a7ff3f13c", "3a5fdb30731cb516"], "sec": 0.0}
+{"event": "begin", "file": "case:bmm:fp32:T:1x8x2048x1024", "test": ""}
+{"event": "test", "file": "case:bmm:fp32:T:1x8x2048x1024", "test": "", "outcome": "跑完", "why": null, "calls": 3, "new": 3, "launches": ["7377bba204666206", "de0480567b3e5e19", "2af69d143291d92c"], "sec": 19.8}
+{"event": "begin", "file": "case:bmm:fp32:T:2x8x2048x1024", "test": ""}
+{"event": "test", "file": "case:bmm:fp32:T:2x8x2048x1024", "test": "", "outcome": "跑完", "why": null, "calls": 3, "new": 3, "launches": ["4cd09197e2d08c31", "ee0e2bddeceaefb8", "70fab3dc455d6722"], "sec": 10.7}
+{"event": "begin", "file": "case:bmm:fp32:T:1x257x4096x2560", "test": ""}
+{"event": "test", "file": "case:bmm:fp32:T:1x257x4096x2560", "test": "", "outcome": "跑完", "why": null, "calls": 3, "new": 0, "launches": ["7377bba204666206", "de0480567b3e5e19", "2af69d143291d92c"], "sec": 0.0}
+{"event": "begin", "file": "case:bmm:fp32:T:2x257x4096x2560", "test": ""}
+{"event": "test", "file": "case:bmm:fp32:T:2x257x4096x2560", "test": "", "outcome": "跑完", "why": null, "calls": 3, "new": 0, "launches": ["4cd09197e2d08c31", "ee0e2bddeceaefb8", "70fab3dc455d6722"], "sec": 0.0}

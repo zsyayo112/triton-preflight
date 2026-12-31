@@ -1,0 +1,3 @@
+gfx950  Triton 3.9.0  SGLang ac20f5cb2ccf5c9f1c3601a7cd11161692505402  2 个文件
+  test/registered/kernels/ops/moe/test_gluon_moe_gfx950.py TestGluonMoeGfx950::test_family_matches_reference：内存超过 4000 MB
+  用时 1534 秒

@@ -1,0 +1,31 @@
+{"event": "begin", "file": "test/registered/kernels/ops/lora/test_dense_lora_routing_graph.py", "test": "test_dense_moe_token_route_reuse_graph_replay[dense-first-a]"}
+{"event": "at", "step": "编译", "launch": "e851209f5748bfca", "kernel": "_build_small_route_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "e851209f5748bfca", "kernel": "_build_small_route_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "e851209f5748bfca", "kernel": "_build_small_route_kernel"}
+{"event": "at", "step": "编译", "launch": "1a83f94caa92d4ca", "kernel": "_grouped_lora_a_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "1a83f94caa92d4ca", "kernel": "_grouped_lora_a_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "1a83f94caa92d4ca", "kernel": "_grouped_lora_a_kernel"}
+{"event": "at", "step": "编译", "launch": "c2bc46aa87707aec", "kernel": "_grouped_lora_b_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "c2bc46aa87707aec", "kernel": "_grouped_lora_b_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "c2bc46aa87707aec", "kernel": "_grouped_lora_b_kernel"}
+{"event": "at", "step": "编译", "launch": "e5f8449e3937e931", "kernel": "_grouped_lora_a_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "e5f8449e3937e931", "kernel": "_grouped_lora_a_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "e5f8449e3937e931", "kernel": "_grouped_lora_a_kernel"}
+{"event": "at", "step": "编译", "launch": "cb6f80d29420accd", "kernel": "_per_row_lora_b_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "cb6f80d29420accd", "kernel": "_per_row_lora_b_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "cb6f80d29420accd", "kernel": "_per_row_lora_b_kernel"}
+{"event": "at", "step": "编译", "launch": "7129aeb8628d8cf7", "kernel": "_build_small_route_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "7129aeb8628d8cf7", "kernel": "_build_small_route_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "7129aeb8628d8cf7", "kernel": "_build_small_route_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/lora/test_dense_lora_routing_graph.py", "test": "test_dense_moe_token_route_reuse_graph_replay[dense-first-a]", "outcome": "跑完", "why": null, "calls": 42, "new": 6, "launches": ["e851209f5748bfca", "1a83f94caa92d4ca", "c2bc46aa87707aec", "e5f8449e3937e931", "cb6f80d29420accd", "7129aeb8628d8cf7"], "tried": [], "sec": 1.9}
+{"event": "begin", "file": "test/registered/kernels/ops/lora/test_dense_lora_routing_graph.py", "test": "test_dense_moe_token_route_reuse_graph_replay[moe-first-ab_delta]"}
+{"event": "at", "step": "编译", "launch": "3b91088d0d62832c", "kernel": "_grouped_lora_b_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "3b91088d0d62832c", "kernel": "_grouped_lora_b_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "3b91088d0d62832c", "kernel": "_grouped_lora_b_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/lora/test_dense_lora_routing_graph.py", "test": "test_dense_moe_token_route_reuse_graph_replay[moe-first-ab_delta]", "outcome": "跑完", "why": null, "calls": 42, "new": 1, "launches": ["e851209f5748bfca", "1a83f94caa92d4ca", "3b91088d0d62832c", "e5f8449e3937e931", "cb6f80d29420accd", "7129aeb8628d8cf7"], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "test/registered/kernels/ops/lora/test_dense_lora_routing_graph.py", "test": "test_route_cache_visibility_follows_parallel_stream_joins"}
+{"event": "at", "step": "编译", "launch": "006cc1a171255b22", "kernel": "_build_small_route_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "006cc1a171255b22", "kernel": "_build_small_route_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "006cc1a171255b22", "kernel": "_build_small_route_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/lora/test_dense_lora_routing_graph.py", "test": "test_route_cache_visibility_follows_parallel_stream_joins", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["006cc1a171255b22"], "tried": [], "sec": 0.1}
+{"event": "file", "file": "test/registered/kernels/ops/lora/test_dense_lora_routing_graph.py", "sec": 7.3, "rss_mb": 1531}

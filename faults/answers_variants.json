@@ -1,0 +1,42 @@
+[
+ {
+  "编号": "F04-1",
+  "Required": 106496,
+  "上限": 101376,
+  "原文摘句": "out of resource: shared memory, Required: 106496, Hardware limit: 101376. Reducing block sizes or `num_stages` may help.",
+  "出处链接": [
+   "https://github.com/sgl-project/sglang/pull/1285"
+  ],
+  "id": "F04-1"
+ },
+ {
+  "编号": "F08-1",
+  "Required": 163840,
+  "上限": 101376,
+  "原文摘句": "triton_attn fails outright at head dim 256 on SM120: OutOfResources(163840, 101376, 'shared memory').",
+  "出处链接": [
+   "https://github.com/sgl-project/sglang/pull/53989"
+  ],
+  "id": "F08-1"
+ },
+ {
+  "编号": "F08-2",
+  "Required": null,
+  "上限": null,
+  "原文摘句": "head_dim 256 … Triton: fails (shared memory)",
+  "出处链接": [
+   "https://github.com/sgl-project/sglang/pull/53989"
+  ],
+  "id": "F08-2"
+ },
+ {
+  "编号": "F08-3",
+  "Required": null,
+  "上限": null,
+  "原文摘句": "test_triton_attention_kernels.py unchanged except pre-existing OutOfResources failures on this 99 KB-smem consumer GPU (identical with the pre-change kernel baseline).",
+  "出处链接": [
+   "https://github.com/sgl-project/sglang/pull/38142"
+  ],
+  "id": "F08-3"
+ }
+]

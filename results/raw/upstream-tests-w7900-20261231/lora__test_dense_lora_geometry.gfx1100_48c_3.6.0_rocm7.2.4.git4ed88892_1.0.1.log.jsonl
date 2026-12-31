@@ -1,0 +1,11 @@
+{"event": "begin", "file": "test/registered/kernels/ops/lora/test_dense_lora_geometry.py", "test": "test_cache_normalizes_device_and_keeps_distinct_destination_columns"}
+{"event": "test", "file": "test/registered/kernels/ops/lora/test_dense_lora_geometry.py", "test": "test_cache_normalizes_device_and_keeps_distinct_destination_columns", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/lora/test_dense_lora_geometry.py", "test": "test_a_captured_graph_keeps_its_tables_when_other_geometries_appear"}
+{"event": "at", "step": "编译", "launch": "cf77067e15584d3f", "kernel": "_build_small_route_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "cf77067e15584d3f", "kernel": "_build_small_route_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "cf77067e15584d3f", "kernel": "_build_small_route_kernel"}
+{"event": "at", "step": "编译", "launch": "bf99733e808437a2", "kernel": "_grouped_lora_b_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "bf99733e808437a2", "kernel": "_grouped_lora_b_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "bf99733e808437a2", "kernel": "_grouped_lora_b_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/lora/test_dense_lora_geometry.py", "test": "test_a_captured_graph_keeps_its_tables_when_other_geometries_appear", "outcome": "跑完", "why": null, "calls": 3, "new": 2, "launches": ["cf77067e15584d3f", "bf99733e808437a2"], "tried": [], "sec": 1.1}
+{"event": "file", "file": "test/registered/kernels/ops/lora/test_dense_lora_geometry.py", "sec": 3.5, "rss_mb": 1152}

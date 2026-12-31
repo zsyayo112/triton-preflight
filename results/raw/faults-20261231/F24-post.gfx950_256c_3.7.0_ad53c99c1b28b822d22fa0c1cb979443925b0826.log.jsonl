@@ -1,0 +1,5 @@
+{"event": "begin", "file": "faults/cases/F24.py", "test": "test_gdn_prefill"}
+{"event": "test", "file": "faults/cases/F24.py", "test": "test_gdn_prefill", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["f9532f3a4f046876", "b46bea7a0213c1fb"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "faults/cases/F24.py", "test": "test_kda_prefill"}
+{"event": "test", "file": "faults/cases/F24.py", "test": "test_kda_prefill", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["8bfa3484e6acd582", "eaa6597eeb1db215"], "tried": [], "sec": 0.7}
+{"event": "file", "file": "faults/cases/F24.py", "sec": 2.0, "rss_mb": 862}

@@ -1,0 +1,2382 @@
+[
+ {
+  "gpu": "gfx1151",
+  "triton": "3.6.0",
+  "case": "matmul:bf16:C",
+  "launches": [
+   {
+    "kernel": "matmul_kernel_persistent",
+    "consts": {
+     "BLOCK_SIZE_M": 128,
+     "BLOCK_SIZE_N": 128,
+     "BLOCK_SIZE_K": 64,
+     "GROUP_SIZE_M": 8,
+     "NUM_SMS": 20,
+     "A_LARGE": false,
+     "B_LARGE": false,
+     "C_LARGE": false,
+     "HAS_BIAS": false
+    },
+    "opts": {
+     "num_stages": 2,
+     "num_warps": 8
+    },
+    "shared": 33280,
+    "margin": 32256,
+    "verdict": "起得来",
+    "vgpr_spill": 0,
+    "sgpr_spill": 0,
+    "matmul": [
+     "v_wmma_f32_16x16x16_bf16"
+    ],
+    "insts": 3165
+   }
+  ],
+  "shared": 33280,
+  "limit": 65536,
+  "margin": 32256,
+  "why": null,
+  "tried": [
+   [
+    2,
+    33280
+   ]
+  ],
+  "verdict": "起得来"
+ },
+ {
+  "gpu": "gfx1151",
+  "triton": "3.6.0",
+  "case": "matmul:bf16:T",
+  "launches": [
+   {
+    "kernel": "matmul_kernel_persistent",
+    "consts": {
+     "BLOCK_SIZE_M": 128,
+     "BLOCK_SIZE_N": 128,
+     "BLOCK_SIZE_K": 32,
+     "GROUP_SIZE_M": 8,
+     "NUM_SMS": 20,
+     "A_LARGE": false,
+     "B_LARGE": false,
+     "C_LARGE": false,
+     "HAS_BIAS": false
+    },
+    "opts": {
+     "num_stages": 2,
+     "num_warps": 8
+    },
+    "shared": 16384,
+    "margin": 49152,
+    "verdict": "起得来",
+    "vgpr_spill": 0,
+    "sgpr_spill": 0,
+    "matmul": [
+     "v_wmma_f32_16x16x16_bf16"
+    ],
+    "insts": 2551
+   }
+  ],
+  "shared": 16384,
+  "limit": 65536,
+  "margin": 49152,
+  "why": null,
+  "tried": [
+   [
+    2,
+    16384
+   ]
+  ],
+  "verdict": "起得来"
+ },
+ {
+  "gpu": "gfx1151",
+  "triton": "3.6.0",
+  "case": "matmul:fp16:C",
+  "launches": [
+   {
+    "kernel": "matmul_kernel_persistent",
+    "consts": {
+     "BLOCK_SIZE_M": 128,
+     "BLOCK_SIZE_N": 128,
+     "BLOCK_SIZE_K": 64,
+     "GROUP_SIZE_M": 8,
+     "NUM_SMS": 20,
+     "A_LARGE": false,
+     "B_LARGE": false,
+     "C_LARGE": false,
+     "HAS_BIAS": false
+    },
+    "opts": {
+     "num_stages": 2,
+     "num_warps": 8
+    },
+    "shared": 33280,
+    "margin": 32256,
+    "verdict": "起得来",
+    "vgpr_spill": 0,
+    "sgpr_spill": 0,
+    "matmul": [
+     "v_wmma_f32_16x16x16_f16"
+    ],
+    "insts": 2549
+   }
+  ],
+  "shared": 33280,
+  "limit": 65536,
+  "margin": 32256,
+  "why": null,
+  "tried": [
+   [
+    2,
+    33280
+   ]
+  ],
+  "verdict": "起得来"
+ },
+ {
+  "gpu": "gfx1151",
+  "triton": "3.6.0",
+  "case": "matmul:fp16:T",
+  "launches": [
+   {
+    "kernel": "matmul_kernel_persistent",
+    "consts": {
+     "BLOCK_SIZE_M": 128,
+     "BLOCK_SIZE_N": 128,
+     "BLOCK_SIZE_K": 32,
+     "GROUP_SIZE_M": 8,
+     "NUM_SMS": 20,
+     "A_LARGE": false,
+     "B_LARGE": false,
+     "C_LARGE": false,
+     "HAS_BIAS": false
+    },
+    "opts": {
+     "num_stages": 2,
+     "num_warps": 8
+    },
+    "shared": 16384,
+    "margin": 49152,
+    "verdict": "起得来",
+    "vgpr_spill": 0,
+    "sgpr_spill": 0,
+    "matmul": [
+     "v_wmma_f32_16x16x16_f16"
+    ],
+    "insts": 2034
+   }
+  ],
+  "shared": 16384,
+  "limit": 65536,
+  "margin": 49152,
+  "why": null,
+  "tried": [
+   [
+    2,
+    16384
+   ]
+  ],
+  "verdict": "起得来"
+ },
+ {
+  "gpu": "gfx1151",
+  "triton": "3.6.0",
+  "case": "matmul:fp32:C",
+  "launches": [
+   {
+    "kernel": "matmul_kernel_persistent",
+    "consts": {
+     "BLOCK_SIZE_M": 64,
+     "BLOCK_SIZE_N": 128,
+     "BLOCK_SIZE_K": 64,
+     "GROUP_SIZE_M": 8,
+     "NUM_SMS": 20,
+     "A_LARGE": false,
+     "B_LARGE": false,
+     "C_LARGE": false,
+     "HAS_BIAS": false
+    },
+    "opts": {
+     "num_stages": 2,
+     "num_warps": 4
+    },
+    "shared": 57344,
+    "margin": 8192,
+    "verdict": "起得来",
+    "vgpr_spill": 1122,
+    "sgpr_spill": 0,
+    "matmul": [],
+    "insts": 12704
+   }
+  ],
+  "shared": 57344,
+  "limit": 65536,
+  "margin": 8192,
+  "why": null,
+  "tried": [
+   [
+    2,
+    57344
+   ]
+  ],
+  "verdict": "起得来"
+ },
+ {
+  "gpu": "gfx1151",
+  "triton": "3.6.0",
+  "case": "matmul:fp32:T",
+  "launches": [
+   {
+    "kernel": "matmul_kernel_persistent",
+    "consts": {
+     "BLOCK_SIZE_M": 64,
+     "BLOCK_SIZE_N": 128,
+     "BLOCK_SIZE_K": 32,
+     "GROUP_SIZE_M": 8,
+     "NUM_SMS": 20,
+     "A_LARGE": false,
+     "B_LARGE": false,
+     "C_LARGE": false,
+     "HAS_BIAS": false
+    },
+    "opts": {
+     "num_stages": 2,
+     "num_warps": 4
+    },
+    "shared": 32768,
+    "margin": 32768,
+    "verdict": "起得来",
+    "vgpr_spill": 512,
+    "sgpr_spill": 0,
+    "matmul": [],
+    "insts": 6694
+   }
+  ],
+  "shared": 32768,
+  "limit": 65536,
+  "margin": 32768,
+  "why": null,
+  "tried": [
+   [
+    2,
+    32768
+   ]
+  ],
+  "verdict": "起得来"
+ },
+ {
+  "gpu": "gfx1151",
+  "triton": "3.6.0",
+  "case": "bmm:bf16:C",
+  "launches": [
+   {
+    "kernel": "bmm_kernel_persistent",
+    "consts": {
+     "BLOCK_SIZE_M": 128,
+     "BLOCK_SIZE_N": 128,
+     "BLOCK_SIZE_K": 64,
+     "GROUP_SIZE_M": 8,
+     "NUM_SMS": 20,
+     "A_LARGE": false,
+     "B_LARGE": false,
+     "C_LARGE": false
+    },
+    "opts": {
+     "num_stages": 2,
+     "num_warps": 8
+    },
+    "shared": 33280,
+    "margin": 32256,
+    "verdict": "起得来",
+    "vgpr_spill": 0,
+    "sgpr_spill": 0,
+    "matmul": [
+     "v_wmma_f32_16x16x16_bf16"
+    ],
+    "insts": 3308
+   }
+  ],
+  "shared": 33280,
+  "limit": 65536,
+  "margin": 32256,
+  "why": null,
+  "tried": [
+   [
+    2,
+    33280
+   ]
+  ],
+  "verdict": "起得来"
+ },
+ {
+  "gpu": "gfx1151",
+  "triton": "3.6.0",
+  "case": "bmm:bf16:T",
+  "launches": [
+   {
+    "kernel": "bmm_kernel_persistent",
+    "consts": {
+     "BLOCK_SIZE_M": 128,
+     "BLOCK_SIZE_N": 128,
+     "BLOCK_SIZE_K": 32,
+     "GROUP_SIZE_M": 8,
+     "NUM_SMS": 20,
+     "A_LARGE": false,
+     "B_LARGE": false,
+     "C_LARGE": false
+    },
+    "opts": {
+     "num_stages": 2,
+     "num_warps": 8
+    },
+    "shared": 16384,
+    "margin": 49152,
+    "verdict": "起得来",
+    "vgpr_spill": 0,
+    "sgpr_spill": 0,
+    "matmul": [
+     "v_wmma_f32_16x16x16_bf16"
+    ],
+    "insts": 2655
+   }
+  ],
+  "shared": 16384,
+  "limit": 65536,
+  "margin": 49152,
+  "why": null,
+  "tried": [
+   [
+    2,
+    16384
+   ]
+  ],
+  "verdict": "起得来"
+ },
+ {
+  "gpu": "gfx1151",
+  "triton": "3.6.0",
+  "case": "bmm:fp16:C",
+  "launches": [
+   {
+    "kernel": "bmm_kernel_persistent",
+    "consts": {
+     "BLOCK_SIZE_M": 128,
+     "BLOCK_SIZE_N": 128,
+     "BLOCK_SIZE_K": 64,
+     "GROUP_SIZE_M": 8,
+     "NUM_SMS": 20,
+     "A_LARGE": false,
+     "B_LARGE": false,
+     "C_LARGE": false
+    },
+    "opts": {
+     "num_stages": 2,
+     "num_warps": 8
+    },
+    "shared": 33280,
+    "margin": 32256,
+    "verdict": "起得来",
+    "vgpr_spill": 0,
+    "sgpr_spill": 0,
+    "matmul": [
+     "v_wmma_f32_16x16x16_f16"
+    ],
+    "insts": 2691
+   }
+  ],
+  "shared": 33280,
+  "limit": 65536,
+  "margin": 32256,
+  "why": null,
+  "tried": [
+   [
+    2,
+    33280
+   ]
+  ],
+  "verdict": "起得来"
+ },
+ {
+  "gpu": "gfx1151",
+  "triton": "3.6.0",
+  "case": "bmm:fp16:T",
+  "launches": [
+   {
+    "kernel": "bmm_kernel_persistent",
+    "consts": {
+     "BLOCK_SIZE_M": 128,
+     "BLOCK_SIZE_N": 128,
+     "BLOCK_SIZE_K": 32,
+     "GROUP_SIZE_M": 8,
+     "NUM_SMS": 20,
+     "A_LARGE": false,
+     "B_LARGE": false,
+     "C_LARGE": false
+    },
+    "opts": {
+     "num_stages": 2,
+     "num_warps": 8
+    },
+    "shared": 16384,
+    "margin": 49152,
+    "verdict": "起得来",
+    "vgpr_spill": 0,
+    "sgpr_spill": 0,
+    "matmul": [
+     "v_wmma_f32_16x16x16_f16"
+    ],
+    "insts": 2138
+   }
+  ],
+  "shared": 16384,
+  "limit": 65536,
+  "margin": 49152,
+  "why": null,
+  "tried": [
+   [
+    2,
+    16384
+   ]
+  ],
+  "verdict": "起得来"
+ },
+ {
+  "gpu": "gfx1151",
+  "triton": "3.6.0",
+  "case": "bmm:fp32:C",
+  "launches": [
+   {
+    "kernel": "bmm_kernel_persistent",
+    "consts": {
+     "BLOCK_SIZE_M": 64,
+     "BLOCK_SIZE_N": 128,
+     "BLOCK_SIZE_K": 64,
+     "GROUP_SIZE_M": 8,
+     "NUM_SMS": 20,
+     "A_LARGE": false,
+     "B_LARGE": false,
+     "C_LARGE": false
+    },
+    "opts": {
+     "num_stages": 2,
+     "num_warps": 4
+    },
+    "shared": 57344,
+    "margin": 8192,
+    "verdict": "起得来",
+    "vgpr_spill": 1135,
+    "sgpr_spill": 0,
+    "matmul": [],
+    "insts": 12807
+   }
+  ],
+  "shared": 57344,
+  "limit": 65536,
+  "margin": 8192,
+  "why": null,
+  "tried": [
+   [
+    2,
+    57344
+   ]
+  ],
+  "verdict": "起得来"
+ },
+ {
+  "gpu": "gfx1151",
+  "triton": "3.6.0",
+  "case": "bmm:fp32:T",
+  "launches": [
+   {
+    "kernel": "bmm_kernel_persistent",
+    "consts": {
+     "BLOCK_SIZE_M": 64,
+     "BLOCK_SIZE_N": 128,
+     "BLOCK_SIZE_K": 32,
+     "GROUP_SIZE_M": 8,
+     "NUM_SMS": 20,
+     "A_LARGE": false,
+     "B_LARGE": false,
+     "C_LARGE": false
+    },
+    "opts": {
+     "num_stages": 2,
+     "num_warps": 4
+    },
+    "shared": 32768,
+    "margin": 32768,
+    "verdict": "起得来",
+    "vgpr_spill": 520,
+    "sgpr_spill": 0,
+    "matmul": [],
+    "insts": 6768
+   }
+  ],
+  "shared": 32768,
+  "limit": 65536,
+  "margin": 32768,
+  "why": null,
+  "tried": [
+   [
+    2,
+    32768
+   ]
+  ],
+  "verdict": "起得来"
+ },
+ {
+  "gpu": "gfx1201",
+  "triton": "3.7.0",
+  "case": "matmul:bf16:C",
+  "launches": [
+   {
+    "kernel": "matmul_kernel_persistent",
+    "consts": {
+     "BLOCK_SIZE_M": 128,
+     "BLOCK_SIZE_N": 128,
+     "BLOCK_SIZE_K": 64,
+     "GROUP_SIZE_M": 8,
+     "NUM_SMS": 32,
+     "A_LARGE": false,
+     "B_LARGE": false,
+     "C_LARGE": false,
+     "HAS_BIAS": false
+    },
+    "opts": {
+     "num_stages": 2,
+     "num_warps": 8
+    },
+    "shared": 33024,
+    "margin": 32512,
+    "verdict": "起得来",
+    "vgpr_spill": 0,
+    "sgpr_spill": 0,
+    "matmul": [
+     "v_wmma_f32_16x16x16_bf16"
+    ],
+    "insts": 2215
+   }
+  ],
+  "shared": 33024,
+  "limit": 65536,
+  "margin": 32512,
+  "why": null,
+  "tried": [
+   [
+    2,
+    33024
+   ]
+  ],
+  "verdict": "起得来"
+ },
+ {
+  "gpu": "gfx1201",
+  "triton": "3.7.0",
+  "case": "matmul:bf16:T",
+  "launches": [
+   {
+    "kernel": "matmul_kernel_persistent",
+    "consts": {
+     "BLOCK_SIZE_M": 128,
+     "BLOCK_SIZE_N": 128,
+     "BLOCK_SIZE_K": 32,
+     "GROUP_SIZE_M": 8,
+     "NUM_SMS": 32,
+     "A_LARGE": false,
+     "B_LARGE": false,
+     "C_LARGE": false,
+     "HAS_BIAS": false
+    },
+    "opts": {
+     "num_stages": 2,
+     "num_warps": 8
+    },
+    "shared": 16384,
+    "margin": 49152,
+    "verdict": "起得来",
+    "vgpr_spill": 0,
+    "sgpr_spill": 0,
+    "matmul": [
+     "v_wmma_f32_16x16x16_bf16"
+    ],
+    "insts": 1893
+   }
+  ],
+  "shared": 16384,
+  "limit": 65536,
+  "margin": 49152,
+  "why": null,
+  "tried": [
+   [
+    2,
+    16384
+   ]
+  ],
+  "verdict": "起得来"
+ },
+ {
+  "gpu": "gfx1201",
+  "triton": "3.7.0",
+  "case": "matmul:fp16:C",
+  "launches": [
+   {
+    "kernel": "matmul_kernel_persistent",
+    "consts": {
+     "BLOCK_SIZE_M": 128,
+     "BLOCK_SIZE_N": 128,
+     "BLOCK_SIZE_K": 64,
+     "GROUP_SIZE_M": 8,
+     "NUM_SMS": 32,
+     "A_LARGE": false,
+     "B_LARGE": false,
+     "C_LARGE": false,
+     "HAS_BIAS": false
+    },
+    "opts": {
+     "num_stages": 2,
+     "num_warps": 8
+    },
+    "shared": 33024,
+    "margin": 32512,
+    "verdict": "起得来",
+    "vgpr_spill": 0,
+    "sgpr_spill": 0,
+    "matmul": [
+     "v_wmma_f32_16x16x16_f16"
+    ],
+    "insts": 1561
+   }
+  ],
+  "shared": 33024,
+  "limit": 65536,
+  "margin": 32512,
+  "why": null,
+  "tried": [
+   [
+    2,
+    33024
+   ]
+  ],
+  "verdict": "起得来"
+ },
+ {
+  "gpu": "gfx1201",
+  "triton": "3.7.0",
+  "case": "matmul:fp32:C",
+  "launches": [
+   {
+    "kernel": "matmul_kernel_persistent",
+    "consts": {
+     "BLOCK_SIZE_M": 64,
+     "BLOCK_SIZE_N": 128,
+     "BLOCK_SIZE_K": 64,
+     "GROUP_SIZE_M": 8,
+     "NUM_SMS": 32,
+     "A_LARGE": false,
+     "B_LARGE": false,
+     "C_LARGE": false,
+     "HAS_BIAS": false
+    },
+    "opts": {
+     "num_stages": 2,
+     "num_warps": 4
+    },
+    "shared": 57344,
+    "margin": 8192,
+    "verdict": "起得来",
+    "vgpr_spill": 62,
+    "sgpr_spill": 0,
+    "matmul": [],
+    "insts": 8843
+   }
+  ],
+  "shared": 57344,
+  "limit": 65536,
+  "margin": 8192,
+  "why": null,
+  "tried": [
+   [
+    2,
+    57344
+   ]
+  ],
+  "verdict": "起得来"
+ },
+ {
+  "gpu": "gfx1201",
+  "triton": "3.7.0",
+  "case": "bmm:bf16:C",
+  "launches": [
+   {
+    "kernel": "bmm_kernel_persistent",
+    "consts": {
+     "BLOCK_SIZE_M": 128,
+     "BLOCK_SIZE_N": 128,
+     "BLOCK_SIZE_K": 64,
+     "GROUP_SIZE_M": 8,
+     "NUM_SMS": 32,
+     "A_LARGE": false,
+     "B_LARGE": false,
+     "C_LARGE": false
+    },
+    "opts": {
+     "num_stages": 2,
+     "num_warps": 8
+    },
+    "shared": 33024,
+    "margin": 32512,
+    "verdict": "起得来",
+    "vgpr_spill": 0,
+    "sgpr_spill": 0,
+    "matmul": [
+     "v_wmma_f32_16x16x16_bf16"
+    ],
+    "insts": 2376
+   }
+  ],
+  "shared": 33024,
+  "limit": 65536,
+  "margin": 32512,
+  "why": null,
+  "tried": [
+   [
+    2,
+    33024
+   ]
+  ],
+  "verdict": "起得来"
+ },
+ {
+  "gpu": "gfx1201",
+  "triton": "3.7.0",
+  "case": "bmm:fp16:C",
+  "launches": [
+   {
+    "kernel": "bmm_kernel_persistent",
+    "consts": {
+     "BLOCK_SIZE_M": 128,
+     "BLOCK_SIZE_N": 128,
+     "BLOCK_SIZE_K": 64,
+     "GROUP_SIZE_M": 8,
+     "NUM_SMS": 32,
+     "A_LARGE": false,
+     "B_LARGE": false,
+     "C_LARGE": false
+    },
+    "opts": {
+     "num_stages": 2,
+     "num_warps": 8
+    },
+    "shared": 33024,
+    "margin": 32512,
+    "verdict": "起得来",
+    "vgpr_spill": 0,
+    "sgpr_spill": 0,
+    "matmul": [
+     "v_wmma_f32_16x16x16_f16"
+    ],
+    "insts": 1707
+   }
+  ],
+  "shared": 33024,
+  "limit": 65536,
+  "margin": 32512,
+  "why": null,
+  "tried": [
+   [
+    2,
+    33024
+   ]
+  ],
+  "verdict": "起得来"
+ },
+ {
+  "gpu": "gfx1200",
+  "triton": "3.8.0",
+  "case": "matmul:bf16:C",
+  "launches": [
+   {
+    "kernel": "matmul_kernel_persistent",
+    "consts": {
+     "BLOCK_SIZE_M": 128,
+     "BLOCK_SIZE_N": 128,
+     "BLOCK_SIZE_K": 64,
+     "GROUP_SIZE_M": 8,
+     "NUM_SMS": 16,
+     "A_LARGE": false,
+     "B_LARGE": false,
+     "C_LARGE": false,
+     "HAS_BIAS": false
+    },
+    "opts": {
+     "num_stages": 2,
+     "num_warps": 8
+    },
+    "shared": 32768,
+    "margin": 32768,
+    "verdict": "起得来",
+    "vgpr_spill": 0,
+    "sgpr_spill": 0,
+    "matmul": [
+     "v_wmma_f32_16x16x16_bf16"
+    ],
+    "insts": 1989
+   }
+  ],
+  "shared": 32768,
+  "limit": 65536,
+  "margin": 32768,
+  "why": null,
+  "tried": [
+   [
+    2,
+    32768
+   ]
+  ],
+  "verdict": "起得来"
+ },
+ {
+  "gpu": "gfx1200",
+  "triton": "3.8.0",
+  "case": "matmul:bf16:T",
+  "launches": [
+   {
+    "kernel": "matmul_kernel_persistent",
+    "consts": {
+     "BLOCK_SIZE_M": 128,
+     "BLOCK_SIZE_N": 128,
+     "BLOCK_SIZE_K": 32,
+     "GROUP_SIZE_M": 8,
+     "NUM_SMS": 16,
+     "A_LARGE": false,
+     "B_LARGE": false,
+     "C_LARGE": false,
+     "HAS_BIAS": false
+    },
+    "opts": {
+     "num_stages": 2,
+     "num_warps": 8
+    },
+    "shared": 16384,
+    "margin": 49152,
+    "verdict": "起得来",
+    "vgpr_spill": 0,
+    "sgpr_spill": 0,
+    "matmul": [
+     "v_wmma_f32_16x16x16_bf16"
+    ],
+    "insts": 1772
+   }
+  ],
+  "shared": 16384,
+  "limit": 65536,
+  "margin": 49152,
+  "why": null,
+  "tried": [
+   [
+    2,
+    16384
+   ]
+  ],
+  "verdict": "起得来"
+ },
+ {
+  "gpu": "gfx1200",
+  "triton": "3.8.0",
+  "case": "matmul:fp16:C",
+  "launches": [
+   {
+    "kernel": "matmul_kernel_persistent",
+    "consts": {
+     "BLOCK_SIZE_M": 128,
+     "BLOCK_SIZE_N": 128,
+     "BLOCK_SIZE_K": 64,
+     "GROUP_SIZE_M": 8,
+     "NUM_SMS": 16,
+     "A_LARGE": false,
+     "B_LARGE": false,
+     "C_LARGE": false,
+     "HAS_BIAS": false
+    },
+    "opts": {
+     "num_stages": 2,
+     "num_warps": 8
+    },
+    "shared": 32768,
+    "margin": 32768,
+    "verdict": "起得来",
+    "vgpr_spill": 0,
+    "sgpr_spill": 0,
+    "matmul": [
+     "v_wmma_f32_16x16x16_f16"
+    ],
+    "insts": 1357
+   }
+  ],
+  "shared": 32768,
+  "limit": 65536,
+  "margin": 32768,
+  "why": null,
+  "tried": [
+   [
+    2,
+    32768
+   ]
+  ],
+  "verdict": "起得来"
+ },
+ {
+  "gpu": "gfx1200",
+  "triton": "3.8.0",
+  "case": "matmul:fp16:T",
+  "launches": [
+   {
+    "kernel": "matmul_kernel_persistent",
+    "consts": {
+     "BLOCK_SIZE_M": 128,
+     "BLOCK_SIZE_N": 128,
+     "BLOCK_SIZE_K": 32,
+     "GROUP_SIZE_M": 8,
+     "NUM_SMS": 16,
+     "A_LARGE": false,
+     "B_LARGE": false,
+     "C_LARGE": false,
+     "HAS_BIAS": false
+    },
+    "opts": {
+     "num_stages": 2,
+     "num_warps": 8
+    },
+    "shared": 16384,
+    "margin": 49152,
+    "verdict": "起得来",
+    "vgpr_spill": 0,
+    "sgpr_spill": 0,
+    "matmul": [
+     "v_wmma_f32_16x16x16_f16"
+    ],
+    "insts": 1149
+   }
+  ],
+  "shared": 16384,
+  "limit": 65536,
+  "margin": 49152,
+  "why": null,
+  "tried": [
+   [
+    2,
+    16384
+   ]
+  ],
+  "verdict": "起得来"
+ },
+ {
+  "gpu": "gfx1200",
+  "triton": "3.8.0",
+  "case": "matmul:fp32:C",
+  "launches": [
+   {
+    "kernel": "matmul_kernel_persistent",
+    "consts": {
+     "BLOCK_SIZE_M": 64,
+     "BLOCK_SIZE_N": 128,
+     "BLOCK_SIZE_K": 64,
+     "GROUP_SIZE_M": 8,
+     "NUM_SMS": 16,
+     "A_LARGE": false,
+     "B_LARGE": false,
+     "C_LARGE": false,
+     "HAS_BIAS": false
+    },
+    "opts": {
+     "num_stages": 2,
+     "num_warps": 4
+    },
+    "shared": 57344,
+    "margin": 8192,
+    "verdict": "起得来",
+    "vgpr_spill": 62,
+    "sgpr_spill": 0,
+    "matmul": [],
+    "insts": 7689
+   }
+  ],
+  "shared": 57344,
+  "limit": 65536,
+  "margin": 8192,
+  "why": null,
+  "tried": [
+   [
+    2,
+    57344
+   ]
+  ],
+  "verdict": "起得来"
+ },
+ {
+  "gpu": "gfx1200",
+  "triton": "3.8.0",
+  "case": "matmul:fp32:T",
+  "launches": [
+   {
+    "kernel": "matmul_kernel_persistent",
+    "consts": {
+     "BLOCK_SIZE_M": 64,
+     "BLOCK_SIZE_N": 128,
+     "BLOCK_SIZE_K": 32,
+     "GROUP_SIZE_M": 8,
+     "NUM_SMS": 16,
+     "A_LARGE": false,
+     "B_LARGE": false,
+     "C_LARGE": false,
+     "HAS_BIAS": false
+    },
+    "opts": {
+     "num_stages": 2,
+     "num_warps": 4
+    },
+    "shared": 32768,
+    "margin": 32768,
+    "verdict": "起得来",
+    "vgpr_spill": 0,
+    "sgpr_spill": 0,
+    "matmul": [],
+    "insts": 5570
+   }
+  ],
+  "shared": 32768,
+  "limit": 65536,
+  "margin": 32768,
+  "why": null,
+  "tried": [
+   [
+    2,
+    32768
+   ]
+  ],
+  "verdict": "起得来"
+ },
+ {
+  "gpu": "gfx1200",
+  "triton": "3.8.0",
+  "case": "bmm:bf16:C",
+  "launches": [
+   {
+    "kernel": "bmm_kernel_persistent",
+    "consts": {
+     "BLOCK_SIZE_M": 128,
+     "BLOCK_SIZE_N": 128,
+     "BLOCK_SIZE_K": 64,
+     "GROUP_SIZE_M": 8,
+     "NUM_SMS": 16,
+     "A_LARGE": false,
+     "B_LARGE": false,
+     "C_LARGE": false
+    },
+    "opts": {
+     "num_stages": 2,
+     "num_warps": 8
+    },
+    "shared": 32768,
+    "margin": 32768,
+    "verdict": "起得来",
+    "vgpr_spill": 0,
+    "sgpr_spill": 0,
+    "matmul": [
+     "v_wmma_f32_16x16x16_bf16"
+    ],
+    "insts": 2094
+   }
+  ],
+  "shared": 32768,
+  "limit": 65536,
+  "margin": 32768,
+  "why": null,
+  "tried": [
+   [
+    2,
+    32768
+   ]
+  ],
+  "verdict": "起得来"
+ },
+ {
+  "gpu": "gfx1200",
+  "triton": "3.8.0",
+  "case": "bmm:bf16:T",
+  "launches": [
+   {
+    "kernel": "bmm_kernel_persistent",
+    "consts": {
+     "BLOCK_SIZE_M": 128,
+     "BLOCK_SIZE_N": 128,
+     "BLOCK_SIZE_K": 32,
+     "GROUP_SIZE_M": 8,
+     "NUM_SMS": 16,
+     "A_LARGE": false,
+     "B_LARGE": false,
+     "C_LARGE": false
+    },
+    "opts": {
+     "num_stages": 2,
+     "num_warps": 8
+    },
+    "shared": 16384,
+    "margin": 49152,
+    "verdict": "起得来",
+    "vgpr_spill": 0,
+    "sgpr_spill": 0,
+    "matmul": [
+     "v_wmma_f32_16x16x16_bf16"
+    ],
+    "insts": 1892
+   }
+  ],
+  "shared": 16384,
+  "limit": 65536,
+  "margin": 49152,
+  "why": null,
+  "tried": [
+   [
+    2,
+    16384
+   ]
+  ],
+  "verdict": "起得来"
+ },
+ {
+  "gpu": "gfx1200",
+  "triton": "3.8.0",
+  "case": "bmm:fp16:C",
+  "launches": [
+   {
+    "kernel": "bmm_kernel_persistent",
+    "consts": {
+     "BLOCK_SIZE_M": 128,
+     "BLOCK_SIZE_N": 128,
+     "BLOCK_SIZE_K": 64,
+     "GROUP_SIZE_M": 8,
+     "NUM_SMS": 16,
+     "A_LARGE": false,
+     "B_LARGE": false,
+     "C_LARGE": false
+    },
+    "opts": {
+     "num_stages": 2,
+     "num_warps": 8
+    },
+    "shared": 32768,
+    "margin": 32768,
+    "verdict": "起得来",
+    "vgpr_spill": 0,
+    "sgpr_spill": 0,
+    "matmul": [
+     "v_wmma_f32_16x16x16_f16"
+    ],
+    "insts": 1467
+   }
+  ],
+  "shared": 32768,
+  "limit": 65536,
+  "margin": 32768,
+  "why": null,
+  "tried": [
+   [
+    2,
+    32768
+   ]
+  ],
+  "verdict": "起得来"
+ },
+ {
+  "gpu": "gfx1200",
+  "triton": "3.8.0",
+  "case": "bmm:fp16:T",
+  "launches": [
+   {
+    "kernel": "bmm_kernel_persistent",
+    "consts": {
+     "BLOCK_SIZE_M": 128,
+     "BLOCK_SIZE_N": 128,
+     "BLOCK_SIZE_K": 32,
+     "GROUP_SIZE_M": 8,
+     "NUM_SMS": 16,
+     "A_LARGE": false,
+     "B_LARGE": false,
+     "C_LARGE": false
+    },
+    "opts": {
+     "num_stages": 2,
+     "num_warps": 8
+    },
+    "shared": 16384,
+    "margin": 49152,
+    "verdict": "起得来",
+    "vgpr_spill": 0,
+    "sgpr_spill": 0,
+    "matmul": [
+     "v_wmma_f32_16x16x16_f16"
+    ],
+    "insts": 1261
+   }
+  ],
+  "shared": 16384,
+  "limit": 65536,
+  "margin": 49152,
+  "why": null,
+  "tried": [
+   [
+    2,
+    16384
+   ]
+  ],
+  "verdict": "起得来"
+ },
+ {
+  "gpu": "gfx1200",
+  "triton": "3.8.0",
+  "case": "bmm:fp32:C",
+  "launches": [
+   {
+    "kernel": "bmm_kernel_persistent",
+    "consts": {
+     "BLOCK_SIZE_M": 64,
+     "BLOCK_SIZE_N": 128,
+     "BLOCK_SIZE_K": 64,
+     "GROUP_SIZE_M": 8,
+     "NUM_SMS": 16,
+     "A_LARGE": false,
+     "B_LARGE": false,
+     "C_LARGE": false
+    },
+    "opts": {
+     "num_stages": 2,
+     "num_warps": 4
+    },
+    "shared": 57344,
+    "margin": 8192,
+    "verdict": "起得来",
+    "vgpr_spill": 0,
+    "sgpr_spill": 0,
+    "matmul": [],
+    "insts": 7986
+   }
+  ],
+  "shared": 57344,
+  "limit": 65536,
+  "margin": 8192,
+  "why": null,
+  "tried": [
+   [
+    2,
+    57344
+   ]
+  ],
+  "verdict": "起得来"
+ },
+ {
+  "gpu": "gfx1200",
+  "triton": "3.8.0",
+  "case": "bmm:fp32:T",
+  "launches": [
+   {
+    "kernel": "bmm_kernel_persistent",
+    "consts": {
+     "BLOCK_SIZE_M": 64,
+     "BLOCK_SIZE_N": 128,
+     "BLOCK_SIZE_K": 32,
+     "GROUP_SIZE_M": 8,
+     "NUM_SMS": 16,
+     "A_LARGE": false,
+     "B_LARGE": false,
+     "C_LARGE": false
+    },
+    "opts": {
+     "num_stages": 2,
+     "num_warps": 4
+    },
+    "shared": 32768,
+    "margin": 32768,
+    "verdict": "起得来",
+    "vgpr_spill": 0,
+    "sgpr_spill": 0,
+    "matmul": [],
+    "insts": 5929
+   }
+  ],
+  "shared": 32768,
+  "limit": 65536,
+  "margin": 32768,
+  "why": null,
+  "tried": [
+   [
+    2,
+    32768
+   ]
+  ],
+  "verdict": "起得来"
+ },
+ {
+  "gpu": "gfx1100",
+  "triton": "3.6.0",
+  "case": "matmul:bf16:C",
+  "launches": [
+   {
+    "kernel": "matmul_kernel_persistent",
+    "consts": {
+     "BLOCK_SIZE_M": 128,
+     "BLOCK_SIZE_N": 128,
+     "BLOCK_SIZE_K": 64,
+     "GROUP_SIZE_M": 8,
+     "NUM_SMS": 48,
+     "A_LARGE": false,
+     "B_LARGE": false,
+     "C_LARGE": false,
+     "HAS_BIAS": false
+    },
+    "opts": {
+     "num_stages": 2,
+     "num_warps": 8
+    },
+    "shared": 33280,
+    "margin": 32256,
+    "verdict": "起得来",
+    "vgpr_spill": 0,
+    "sgpr_spill": 0,
+    "matmul": [
+     "v_wmma_f32_16x16x16_bf16"
+    ],
+    "insts": 3166
+   }
+  ],
+  "shared": 33280,
+  "limit": 65536,
+  "margin": 32256,
+  "why": null,
+  "tried": [
+   [
+    2,
+    33280
+   ]
+  ],
+  "verdict": "起得来"
+ },
+ {
+  "gpu": "gfx1100",
+  "triton": "3.6.0",
+  "case": "matmul:bf16:T",
+  "launches": [
+   {
+    "kernel": "matmul_kernel_persistent",
+    "consts": {
+     "BLOCK_SIZE_M": 128,
+     "BLOCK_SIZE_N": 128,
+     "BLOCK_SIZE_K": 32,
+     "GROUP_SIZE_M": 8,
+     "NUM_SMS": 48,
+     "A_LARGE": false,
+     "B_LARGE": false,
+     "C_LARGE": false,
+     "HAS_BIAS": false
+    },
+    "opts": {
+     "num_stages": 2,
+     "num_warps": 8
+    },
+    "shared": 16384,
+    "margin": 49152,
+    "verdict": "起得来",
+    "vgpr_spill": 0,
+    "sgpr_spill": 0,
+    "matmul": [
+     "v_wmma_f32_16x16x16_bf16"
+    ],
+    "insts": 2549
+   }
+  ],
+  "shared": 16384,
+  "limit": 65536,
+  "margin": 49152,
+  "why": null,
+  "tried": [
+   [
+    2,
+    16384
+   ]
+  ],
+  "verdict": "起得来"
+ },
+ {
+  "gpu": "gfx1100",
+  "triton": "3.6.0",
+  "case": "matmul:fp16:C",
+  "launches": [
+   {
+    "kernel": "matmul_kernel_persistent",
+    "consts": {
+     "BLOCK_SIZE_M": 128,
+     "BLOCK_SIZE_N": 128,
+     "BLOCK_SIZE_K": 64,
+     "GROUP_SIZE_M": 8,
+     "NUM_SMS": 48,
+     "A_LARGE": false,
+     "B_LARGE": false,
+     "C_LARGE": false,
+     "HAS_BIAS": false
+    },
+    "opts": {
+     "num_stages": 2,
+     "num_warps": 8
+    },
+    "shared": 33280,
+    "margin": 32256,
+    "verdict": "起得来",
+    "vgpr_spill": 0,
+    "sgpr_spill": 0,
+    "matmul": [
+     "v_wmma_f32_16x16x16_f16"
+    ],
+    "insts": 2550
+   }
+  ],
+  "shared": 33280,
+  "limit": 65536,
+  "margin": 32256,
+  "why": null,
+  "tried": [
+   [
+    2,
+    33280
+   ]
+  ],
+  "verdict": "起得来"
+ },
+ {
+  "gpu": "gfx1100",
+  "triton": "3.6.0",
+  "case": "matmul:fp16:T",
+  "launches": [
+   {
+    "kernel": "matmul_kernel_persistent",
+    "consts": {
+     "BLOCK_SIZE_M": 128,
+     "BLOCK_SIZE_N": 128,
+     "BLOCK_SIZE_K": 32,
+     "GROUP_SIZE_M": 8,
+     "NUM_SMS": 48,
+     "A_LARGE": false,
+     "B_LARGE": false,
+     "C_LARGE": false,
+     "HAS_BIAS": false
+    },
+    "opts": {
+     "num_stages": 2,
+     "num_warps": 8
+    },
+    "shared": 16384,
+    "margin": 49152,
+    "verdict": "起得来",
+    "vgpr_spill": 0,
+    "sgpr_spill": 0,
+    "matmul": [
+     "v_wmma_f32_16x16x16_f16"
+    ],
+    "insts": 2032
+   }
+  ],
+  "shared": 16384,
+  "limit": 65536,
+  "margin": 49152,
+  "why": null,
+  "tried": [
+   [
+    2,
+    16384
+   ]
+  ],
+  "verdict": "起得来"
+ },
+ {
+  "gpu": "gfx1100",
+  "triton": "3.6.0",
+  "case": "matmul:fp32:C",
+  "launches": [
+   {
+    "kernel": "matmul_kernel_persistent",
+    "consts": {
+     "BLOCK_SIZE_M": 64,
+     "BLOCK_SIZE_N": 128,
+     "BLOCK_SIZE_K": 64,
+     "GROUP_SIZE_M": 8,
+     "NUM_SMS": 48,
+     "A_LARGE": false,
+     "B_LARGE": false,
+     "C_LARGE": false,
+     "HAS_BIAS": false
+    },
+    "opts": {
+     "num_stages": 2,
+     "num_warps": 4
+    },
+    "shared": 57344,
+    "margin": 8192,
+    "verdict": "起得来",
+    "vgpr_spill": 1122,
+    "sgpr_spill": 0,
+    "matmul": [],
+    "insts": 12706
+   }
+  ],
+  "shared": 57344,
+  "limit": 65536,
+  "margin": 8192,
+  "why": null,
+  "tried": [
+   [
+    2,
+    57344
+   ]
+  ],
+  "verdict": "起得来"
+ },
+ {
+  "gpu": "gfx1100",
+  "triton": "3.6.0",
+  "case": "matmul:fp32:T",
+  "launches": [
+   {
+    "kernel": "matmul_kernel_persistent",
+    "consts": {
+     "BLOCK_SIZE_M": 64,
+     "BLOCK_SIZE_N": 128,
+     "BLOCK_SIZE_K": 32,
+     "GROUP_SIZE_M": 8,
+     "NUM_SMS": 48,
+     "A_LARGE": false,
+     "B_LARGE": false,
+     "C_LARGE": false,
+     "HAS_BIAS": false
+    },
+    "opts": {
+     "num_stages": 2,
+     "num_warps": 4
+    },
+    "shared": 32768,
+    "margin": 32768,
+    "verdict": "起得来",
+    "vgpr_spill": 512,
+    "sgpr_spill": 0,
+    "matmul": [],
+    "insts": 6693
+   }
+  ],
+  "shared": 32768,
+  "limit": 65536,
+  "margin": 32768,
+  "why": null,
+  "tried": [
+   [
+    2,
+    32768
+   ]
+  ],
+  "verdict": "起得来"
+ },
+ {
+  "gpu": "gfx1100",
+  "triton": "3.6.0",
+  "case": "bmm:bf16:C",
+  "launches": [
+   {
+    "kernel": "bmm_kernel_persistent",
+    "consts": {
+     "BLOCK_SIZE_M": 128,
+     "BLOCK_SIZE_N": 128,
+     "BLOCK_SIZE_K": 64,
+     "GROUP_SIZE_M": 8,
+     "NUM_SMS": 48,
+     "A_LARGE": false,
+     "B_LARGE": false,
+     "C_LARGE": false
+    },
+    "opts": {
+     "num_stages": 2,
+     "num_warps": 8
+    },
+    "shared": 33280,
+    "margin": 32256,
+    "verdict": "起得来",
+    "vgpr_spill": 0,
+    "sgpr_spill": 0,
+    "matmul": [
+     "v_wmma_f32_16x16x16_bf16"
+    ],
+    "insts": 3303
+   }
+  ],
+  "shared": 33280,
+  "limit": 65536,
+  "margin": 32256,
+  "why": null,
+  "tried": [
+   [
+    2,
+    33280
+   ]
+  ],
+  "verdict": "起得来"
+ },
+ {
+  "gpu": "gfx1100",
+  "triton": "3.6.0",
+  "case": "bmm:bf16:T",
+  "launches": [
+   {
+    "kernel": "bmm_kernel_persistent",
+    "consts": {
+     "BLOCK_SIZE_M": 128,
+     "BLOCK_SIZE_N": 128,
+     "BLOCK_SIZE_K": 32,
+     "GROUP_SIZE_M": 8,
+     "NUM_SMS": 48,
+     "A_LARGE": false,
+     "B_LARGE": false,
+     "C_LARGE": false
+    },
+    "opts": {
+     "num_stages": 2,
+     "num_warps": 8
+    },
+    "shared": 16384,
+    "margin": 49152,
+    "verdict": "起得来",
+    "vgpr_spill": 0,
+    "sgpr_spill": 0,
+    "matmul": [
+     "v_wmma_f32_16x16x16_bf16"
+    ],
+    "insts": 2654
+   }
+  ],
+  "shared": 16384,
+  "limit": 65536,
+  "margin": 49152,
+  "why": null,
+  "tried": [
+   [
+    2,
+    16384
+   ]
+  ],
+  "verdict": "起得来"
+ },
+ {
+  "gpu": "gfx1100",
+  "triton": "3.6.0",
+  "case": "bmm:fp16:C",
+  "launches": [
+   {
+    "kernel": "bmm_kernel_persistent",
+    "consts": {
+     "BLOCK_SIZE_M": 128,
+     "BLOCK_SIZE_N": 128,
+     "BLOCK_SIZE_K": 64,
+     "GROUP_SIZE_M": 8,
+     "NUM_SMS": 48,
+     "A_LARGE": false,
+     "B_LARGE": false,
+     "C_LARGE": false
+    },
+    "opts": {
+     "num_stages": 2,
+     "num_warps": 8
+    },
+    "shared": 33280,
+    "margin": 32256,
+    "verdict": "起得来",
+    "vgpr_spill": 0,
+    "sgpr_spill": 0,
+    "matmul": [
+     "v_wmma_f32_16x16x16_f16"
+    ],
+    "insts": 2686
+   }
+  ],
+  "shared": 33280,
+  "limit": 65536,
+  "margin": 32256,
+  "why": null,
+  "tried": [
+   [
+    2,
+    33280
+   ]
+  ],
+  "verdict": "起得来"
+ },
+ {
+  "gpu": "gfx1100",
+  "triton": "3.6.0",
+  "case": "bmm:fp16:T",
+  "launches": [
+   {
+    "kernel": "bmm_kernel_persistent",
+    "consts": {
+     "BLOCK_SIZE_M": 128,
+     "BLOCK_SIZE_N": 128,
+     "BLOCK_SIZE_K": 32,
+     "GROUP_SIZE_M": 8,
+     "NUM_SMS": 48,
+     "A_LARGE": false,
+     "B_LARGE": false,
+     "C_LARGE": false
+    },
+    "opts": {
+     "num_stages": 2,
+     "num_warps": 8
+    },
+    "shared": 16384,
+    "margin": 49152,
+    "verdict": "起得来",
+    "vgpr_spill": 0,
+    "sgpr_spill": 0,
+    "matmul": [
+     "v_wmma_f32_16x16x16_f16"
+    ],
+    "insts": 2137
+   }
+  ],
+  "shared": 16384,
+  "limit": 65536,
+  "margin": 49152,
+  "why": null,
+  "tried": [
+   [
+    2,
+    16384
+   ]
+  ],
+  "verdict": "起得来"
+ },
+ {
+  "gpu": "gfx1100",
+  "triton": "3.6.0",
+  "case": "bmm:fp32:C",
+  "launches": [
+   {
+    "kernel": "bmm_kernel_persistent",
+    "consts": {
+     "BLOCK_SIZE_M": 64,
+     "BLOCK_SIZE_N": 128,
+     "BLOCK_SIZE_K": 64,
+     "GROUP_SIZE_M": 8,
+     "NUM_SMS": 48,
+     "A_LARGE": false,
+     "B_LARGE": false,
+     "C_LARGE": false
+    },
+    "opts": {
+     "num_stages": 2,
+     "num_warps": 4
+    },
+    "shared": 57344,
+    "margin": 8192,
+    "verdict": "起得来",
+    "vgpr_spill": 1135,
+    "sgpr_spill": 0,
+    "matmul": [],
+    "insts": 12812
+   }
+  ],
+  "shared": 57344,
+  "limit": 65536,
+  "margin": 8192,
+  "why": null,
+  "tried": [
+   [
+    2,
+    57344
+   ]
+  ],
+  "verdict": "起得来"
+ },
+ {
+  "gpu": "gfx1100",
+  "triton": "3.6.0",
+  "case": "bmm:fp32:T",
+  "launches": [
+   {
+    "kernel": "bmm_kernel_persistent",
+    "consts": {
+     "BLOCK_SIZE_M": 64,
+     "BLOCK_SIZE_N": 128,
+     "BLOCK_SIZE_K": 32,
+     "GROUP_SIZE_M": 8,
+     "NUM_SMS": 48,
+     "A_LARGE": false,
+     "B_LARGE": false,
+     "C_LARGE": false
+    },
+    "opts": {
+     "num_stages": 2,
+     "num_warps": 4
+    },
+    "shared": 32768,
+    "margin": 32768,
+    "verdict": "起得来",
+    "vgpr_spill": 520,
+    "sgpr_spill": 0,
+    "matmul": [],
+    "insts": 6771
+   }
+  ],
+  "shared": 32768,
+  "limit": 65536,
+  "margin": 32768,
+  "why": null,
+  "tried": [
+   [
+    2,
+    32768
+   ]
+  ],
+  "verdict": "起得来"
+ },
+ {
+  "gpu": "gfx942",
+  "triton": "3.9.0",
+  "case": "matmul:bf16:C",
+  "launches": [
+   {
+    "kernel": "matmul_kernel_persistent",
+    "consts": {
+     "BLOCK_SIZE_M": 128,
+     "BLOCK_SIZE_N": 128,
+     "BLOCK_SIZE_K": 64,
+     "GROUP_SIZE_M": 8,
+     "NUM_SMS": 304,
+     "A_LARGE": false,
+     "B_LARGE": false,
+     "C_LARGE": false,
+     "HAS_BIAS": false
+    },
+    "opts": {
+     "num_stages": 2,
+     "num_warps": 8
+    },
+    "shared": 32768,
+    "margin": 32768,
+    "verdict": "起得来",
+    "vgpr_spill": 0,
+    "sgpr_spill": 0,
+    "matmul": [
+     "v_mfma_f32_32x32x8_bf16"
+    ],
+    "insts": 1302
+   }
+  ],
+  "shared": 32768,
+  "limit": 65536,
+  "margin": 32768,
+  "why": null,
+  "tried": [
+   [
+    2,
+    32768
+   ]
+  ],
+  "verdict": "起得来"
+ },
+ {
+  "gpu": "gfx942",
+  "triton": "3.9.0",
+  "case": "matmul:fp16:T",
+  "launches": [
+   {
+    "kernel": "matmul_kernel_persistent",
+    "consts": {
+     "BLOCK_SIZE_M": 128,
+     "BLOCK_SIZE_N": 128,
+     "BLOCK_SIZE_K": 32,
+     "GROUP_SIZE_M": 8,
+     "NUM_SMS": 304,
+     "A_LARGE": false,
+     "B_LARGE": false,
+     "C_LARGE": false,
+     "HAS_BIAS": false
+    },
+    "opts": {
+     "num_stages": 2,
+     "num_warps": 8
+    },
+    "shared": 16384,
+    "margin": 49152,
+    "verdict": "起得来",
+    "vgpr_spill": 0,
+    "sgpr_spill": 0,
+    "matmul": [
+     "v_mfma_f32_32x32x8_f16"
+    ],
+    "insts": 1050
+   }
+  ],
+  "shared": 16384,
+  "limit": 65536,
+  "margin": 49152,
+  "why": null,
+  "tried": [
+   [
+    2,
+    16384
+   ]
+  ],
+  "verdict": "起得来"
+ },
+ {
+  "gpu": "gfx942",
+  "triton": "3.9.0",
+  "case": "matmul:fp32:T",
+  "launches": [
+   {
+    "kernel": "matmul_kernel_persistent",
+    "consts": {
+     "BLOCK_SIZE_M": 64,
+     "BLOCK_SIZE_N": 128,
+     "BLOCK_SIZE_K": 32,
+     "GROUP_SIZE_M": 8,
+     "NUM_SMS": 304,
+     "A_LARGE": false,
+     "B_LARGE": false,
+     "C_LARGE": false,
+     "HAS_BIAS": false
+    },
+    "opts": {
+     "num_stages": 2,
+     "num_warps": 4
+    },
+    "shared": 24576,
+    "margin": 40960,
+    "verdict": "起得来",
+    "vgpr_spill": 0,
+    "sgpr_spill": 0,
+    "matmul": [
+     "v_mfma_f32_32x32x4_xf32"
+    ],
+    "insts": 971
+   }
+  ],
+  "shared": 24576,
+  "limit": 65536,
+  "margin": 40960,
+  "why": null,
+  "tried": [
+   [
+    2,
+    24576
+   ]
+  ],
+  "verdict": "起得来"
+ },
+ {
+  "gpu": "gfx942",
+  "triton": "3.9.0",
+  "case": "bmm:bf16:C",
+  "launches": [
+   {
+    "kernel": "bmm_kernel_persistent",
+    "consts": {
+     "BLOCK_SIZE_M": 128,
+     "BLOCK_SIZE_N": 128,
+     "BLOCK_SIZE_K": 64,
+     "GROUP_SIZE_M": 8,
+     "NUM_SMS": 304,
+     "A_LARGE": false,
+     "B_LARGE": false,
+     "C_LARGE": false
+    },
+    "opts": {
+     "num_stages": 2,
+     "num_warps": 8
+    },
+    "shared": 32768,
+    "margin": 32768,
+    "verdict": "起得来",
+    "vgpr_spill": 0,
+    "sgpr_spill": 0,
+    "matmul": [
+     "v_mfma_f32_32x32x8_bf16"
+    ],
+    "insts": 1419
+   }
+  ],
+  "shared": 32768,
+  "limit": 65536,
+  "margin": 32768,
+  "why": null,
+  "tried": [
+   [
+    2,
+    32768
+   ]
+  ],
+  "verdict": "起得来"
+ },
+ {
+  "gpu": "gfx942",
+  "triton": "3.9.0",
+  "case": "bmm:fp16:T",
+  "launches": [
+   {
+    "kernel": "bmm_kernel_persistent",
+    "consts": {
+     "BLOCK_SIZE_M": 128,
+     "BLOCK_SIZE_N": 128,
+     "BLOCK_SIZE_K": 32,
+     "GROUP_SIZE_M": 8,
+     "NUM_SMS": 304,
+     "A_LARGE": false,
+     "B_LARGE": false,
+     "C_LARGE": false
+    },
+    "opts": {
+     "num_stages": 2,
+     "num_warps": 8
+    },
+    "shared": 16384,
+    "margin": 49152,
+    "verdict": "起得来",
+    "vgpr_spill": 0,
+    "sgpr_spill": 0,
+    "matmul": [
+     "v_mfma_f32_32x32x8_f16"
+    ],
+    "insts": 1163
+   }
+  ],
+  "shared": 16384,
+  "limit": 65536,
+  "margin": 49152,
+  "why": null,
+  "tried": [
+   [
+    2,
+    16384
+   ]
+  ],
+  "verdict": "起得来"
+ },
+ {
+  "gpu": "gfx942",
+  "triton": "3.9.0",
+  "case": "bmm:fp32:T",
+  "launches": [
+   {
+    "kernel": "bmm_kernel_persistent",
+    "consts": {
+     "BLOCK_SIZE_M": 64,
+     "BLOCK_SIZE_N": 128,
+     "BLOCK_SIZE_K": 32,
+     "GROUP_SIZE_M": 8,
+     "NUM_SMS": 304,
+     "A_LARGE": false,
+     "B_LARGE": false,
+     "C_LARGE": false
+    },
+    "opts": {
+     "num_stages": 2,
+     "num_warps": 4
+    },
+    "shared": 24576,
+    "margin": 40960,
+    "verdict": "起得来",
+    "vgpr_spill": 0,
+    "sgpr_spill": 0,
+    "matmul": [
+     "v_mfma_f32_32x32x4_xf32"
+    ],
+    "insts": 1064
+   }
+  ],
+  "shared": 24576,
+  "limit": 65536,
+  "margin": 40960,
+  "why": null,
+  "tried": [
+   [
+    2,
+    24576
+   ]
+  ],
+  "verdict": "起得来"
+ },
+ {
+  "gpu": "gfx950",
+  "triton": "3.9.0",
+  "case": "matmul:bf16:T",
+  "launches": [
+   {
+    "kernel": "matmul_kernel_persistent",
+    "consts": {
+     "BLOCK_SIZE_M": 128,
+     "BLOCK_SIZE_N": 64,
+     "BLOCK_SIZE_K": 128,
+     "GROUP_SIZE_M": 8,
+     "NUM_SMS": 256,
+     "A_LARGE": false,
+     "B_LARGE": false,
+     "C_LARGE": false,
+     "HAS_BIAS": false
+    },
+    "opts": {
+     "num_stages": 3,
+     "num_warps": 8,
+     "matrix_instr_nonkdim": 16
+    },
+    "shared": 152000,
+    "margin": 11840,
+    "verdict": "起得来",
+    "vgpr_spill": 0,
+    "sgpr_spill": 0,
+    "matmul": [
+     "v_mfma_f32_16x16x32_bf16"
+    ],
+    "insts": 1019
+   }
+  ],
+  "shared": 152000,
+  "limit": 163840,
+  "margin": 11840,
+  "why": null,
+  "tried": [
+   [
+    3,
+    152000
+   ]
+  ],
+  "verdict": "起得来"
+ },
+ {
+  "gpu": "gfx950",
+  "triton": "3.9.0",
+  "case": "matmul:fp16:T",
+  "launches": [
+   {
+    "kernel": "matmul_kernel_persistent",
+    "consts": {
+     "BLOCK_SIZE_M": 128,
+     "BLOCK_SIZE_N": 256,
+     "BLOCK_SIZE_K": 64,
+     "GROUP_SIZE_M": 8,
+     "NUM_SMS": 256,
+     "A_LARGE": false,
+     "B_LARGE": false,
+     "C_LARGE": false,
+     "HAS_BIAS": false
+    },
+    "opts": {
+     "num_stages": 3,
+     "num_warps": 8
+    },
+    "shared": 149728,
+    "margin": 14112,
+    "verdict": "起得来",
+    "vgpr_spill": 0,
+    "sgpr_spill": 0,
+    "matmul": [
+     "v_mfma_f32_32x32x16_f16"
+    ],
+    "insts": 1771
+   }
+  ],
+  "shared": 149728,
+  "limit": 163840,
+  "margin": 14112,
+  "why": null,
+  "tried": [
+   [
+    3,
+    149728
+   ]
+  ],
+  "verdict": "起得来"
+ },
+ {
+  "gpu": "gfx950",
+  "triton": "3.9.0",
+  "case": "matmul:fp32:T",
+  "launches": [
+   {
+    "kernel": "matmul_kernel_persistent",
+    "consts": {
+     "BLOCK_SIZE_M": 128,
+     "BLOCK_SIZE_N": 128,
+     "BLOCK_SIZE_K": 32,
+     "GROUP_SIZE_M": 8,
+     "NUM_SMS": 256,
+     "A_LARGE": false,
+     "B_LARGE": false,
+     "C_LARGE": false,
+     "HAS_BIAS": false
+    },
+    "opts": {
+     "num_stages": 3,
+     "num_warps": 8
+    },
+    "shared": 98304,
+    "margin": 65536,
+    "verdict": "起得来",
+    "vgpr_spill": 0,
+    "sgpr_spill": 0,
+    "matmul": [
+     "v_mfma_f32_32x32x2_f32"
+    ],
+    "insts": 1704
+   }
+  ],
+  "shared": 98304,
+  "limit": 163840,
+  "margin": 65536,
+  "why": null,
+  "tried": [
+   [
+    3,
+    98304
+   ]
+  ],
+  "verdict": "起得来"
+ },
+ {
+  "gpu": "gfx950",
+  "triton": "3.9.0",
+  "case": "bmm:bf16:C",
+  "launches": [
+   {
+    "kernel": "bmm_kernel_persistent",
+    "consts": {
+     "BLOCK_SIZE_M": 128,
+     "BLOCK_SIZE_N": 64,
+     "BLOCK_SIZE_K": 128,
+     "GROUP_SIZE_M": 8,
+     "NUM_SMS": 256,
+     "A_LARGE": false,
+     "B_LARGE": false,
+     "C_LARGE": false
+    },
+    "opts": {
+     "num_stages": 3,
+     "num_warps": 8,
+     "matrix_instr_nonkdim": 16
+    },
+    "shared": 150496,
+    "margin": 13344,
+    "verdict": "起得来",
+    "vgpr_spill": 0,
+    "sgpr_spill": 0,
+    "matmul": [
+     "v_mfma_f32_16x16x32_bf16"
+    ],
+    "insts": 1243
+   }
+  ],
+  "shared": 150496,
+  "limit": 163840,
+  "margin": 13344,
+  "why": null,
+  "tried": [
+   [
+    3,
+    150496
+   ]
+  ],
+  "verdict": "起得来"
+ },
+ {
+  "gpu": "gfx950",
+  "triton": "3.9.0",
+  "case": "bmm:fp16:C",
+  "launches": [
+   {
+    "kernel": "bmm_kernel_persistent",
+    "consts": {
+     "BLOCK_SIZE_M": 128,
+     "BLOCK_SIZE_N": 256,
+     "BLOCK_SIZE_K": 64,
+     "GROUP_SIZE_M": 8,
+     "NUM_SMS": 256,
+     "A_LARGE": false,
+     "B_LARGE": false,
+     "C_LARGE": false
+    },
+    "opts": {
+     "num_stages": 3,
+     "num_warps": 8
+    },
+    "shared": 148208,
+    "margin": 15632,
+    "verdict": "起得来",
+    "vgpr_spill": 0,
+    "sgpr_spill": 0,
+    "matmul": [
+     "v_mfma_f32_32x32x16_f16"
+    ],
+    "insts": 2014
+   }
+  ],
+  "shared": 148208,
+  "limit": 163840,
+  "margin": 15632,
+  "why": null,
+  "tried": [
+   [
+    3,
+    148208
+   ]
+  ],
+  "verdict": "起得来"
+ },
+ {
+  "gpu": "gfx950",
+  "triton": "3.9.0",
+  "case": "bmm:fp32:C",
+  "launches": [
+   {
+    "kernel": "bmm_kernel_persistent",
+    "consts": {
+     "BLOCK_SIZE_M": 128,
+     "BLOCK_SIZE_N": 128,
+     "BLOCK_SIZE_K": 32,
+     "GROUP_SIZE_M": 8,
+     "NUM_SMS": 256,
+     "A_LARGE": false,
+     "B_LARGE": false,
+     "C_LARGE": false
+    },
+    "opts": {
+     "num_stages": 3,
+     "num_warps": 8
+    },
+    "shared": 98304,
+    "margin": 65536,
+    "verdict": "起得来",
+    "vgpr_spill": 0,
+    "sgpr_spill": 0,
+    "matmul": [
+     "v_mfma_f32_32x32x2_f32"
+    ],
+    "insts": 1626
+   }
+  ],
+  "shared": 98304,
+  "limit": 163840,
+  "margin": 65536,
+  "why": null,
+  "tried": [
+   [
+    3,
+    98304
+   ]
+  ],
+  "verdict": "起得来"
+ }
+]

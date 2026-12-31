@@ -1,0 +1,32 @@
+{
+ "text": "改动 1：加几个只查显卡/算共享内存的小函数，并把 gfx95 的 bf16 实测配置单独存一份。\n\n<<<<<<< SEARCH\n_is_gfx95 = is_gfx95_supported()\n=======\n_is_gfx95 = is_gfx95_supported()\n\n# gfx950 上实测过的 bf16 配置，单独留一份，保证这张卡的启动参数和原来一字不差。\n_GFX95_BF16_CONFIG = {\n    \"BLOCK_SIZE_M\": 128,\n    \"BLOCK_SIZE_N\": 64,\n    \"BLOCK_SIZE_K\": 128,\n    \"GROUP_SIZE_M\": 8,\n    \"num_stages\": 3,\n    \"num_warps\": 8,\n    \"matrix_instr_nonkdim\": 16,\n}\n\n\ndef _shared_memory_budget() -> int:\n    props = torch.cuda.get_device_properties(0)\n    if torch.version.hip is None:\n        limit = getattr(props, \"shared_memory_per_block_optin\", 0)\n    else:\n        limit = getattr(props, \"shared_memory_per_block\", 0)\n    if limit <= 0:\n        limit = 65536\n    return limit - 4096\n\n\ndef _dtype_itemsize(dtype: torch.dtype) -> int:\n    return torch.empty(0, dtype=dtype).element_size()\n\n\ndef _shared_memory_bytes(cfg: dict, itemsize: int) -> int:\n    return (\n        (cfg[\"BLOCK_SIZE_M\"] + cfg[\"BLOCK_SIZE_N\"])\n        * cfg[\"BLOCK_SIZE_K\"]\n        * cfg[\"num_stages\"]\n        * itemsize\n    )\n\n\ndef _shrink_config_for_shared_memory(config: dict, itemsize: int, budget: int) -> dict:\n    config = dict(config)\n    if _shared_memory_bytes(config, itemsize) <= budget:\n        return config\n    # 先压流水级数到 2；BLOCK_SIZE_K 尽量不动，K 方向的累加顺序不变，\n    # 数值就和上游配置逐位一致。\n    if config[\"num_stages\"] > 2:\n        config[\"num_stages\"] = 2\n    if _shared_memory_bytes(config, itemsize) <= budget:\n        return config\n    # 再缩 M/N 方向的 tile，最后才动 K 和级数。\n    while _shared_memory_bytes(config, itemsize) > budget:\n        if config[\"BLOCK_SIZE_N\"] > 32:\n            config[\"BLOCK_SIZE_N\"] //= 2\n        elif config[\"BLOCK_SIZE_M\"] > 32:\n            config[\"BLOCK_SIZE_M\"] //= 2\n        elif config[\"num_stages\"] > 1:\n            config[\"num_stages\"] -= 1\n        elif config[\"BLOCK_SIZE_K\"] > 32:\n            config[\"BLOCK_SIZE_K\"] //= 2\n        else:\n            break\n    return config\n\n\ndef _shrink_configs_for_shared_memory(configs: dict) -> dict:\n    budget = _shared_memory_budget()\n    return {\n        dtype: _shrink_config_for_shared_memory(cfg, _dtype_itemsize(dtype), budget)\n        for dtype, cfg in configs.items()\n    }\n>>>>>>> REPLACE\n\n改动 2：`_matmul_persistent_configs` 在原有选择逻辑后按显存上限收缩（gfx950 原样返回）。\n\n<<<<<<< SEARCH\n    if _is_gfx95:\n        # Measured on MI350X: faster than the default on average over M = 1-4096\n        # on dense and MoE linear shapes up to N ~ 8k, neutral on wider N; needs\n        # gfx950's 160 KB of LDS.\n        configs[torch.bfloat16] = {\n            \"BLOCK_SIZE_M\": 128,\n            \"BLOCK_SIZE_N\": 64,\n            \"BLOCK_SIZE_K\": 128,\n            \"GROUP_SIZE_M\": 8,\n            \"num_stages\": 3,\n            \"num_warps\": 8,\n            \"matrix_instr_nonkdim\": 16,\n        }\n    return configs\n=======\n    if _is_gfx95:\n        # Measured on MI350X: faster than the default on average over M = 1-4096\n        # on dense and MoE linear shapes up to N ~ 8k, neutral on wider N; needs\n        # gfx950's 160 KB of LDS.\n        configs[torch.bfloat16] = _GFX95_BF16_CONFIG\n        return configs\n    return _shrink_configs_for_shared_memory(configs)\n>>>>>>> REPLACE\n\n改动 3：`bmm_batch_invariant` 里内联的 configs 改为共用同一套收缩逻辑。\n\n<<<<<<< SEARCH\n        # Use fixed kernel configuration for determinism\n        configs = {\n            torch.bfloat16: {\n                \"BLOCK_SIZE_M\": 128,\n                \"BLOCK_SIZE_N\": 128,\n                \"BLOCK_SIZE_K\": 64,\n                \"GROUP_SIZE_M\": 8,\n                \"num_stages\": 3,\n                \"num_warps\": 8,\n            },\n            torch.float16: {\n                \"BLOCK_SIZE_M\": 128,\n                \"BLOCK_SIZE_N\": 256,\n                \"BLOCK_SIZE_K\": 64,\n                \"GROUP_SIZE_M\": 8,\n                \"num_stages\": 3,\n                \"num_warps\": 8,\n            },\n            torch.float32: {\n                \"BLOCK_SIZE_M\": 128,\n                \"BLOCK_SIZE_N\": 128,\n                \"BLOCK_SIZE_K\": 32,\n                \"GROUP_SIZE_M\": 8,\n                \"num_stages\": 3,\n                \"num_warps\": 8,\n            },\n        }\n\n        config = configs.get(dtype)\n=======\n        # Use fixed kernel configuration for determinism；按显卡共享内存上限收缩，\n        # 只看显卡/精度，不看 M/N/K/B。\n        configs = _shrink_configs_for_shared_memory(\n            {\n                torch.bfloat16: {\n                    \"BLOCK_SIZE_M\": 128,\n                    \"BLOCK_SIZE_N\": 128,\n                    \"BLOCK_SIZE_K\": 64,\n                    \"GROUP_SIZE_M\": 8,\n                    \"num_stages\": 3,\n                    \"num_warps\": 8,\n                },\n                torch.float16: {\n                    \"BLOCK_SIZE_M\": 128,\n                    \"BLOCK_SIZE_N\": 256,\n                    \"BLOCK_SIZE_K\": 64,\n                    \"GROUP_SIZE_M\": 8,\n                    \"num_stages\": 3,\n                    \"num_warps\": 8,\n                },\n                torch.float32: {\n                    \"BLOCK_SIZE_M\": 128,\n                    \"BLOCK_SIZE_N\": 128,\n                    \"BLOCK_SIZE_K\": 32,\n                    \"GROUP_SIZE_M\": 8,\n                    \"num_stages\": 3,\n                    \"num_warps\": 8,\n                },\n            }\n        )\n\n        config = configs.get(dtype)\n>>>>>>> REPLACE",
+ "usage": {
+  "completion_tokens": 17662,
+  "prompt_tokens": 5553,
+  "total_tokens": 23215,
+  "prompt_tokens_details": {
+   "cached_tokens": 5011
+  }
+ },
+ "finish": "stop",
+ "model": "Qwen4-35B-A3B-UD-Q6_K",
+ "sec": 654.0,
+ "broken": 0,
+ "system": "你是写显卡算子的工程师，在改 SGLang 的 Triton 代码。只交改动，解释最多三句话。",
+ "seed": 240392012,
+ "max_tokens": 24000,
+ "think": 51838,
+ "capped": true,
+ "sent": 18241,
+ "bytes": 76655,
+ "ask": {
+  "model": "Qwen4-35B-A3B-UD-Q6_K",
+  "temperature": 1.0,
+  "top_p": 0.95,
+  "reasoning_effort": "high",
+  "top_k": 20,
+  "min_p": 0,
+  "reasoning_budget_tokens": 16000,
+  "reasoning_budget_message": "\n\nConsidering the limited time by the user, I have to give the solution based on the thinking directly now."
+ }
+}

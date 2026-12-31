@@ -1,0 +1,131 @@
+"""体检：在没有目标显卡的普通电脑上，查 SGLang 的 Triton 算子在某张 AMD 显卡上起不起得来。
+
+  python -m preflight run      --gpu gfx1151 --triton 3.9.0 --tests 文件... --out x.jsonl   跑测试文件，截下每次启动，只编译
+  python -m preflight run      --gpu gfx942 --triton 3.8.0 --tests-root <上游仓库>/test/registered --workers 6 --out x.jsonl   全扫
+  python -m preflight kernel   --file x.py --case x.jsonl --gpus gfx1100,gfx1201 --triton 3.9.0   单独查改过的算子
+  python -m preflight depth    --op matmul --dtype bf16 --layout C --gpu gfx1151 --triton 3.6.0   起得来的最深一档 num_stages
+  python -m preflight report   x.jsonl...                                                    出表
+  python -m preflight selftest                                                               把公开过的真卡数字重算一遍
+  python -m preflight tests    --root <上游仓库>/test/registered                              数上游有多少测试、哪些在 AMD 卡上跑
+  python -m preflight truth    --out 目录 --tests-root <上游仓库>/test/registered              在真卡上启动一遍，和离线结果逐条对比
+
+退出码：0 全起得来；1 有起不来的；2 没有起不来的，但有没结论的，或者命令写错了。"""
+import argparse, collections, json, os, sys, tempfile
+
+from .core import GPUS, NONE
+from .report import deepest, num, report, table
+from .runner import by_case, code, kernel, load, run, run_many, unique
+from .upstream import ordered, summary
+
+
+def main():
+    ap = argparse.ArgumentParser(prog="preflight", description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    sub = ap.add_subparsers(dest="cmd", required=True)
+    csv = lambda s: [x for x in s.split(",") if x]
+    ints = lambda s: [int(x) for x in csv(s)]
+
+    def common(p, gpu="--gpu"):
+        p.add_argument(gpu, required=True, type=csv, dest="gpus", help="可以写几个，逗号隔开：" + " ".join(GPUS))
+        p.add_argument("--triton", required=True, type=csv, dest="tritons", help="目标机器上的 Triton 版本，必须一致。写几个就各算一遍，结论不一致的会标「看版本」")
+        p.add_argument("--sgl", help="SGLang 源码目录；不写就用已安装的")
+        p.add_argument("--out", help="记录写到哪（JSONL）。同一个文件再跑一遍就是接着跑")
+        p.add_argument("--jobs", type=int, default=2, help="同时编几个")
+        p.add_argument("--compile-sec", type=int, default=300, help="一次编译最多用多少秒 CPU，超了记没结论")
+    p = sub.add_parser("run"); common(p)
+    g = p.add_mutually_exclusive_group(required=True)
+    g.add_argument("--tests", nargs="+", help="测试文件，或自带入口 case:...（写法见 cases.py）")
+    g.add_argument("--tests-root", help="上游的 test/registered 目录：登记在 AMD 卡上跑的全跑，注意力 → 矩阵乘 → MoE → 其余")
+    p.add_argument("--only", choices=["mi300", "mi35x"], help="配合 --tests-root：只要上游在这种机器上跑的文件")
+    p.add_argument("--workers", type=int, default=1, help="分给几个进程同时跑。每个约 1 GB 内存，外加 --jobs 个编译进程")
+    p.add_argument("--stages", type=ints, default=[], help="强制 num_stages，例如 3,2,1。这样得到的不是真实启动参数，记录里会标 forced")
+    p.add_argument("--test-sec", type=int, default=120, help="一个用例最多用多少秒 CPU")
+    p.add_argument("--max-rss-mb", type=int, default=4000)
+    p.add_argument("--real", action="store_true", help="不冒充，在真卡上真的启动")
+    p = sub.add_parser("kernel"); common(p, "--gpus")
+    p.add_argument("--file", required=True, help="改过的算子源码")
+    p.add_argument("--case", required=True, help="run 截下来的记录（JSON 或 JSONL）")
+    p.add_argument("--name", help="只查这个算子")
+    p.add_argument("--borrow", action="store_true", help="某张卡没截过参数时，借别的卡的。记录里会标 borrowed")
+    p.add_argument("--heavy", action="store_true", help="不走轻路，整个文件导入一遍再查。慢，用来核对")
+    p = sub.add_parser("depth"); common(p)
+    p.add_argument("--op", type=csv, default=["matmul"], help="matmul、bmm、extend，可以写几个"); p.add_argument("--dtype", type=csv, default=["bf16", "fp16", "fp32"])
+    p.add_argument("--layout", type=csv, default=["C", "T"], help="C = 权重连续存放，T = 权重是转置视图")
+    p.add_argument("--shape", type=csv, default=["512x4096x4096"], help="MxKxN，可以写几个"); p.add_argument("--batch", type=csv, default=["2"], help="bmm 的批大小")
+    p.add_argument("--tests", nargs="+", help="不用自带入口，改用这些测试文件")
+    p.add_argument("--stages", type=ints, default=[3, 2, 1])
+    p.add_argument("--cells", help="另存一份：每个用例 × 每一档一行（JSONL）")
+    p = sub.add_parser("report"); p.add_argument("files", nargs="+")
+    p = sub.add_parser("selftest"); p.add_argument("--out"); p.add_argument("--sgl"); p.add_argument("--jobs", type=int, default=2)
+    p = sub.add_parser("tests"); p.add_argument("--root", required=True); p.add_argument("--list", action="store_true", help="列出在 AMD 卡上跑的文件")
+    p = sub.add_parser("truth"); p.add_argument("--out"); p.add_argument("--tests-root"); p.add_argument("--sgl")
+    p.add_argument("--gpu", choices=list(GPUS), help="写了就只算离线，不碰真卡。要同时写 --triton")
+    p.add_argument("--triton", type=csv, dest="tritons", help="不写就用这台机器装着的")
+    p.add_argument("--real-workers", type=int, default=5, help="几个进程同时在卡上跑。续跑时别改"); p.add_argument("--offline-workers", type=int, default=3)
+    p.add_argument("--jobs", type=int, default=2, help="每个离线进程同时编几个"); p.add_argument("--minutes", type=float, help="到点就停")
+    p.add_argument("--stuck-sec", type=int, default=400, help="多久没动静算卡死"); p.add_argument("--max-rss-mb", type=int, default=6000)
+    p.add_argument("--stagger", type=float, default=2, help="两个进程隔几秒启动"); p.add_argument("--smoke", action="store_true", help="只跑几个，查流程通不通")
+    p.add_argument("--offline", nargs="+", default=[], help="上卡前就算好的离线记录，写文件或目录"); p.add_argument("--compare-only", action="store_true", help="不跑，只重出对比表。要写 --triton")
+    p.add_argument("--no-files", action="store_true", help="只跑自带入口，不跑上游测试")
+    p.add_argument("--pack", help="不跑，打成包。要同时写 --sgl、--tests-root"); p.add_argument("--vendor", nargs="+", help="一起打进包的纯 Python 小包")
+    a = ap.parse_args()
+    for g in getattr(a, "gpus", ()):
+        if g not in GPUS: ap.error(f"不认识 {g}，可选：{' '.join(GPUS)}")
+
+    if a.cmd == "tests": return summary(a.root, a.list)
+    if a.cmd == "truth":
+        from .truth import truth
+        return truth(a)
+    if a.cmd == "report":
+        rs = unique(r for f in a.files for r in load(f))
+        print(report(rs)); return code(rs)
+    tmp = tempfile.TemporaryDirectory()
+    out = a.out or os.path.join(tmp.name, "x.jsonl")
+    if a.cmd == "selftest": return selftest(a, out)
+    if a.cmd == "kernel":
+        rs = kernel(a)
+        print(report(rs)); return code(rs)
+    if a.cmd == "depth":
+        kinds = a.tests or [f"case:{op}:{d}" + (f":{l}:{b}{s}" if op != "extend" else "") for op in a.op for d in a.dtype for l in (a.layout if op != "extend" else [""])
+                            for s in (a.shape if op != "extend" else [""]) for b in ([x + "x" for x in a.batch] if op == "bmm" else [""])]
+        rs = run(a.gpus, a.tritons, a.sgl, kinds, out, a.stages, a.jobs, cpu_sec=a.compile_sec)
+        pairs = by_case(os.path.abspath(out), rs)
+        if a.cells:
+            keep = "kernel gpu triton sglang cores verdict shared limit margin threads max_threads launch error".split()
+            with open(a.cells, "w", encoding="utf-8") as f:
+                for case, r in pairs:
+                    names = dict(zip(("op", "dtype", "layout", "shape"), case.split(":")[1:])) if case.startswith("case:") else {}
+                    f.write(json.dumps({"case": case, **names, "num_stages": (r["opts"] or {}).get("num_stages"), **{k: r.get(k) for k in keep}}, ensure_ascii=False) + "\n")
+        rows = deepest(pairs)
+        print(table(["算子", "用例", "显卡", "Triton", "起得来的最深一档", "试过的每一档"], rows))
+        broken = [r for r in rs if not r["kernel"]]
+        for r in broken: print(f"没跑完：{r['source']} {r['gpu']} {r['triton']}：{r['error']}")
+        return 1 if any(r[4] == "一档都起不来" for r in rows) else 2 if broken or not rows or any(r[4] == NONE for r in rows) else 0
+    kw = dict(stages=a.stages, jobs=a.jobs, real=a.real, cpu_sec=a.compile_sec, test_sec=a.test_sec, max_rss_mb=a.max_rss_mb)
+    tests = a.tests or [str(f) for f in ordered(a.tests_root, a.only)]
+    rs = run_many(a.workers, a.gpus, a.tritons, a.sgl, tests, out, **kw) if a.workers > 1 else run(a.gpus, a.tritons, a.sgl, tests, out, **kw)
+    print(report(rs)); return code(rs)
+
+
+def selftest(a, out):
+    """公开过的真卡数字各重算一遍。每条原始记录都落盘，旁边写上真卡报的数和出处"""
+    from .cases import KNOWN
+    groups, recs = collections.defaultdict(list), []
+    for c, g, t, *_ in KNOWN: groups[g, t].append(c)
+    for (g, t), cs in groups.items():
+        recs += [r for r in run([g], [t], a.sgl, cs, out, jobs=a.jobs) if r["triton"] in (t, None)]
+    pairs, rows, bad, none = by_case(os.path.abspath(out), recs), [], 0, 0
+    for c, g, t, want, src in KNOWN:
+        mine = [r for case, r in pairs if (case, r["gpu"], r["triton"]) == (c, g, t) and r["shared"] is not None]
+        top = max(mine, key=lambda r: r["shared"], default=None)
+        for r in mine: r.update(card_shared=want if r is top else None, card_source=src)
+        have = top and top["shared"]
+        bad += have is not None and have != want; none += have is None
+        rows.append([c, g, t, num(want), num(have), "没算出来" if have is None else "对上" if have == want else f"差 {have - want}", src])
+    with open(out, "w", encoding="utf-8") as f: f.writelines(json.dumps(r, ensure_ascii=False) + "\n" for r in recs)
+    print(table(["用例", "显卡", "Triton", "真卡报的", "离线算的", "结果", "出处"], rows))
+    print(f"\n{len(KNOWN)} 个数，对上 {len(KNOWN) - bad - none}，不一致 {bad}，没算出来 {none}")
+    return 1 if bad else 2 if none else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

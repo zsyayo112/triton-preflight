@@ -1,0 +1,348 @@
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_minimax_verify_topk_idx.py", "test": "test_rows_straddling_block_boundaries[True-4]"}
+{"event": "at", "step": "编译", "launch": "1c26e41e46943072", "kernel": "_decode_score_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "1c26e41e46943072", "kernel": "_decode_score_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "1c26e41e46943072", "kernel": "_decode_score_kernel"}
+{"event": "at", "step": "编译", "launch": "0efe91337c873dbc", "kernel": "_verify_score_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "0efe91337c873dbc", "kernel": "_verify_score_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "0efe91337c873dbc", "kernel": "_verify_score_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_minimax_verify_topk_idx.py", "test": "test_rows_straddling_block_boundaries[True-4]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["1c26e41e46943072", "0efe91337c873dbc"], "tried": [], "sec": 3.1}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_minimax_verify_topk_idx.py", "test": "test_rows_straddling_block_boundaries[True-8]"}
+{"event": "at", "step": "编译", "launch": "6c5cea96e5902730", "kernel": "_decode_score_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "6c5cea96e5902730", "kernel": "_decode_score_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "6c5cea96e5902730", "kernel": "_decode_score_kernel"}
+{"event": "at", "step": "编译", "launch": "a36b83dc9d4f43f8", "kernel": "_verify_score_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "a36b83dc9d4f43f8", "kernel": "_verify_score_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "a36b83dc9d4f43f8", "kernel": "_verify_score_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_minimax_verify_topk_idx.py", "test": "test_rows_straddling_block_boundaries[True-8]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["6c5cea96e5902730", "a36b83dc9d4f43f8"], "tried": [], "sec": 0.6}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_minimax_verify_topk_idx.py", "test": "test_rows_straddling_block_boundaries[False-4]"}
+{"event": "at", "step": "编译", "launch": "9c85f19f4bc98fbf", "kernel": "_decode_score_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "9c85f19f4bc98fbf", "kernel": "_decode_score_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "9c85f19f4bc98fbf", "kernel": "_decode_score_kernel"}
+{"event": "at", "step": "编译", "launch": "7fb5fdacda29d6ed", "kernel": "_topk_index_partial_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "7fb5fdacda29d6ed", "kernel": "_topk_index_partial_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "7fb5fdacda29d6ed", "kernel": "_topk_index_partial_kernel"}
+{"event": "at", "step": "编译", "launch": "8c89c8b483c6688f", "kernel": "_topk_index_partial_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "8c89c8b483c6688f", "kernel": "_topk_index_partial_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "8c89c8b483c6688f", "kernel": "_topk_index_partial_kernel"}
+{"event": "at", "step": "编译", "launch": "1872c8828046ce34", "kernel": "_topk_index_partial_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "1872c8828046ce34", "kernel": "_topk_index_partial_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "1872c8828046ce34", "kernel": "_topk_index_partial_kernel"}
+{"event": "at", "step": "编译", "launch": "5d7978603986729b", "kernel": "_topk_index_partial_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "5d7978603986729b", "kernel": "_topk_index_partial_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "5d7978603986729b", "kernel": "_topk_index_partial_kernel"}
+{"event": "at", "step": "编译", "launch": "e2cde499bce50092", "kernel": "_topk_index_partial_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "e2cde499bce50092", "kernel": "_topk_index_partial_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "e2cde499bce50092", "kernel": "_topk_index_partial_kernel"}
+{"event": "at", "step": "编译", "launch": "9514f10669e4665f", "kernel": "_topk_index_merge_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "9514f10669e4665f", "kernel": "_topk_index_merge_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "9514f10669e4665f", "kernel": "_topk_index_merge_kernel"}
+{"event": "at", "step": "编译", "launch": "40135a3d203ae862", "kernel": "_verify_score_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "40135a3d203ae862", "kernel": "_verify_score_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "40135a3d203ae862", "kernel": "_verify_score_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_minimax_verify_topk_idx.py", "test": "test_rows_straddling_block_boundaries[False-4]", "outcome": "跑完", "why": null, "calls": 11, "new": 8, "launches": ["9c85f19f4bc98fbf", "7fb5fdacda29d6ed", "8c89c8b483c6688f", "1872c8828046ce34", "5d7978603986729b", "e2cde499bce50092", "9514f10669e4665f", "40135a3d203ae862"], "tried": ["8c89c8b483c6688f", "1872c8828046ce34", "5d7978603986729b", "e2cde499bce50092"], "sec": 7.8}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_minimax_verify_topk_idx.py", "test": "test_rows_straddling_block_boundaries[False-8]"}
+{"event": "at", "step": "编译", "launch": "e06c88769c233ee1", "kernel": "_decode_score_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "e06c88769c233ee1", "kernel": "_decode_score_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "e06c88769c233ee1", "kernel": "_decode_score_kernel"}
+{"event": "at", "step": "编译", "launch": "f55b48998fb3e0eb", "kernel": "_topk_index_partial_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "f55b48998fb3e0eb", "kernel": "_topk_index_partial_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "f55b48998fb3e0eb", "kernel": "_topk_index_partial_kernel"}
+{"event": "at", "step": "编译", "launch": "24079b93a33d310c", "kernel": "_topk_index_merge_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "24079b93a33d310c", "kernel": "_topk_index_merge_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "24079b93a33d310c", "kernel": "_topk_index_merge_kernel"}
+{"event": "at", "step": "编译", "launch": "4efef56326dcfad5", "kernel": "_verify_score_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "4efef56326dcfad5", "kernel": "_verify_score_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "4efef56326dcfad5", "kernel": "_verify_score_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_minimax_verify_topk_idx.py", "test": "test_rows_straddling_block_boundaries[False-8]", "outcome": "跑完", "why": null, "calls": 6, "new": 4, "launches": ["e06c88769c233ee1", "f55b48998fb3e0eb", "24079b93a33d310c", "4efef56326dcfad5"], "tried": [], "sec": 2.5}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_minimax_verify_topk_idx.py", "test": "test_score_chunks_spanning_several_blocks[4]"}
+{"event": "at", "step": "编译", "launch": "8a437feec12a1659", "kernel": "_decode_score_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "8a437feec12a1659", "kernel": "_decode_score_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "8a437feec12a1659", "kernel": "_decode_score_kernel"}
+{"event": "at", "step": "编译", "launch": "9c94efc51f504b44", "kernel": "_verify_score_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "9c94efc51f504b44", "kernel": "_verify_score_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "9c94efc51f504b44", "kernel": "_verify_score_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_minimax_verify_topk_idx.py", "test": "test_score_chunks_spanning_several_blocks[4]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["8a437feec12a1659", "9c94efc51f504b44"], "tried": [], "sec": 0.9}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_minimax_verify_topk_idx.py", "test": "test_score_chunks_spanning_several_blocks[8]"}
+{"event": "at", "step": "编译", "launch": "bf26be867f66e3b7", "kernel": "_decode_score_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "bf26be867f66e3b7", "kernel": "_decode_score_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "bf26be867f66e3b7", "kernel": "_decode_score_kernel"}
+{"event": "at", "step": "编译", "launch": "6729bb6d774642fa", "kernel": "_verify_score_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "6729bb6d774642fa", "kernel": "_verify_score_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "6729bb6d774642fa", "kernel": "_verify_score_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_minimax_verify_topk_idx.py", "test": "test_score_chunks_spanning_several_blocks[8]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["bf26be867f66e3b7", "6729bb6d774642fa"], "tried": [], "sec": 0.6}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_minimax_verify_topk_idx.py", "test": "test_fp8_index_k[q_dtype0-k_dtype0-4]"}
+{"event": "at", "step": "编译", "launch": "c3b61ea8a0300d7e", "kernel": "_decode_score_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "c3b61ea8a0300d7e", "kernel": "_decode_score_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "c3b61ea8a0300d7e", "kernel": "_decode_score_kernel"}
+{"event": "at", "step": "编译", "launch": "46de552bbdfd762b", "kernel": "_verify_score_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "46de552bbdfd762b", "kernel": "_verify_score_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "46de552bbdfd762b", "kernel": "_verify_score_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_minimax_verify_topk_idx.py", "test": "test_fp8_index_k[q_dtype0-k_dtype0-4]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["c3b61ea8a0300d7e", "46de552bbdfd762b"], "tried": [], "sec": 1.4}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_minimax_verify_topk_idx.py", "test": "test_fp8_index_k[q_dtype0-k_dtype0-8]"}
+{"event": "at", "step": "编译", "launch": "14fc0f5b03ba46a9", "kernel": "_decode_score_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "14fc0f5b03ba46a9", "kernel": "_decode_score_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "14fc0f5b03ba46a9", "kernel": "_decode_score_kernel"}
+{"event": "at", "step": "编译", "launch": "805ba11270996c65", "kernel": "_verify_score_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "805ba11270996c65", "kernel": "_verify_score_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "805ba11270996c65", "kernel": "_verify_score_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_minimax_verify_topk_idx.py", "test": "test_fp8_index_k[q_dtype0-k_dtype0-8]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["14fc0f5b03ba46a9", "805ba11270996c65"], "tried": [], "sec": 1.4}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_minimax_verify_topk_idx.py", "test": "test_fp8_index_k[q_dtype1-k_dtype1-4]"}
+{"event": "at", "step": "编译", "launch": "afd6a02ea919a12e", "kernel": "_decode_score_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_minimax_verify_topk_idx.py", "test": "test_fp8_index_k[q_dtype1-k_dtype1-4]", "outcome": "中断", "why": "工作进程退出，退出码 -6", "calls": 0, "new": 0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_minimax_verify_topk_idx.py", "test": "test_fp8_index_k[q_dtype1-k_dtype1-8]"}
+{"event": "at", "step": "编译", "launch": "9f11a9545ce640fa", "kernel": "_decode_score_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_minimax_verify_topk_idx.py", "test": "test_fp8_index_k[q_dtype1-k_dtype1-8]", "outcome": "中断", "why": "工作进程退出，退出码 -6", "calls": 0, "new": 0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_minimax_verify_topk_idx.py", "test": "test_graph_padding_requests[4]"}
+{"event": "at", "step": "跑完返回", "launch": "1c26e41e46943072", "kernel": "_decode_score_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "0efe91337c873dbc", "kernel": "_verify_score_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_minimax_verify_topk_idx.py", "test": "test_graph_padding_requests[4]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["1c26e41e46943072", "0efe91337c873dbc"], "tried": [], "sec": 2.1}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_minimax_verify_topk_idx.py", "test": "test_graph_padding_requests[8]"}
+{"event": "at", "step": "跑完返回", "launch": "6c5cea96e5902730", "kernel": "_decode_score_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "a36b83dc9d4f43f8", "kernel": "_verify_score_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_minimax_verify_topk_idx.py", "test": "test_graph_padding_requests[8]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["6c5cea96e5902730", "a36b83dc9d4f43f8"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_minimax_verify_topk_idx.py", "test": "test_multiple_index_heads[4-1-4]"}
+{"event": "at", "step": "编译", "launch": "2a5f92f435a55622", "kernel": "_decode_score_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "2a5f92f435a55622", "kernel": "_decode_score_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "2a5f92f435a55622", "kernel": "_decode_score_kernel"}
+{"event": "at", "step": "编译", "launch": "e1cae0470f76419b", "kernel": "_verify_score_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "e1cae0470f76419b", "kernel": "_verify_score_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "e1cae0470f76419b", "kernel": "_verify_score_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_minimax_verify_topk_idx.py", "test": "test_multiple_index_heads[4-1-4]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["2a5f92f435a55622", "e1cae0470f76419b"], "tried": [], "sec": 1.3}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_minimax_verify_topk_idx.py", "test": "test_multiple_index_heads[4-1-8]"}
+{"event": "at", "step": "编译", "launch": "e23773bda1d5d05b", "kernel": "_decode_score_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "e23773bda1d5d05b", "kernel": "_decode_score_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "e23773bda1d5d05b", "kernel": "_decode_score_kernel"}
+{"event": "at", "step": "编译", "launch": "d6b2afb8ce39060e", "kernel": "_verify_score_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "d6b2afb8ce39060e", "kernel": "_verify_score_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "d6b2afb8ce39060e", "kernel": "_verify_score_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_minimax_verify_topk_idx.py", "test": "test_multiple_index_heads[4-1-8]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["e23773bda1d5d05b", "d6b2afb8ce39060e"], "tried": [], "sec": 0.6}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_minimax_verify_topk_idx.py", "test": "test_multiple_index_heads[2-2-4]"}
+{"event": "at", "step": "编译", "launch": "bab71a96cf7f0ec5", "kernel": "_decode_score_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "bab71a96cf7f0ec5", "kernel": "_decode_score_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "bab71a96cf7f0ec5", "kernel": "_decode_score_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_minimax_verify_topk_idx.py", "test": "test_multiple_index_heads[2-2-4]", "outcome": "跑完", "why": null, "calls": 2, "new": 1, "launches": ["bab71a96cf7f0ec5", "0efe91337c873dbc"], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_minimax_verify_topk_idx.py", "test": "test_multiple_index_heads[2-2-8]"}
+{"event": "at", "step": "编译", "launch": "aaa5ad22edb801e9", "kernel": "_decode_score_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "aaa5ad22edb801e9", "kernel": "_decode_score_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "aaa5ad22edb801e9", "kernel": "_decode_score_kernel"}
+{"event": "at", "step": "编译", "launch": "3407d717d304e6c7", "kernel": "_verify_score_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "3407d717d304e6c7", "kernel": "_verify_score_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "3407d717d304e6c7", "kernel": "_verify_score_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_minimax_verify_topk_idx.py", "test": "test_multiple_index_heads[2-2-8]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["aaa5ad22edb801e9", "3407d717d304e6c7"], "tried": [], "sec": 0.6}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_minimax_verify_topk_idx.py", "test": "test_no_local_blocks_keeps_rows_causal[4]"}
+{"event": "at", "step": "编译", "launch": "d3750d9daa0907c7", "kernel": "_decode_score_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "d3750d9daa0907c7", "kernel": "_decode_score_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "d3750d9daa0907c7", "kernel": "_decode_score_kernel"}
+{"event": "at", "step": "编译", "launch": "a0d27812e4965d14", "kernel": "_verify_score_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "a0d27812e4965d14", "kernel": "_verify_score_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "a0d27812e4965d14", "kernel": "_verify_score_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_minimax_verify_topk_idx.py", "test": "test_no_local_blocks_keeps_rows_causal[4]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["d3750d9daa0907c7", "a0d27812e4965d14"], "tried": [], "sec": 0.9}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_minimax_verify_topk_idx.py", "test": "test_no_local_blocks_keeps_rows_causal[8]"}
+{"event": "at", "step": "编译", "launch": "3204bec90409d26a", "kernel": "_decode_score_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "3204bec90409d26a", "kernel": "_decode_score_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "3204bec90409d26a", "kernel": "_decode_score_kernel"}
+{"event": "at", "step": "编译", "launch": "c19ebc9e26bd5501", "kernel": "_verify_score_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "c19ebc9e26bd5501", "kernel": "_verify_score_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "c19ebc9e26bd5501", "kernel": "_verify_score_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_minimax_verify_topk_idx.py", "test": "test_no_local_blocks_keeps_rows_causal[8]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["3204bec90409d26a", "c19ebc9e26bd5501"], "tried": [], "sec": 0.6}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_minimax_verify_topk_idx.py", "test": "test_unsupported_verify_batches_fall_back_to_per_row[ragged-4]"}
+{"event": "at", "step": "编译", "launch": "8f672422e5c0e733", "kernel": "_decode_score_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "8f672422e5c0e733", "kernel": "_decode_score_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "8f672422e5c0e733", "kernel": "_decode_score_kernel"}
+{"event": "at", "step": "编译", "launch": "fa1da870de2b4375", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "装进驱动", "launch": "fa1da870de2b4375", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "编译", "launch": "9d1990cd1ae78d01", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "装进驱动", "launch": "9d1990cd1ae78d01", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "编译", "launch": "a38ee5a7febc309c", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "装进驱动", "launch": "a38ee5a7febc309c", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "编译", "launch": "3545d28e6836244b", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "装进驱动", "launch": "3545d28e6836244b", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "编译", "launch": "4ded4989c493e168", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "装进驱动", "launch": "4ded4989c493e168", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "跑完返回", "launch": "4ded4989c493e168", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "编译", "launch": "d31d1a9eba989515", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "装进驱动", "launch": "d31d1a9eba989515", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "跑完返回", "launch": "d31d1a9eba989515", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "编译", "launch": "5900ad488993a667", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "装进驱动", "launch": "5900ad488993a667", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "编译", "launch": "16c617e356f6af27", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "装进驱动", "launch": "16c617e356f6af27", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "编译", "launch": "2fee6c3267ad6a15", "kernel": "_merge_topk_attn_out_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "2fee6c3267ad6a15", "kernel": "_merge_topk_attn_out_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "2fee6c3267ad6a15", "kernel": "_merge_topk_attn_out_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_minimax_verify_topk_idx.py", "test": "test_unsupported_verify_batches_fall_back_to_per_row[ragged-4]", "outcome": "跑完", "why": null, "calls": 14, "new": 10, "launches": ["8f672422e5c0e733", "fa1da870de2b4375", "9d1990cd1ae78d01", "a38ee5a7febc309c", "3545d28e6836244b", "4ded4989c493e168", "d31d1a9eba989515", "5900ad488993a667", "16c617e356f6af27", "2fee6c3267ad6a15"], "tried": ["fa1da870de2b4375", "9d1990cd1ae78d01", "a38ee5a7febc309c", "3545d28e6836244b", "d31d1a9eba989515", "5900ad488993a667", "16c617e356f6af27"], "sec": 22.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_minimax_verify_topk_idx.py", "test": "test_unsupported_verify_batches_fall_back_to_per_row[ragged-8]"}
+{"event": "at", "step": "编译", "launch": "2898219fc319d904", "kernel": "_decode_score_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "2898219fc319d904", "kernel": "_decode_score_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "2898219fc319d904", "kernel": "_decode_score_kernel"}
+{"event": "at", "step": "编译", "launch": "e62729c231375b36", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "装进驱动", "launch": "e62729c231375b36", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "编译", "launch": "306563beb648b3b0", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "装进驱动", "launch": "306563beb648b3b0", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "编译", "launch": "a24fcc5771510a01", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "装进驱动", "launch": "a24fcc5771510a01", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "编译", "launch": "860b4c9c71117e5e", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "装进驱动", "launch": "860b4c9c71117e5e", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "编译", "launch": "e3eb43a65a750d4f", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "装进驱动", "launch": "e3eb43a65a750d4f", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "跑完返回", "launch": "e3eb43a65a750d4f", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "编译", "launch": "d2f7f74ef5e64c75", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "装进驱动", "launch": "d2f7f74ef5e64c75", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "跑完返回", "launch": "d2f7f74ef5e64c75", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "编译", "launch": "ccdff7e16003bee7", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "装进驱动", "launch": "ccdff7e16003bee7", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "编译", "launch": "8d5ffd65d8d41834", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "装进驱动", "launch": "8d5ffd65d8d41834", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "编译", "launch": "652c7529d4a0ac3d", "kernel": "_merge_topk_attn_out_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "652c7529d4a0ac3d", "kernel": "_merge_topk_attn_out_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "652c7529d4a0ac3d", "kernel": "_merge_topk_attn_out_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_minimax_verify_topk_idx.py", "test": "test_unsupported_verify_batches_fall_back_to_per_row[ragged-8]", "outcome": "跑完", "why": null, "calls": 14, "new": 10, "launches": ["2898219fc319d904", "e62729c231375b36", "306563beb648b3b0", "a24fcc5771510a01", "860b4c9c71117e5e", "e3eb43a65a750d4f", "d2f7f74ef5e64c75", "ccdff7e16003bee7", "8d5ffd65d8d41834", "652c7529d4a0ac3d"], "tried": ["e62729c231375b36", "306563beb648b3b0", "a24fcc5771510a01", "860b4c9c71117e5e", "d2f7f74ef5e64c75", "ccdff7e16003bee7", "8d5ffd65d8d41834"], "sec": 22.4}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_minimax_verify_topk_idx.py", "test": "test_unsupported_verify_batches_fall_back_to_per_row[lse-4]"}
+{"event": "at", "step": "编译", "launch": "53b38e61f1d39514", "kernel": "_decode_score_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "53b38e61f1d39514", "kernel": "_decode_score_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "53b38e61f1d39514", "kernel": "_decode_score_kernel"}
+{"event": "at", "step": "编译", "launch": "fd02e76f092b8978", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "装进驱动", "launch": "fd02e76f092b8978", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "编译", "launch": "5e893404abeb0640", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "装进驱动", "launch": "5e893404abeb0640", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "编译", "launch": "4014d4ed173b5e7a", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "装进驱动", "launch": "4014d4ed173b5e7a", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "编译", "launch": "ce8b7a80455a62d8", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "装进驱动", "launch": "ce8b7a80455a62d8", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "编译", "launch": "d26472e202d4d8c8", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "装进驱动", "launch": "d26472e202d4d8c8", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "跑完返回", "launch": "d26472e202d4d8c8", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "编译", "launch": "d26991453c6e70a8", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "装进驱动", "launch": "d26991453c6e70a8", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "跑完返回", "launch": "d26991453c6e70a8", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "编译", "launch": "53de3a7253863021", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "装进驱动", "launch": "53de3a7253863021", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "编译", "launch": "1c2d22d00806204a", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "装进驱动", "launch": "1c2d22d00806204a", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_minimax_verify_topk_idx.py", "test": "test_unsupported_verify_batches_fall_back_to_per_row[lse-4]", "outcome": "跑完", "why": null, "calls": 14, "new": 9, "launches": ["53b38e61f1d39514", "fd02e76f092b8978", "5e893404abeb0640", "4014d4ed173b5e7a", "ce8b7a80455a62d8", "d26472e202d4d8c8", "d26991453c6e70a8", "53de3a7253863021", "1c2d22d00806204a", "2fee6c3267ad6a15"], "tried": ["fd02e76f092b8978", "5e893404abeb0640", "4014d4ed173b5e7a", "ce8b7a80455a62d8", "d26991453c6e70a8", "53de3a7253863021", "1c2d22d00806204a"], "sec": 24.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_minimax_verify_topk_idx.py", "test": "test_unsupported_verify_batches_fall_back_to_per_row[lse-8]"}
+{"event": "at", "step": "编译", "launch": "06ab6468f2502d65", "kernel": "_decode_score_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "06ab6468f2502d65", "kernel": "_decode_score_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "06ab6468f2502d65", "kernel": "_decode_score_kernel"}
+{"event": "at", "step": "编译", "launch": "c009fc130f5ec546", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "装进驱动", "launch": "c009fc130f5ec546", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "跑完返回", "launch": "c009fc130f5ec546", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_minimax_verify_topk_idx.py", "test": "test_unsupported_verify_batches_fall_back_to_per_row[lse-8]", "outcome": "跑完", "why": null, "calls": 6, "new": 2, "launches": ["06ab6468f2502d65", "c009fc130f5ec546", "2fee6c3267ad6a15"], "tried": [], "sec": 1.6}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_minimax_verify_topk_idx.py", "test": "test_source_layer_publishes_topk_for_reuse_layers[per_row-4]"}
+{"event": "at", "step": "编译", "launch": "9abb30669e63b191", "kernel": "_decode_score_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "9abb30669e63b191", "kernel": "_decode_score_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "9abb30669e63b191", "kernel": "_decode_score_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_minimax_verify_topk_idx.py", "test": "test_source_layer_publishes_topk_for_reuse_layers[per_row-4]", "outcome": "跑完", "why": null, "calls": 8, "new": 1, "launches": ["9abb30669e63b191", "d26472e202d4d8c8", "2fee6c3267ad6a15"], "tried": [], "sec": 0.3}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_minimax_verify_topk_idx.py", "test": "test_source_layer_publishes_topk_for_reuse_layers[per_row-8]"}
+{"event": "at", "step": "编译", "launch": "ca9753ac379b9592", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "装进驱动", "launch": "ca9753ac379b9592", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "跑完返回", "launch": "ca9753ac379b9592", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_minimax_verify_topk_idx.py", "test": "test_source_layer_publishes_topk_for_reuse_layers[per_row-8]", "outcome": "跑完", "why": null, "calls": 8, "new": 1, "launches": ["1c26e41e46943072", "ca9753ac379b9592", "2fee6c3267ad6a15"], "tried": [], "sec": 1.2}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_minimax_verify_topk_idx.py", "test": "test_source_layer_publishes_topk_for_reuse_layers[grouped-4]"}
+{"event": "at", "step": "编译", "launch": "bfbd276c2ded7185", "kernel": "_verify_score_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "bfbd276c2ded7185", "kernel": "_verify_score_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "bfbd276c2ded7185", "kernel": "_verify_score_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_minimax_verify_topk_idx.py", "test": "test_source_layer_publishes_topk_for_reuse_layers[grouped-4]", "outcome": "跑完", "why": null, "calls": 8, "new": 1, "launches": ["bfbd276c2ded7185", "d26472e202d4d8c8", "2fee6c3267ad6a15"], "tried": [], "sec": 0.4}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_minimax_verify_topk_idx.py", "test": "test_source_layer_publishes_topk_for_reuse_layers[grouped-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_minimax_verify_topk_idx.py", "test": "test_source_layer_publishes_topk_for_reuse_layers[grouped-8]", "outcome": "跑完", "why": null, "calls": 8, "new": 0, "launches": ["a36b83dc9d4f43f8", "ca9753ac379b9592", "2fee6c3267ad6a15"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_minimax_verify_topk_idx.py", "test": "test_fused_verify_indexer_matches_score_topk[16-0-1-k_dtype0-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_minimax_verify_topk_idx.py", "test": "test_fused_verify_indexer_matches_score_topk[16-0-1-k_dtype0-4]", "outcome": "跳过", "why": "Skipped: gfx950 fused verify indexer", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_minimax_verify_topk_idx.py", "test": "test_fused_verify_indexer_matches_score_topk[16-0-1-k_dtype0-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_minimax_verify_topk_idx.py", "test": "test_fused_verify_indexer_matches_score_topk[16-0-1-k_dtype0-8]", "outcome": "跳过", "why": "Skipped: gfx950 fused verify indexer", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_minimax_verify_topk_idx.py", "test": "test_fused_verify_indexer_matches_score_topk[16-0-1-k_dtype1-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_minimax_verify_topk_idx.py", "test": "test_fused_verify_indexer_matches_score_topk[16-0-1-k_dtype1-4]", "outcome": "跳过", "why": "Skipped: gfx950 fused verify indexer", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_minimax_verify_topk_idx.py", "test": "test_fused_verify_indexer_matches_score_topk[16-0-1-k_dtype1-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_minimax_verify_topk_idx.py", "test": "test_fused_verify_indexer_matches_score_topk[16-0-1-k_dtype1-8]", "outcome": "跳过", "why": "Skipped: gfx950 fused verify indexer", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_minimax_verify_topk_idx.py", "test": "test_fused_verify_indexer_matches_score_topk[16-2-2-k_dtype0-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_minimax_verify_topk_idx.py", "test": "test_fused_verify_indexer_matches_score_topk[16-2-2-k_dtype0-4]", "outcome": "跳过", "why": "Skipped: gfx950 fused verify indexer", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_minimax_verify_topk_idx.py", "test": "test_fused_verify_indexer_matches_score_topk[16-2-2-k_dtype0-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_minimax_verify_topk_idx.py", "test": "test_fused_verify_indexer_matches_score_topk[16-2-2-k_dtype0-8]", "outcome": "跳过", "why": "Skipped: gfx950 fused verify indexer", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_minimax_verify_topk_idx.py", "test": "test_fused_verify_indexer_matches_score_topk[16-2-2-k_dtype1-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_minimax_verify_topk_idx.py", "test": "test_fused_verify_indexer_matches_score_topk[16-2-2-k_dtype1-4]", "outcome": "跳过", "why": "Skipped: gfx950 fused verify indexer", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_minimax_verify_topk_idx.py", "test": "test_fused_verify_indexer_matches_score_topk[16-2-2-k_dtype1-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_minimax_verify_topk_idx.py", "test": "test_fused_verify_indexer_matches_score_topk[16-2-2-k_dtype1-8]", "outcome": "跳过", "why": "Skipped: gfx950 fused verify indexer", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_minimax_verify_topk_idx.py", "test": "test_fused_verify_indexer_matches_score_topk[40-0-1-k_dtype0-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_minimax_verify_topk_idx.py", "test": "test_fused_verify_indexer_matches_score_topk[40-0-1-k_dtype0-4]", "outcome": "跳过", "why": "Skipped: gfx950 fused verify indexer", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_minimax_verify_topk_idx.py", "test": "test_fused_verify_indexer_matches_score_topk[40-0-1-k_dtype0-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_minimax_verify_topk_idx.py", "test": "test_fused_verify_indexer_matches_score_topk[40-0-1-k_dtype0-8]", "outcome": "跳过", "why": "Skipped: gfx950 fused verify indexer", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_minimax_verify_topk_idx.py", "test": "test_fused_verify_indexer_matches_score_topk[40-0-1-k_dtype1-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_minimax_verify_topk_idx.py", "test": "test_fused_verify_indexer_matches_score_topk[40-0-1-k_dtype1-4]", "outcome": "跳过", "why": "Skipped: gfx950 fused verify indexer", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_minimax_verify_topk_idx.py", "test": "test_fused_verify_indexer_matches_score_topk[40-0-1-k_dtype1-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_minimax_verify_topk_idx.py", "test": "test_fused_verify_indexer_matches_score_topk[40-0-1-k_dtype1-8]", "outcome": "跳过", "why": "Skipped: gfx950 fused verify indexer", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_minimax_verify_topk_idx.py", "test": "test_fused_verify_indexer_matches_score_topk[40-2-2-k_dtype0-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_minimax_verify_topk_idx.py", "test": "test_fused_verify_indexer_matches_score_topk[40-2-2-k_dtype0-4]", "outcome": "跳过", "why": "Skipped: gfx950 fused verify indexer", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_minimax_verify_topk_idx.py", "test": "test_fused_verify_indexer_matches_score_topk[40-2-2-k_dtype0-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_minimax_verify_topk_idx.py", "test": "test_fused_verify_indexer_matches_score_topk[40-2-2-k_dtype0-8]", "outcome": "跳过", "why": "Skipped: gfx950 fused verify indexer", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_minimax_verify_topk_idx.py", "test": "test_fused_verify_indexer_matches_score_topk[40-2-2-k_dtype1-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_minimax_verify_topk_idx.py", "test": "test_fused_verify_indexer_matches_score_topk[40-2-2-k_dtype1-4]", "outcome": "跳过", "why": "Skipped: gfx950 fused verify indexer", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_minimax_verify_topk_idx.py", "test": "test_fused_verify_indexer_matches_score_topk[40-2-2-k_dtype1-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_minimax_verify_topk_idx.py", "test": "test_fused_verify_indexer_matches_score_topk[40-2-2-k_dtype1-8]", "outcome": "跳过", "why": "Skipped: gfx950 fused verify indexer", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_minimax_verify_topk_idx.py", "test": "test_fused_verify_indexer_on_nvfp4_matches_score_topk[1-0-1-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_minimax_verify_topk_idx.py", "test": "test_fused_verify_indexer_on_nvfp4_matches_score_topk[1-0-1-4]", "outcome": "跳过", "why": "Skipped: gfx950 fused verify indexer", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_minimax_verify_topk_idx.py", "test": "test_fused_verify_indexer_on_nvfp4_matches_score_topk[1-0-1-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_minimax_verify_topk_idx.py", "test": "test_fused_verify_indexer_on_nvfp4_matches_score_topk[1-0-1-8]", "outcome": "跳过", "why": "Skipped: gfx950 fused verify indexer", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_minimax_verify_topk_idx.py", "test": "test_fused_verify_indexer_on_nvfp4_matches_score_topk[1-2-2-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_minimax_verify_topk_idx.py", "test": "test_fused_verify_indexer_on_nvfp4_matches_score_topk[1-2-2-4]", "outcome": "跳过", "why": "Skipped: gfx950 fused verify indexer", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_minimax_verify_topk_idx.py", "test": "test_fused_verify_indexer_on_nvfp4_matches_score_topk[1-2-2-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_minimax_verify_topk_idx.py", "test": "test_fused_verify_indexer_on_nvfp4_matches_score_topk[1-2-2-8]", "outcome": "跳过", "why": "Skipped: gfx950 fused verify indexer", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_minimax_verify_topk_idx.py", "test": "test_fused_verify_indexer_on_nvfp4_matches_score_topk[3-0-1-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_minimax_verify_topk_idx.py", "test": "test_fused_verify_indexer_on_nvfp4_matches_score_topk[3-0-1-4]", "outcome": "跳过", "why": "Skipped: gfx950 fused verify indexer", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_minimax_verify_topk_idx.py", "test": "test_fused_verify_indexer_on_nvfp4_matches_score_topk[3-0-1-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_minimax_verify_topk_idx.py", "test": "test_fused_verify_indexer_on_nvfp4_matches_score_topk[3-0-1-8]", "outcome": "跳过", "why": "Skipped: gfx950 fused verify indexer", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_minimax_verify_topk_idx.py", "test": "test_fused_verify_indexer_on_nvfp4_matches_score_topk[3-2-2-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_minimax_verify_topk_idx.py", "test": "test_fused_verify_indexer_on_nvfp4_matches_score_topk[3-2-2-4]", "outcome": "跳过", "why": "Skipped: gfx950 fused verify indexer", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_minimax_verify_topk_idx.py", "test": "test_fused_verify_indexer_on_nvfp4_matches_score_topk[3-2-2-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_minimax_verify_topk_idx.py", "test": "test_fused_verify_indexer_on_nvfp4_matches_score_topk[3-2-2-8]", "outcome": "跳过", "why": "Skipped: gfx950 fused verify indexer", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_minimax_verify_topk_idx.py", "test": "test_fused_verify_indexer_on_nvfp4_matches_score_topk[8-0-1-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_minimax_verify_topk_idx.py", "test": "test_fused_verify_indexer_on_nvfp4_matches_score_topk[8-0-1-4]", "outcome": "跳过", "why": "Skipped: gfx950 fused verify indexer", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_minimax_verify_topk_idx.py", "test": "test_fused_verify_indexer_on_nvfp4_matches_score_topk[8-0-1-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_minimax_verify_topk_idx.py", "test": "test_fused_verify_indexer_on_nvfp4_matches_score_topk[8-0-1-8]", "outcome": "跳过", "why": "Skipped: gfx950 fused verify indexer", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_minimax_verify_topk_idx.py", "test": "test_fused_verify_indexer_on_nvfp4_matches_score_topk[8-2-2-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_minimax_verify_topk_idx.py", "test": "test_fused_verify_indexer_on_nvfp4_matches_score_topk[8-2-2-4]", "outcome": "跳过", "why": "Skipped: gfx950 fused verify indexer", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_minimax_verify_topk_idx.py", "test": "test_fused_verify_indexer_on_nvfp4_matches_score_topk[8-2-2-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_minimax_verify_topk_idx.py", "test": "test_fused_verify_indexer_on_nvfp4_matches_score_topk[8-2-2-8]", "outcome": "跳过", "why": "Skipped: gfx950 fused verify indexer", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_minimax_verify_topk_idx.py", "test": "test_fused_verify_indexer_on_nvfp4_matches_score_topk[17-0-1-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_minimax_verify_topk_idx.py", "test": "test_fused_verify_indexer_on_nvfp4_matches_score_topk[17-0-1-4]", "outcome": "跳过", "why": "Skipped: gfx950 fused verify indexer", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_minimax_verify_topk_idx.py", "test": "test_fused_verify_indexer_on_nvfp4_matches_score_topk[17-0-1-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_minimax_verify_topk_idx.py", "test": "test_fused_verify_indexer_on_nvfp4_matches_score_topk[17-0-1-8]", "outcome": "跳过", "why": "Skipped: gfx950 fused verify indexer", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_minimax_verify_topk_idx.py", "test": "test_fused_verify_indexer_on_nvfp4_matches_score_topk[17-2-2-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_minimax_verify_topk_idx.py", "test": "test_fused_verify_indexer_on_nvfp4_matches_score_topk[17-2-2-4]", "outcome": "跳过", "why": "Skipped: gfx950 fused verify indexer", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_minimax_verify_topk_idx.py", "test": "test_fused_verify_indexer_on_nvfp4_matches_score_topk[17-2-2-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_minimax_verify_topk_idx.py", "test": "test_fused_verify_indexer_on_nvfp4_matches_score_topk[17-2-2-8]", "outcome": "跳过", "why": "Skipped: gfx950 fused verify indexer", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_minimax_verify_topk_idx.py", "test": "test_fused_verify_indexer_on_nvfp4_matches_score_topk[40-0-1-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_minimax_verify_topk_idx.py", "test": "test_fused_verify_indexer_on_nvfp4_matches_score_topk[40-0-1-4]", "outcome": "跳过", "why": "Skipped: gfx950 fused verify indexer", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_minimax_verify_topk_idx.py", "test": "test_fused_verify_indexer_on_nvfp4_matches_score_topk[40-0-1-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_minimax_verify_topk_idx.py", "test": "test_fused_verify_indexer_on_nvfp4_matches_score_topk[40-0-1-8]", "outcome": "跳过", "why": "Skipped: gfx950 fused verify indexer", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_minimax_verify_topk_idx.py", "test": "test_fused_verify_indexer_on_nvfp4_matches_score_topk[40-2-2-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_minimax_verify_topk_idx.py", "test": "test_fused_verify_indexer_on_nvfp4_matches_score_topk[40-2-2-4]", "outcome": "跳过", "why": "Skipped: gfx950 fused verify indexer", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_minimax_verify_topk_idx.py", "test": "test_fused_verify_indexer_on_nvfp4_matches_score_topk[40-2-2-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_minimax_verify_topk_idx.py", "test": "test_fused_verify_indexer_on_nvfp4_matches_score_topk[40-2-2-8]", "outcome": "跳过", "why": "Skipped: gfx950 fused verify indexer", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_minimax_verify_topk_idx.py", "test": "test_fused_verify_indexer_on_nvfp4_matches_score_topk[64-0-1-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_minimax_verify_topk_idx.py", "test": "test_fused_verify_indexer_on_nvfp4_matches_score_topk[64-0-1-4]", "outcome": "跳过", "why": "Skipped: gfx950 fused verify indexer", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_minimax_verify_topk_idx.py", "test": "test_fused_verify_indexer_on_nvfp4_matches_score_topk[64-0-1-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_minimax_verify_topk_idx.py", "test": "test_fused_verify_indexer_on_nvfp4_matches_score_topk[64-0-1-8]", "outcome": "跳过", "why": "Skipped: gfx950 fused verify indexer", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_minimax_verify_topk_idx.py", "test": "test_fused_verify_indexer_on_nvfp4_matches_score_topk[64-2-2-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_minimax_verify_topk_idx.py", "test": "test_fused_verify_indexer_on_nvfp4_matches_score_topk[64-2-2-4]", "outcome": "跳过", "why": "Skipped: gfx950 fused verify indexer", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_minimax_verify_topk_idx.py", "test": "test_fused_verify_indexer_on_nvfp4_matches_score_topk[64-2-2-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_minimax_verify_topk_idx.py", "test": "test_fused_verify_indexer_on_nvfp4_matches_score_topk[64-2-2-8]", "outcome": "跳过", "why": "Skipped: gfx950 fused verify indexer", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_minimax_verify_topk_idx.py", "test": "test_fused_verify_ids_do_not_depend_on_the_split[split_config0-False]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_minimax_verify_topk_idx.py", "test": "test_fused_verify_ids_do_not_depend_on_the_split[split_config0-False]", "outcome": "跳过", "why": "Skipped: gfx950 fused verify indexer", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_minimax_verify_topk_idx.py", "test": "test_fused_verify_ids_do_not_depend_on_the_split[split_config0-True]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_minimax_verify_topk_idx.py", "test": "test_fused_verify_ids_do_not_depend_on_the_split[split_config0-True]", "outcome": "跳过", "why": "Skipped: gfx950 fused verify indexer", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_minimax_verify_topk_idx.py", "test": "test_fused_verify_ids_do_not_depend_on_the_split[split_config1-False]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_minimax_verify_topk_idx.py", "test": "test_fused_verify_ids_do_not_depend_on_the_split[split_config1-False]", "outcome": "跳过", "why": "Skipped: gfx950 fused verify indexer", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_minimax_verify_topk_idx.py", "test": "test_fused_verify_ids_do_not_depend_on_the_split[split_config1-True]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_minimax_verify_topk_idx.py", "test": "test_fused_verify_ids_do_not_depend_on_the_split[split_config1-True]", "outcome": "跳过", "why": "Skipped: gfx950 fused verify indexer", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_minimax_verify_topk_idx.py", "test": "test_fused_verify_ids_do_not_depend_on_the_split[split_config2-False]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_minimax_verify_topk_idx.py", "test": "test_fused_verify_ids_do_not_depend_on_the_split[split_config2-False]", "outcome": "跳过", "why": "Skipped: gfx950 fused verify indexer", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_minimax_verify_topk_idx.py", "test": "test_fused_verify_ids_do_not_depend_on_the_split[split_config2-True]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_minimax_verify_topk_idx.py", "test": "test_fused_verify_ids_do_not_depend_on_the_split[split_config2-True]", "outcome": "跳过", "why": "Skipped: gfx950 fused verify indexer", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_minimax_verify_topk_idx.py", "test": "test_fused_verify_ids_do_not_depend_on_the_split[split_config3-False]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_minimax_verify_topk_idx.py", "test": "test_fused_verify_ids_do_not_depend_on_the_split[split_config3-False]", "outcome": "跳过", "why": "Skipped: gfx950 fused verify indexer", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_minimax_verify_topk_idx.py", "test": "test_fused_verify_ids_do_not_depend_on_the_split[split_config3-True]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_minimax_verify_topk_idx.py", "test": "test_fused_verify_ids_do_not_depend_on_the_split[split_config3-True]", "outcome": "跳过", "why": "Skipped: gfx950 fused verify indexer", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_minimax_verify_topk_idx.py", "test": "test_fused_verify_ids_do_not_depend_on_the_split[split_config4-False]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_minimax_verify_topk_idx.py", "test": "test_fused_verify_ids_do_not_depend_on_the_split[split_config4-False]", "outcome": "跳过", "why": "Skipped: gfx950 fused verify indexer", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_minimax_verify_topk_idx.py", "test": "test_fused_verify_ids_do_not_depend_on_the_split[split_config4-True]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_minimax_verify_topk_idx.py", "test": "test_fused_verify_ids_do_not_depend_on_the_split[split_config4-True]", "outcome": "跳过", "why": "Skipped: gfx950 fused verify indexer", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "file", "file": "test/registered/kernels/ops/attention/test_minimax_verify_topk_idx.py", "sec": 79.3, "rss_mb": 1577}

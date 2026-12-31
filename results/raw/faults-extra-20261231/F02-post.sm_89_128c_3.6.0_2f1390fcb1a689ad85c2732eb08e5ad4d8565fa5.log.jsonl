@@ -1,0 +1,321 @@
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m16-n32-w4-s2]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m16-n32-w4-s2]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["d04b03194c1c9b5b"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m16-n32-w8-s2]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m16-n32-w8-s2]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["307cdb1f677adc4c"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m16-n64-w4-s2]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m16-n64-w4-s2]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["f4558a8b157159e3"], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m16-n64-w8-s2]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m16-n64-w8-s2]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["fb1a769e3807aa33"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m16-n128-w4-s2]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m16-n128-w4-s2]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["c02f8420f0b5e8d4"], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m16-n128-w8-s2]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m16-n128-w8-s2]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["9e1145edc91dfc3d"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m16-n256-w4-s2]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m16-n256-w4-s2]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["7d274b810088e853"], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m16-n256-w8-s2]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m16-n256-w8-s2]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["0d87192f5a65c841"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m32-n32-w4-s2]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m32-n32-w4-s2]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["d5652deb3f309536"], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m32-n32-w8-s2]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m32-n32-w8-s2]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["dc8179d368b60a6e"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m32-n64-w4-s2]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m32-n64-w4-s2]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["cc8bdc5d01b9b42b"], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m32-n64-w8-s2]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m32-n64-w8-s2]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["d182ce9cc5e92bfa"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m32-n128-w4-s2]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m32-n128-w4-s2]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["41784cc67a6f9db8"], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m32-n128-w8-s2]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m32-n128-w8-s2]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["119c8a15b41b9206"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m32-n256-w4-s2]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m32-n256-w4-s2]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["4ed32dae71637c3b"], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m32-n256-w8-s2]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m32-n256-w8-s2]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["6c92e223e6e05a82"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m64-n32-w4-s2]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m64-n32-w4-s2]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["26ec74e84f29b02f"], "tried": [], "sec": 0.3}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m64-n32-w8-s2]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m64-n32-w8-s2]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["726abc6e57b66e07"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m64-n64-w4-s2]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m64-n64-w4-s2]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["914ec868f897deb3"], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m64-n64-w8-s2]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m64-n64-w8-s2]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["ecb940eee4aa044f"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m64-n128-w4-s2]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m64-n128-w4-s2]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["bc61d43c8d4c374c"], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m64-n128-w8-s2]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m64-n128-w8-s2]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["b1e44c02238cc13b"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m64-n256-w4-s2]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m64-n256-w4-s2]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["e02e9bf6195caa93"], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m64-n256-w8-s2]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m64-n256-w8-s2]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["2129afceda47e3aa"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m128-n32-w4-s2]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m128-n32-w4-s2]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["34afb7a1746f25b1"], "tried": [], "sec": 0.5}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m128-n32-w8-s2]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m128-n32-w8-s2]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["50730edc6788de65"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m128-n64-w4-s2]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m128-n64-w4-s2]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["dc24119d2c3d8aca"], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m128-n64-w8-s2]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m128-n64-w8-s2]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["2e9d19840b5dce62"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m128-n128-w4-s2]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m128-n128-w4-s2]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["ba69ac0aa1b8f3cc"], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m128-n128-w8-s2]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m128-n128-w8-s2]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["f5828c522512f34c"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m128-n256-w4-s2]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m128-n256-w4-s2]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["34e03e50f57532bf"], "tried": [], "sec": 0.4}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m128-n256-w8-s2]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m128-n256-w8-s2]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["0c1d9997af40941a"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m256-n32-w4-s2]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m256-n32-w4-s2]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["da8b59e9cf70ad32"], "tried": [], "sec": 1.6}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m256-n32-w8-s2]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m256-n32-w8-s2]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["469ad5877cad7863"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m256-n64-w4-s2]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m256-n64-w4-s2]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["1c74daf34e154755"], "tried": [], "sec": 0.3}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m256-n64-w8-s2]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m256-n64-w8-s2]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["4875dc2a970eaec7"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m256-n128-w4-s2]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m256-n128-w4-s2]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["6b3010d52dfd8764"], "tried": [], "sec": 0.5}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m256-n128-w8-s2]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m256-n128-w8-s2]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["5505be900fadb097"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m256-n256-w4-s2]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m256-n256-w4-s2]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["bfd3848da78b03af"], "tried": [], "sec": 1.6}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m256-n256-w8-s2]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m256-n256-w8-s2]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["c79d57fef9a91789"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m16-n32-w4-s3]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m16-n32-w4-s3]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["c36dc0b28c177368"], "tried": [], "sec": 8.7}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m16-n32-w8-s3]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m16-n32-w8-s3]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["c4bfefc05b2cdc38"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m16-n64-w4-s3]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m16-n64-w4-s3]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["e16caf7be77bf859"], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m16-n64-w8-s3]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m16-n64-w8-s3]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["385574701fb39283"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m16-n128-w4-s3]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m16-n128-w4-s3]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["3e8d992050f38124"], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m16-n128-w8-s3]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m16-n128-w8-s3]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["27aee4e93252c626"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m16-n256-w4-s3]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m16-n256-w4-s3]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["0cd03a9930a21896"], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m16-n256-w8-s3]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m16-n256-w8-s3]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["12818a817e38987c"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m32-n32-w4-s3]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m32-n32-w4-s3]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["3d8799f14710b3b2"], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m32-n32-w8-s3]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m32-n32-w8-s3]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["0cb5d568e18e5d6b"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m32-n64-w4-s3]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m32-n64-w4-s3]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["ec12028ea306c0f0"], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m32-n64-w8-s3]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m32-n64-w8-s3]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["270f430b38400813"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m32-n128-w4-s3]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m32-n128-w4-s3]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["63055ce1cb4dcf50"], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m32-n128-w8-s3]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m32-n128-w8-s3]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["e337f6225ccd3ec2"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m32-n256-w4-s3]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m32-n256-w4-s3]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["64d88145476056b0"], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m32-n256-w8-s3]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m32-n256-w8-s3]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["50a89ac2797e0ed0"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m64-n32-w4-s3]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m64-n32-w4-s3]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["10b4187c282d0ec8"], "tried": [], "sec": 0.3}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m64-n32-w8-s3]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m64-n32-w8-s3]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["1166c6601a29ebab"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m64-n64-w4-s3]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m64-n64-w4-s3]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["e8c89236947d4b09"], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m64-n64-w8-s3]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m64-n64-w8-s3]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["89da3499cf0763e4"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m64-n128-w4-s3]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m64-n128-w4-s3]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["445be57c3eb9dd4f"], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m64-n128-w8-s3]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m64-n128-w8-s3]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["33b744eca57e28de"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m64-n256-w4-s3]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m64-n256-w4-s3]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["07ca01ec5430f88f"], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m64-n256-w8-s3]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m64-n256-w8-s3]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["ef993fefefe46ea2"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m128-n32-w4-s3]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m128-n32-w4-s3]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["4ad0261ca4fd68fc"], "tried": [], "sec": 0.5}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m128-n32-w8-s3]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m128-n32-w8-s3]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["dd513092a2c0def3"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m128-n64-w4-s3]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m128-n64-w4-s3]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["9b57d56751f15568"], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m128-n64-w8-s3]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m128-n64-w8-s3]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["6375b721622e73a0"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m128-n128-w4-s3]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m128-n128-w4-s3]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["4d612d151f438ca1"], "tried": [], "sec": 0.3}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m128-n128-w8-s3]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m128-n128-w8-s3]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["ca75534435fa2282"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m128-n256-w4-s3]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m128-n256-w4-s3]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["6a619bd272dc2b36"], "tried": [], "sec": 0.5}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m128-n256-w8-s3]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m128-n256-w8-s3]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["4718cf2968360250"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m256-n32-w4-s3]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m256-n32-w4-s3]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["91e984876ac09ae8"], "tried": [], "sec": 1.5}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m256-n32-w8-s3]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m256-n32-w8-s3]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["1fc8ec9ccdbe3c4c"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m256-n64-w4-s3]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m256-n64-w4-s3]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["3ba6586e5f8395c9"], "tried": [], "sec": 0.3}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m256-n64-w8-s3]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m256-n64-w8-s3]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["364b838f8f3da8b7"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m256-n128-w4-s3]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m256-n128-w4-s3]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["6a4326d96b27ef6e"], "tried": [], "sec": 0.5}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m256-n128-w8-s3]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m256-n128-w8-s3]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["f68b94d84b90d362"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m256-n256-w4-s3]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m256-n256-w4-s3]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["9004919ed307fada"], "tried": [], "sec": 1.6}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m256-n256-w8-s3]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m256-n256-w8-s3]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["92e448207b9f020e"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m16-n32-w4-s4]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m16-n32-w4-s4]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["3ea108bed0c03423"], "tried": [], "sec": 8.9}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m16-n32-w8-s4]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m16-n32-w8-s4]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["61460e1985a220cf"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m16-n64-w4-s4]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m16-n64-w4-s4]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["b68ec23fd1561420"], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m16-n64-w8-s4]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m16-n64-w8-s4]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["6f69499ef9739ec2"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m16-n128-w4-s4]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m16-n128-w4-s4]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["11c7dd9b632ce0b2"], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m16-n128-w8-s4]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m16-n128-w8-s4]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["e6cb2ddad3fe1049"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m16-n256-w4-s4]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m16-n256-w4-s4]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["eb06d064d3e5b12b"], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m16-n256-w8-s4]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m16-n256-w8-s4]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["99bb905bc16f3f83"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m32-n32-w4-s4]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m32-n32-w4-s4]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["79e6d6e9fdbd3019"], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m32-n32-w8-s4]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m32-n32-w8-s4]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["03c7fc787901f158"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m32-n64-w4-s4]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m32-n64-w4-s4]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["ef6d3f781deeb648"], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m32-n64-w8-s4]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m32-n64-w8-s4]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["8ae5f4a54ec3f073"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m32-n128-w4-s4]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m32-n128-w4-s4]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["5b3b0911686c4114"], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m32-n128-w8-s4]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m32-n128-w8-s4]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["fc582c0b8de99a27"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m32-n256-w4-s4]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m32-n256-w4-s4]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["68c81951191c5430"], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m32-n256-w8-s4]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m32-n256-w8-s4]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["ea06bc5ef32d9e9d"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m64-n32-w4-s4]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m64-n32-w4-s4]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["5d706837f05140c8"], "tried": [], "sec": 0.3}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m64-n32-w8-s4]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m64-n32-w8-s4]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["faeb1a885e8d8b92"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m64-n64-w4-s4]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m64-n64-w4-s4]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["ef3f83b4308878e5"], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m64-n64-w8-s4]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m64-n64-w8-s4]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["30b1eff331a3ccac"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m64-n128-w4-s4]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m64-n128-w4-s4]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["6d24b119bf2f5d39"], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m64-n128-w8-s4]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m64-n128-w8-s4]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["cb912be392cf8fd5"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m64-n256-w4-s4]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m64-n256-w4-s4]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["55708e2cd607e779"], "tried": [], "sec": 0.3}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m64-n256-w8-s4]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m64-n256-w8-s4]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["26d8f4070d870959"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m128-n32-w4-s4]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m128-n32-w4-s4]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["35e79e1bf75cd0c5"], "tried": [], "sec": 0.5}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m128-n32-w8-s4]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m128-n32-w8-s4]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["7e4acd1dd5f02090"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m128-n64-w4-s4]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m128-n64-w4-s4]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["480bdc586ff3bb74"], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m128-n64-w8-s4]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m128-n64-w8-s4]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["8fa3fed13f4894b2"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m128-n128-w4-s4]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m128-n128-w4-s4]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["8407e87e0ab9a20e"], "tried": [], "sec": 0.3}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m128-n128-w8-s4]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m128-n128-w8-s4]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["0e047d73f1fbf7d4"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m128-n256-w4-s4]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m128-n256-w4-s4]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["3fa28c3bb3af58fe"], "tried": [], "sec": 0.5}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m128-n256-w8-s4]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m128-n256-w8-s4]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["5b77700de24cb2a0"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m256-n32-w4-s4]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m256-n32-w4-s4]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["02d156b1378d347b"], "tried": [], "sec": 1.6}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m256-n32-w8-s4]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m256-n32-w8-s4]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["b38f24ca61e831cd"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m256-n64-w4-s4]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m256-n64-w4-s4]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["7e7b908570e882a9"], "tried": [], "sec": 0.3}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m256-n64-w8-s4]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m256-n64-w8-s4]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["caf23ec86f31795d"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m256-n128-w4-s4]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m256-n128-w4-s4]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["c1125e4e84c35d23"], "tried": [], "sec": 0.5}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m256-n128-w8-s4]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m256-n128-w8-s4]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["ef9d9a51bef25601"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m256-n256-w4-s4]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m256-n256-w4-s4]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["b5edbf11f36acbea"], "tried": [], "sec": 1.6}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m256-n256-w8-s4]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m256-n256-w8-s4]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["d9c8e62bb77b2da6"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m16-n32-w4-s5]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m16-n32-w4-s5]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["29887b6fa0fcfe17"], "tried": [], "sec": 9.0}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m16-n32-w8-s5]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m16-n32-w8-s5]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["7e491943541d4ec6"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m16-n64-w4-s5]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m16-n64-w4-s5]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["0ba8ea95c14b4c69"], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m16-n64-w8-s5]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m16-n64-w8-s5]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["4a35ddba9a07c3c3"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m16-n128-w4-s5]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m16-n128-w4-s5]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["f4d3d514615b7e72"], "tried": [], "sec": 0.3}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m16-n128-w8-s5]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m16-n128-w8-s5]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["52bf9da64711d475"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m16-n256-w4-s5]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m16-n256-w4-s5]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["6849a24f5a5d26cb"], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m16-n256-w8-s5]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m16-n256-w8-s5]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["c4e9a935792dfafb"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m32-n32-w4-s5]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m32-n32-w4-s5]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["334d858a6b46d0f7"], "tried": [], "sec": 0.3}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m32-n32-w8-s5]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m32-n32-w8-s5]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["d0ab6fe7618f8e78"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m32-n64-w4-s5]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m32-n64-w4-s5]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["c0f1e9556a707377"], "tried": [], "sec": 0.3}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m32-n64-w8-s5]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m32-n64-w8-s5]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["1ab91133b0bf7506"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m32-n128-w4-s5]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m32-n128-w4-s5]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["6d06c1f6192cd4b1"], "tried": [], "sec": 0.4}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m32-n128-w8-s5]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m32-n128-w8-s5]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["68ca7551bc80b834"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m32-n256-w4-s5]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m32-n256-w4-s5]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["1f95119b2a2732f7"], "tried": [], "sec": 0.4}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m32-n256-w8-s5]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m32-n256-w8-s5]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["351c46600170af15"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m64-n32-w4-s5]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m64-n32-w4-s5]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["bf2e5fae55b37157"], "tried": [], "sec": 0.4}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m64-n32-w8-s5]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m64-n32-w8-s5]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["03d96a7a14572356"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m64-n64-w4-s5]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m64-n64-w4-s5]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["ce93462e0fc2a7b5"], "tried": [], "sec": 0.3}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m64-n64-w8-s5]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m64-n64-w8-s5]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["b651677a7d6d109f"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m64-n128-w4-s5]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m64-n128-w4-s5]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["940834e0e6a8aee2"], "tried": [], "sec": 0.3}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m64-n128-w8-s5]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m64-n128-w8-s5]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["d09e016890164895"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m64-n256-w4-s5]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m64-n256-w4-s5]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["95966b1413edb486"], "tried": [], "sec": 0.3}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m64-n256-w8-s5]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m64-n256-w8-s5]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["39d8cd91ff2ab1ad"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m128-n32-w4-s5]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m128-n32-w4-s5]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["fb1f809da5eb021b"], "tried": [], "sec": 0.5}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m128-n32-w8-s5]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m128-n32-w8-s5]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["eeccd6ca2d0c310d"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m128-n64-w4-s5]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m128-n64-w4-s5]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["5955d177c166624c"], "tried": [], "sec": 0.3}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m128-n64-w8-s5]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m128-n64-w8-s5]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["900ec75e7d0f3d25"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m128-n128-w4-s5]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m128-n128-w4-s5]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["c545852291ea5c8b"], "tried": [], "sec": 0.3}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m128-n128-w8-s5]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m128-n128-w8-s5]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["319405f1ed563d6b"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m128-n256-w4-s5]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m128-n256-w4-s5]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["85e91086d388a312"], "tried": [], "sec": 0.5}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m128-n256-w8-s5]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m128-n256-w8-s5]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["6e79447e8d106547"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m256-n32-w4-s5]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m256-n32-w4-s5]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["bf3a1f8a0ed05cfa"], "tried": [], "sec": 1.6}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m256-n32-w8-s5]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m256-n32-w8-s5]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["1b3ad30ee31785c4"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m256-n64-w4-s5]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m256-n64-w4-s5]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["3efef6a85e48f9d1"], "tried": [], "sec": 0.3}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m256-n64-w8-s5]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m256-n64-w8-s5]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["07080f92d7e1cb24"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m256-n128-w4-s5]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m256-n128-w4-s5]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["950f824057e78326"], "tried": [], "sec": 0.5}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m256-n128-w8-s5]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m256-n128-w8-s5]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["bf786d281c53aa2c"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m256-n256-w4-s5]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m256-n256-w4-s5]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["c4dd677eb5d195f9"], "tried": [], "sec": 1.9}
+{"event": "begin", "file": "faults/cases/F02.py", "test": "test_tile[m256-n256-w8-s5]"}
+{"event": "test", "file": "faults/cases/F02.py", "test": "test_tile[m256-n256-w8-s5]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["7e7fe855be38ce72"], "tried": [], "sec": 0.1}
+{"event": "file", "file": "faults/cases/F02.py", "sec": 74.3, "rss_mb": 1065}

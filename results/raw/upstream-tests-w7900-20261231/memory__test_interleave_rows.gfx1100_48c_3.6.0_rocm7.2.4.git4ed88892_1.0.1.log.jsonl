@@ -1,0 +1,869 @@
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape0-0-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape0-0-1]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape0-0-2]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape0-0-2]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape0-0-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape0-0-4]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape0-0-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape0-0-8]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape0-1-1]"}
+{"event": "at", "step": "编译", "launch": "7235a2cc26e542d4", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "7235a2cc26e542d4", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "7235a2cc26e542d4", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "编译", "launch": "188b69f68001202f", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "188b69f68001202f", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "188b69f68001202f", "kernel": "_interleave_rows_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape0-1-1]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["7235a2cc26e542d4", "188b69f68001202f"], "tried": [], "sec": 0.7}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape0-1-2]"}
+{"event": "at", "step": "编译", "launch": "e568702961b475bf", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "e568702961b475bf", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "e568702961b475bf", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "编译", "launch": "1b12895d81b57af7", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "1b12895d81b57af7", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "1b12895d81b57af7", "kernel": "_interleave_rows_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape0-1-2]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["e568702961b475bf", "1b12895d81b57af7"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape0-1-4]"}
+{"event": "at", "step": "编译", "launch": "afc3316e7c5a1a23", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "afc3316e7c5a1a23", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "afc3316e7c5a1a23", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "编译", "launch": "71501048f3703f2f", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "71501048f3703f2f", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "71501048f3703f2f", "kernel": "_interleave_rows_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape0-1-4]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["afc3316e7c5a1a23", "71501048f3703f2f"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape0-1-8]"}
+{"event": "at", "step": "编译", "launch": "004076e60ca85343", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "004076e60ca85343", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "004076e60ca85343", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "编译", "launch": "e0ba4c2ea3655497", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "e0ba4c2ea3655497", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "e0ba4c2ea3655497", "kernel": "_interleave_rows_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape0-1-8]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["004076e60ca85343", "e0ba4c2ea3655497"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape0-7-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape0-7-1]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["7235a2cc26e542d4", "188b69f68001202f"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape0-7-2]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape0-7-2]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["e568702961b475bf", "1b12895d81b57af7"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape0-7-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape0-7-4]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["afc3316e7c5a1a23", "71501048f3703f2f"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape0-7-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape0-7-8]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["004076e60ca85343", "e0ba4c2ea3655497"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape0-1023-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape0-1023-1]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["7235a2cc26e542d4", "188b69f68001202f"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape0-1023-2]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape0-1023-2]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["e568702961b475bf", "1b12895d81b57af7"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape0-1023-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape0-1023-4]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["afc3316e7c5a1a23", "71501048f3703f2f"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape0-1023-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape0-1023-8]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["004076e60ca85343", "e0ba4c2ea3655497"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape0-4096-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape0-4096-1]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["7235a2cc26e542d4", "188b69f68001202f"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape0-4096-2]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape0-4096-2]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["e568702961b475bf", "1b12895d81b57af7"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape0-4096-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape0-4096-4]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["afc3316e7c5a1a23", "71501048f3703f2f"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape0-4096-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape0-4096-8]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["004076e60ca85343", "e0ba4c2ea3655497"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape0-32771-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape0-32771-1]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["7235a2cc26e542d4", "188b69f68001202f"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape0-32771-2]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape0-32771-2]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["e568702961b475bf", "1b12895d81b57af7"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape0-32771-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape0-32771-4]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["afc3316e7c5a1a23", "71501048f3703f2f"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape0-32771-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape0-32771-8]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["004076e60ca85343", "e0ba4c2ea3655497"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape1-0-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape1-0-1]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape1-0-2]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape1-0-2]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape1-0-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape1-0-4]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape1-0-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape1-0-8]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape1-1-1]"}
+{"event": "at", "step": "编译", "launch": "e51ddee06a8b3d75", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "e51ddee06a8b3d75", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "e51ddee06a8b3d75", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "编译", "launch": "2a29ac8f0bd171d3", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "2a29ac8f0bd171d3", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "2a29ac8f0bd171d3", "kernel": "_interleave_rows_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape1-1-1]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["e51ddee06a8b3d75", "2a29ac8f0bd171d3"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape1-1-2]"}
+{"event": "at", "step": "编译", "launch": "53f3664deb9fbf98", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "53f3664deb9fbf98", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "53f3664deb9fbf98", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "编译", "launch": "fbb112908538748e", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "fbb112908538748e", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "fbb112908538748e", "kernel": "_interleave_rows_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape1-1-2]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["53f3664deb9fbf98", "fbb112908538748e"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape1-1-4]"}
+{"event": "at", "step": "编译", "launch": "3fad104b66453e3b", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "3fad104b66453e3b", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "3fad104b66453e3b", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "编译", "launch": "2ef07ebc43086489", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "2ef07ebc43086489", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "2ef07ebc43086489", "kernel": "_interleave_rows_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape1-1-4]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["3fad104b66453e3b", "2ef07ebc43086489"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape1-1-8]"}
+{"event": "at", "step": "编译", "launch": "c52634d209206a23", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "c52634d209206a23", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "c52634d209206a23", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "编译", "launch": "5f1f8e6f85e826e4", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "5f1f8e6f85e826e4", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "5f1f8e6f85e826e4", "kernel": "_interleave_rows_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape1-1-8]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["c52634d209206a23", "5f1f8e6f85e826e4"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape1-7-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape1-7-1]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["e51ddee06a8b3d75", "2a29ac8f0bd171d3"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape1-7-2]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape1-7-2]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["53f3664deb9fbf98", "fbb112908538748e"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape1-7-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape1-7-4]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["3fad104b66453e3b", "2ef07ebc43086489"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape1-7-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape1-7-8]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["c52634d209206a23", "5f1f8e6f85e826e4"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape1-1023-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape1-1023-1]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["e51ddee06a8b3d75", "2a29ac8f0bd171d3"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape1-1023-2]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape1-1023-2]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["53f3664deb9fbf98", "fbb112908538748e"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape1-1023-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape1-1023-4]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["3fad104b66453e3b", "2ef07ebc43086489"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape1-1023-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape1-1023-8]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["c52634d209206a23", "5f1f8e6f85e826e4"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape1-4096-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape1-4096-1]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["e51ddee06a8b3d75", "2a29ac8f0bd171d3"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape1-4096-2]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape1-4096-2]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["53f3664deb9fbf98", "fbb112908538748e"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape1-4096-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape1-4096-4]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["3fad104b66453e3b", "2ef07ebc43086489"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape1-4096-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape1-4096-8]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["c52634d209206a23", "5f1f8e6f85e826e4"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape1-32771-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape1-32771-1]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["e51ddee06a8b3d75", "2a29ac8f0bd171d3"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape1-32771-2]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape1-32771-2]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["53f3664deb9fbf98", "fbb112908538748e"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape1-32771-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape1-32771-4]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["3fad104b66453e3b", "2ef07ebc43086489"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape1-32771-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape1-32771-8]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["c52634d209206a23", "5f1f8e6f85e826e4"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape2-0-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape2-0-1]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape2-0-2]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape2-0-2]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape2-0-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape2-0-4]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape2-0-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape2-0-8]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape2-1-1]"}
+{"event": "at", "step": "编译", "launch": "303e899e4ac33608", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "303e899e4ac33608", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "303e899e4ac33608", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "编译", "launch": "e716e9f0c4ca7bc9", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "e716e9f0c4ca7bc9", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "e716e9f0c4ca7bc9", "kernel": "_interleave_rows_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape2-1-1]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["303e899e4ac33608", "e716e9f0c4ca7bc9"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape2-1-2]"}
+{"event": "at", "step": "编译", "launch": "fa78eb3311adc02c", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "fa78eb3311adc02c", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "fa78eb3311adc02c", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "编译", "launch": "93c7931b1097ec0c", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "93c7931b1097ec0c", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "93c7931b1097ec0c", "kernel": "_interleave_rows_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape2-1-2]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["fa78eb3311adc02c", "93c7931b1097ec0c"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape2-1-4]"}
+{"event": "at", "step": "编译", "launch": "4a0270003791c333", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "4a0270003791c333", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "4a0270003791c333", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "编译", "launch": "b98b788d9385e159", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "b98b788d9385e159", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "b98b788d9385e159", "kernel": "_interleave_rows_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape2-1-4]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["4a0270003791c333", "b98b788d9385e159"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape2-1-8]"}
+{"event": "at", "step": "编译", "launch": "7849180101bec4eb", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "7849180101bec4eb", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "7849180101bec4eb", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "编译", "launch": "d5e9fa7759b4ca87", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "d5e9fa7759b4ca87", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "d5e9fa7759b4ca87", "kernel": "_interleave_rows_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape2-1-8]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["7849180101bec4eb", "d5e9fa7759b4ca87"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape2-7-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape2-7-1]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["303e899e4ac33608", "e716e9f0c4ca7bc9"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape2-7-2]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape2-7-2]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["fa78eb3311adc02c", "93c7931b1097ec0c"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape2-7-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape2-7-4]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["4a0270003791c333", "b98b788d9385e159"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape2-7-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape2-7-8]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["7849180101bec4eb", "d5e9fa7759b4ca87"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape2-1023-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape2-1023-1]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["303e899e4ac33608", "e716e9f0c4ca7bc9"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape2-1023-2]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape2-1023-2]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["fa78eb3311adc02c", "93c7931b1097ec0c"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape2-1023-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape2-1023-4]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["4a0270003791c333", "b98b788d9385e159"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape2-1023-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape2-1023-8]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["7849180101bec4eb", "d5e9fa7759b4ca87"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape2-4096-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape2-4096-1]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["303e899e4ac33608", "e716e9f0c4ca7bc9"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape2-4096-2]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape2-4096-2]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["fa78eb3311adc02c", "93c7931b1097ec0c"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape2-4096-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape2-4096-4]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["4a0270003791c333", "b98b788d9385e159"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape2-4096-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape2-4096-8]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["7849180101bec4eb", "d5e9fa7759b4ca87"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape2-32771-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape2-32771-1]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["303e899e4ac33608", "e716e9f0c4ca7bc9"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape2-32771-2]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape2-32771-2]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["fa78eb3311adc02c", "93c7931b1097ec0c"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape2-32771-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape2-32771-4]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["4a0270003791c333", "b98b788d9385e159"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape2-32771-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape2-32771-8]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["7849180101bec4eb", "d5e9fa7759b4ca87"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape3-0-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape3-0-1]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape3-0-2]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape3-0-2]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape3-0-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape3-0-4]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape3-0-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape3-0-8]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape3-1-1]"}
+{"event": "at", "step": "编译", "launch": "697a10661b9910df", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "697a10661b9910df", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "697a10661b9910df", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "编译", "launch": "4a1945611e5c24b4", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "4a1945611e5c24b4", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "4a1945611e5c24b4", "kernel": "_interleave_rows_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape3-1-1]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["697a10661b9910df", "4a1945611e5c24b4"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape3-1-2]"}
+{"event": "at", "step": "编译", "launch": "76381db4ca265604", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "76381db4ca265604", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "76381db4ca265604", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "编译", "launch": "e541c11f6b7aad07", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "e541c11f6b7aad07", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "e541c11f6b7aad07", "kernel": "_interleave_rows_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape3-1-2]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["76381db4ca265604", "e541c11f6b7aad07"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape3-1-4]"}
+{"event": "at", "step": "编译", "launch": "e8032cfff60d37f4", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "e8032cfff60d37f4", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "e8032cfff60d37f4", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "编译", "launch": "b1cedddfe2c7f461", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "b1cedddfe2c7f461", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "b1cedddfe2c7f461", "kernel": "_interleave_rows_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape3-1-4]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["e8032cfff60d37f4", "b1cedddfe2c7f461"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape3-1-8]"}
+{"event": "at", "step": "编译", "launch": "9093ab4225b290b9", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "9093ab4225b290b9", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "9093ab4225b290b9", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "编译", "launch": "8f77ad68afa783d1", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "8f77ad68afa783d1", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "8f77ad68afa783d1", "kernel": "_interleave_rows_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape3-1-8]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["9093ab4225b290b9", "8f77ad68afa783d1"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape3-7-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape3-7-1]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["697a10661b9910df", "4a1945611e5c24b4"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape3-7-2]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape3-7-2]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["76381db4ca265604", "e541c11f6b7aad07"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape3-7-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape3-7-4]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["e8032cfff60d37f4", "b1cedddfe2c7f461"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape3-7-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape3-7-8]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["9093ab4225b290b9", "8f77ad68afa783d1"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape3-1023-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape3-1023-1]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["697a10661b9910df", "4a1945611e5c24b4"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape3-1023-2]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape3-1023-2]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["76381db4ca265604", "e541c11f6b7aad07"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape3-1023-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape3-1023-4]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["e8032cfff60d37f4", "b1cedddfe2c7f461"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape3-1023-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape3-1023-8]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["9093ab4225b290b9", "8f77ad68afa783d1"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape3-4096-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape3-4096-1]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["697a10661b9910df", "4a1945611e5c24b4"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape3-4096-2]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape3-4096-2]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["76381db4ca265604", "e541c11f6b7aad07"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape3-4096-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape3-4096-4]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["e8032cfff60d37f4", "b1cedddfe2c7f461"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape3-4096-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape3-4096-8]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["9093ab4225b290b9", "8f77ad68afa783d1"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape3-32771-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape3-32771-1]", "outcome": "中断", "why": "OutOfMemoryError: HIP out of memory. Tried to allocate 1.00 GiB. GPU 0 has a total capacity of 47.98 GiB of which 3.13 GiB is free. 2.44 GiB allowed; Of the allocated memory 2.00 GiB is allocated by PyTorch, and 3.81 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting P（test_interleave_rows.py:29）", "calls": 1, "new": 0, "launches": ["697a10661b9910df"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape3-32771-2]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape3-32771-2]", "outcome": "中断", "why": "OutOfMemoryError: HIP out of memory. Tried to allocate 1.00 GiB. GPU 0 has a total capacity of 47.98 GiB of which 3.13 GiB is free. 2.44 GiB allowed; Of the allocated memory 2.00 GiB is allocated by PyTorch, and 3.81 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting P（test_interleave_rows.py:51）", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape3-32771-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape3-32771-4]", "outcome": "中断", "why": "OutOfMemoryError: HIP out of memory. Tried to allocate 1.00 GiB. GPU 0 has a total capacity of 47.98 GiB of which 3.13 GiB is free. 2.44 GiB allowed; Of the allocated memory 2.00 GiB is allocated by PyTorch, and 3.81 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting P（test_interleave_rows.py:51）", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape3-32771-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype0-row_shape3-32771-8]", "outcome": "中断", "why": "OutOfMemoryError: HIP out of memory. Tried to allocate 1.00 GiB. GPU 0 has a total capacity of 47.98 GiB of which 3.13 GiB is free. 2.44 GiB allowed; Of the allocated memory 2.00 GiB is allocated by PyTorch, and 3.81 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting P（test_interleave_rows.py:51）", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape0-0-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape0-0-1]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape0-0-2]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape0-0-2]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape0-0-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape0-0-4]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape0-0-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape0-0-8]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape0-1-1]"}
+{"event": "at", "step": "编译", "launch": "f03cf61d7925c06c", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "f03cf61d7925c06c", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "f03cf61d7925c06c", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "编译", "launch": "d8cb2f0b9abf8a99", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "d8cb2f0b9abf8a99", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "d8cb2f0b9abf8a99", "kernel": "_interleave_rows_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape0-1-1]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["f03cf61d7925c06c", "d8cb2f0b9abf8a99"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape0-1-2]"}
+{"event": "at", "step": "编译", "launch": "e1c2597e7d021b6e", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "e1c2597e7d021b6e", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "e1c2597e7d021b6e", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "编译", "launch": "9db7588a3ff043c9", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "9db7588a3ff043c9", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "9db7588a3ff043c9", "kernel": "_interleave_rows_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape0-1-2]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["e1c2597e7d021b6e", "9db7588a3ff043c9"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape0-1-4]"}
+{"event": "at", "step": "编译", "launch": "96cfd03fbd8aa1c3", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "96cfd03fbd8aa1c3", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "96cfd03fbd8aa1c3", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "编译", "launch": "bfdb5ce99d249127", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "bfdb5ce99d249127", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "bfdb5ce99d249127", "kernel": "_interleave_rows_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape0-1-4]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["96cfd03fbd8aa1c3", "bfdb5ce99d249127"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape0-1-8]"}
+{"event": "at", "step": "编译", "launch": "387ed4a0b43277de", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "387ed4a0b43277de", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "387ed4a0b43277de", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "编译", "launch": "dabc4df19f5fc93f", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "dabc4df19f5fc93f", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "dabc4df19f5fc93f", "kernel": "_interleave_rows_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape0-1-8]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["387ed4a0b43277de", "dabc4df19f5fc93f"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape0-7-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape0-7-1]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["f03cf61d7925c06c", "d8cb2f0b9abf8a99"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape0-7-2]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape0-7-2]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["e1c2597e7d021b6e", "9db7588a3ff043c9"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape0-7-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape0-7-4]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["96cfd03fbd8aa1c3", "bfdb5ce99d249127"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape0-7-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape0-7-8]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["387ed4a0b43277de", "dabc4df19f5fc93f"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape0-1023-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape0-1023-1]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["f03cf61d7925c06c", "d8cb2f0b9abf8a99"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape0-1023-2]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape0-1023-2]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["e1c2597e7d021b6e", "9db7588a3ff043c9"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape0-1023-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape0-1023-4]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["96cfd03fbd8aa1c3", "bfdb5ce99d249127"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape0-1023-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape0-1023-8]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["387ed4a0b43277de", "dabc4df19f5fc93f"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape0-4096-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape0-4096-1]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["f03cf61d7925c06c", "d8cb2f0b9abf8a99"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape0-4096-2]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape0-4096-2]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["e1c2597e7d021b6e", "9db7588a3ff043c9"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape0-4096-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape0-4096-4]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["96cfd03fbd8aa1c3", "bfdb5ce99d249127"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape0-4096-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape0-4096-8]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["387ed4a0b43277de", "dabc4df19f5fc93f"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape0-32771-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape0-32771-1]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["f03cf61d7925c06c", "d8cb2f0b9abf8a99"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape0-32771-2]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape0-32771-2]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["e1c2597e7d021b6e", "9db7588a3ff043c9"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape0-32771-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape0-32771-4]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["96cfd03fbd8aa1c3", "bfdb5ce99d249127"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape0-32771-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape0-32771-8]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["387ed4a0b43277de", "dabc4df19f5fc93f"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape1-0-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape1-0-1]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape1-0-2]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape1-0-2]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape1-0-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape1-0-4]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape1-0-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape1-0-8]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape1-1-1]"}
+{"event": "at", "step": "编译", "launch": "5a4fff344aec69ab", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "5a4fff344aec69ab", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "5a4fff344aec69ab", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "编译", "launch": "207ed1a91f691aab", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "207ed1a91f691aab", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "207ed1a91f691aab", "kernel": "_interleave_rows_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape1-1-1]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["5a4fff344aec69ab", "207ed1a91f691aab"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape1-1-2]"}
+{"event": "at", "step": "编译", "launch": "80d7d0014d4da4ed", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "80d7d0014d4da4ed", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "80d7d0014d4da4ed", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "编译", "launch": "bce0f8d5394bd734", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "bce0f8d5394bd734", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "bce0f8d5394bd734", "kernel": "_interleave_rows_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape1-1-2]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["80d7d0014d4da4ed", "bce0f8d5394bd734"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape1-1-4]"}
+{"event": "at", "step": "编译", "launch": "c5c65b4ac395ffb9", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "c5c65b4ac395ffb9", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "c5c65b4ac395ffb9", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "编译", "launch": "0920a5f9f463f021", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "0920a5f9f463f021", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "0920a5f9f463f021", "kernel": "_interleave_rows_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape1-1-4]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["c5c65b4ac395ffb9", "0920a5f9f463f021"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape1-1-8]"}
+{"event": "at", "step": "编译", "launch": "68284bd6abeef9dc", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "68284bd6abeef9dc", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "68284bd6abeef9dc", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "编译", "launch": "83610f17e2ba897d", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "83610f17e2ba897d", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "83610f17e2ba897d", "kernel": "_interleave_rows_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape1-1-8]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["68284bd6abeef9dc", "83610f17e2ba897d"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape1-7-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape1-7-1]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["5a4fff344aec69ab", "207ed1a91f691aab"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape1-7-2]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape1-7-2]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["80d7d0014d4da4ed", "bce0f8d5394bd734"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape1-7-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape1-7-4]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["c5c65b4ac395ffb9", "0920a5f9f463f021"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape1-7-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape1-7-8]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["68284bd6abeef9dc", "83610f17e2ba897d"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape1-1023-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape1-1023-1]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["5a4fff344aec69ab", "207ed1a91f691aab"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape1-1023-2]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape1-1023-2]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["80d7d0014d4da4ed", "bce0f8d5394bd734"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape1-1023-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape1-1023-4]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["c5c65b4ac395ffb9", "0920a5f9f463f021"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape1-1023-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape1-1023-8]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["68284bd6abeef9dc", "83610f17e2ba897d"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape1-4096-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape1-4096-1]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["5a4fff344aec69ab", "207ed1a91f691aab"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape1-4096-2]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape1-4096-2]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["80d7d0014d4da4ed", "bce0f8d5394bd734"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape1-4096-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape1-4096-4]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["c5c65b4ac395ffb9", "0920a5f9f463f021"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape1-4096-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape1-4096-8]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["68284bd6abeef9dc", "83610f17e2ba897d"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape1-32771-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape1-32771-1]", "outcome": "中断", "why": "OutOfMemoryError: HIP out of memory. Tried to allocate 898.00 MiB. GPU 0 has a total capacity of 47.98 GiB of which 2.97 GiB is free. 2.44 GiB allowed; Of the allocated memory 1.75 GiB is allocated by PyTorch, and 259.84 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setti（test_interleave_rows.py:29）", "calls": 1, "new": 0, "launches": ["5a4fff344aec69ab"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape1-32771-2]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape1-32771-2]", "outcome": "中断", "why": "OutOfMemoryError: HIP out of memory. Tried to allocate 898.00 MiB. GPU 0 has a total capacity of 47.98 GiB of which 2.97 GiB is free. 2.44 GiB allowed; Of the allocated memory 1.75 GiB is allocated by PyTorch, and 259.84 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setti（test_interleave_rows.py:51）", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape1-32771-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape1-32771-4]", "outcome": "中断", "why": "OutOfMemoryError: HIP out of memory. Tried to allocate 898.00 MiB. GPU 0 has a total capacity of 47.98 GiB of which 2.97 GiB is free. 2.44 GiB allowed; Of the allocated memory 1.75 GiB is allocated by PyTorch, and 259.84 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setti（test_interleave_rows.py:51）", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape1-32771-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape1-32771-8]", "outcome": "中断", "why": "OutOfMemoryError: HIP out of memory. Tried to allocate 898.00 MiB. GPU 0 has a total capacity of 47.98 GiB of which 2.97 GiB is free. 2.44 GiB allowed; Of the allocated memory 1.75 GiB is allocated by PyTorch, and 259.84 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setti（test_interleave_rows.py:51）", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape2-0-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape2-0-1]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape2-0-2]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape2-0-2]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape2-0-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape2-0-4]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape2-0-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape2-0-8]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape2-1-1]"}
+{"event": "at", "step": "编译", "launch": "1f431de2757def5d", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "1f431de2757def5d", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "1f431de2757def5d", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "编译", "launch": "6dbafa99241abdfc", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "6dbafa99241abdfc", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "6dbafa99241abdfc", "kernel": "_interleave_rows_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape2-1-1]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["1f431de2757def5d", "6dbafa99241abdfc"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape2-1-2]"}
+{"event": "at", "step": "编译", "launch": "0544e45fe9dfd846", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "0544e45fe9dfd846", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "0544e45fe9dfd846", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "编译", "launch": "735cbc6bec3cd0f0", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "735cbc6bec3cd0f0", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "735cbc6bec3cd0f0", "kernel": "_interleave_rows_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape2-1-2]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["0544e45fe9dfd846", "735cbc6bec3cd0f0"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape2-1-4]"}
+{"event": "at", "step": "编译", "launch": "5d0156f886cd8605", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "5d0156f886cd8605", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "5d0156f886cd8605", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "编译", "launch": "d3f6e0bd46a30c54", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "d3f6e0bd46a30c54", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "d3f6e0bd46a30c54", "kernel": "_interleave_rows_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape2-1-4]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["5d0156f886cd8605", "d3f6e0bd46a30c54"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape2-1-8]"}
+{"event": "at", "step": "编译", "launch": "9eb9dac2032eae4f", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "9eb9dac2032eae4f", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "9eb9dac2032eae4f", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "编译", "launch": "db431d0ac0f41ec2", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "db431d0ac0f41ec2", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "db431d0ac0f41ec2", "kernel": "_interleave_rows_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape2-1-8]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["9eb9dac2032eae4f", "db431d0ac0f41ec2"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape2-7-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape2-7-1]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["1f431de2757def5d", "6dbafa99241abdfc"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape2-7-2]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape2-7-2]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["0544e45fe9dfd846", "735cbc6bec3cd0f0"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape2-7-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape2-7-4]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["5d0156f886cd8605", "d3f6e0bd46a30c54"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape2-7-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape2-7-8]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["9eb9dac2032eae4f", "db431d0ac0f41ec2"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape2-1023-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape2-1023-1]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["1f431de2757def5d", "6dbafa99241abdfc"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape2-1023-2]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape2-1023-2]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["0544e45fe9dfd846", "735cbc6bec3cd0f0"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape2-1023-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape2-1023-4]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["5d0156f886cd8605", "d3f6e0bd46a30c54"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape2-1023-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape2-1023-8]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["9eb9dac2032eae4f", "db431d0ac0f41ec2"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape2-4096-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape2-4096-1]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["1f431de2757def5d", "6dbafa99241abdfc"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape2-4096-2]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape2-4096-2]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["0544e45fe9dfd846", "735cbc6bec3cd0f0"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape2-4096-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape2-4096-4]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["5d0156f886cd8605", "d3f6e0bd46a30c54"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape2-4096-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape2-4096-8]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["9eb9dac2032eae4f", "db431d0ac0f41ec2"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape2-32771-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape2-32771-1]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["1f431de2757def5d", "6dbafa99241abdfc"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape2-32771-2]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape2-32771-2]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["0544e45fe9dfd846", "735cbc6bec3cd0f0"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape2-32771-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape2-32771-4]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["5d0156f886cd8605", "d3f6e0bd46a30c54"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape2-32771-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape2-32771-8]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["9eb9dac2032eae4f", "db431d0ac0f41ec2"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape3-0-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape3-0-1]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape3-0-2]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape3-0-2]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape3-0-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape3-0-4]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape3-0-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape3-0-8]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape3-1-1]"}
+{"event": "at", "step": "编译", "launch": "f931fddf32a8973c", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "f931fddf32a8973c", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "f931fddf32a8973c", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "编译", "launch": "16e104402aba3971", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "16e104402aba3971", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "16e104402aba3971", "kernel": "_interleave_rows_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape3-1-1]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["f931fddf32a8973c", "16e104402aba3971"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape3-1-2]"}
+{"event": "at", "step": "编译", "launch": "811ba6758e481f61", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "811ba6758e481f61", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "811ba6758e481f61", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "编译", "launch": "42bc8979f1f89eec", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "42bc8979f1f89eec", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "42bc8979f1f89eec", "kernel": "_interleave_rows_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape3-1-2]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["811ba6758e481f61", "42bc8979f1f89eec"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape3-1-4]"}
+{"event": "at", "step": "编译", "launch": "2b6c349066389c7b", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "2b6c349066389c7b", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "2b6c349066389c7b", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "编译", "launch": "b9d62e5454fcfea0", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "b9d62e5454fcfea0", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "b9d62e5454fcfea0", "kernel": "_interleave_rows_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape3-1-4]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["2b6c349066389c7b", "b9d62e5454fcfea0"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape3-1-8]"}
+{"event": "at", "step": "编译", "launch": "13501f012e800aa0", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "13501f012e800aa0", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "13501f012e800aa0", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "编译", "launch": "b77ca33926d1cb78", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "b77ca33926d1cb78", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "b77ca33926d1cb78", "kernel": "_interleave_rows_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape3-1-8]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["13501f012e800aa0", "b77ca33926d1cb78"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape3-7-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape3-7-1]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["f931fddf32a8973c", "16e104402aba3971"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape3-7-2]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape3-7-2]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["811ba6758e481f61", "42bc8979f1f89eec"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape3-7-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape3-7-4]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["2b6c349066389c7b", "b9d62e5454fcfea0"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape3-7-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape3-7-8]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["13501f012e800aa0", "b77ca33926d1cb78"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape3-1023-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape3-1023-1]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["f931fddf32a8973c", "16e104402aba3971"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape3-1023-2]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape3-1023-2]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["811ba6758e481f61", "42bc8979f1f89eec"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape3-1023-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape3-1023-4]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["2b6c349066389c7b", "b9d62e5454fcfea0"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape3-1023-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape3-1023-8]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["13501f012e800aa0", "b77ca33926d1cb78"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape3-4096-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape3-4096-1]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["f931fddf32a8973c", "16e104402aba3971"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape3-4096-2]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape3-4096-2]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["811ba6758e481f61", "42bc8979f1f89eec"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape3-4096-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape3-4096-4]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["2b6c349066389c7b", "b9d62e5454fcfea0"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape3-4096-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape3-4096-8]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["13501f012e800aa0", "b77ca33926d1cb78"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape3-32771-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape3-32771-1]", "outcome": "中断", "why": "OutOfMemoryError: HIP out of memory. Tried to allocate 2.00 GiB. GPU 0 has a total capacity of 47.98 GiB of which 540.00 MiB is free. 2.44 GiB allowed; Of the allocated memory 2.00 GiB is allocated by PyTorch, and 1.81 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting（interleave_rows.py:54）", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape3-32771-2]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape3-32771-2]", "outcome": "中断", "why": "OutOfMemoryError: HIP out of memory. Tried to allocate 2.00 GiB. GPU 0 has a total capacity of 47.98 GiB of which 540.00 MiB is free. 2.44 GiB allowed; Of the allocated memory 2.00 GiB is allocated by PyTorch, and 1.81 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting（test_interleave_rows.py:51）", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape3-32771-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape3-32771-4]", "outcome": "中断", "why": "OutOfMemoryError: HIP out of memory. Tried to allocate 2.00 GiB. GPU 0 has a total capacity of 47.98 GiB of which 540.00 MiB is free. 2.44 GiB allowed; Of the allocated memory 2.00 GiB is allocated by PyTorch, and 1.81 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting（test_interleave_rows.py:51）", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape3-32771-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype1-row_shape3-32771-8]", "outcome": "中断", "why": "OutOfMemoryError: HIP out of memory. Tried to allocate 2.00 GiB. GPU 0 has a total capacity of 47.98 GiB of which 540.00 MiB is free. 2.44 GiB allowed; Of the allocated memory 2.00 GiB is allocated by PyTorch, and 1.81 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting（test_interleave_rows.py:51）", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape0-0-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape0-0-1]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape0-0-2]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape0-0-2]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape0-0-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape0-0-4]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape0-0-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape0-0-8]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape0-1-1]"}
+{"event": "at", "step": "编译", "launch": "6f4448d3577a4e26", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "6f4448d3577a4e26", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "6f4448d3577a4e26", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "编译", "launch": "9ad123cbac09f9d8", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "9ad123cbac09f9d8", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "9ad123cbac09f9d8", "kernel": "_interleave_rows_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape0-1-1]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["6f4448d3577a4e26", "9ad123cbac09f9d8"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape0-1-2]"}
+{"event": "at", "step": "编译", "launch": "b93fca683f9fbd0c", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "b93fca683f9fbd0c", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "b93fca683f9fbd0c", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "编译", "launch": "f94ea23f97444ce0", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "f94ea23f97444ce0", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "f94ea23f97444ce0", "kernel": "_interleave_rows_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape0-1-2]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["b93fca683f9fbd0c", "f94ea23f97444ce0"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape0-1-4]"}
+{"event": "at", "step": "编译", "launch": "db6e735524e09846", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "db6e735524e09846", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "db6e735524e09846", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "编译", "launch": "0852703ce170c92d", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "0852703ce170c92d", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "0852703ce170c92d", "kernel": "_interleave_rows_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape0-1-4]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["db6e735524e09846", "0852703ce170c92d"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape0-1-8]"}
+{"event": "at", "step": "编译", "launch": "ad081e78e94ffbdf", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "ad081e78e94ffbdf", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "ad081e78e94ffbdf", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "编译", "launch": "13b302060584052e", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "13b302060584052e", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "13b302060584052e", "kernel": "_interleave_rows_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape0-1-8]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["ad081e78e94ffbdf", "13b302060584052e"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape0-7-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape0-7-1]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["6f4448d3577a4e26", "9ad123cbac09f9d8"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape0-7-2]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape0-7-2]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["b93fca683f9fbd0c", "f94ea23f97444ce0"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape0-7-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape0-7-4]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["db6e735524e09846", "0852703ce170c92d"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape0-7-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape0-7-8]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["ad081e78e94ffbdf", "13b302060584052e"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape0-1023-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape0-1023-1]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["6f4448d3577a4e26", "9ad123cbac09f9d8"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape0-1023-2]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape0-1023-2]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["b93fca683f9fbd0c", "f94ea23f97444ce0"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape0-1023-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape0-1023-4]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["db6e735524e09846", "0852703ce170c92d"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape0-1023-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape0-1023-8]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["ad081e78e94ffbdf", "13b302060584052e"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape0-4096-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape0-4096-1]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["6f4448d3577a4e26", "9ad123cbac09f9d8"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape0-4096-2]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape0-4096-2]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["b93fca683f9fbd0c", "f94ea23f97444ce0"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape0-4096-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape0-4096-4]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["db6e735524e09846", "0852703ce170c92d"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape0-4096-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape0-4096-8]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["ad081e78e94ffbdf", "13b302060584052e"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape0-32771-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape0-32771-1]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["6f4448d3577a4e26", "9ad123cbac09f9d8"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape0-32771-2]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape0-32771-2]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["b93fca683f9fbd0c", "f94ea23f97444ce0"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape0-32771-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape0-32771-4]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["db6e735524e09846", "0852703ce170c92d"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape0-32771-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape0-32771-8]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["ad081e78e94ffbdf", "13b302060584052e"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape1-0-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape1-0-1]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape1-0-2]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape1-0-2]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape1-0-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape1-0-4]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape1-0-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape1-0-8]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape1-1-1]"}
+{"event": "at", "step": "编译", "launch": "0c5e74f1349912f5", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "0c5e74f1349912f5", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "0c5e74f1349912f5", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "编译", "launch": "f4ae810cc2c17a17", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "f4ae810cc2c17a17", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "f4ae810cc2c17a17", "kernel": "_interleave_rows_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape1-1-1]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["0c5e74f1349912f5", "f4ae810cc2c17a17"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape1-1-2]"}
+{"event": "at", "step": "编译", "launch": "9c6d360b65eadb72", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "9c6d360b65eadb72", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "9c6d360b65eadb72", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "编译", "launch": "e30eae041b75f82b", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "e30eae041b75f82b", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "e30eae041b75f82b", "kernel": "_interleave_rows_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape1-1-2]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["9c6d360b65eadb72", "e30eae041b75f82b"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape1-1-4]"}
+{"event": "at", "step": "编译", "launch": "06ea25708438f003", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "06ea25708438f003", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "06ea25708438f003", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "编译", "launch": "7b5cf27bcc1f87f9", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "7b5cf27bcc1f87f9", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "7b5cf27bcc1f87f9", "kernel": "_interleave_rows_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape1-1-4]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["06ea25708438f003", "7b5cf27bcc1f87f9"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape1-1-8]"}
+{"event": "at", "step": "编译", "launch": "57f93beb9645b288", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "57f93beb9645b288", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "57f93beb9645b288", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "编译", "launch": "10413682e73f9610", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "10413682e73f9610", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "10413682e73f9610", "kernel": "_interleave_rows_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape1-1-8]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["57f93beb9645b288", "10413682e73f9610"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape1-7-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape1-7-1]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["0c5e74f1349912f5", "f4ae810cc2c17a17"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape1-7-2]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape1-7-2]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["9c6d360b65eadb72", "e30eae041b75f82b"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape1-7-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape1-7-4]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["06ea25708438f003", "7b5cf27bcc1f87f9"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape1-7-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape1-7-8]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["57f93beb9645b288", "10413682e73f9610"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape1-1023-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape1-1023-1]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["0c5e74f1349912f5", "f4ae810cc2c17a17"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape1-1023-2]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape1-1023-2]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["9c6d360b65eadb72", "e30eae041b75f82b"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape1-1023-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape1-1023-4]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["06ea25708438f003", "7b5cf27bcc1f87f9"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape1-1023-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape1-1023-8]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["57f93beb9645b288", "10413682e73f9610"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape1-4096-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape1-4096-1]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["0c5e74f1349912f5", "f4ae810cc2c17a17"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape1-4096-2]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape1-4096-2]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["9c6d360b65eadb72", "e30eae041b75f82b"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape1-4096-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape1-4096-4]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["06ea25708438f003", "7b5cf27bcc1f87f9"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape1-4096-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape1-4096-8]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["57f93beb9645b288", "10413682e73f9610"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape1-32771-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape1-32771-1]", "outcome": "中断", "why": "OutOfMemoryError: HIP out of memory. Tried to allocate 898.00 MiB. GPU 0 has a total capacity of 47.98 GiB of which 490.00 MiB is free. 2.44 GiB allowed; Of the allocated memory 1.75 GiB is allocated by PyTorch, and 257.84 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try set（test_interleave_rows.py:54）", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape1-32771-2]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape1-32771-2]", "outcome": "中断", "why": "OutOfMemoryError: HIP out of memory. Tried to allocate 1.75 GiB. GPU 0 has a total capacity of 47.98 GiB of which 490.00 MiB is free. 2.44 GiB allowed; Of the allocated memory 1.75 GiB is allocated by PyTorch, and 257.84 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setti（test_interleave_rows.py:53）", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape1-32771-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape1-32771-4]", "outcome": "中断", "why": "OutOfMemoryError: HIP out of memory. Tried to allocate 1.75 GiB. GPU 0 has a total capacity of 47.98 GiB of which 490.00 MiB is free. 2.44 GiB allowed; Of the allocated memory 1.75 GiB is allocated by PyTorch, and 257.84 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setti（test_interleave_rows.py:53）", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape1-32771-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape1-32771-8]", "outcome": "中断", "why": "OutOfMemoryError: HIP out of memory. Tried to allocate 1.75 GiB. GPU 0 has a total capacity of 47.98 GiB of which 490.00 MiB is free. 2.44 GiB allowed; Of the allocated memory 1.75 GiB is allocated by PyTorch, and 257.84 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setti（test_interleave_rows.py:53）", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape2-0-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape2-0-1]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape2-0-2]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape2-0-2]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape2-0-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape2-0-4]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape2-0-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape2-0-8]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape2-1-1]"}
+{"event": "at", "step": "编译", "launch": "b52f32e706fbf9e7", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "b52f32e706fbf9e7", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "b52f32e706fbf9e7", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "编译", "launch": "9e54ceecbe8940af", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "9e54ceecbe8940af", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "9e54ceecbe8940af", "kernel": "_interleave_rows_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape2-1-1]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["b52f32e706fbf9e7", "9e54ceecbe8940af"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape2-1-2]"}
+{"event": "at", "step": "编译", "launch": "08b3ec83f40efe34", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "08b3ec83f40efe34", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "08b3ec83f40efe34", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "编译", "launch": "504c2dcb7b4f5709", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "504c2dcb7b4f5709", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "504c2dcb7b4f5709", "kernel": "_interleave_rows_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape2-1-2]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["08b3ec83f40efe34", "504c2dcb7b4f5709"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape2-1-4]"}
+{"event": "at", "step": "编译", "launch": "316f3351cc567d14", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "316f3351cc567d14", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "316f3351cc567d14", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "编译", "launch": "842ab0b3373cc834", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "842ab0b3373cc834", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "842ab0b3373cc834", "kernel": "_interleave_rows_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape2-1-4]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["316f3351cc567d14", "842ab0b3373cc834"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape2-1-8]"}
+{"event": "at", "step": "编译", "launch": "dfad10398989dc20", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "dfad10398989dc20", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "dfad10398989dc20", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "编译", "launch": "7e6e9e4fea4192b3", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "7e6e9e4fea4192b3", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "7e6e9e4fea4192b3", "kernel": "_interleave_rows_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape2-1-8]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["dfad10398989dc20", "7e6e9e4fea4192b3"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape2-7-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape2-7-1]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["b52f32e706fbf9e7", "9e54ceecbe8940af"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape2-7-2]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape2-7-2]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["08b3ec83f40efe34", "504c2dcb7b4f5709"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape2-7-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape2-7-4]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["316f3351cc567d14", "842ab0b3373cc834"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape2-7-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape2-7-8]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["dfad10398989dc20", "7e6e9e4fea4192b3"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape2-1023-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape2-1023-1]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["b52f32e706fbf9e7", "9e54ceecbe8940af"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape2-1023-2]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape2-1023-2]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["08b3ec83f40efe34", "504c2dcb7b4f5709"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape2-1023-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape2-1023-4]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["316f3351cc567d14", "842ab0b3373cc834"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape2-1023-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape2-1023-8]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["dfad10398989dc20", "7e6e9e4fea4192b3"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape2-4096-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape2-4096-1]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["b52f32e706fbf9e7", "9e54ceecbe8940af"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape2-4096-2]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape2-4096-2]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["08b3ec83f40efe34", "504c2dcb7b4f5709"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape2-4096-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape2-4096-4]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["316f3351cc567d14", "842ab0b3373cc834"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape2-4096-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape2-4096-8]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["dfad10398989dc20", "7e6e9e4fea4192b3"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape2-32771-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape2-32771-1]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["b52f32e706fbf9e7", "9e54ceecbe8940af"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape2-32771-2]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape2-32771-2]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["08b3ec83f40efe34", "504c2dcb7b4f5709"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape2-32771-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape2-32771-4]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["316f3351cc567d14", "842ab0b3373cc834"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape2-32771-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape2-32771-8]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["dfad10398989dc20", "7e6e9e4fea4192b3"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape3-0-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape3-0-1]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape3-0-2]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape3-0-2]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape3-0-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape3-0-4]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape3-0-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape3-0-8]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape3-1-1]"}
+{"event": "at", "step": "编译", "launch": "f1b17b3b00e1f4ab", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "f1b17b3b00e1f4ab", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "f1b17b3b00e1f4ab", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "编译", "launch": "5fee117bd7167179", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "5fee117bd7167179", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "5fee117bd7167179", "kernel": "_interleave_rows_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape3-1-1]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["f1b17b3b00e1f4ab", "5fee117bd7167179"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape3-1-2]"}
+{"event": "at", "step": "编译", "launch": "cce5a24d4d3178fe", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "cce5a24d4d3178fe", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "cce5a24d4d3178fe", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "编译", "launch": "9c1bbf47836f7125", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "9c1bbf47836f7125", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "9c1bbf47836f7125", "kernel": "_interleave_rows_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape3-1-2]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["cce5a24d4d3178fe", "9c1bbf47836f7125"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape3-1-4]"}
+{"event": "at", "step": "编译", "launch": "e7926d6029ff7576", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "e7926d6029ff7576", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "e7926d6029ff7576", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "编译", "launch": "631219fd0c7e7bcb", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "631219fd0c7e7bcb", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "631219fd0c7e7bcb", "kernel": "_interleave_rows_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape3-1-4]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["e7926d6029ff7576", "631219fd0c7e7bcb"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape3-1-8]"}
+{"event": "at", "step": "编译", "launch": "4948ca3122c75164", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "4948ca3122c75164", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "4948ca3122c75164", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "编译", "launch": "308bffd1f48cabbd", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "308bffd1f48cabbd", "kernel": "_interleave_rows_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "308bffd1f48cabbd", "kernel": "_interleave_rows_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape3-1-8]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["4948ca3122c75164", "308bffd1f48cabbd"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape3-7-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape3-7-1]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["f1b17b3b00e1f4ab", "5fee117bd7167179"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape3-7-2]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape3-7-2]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["cce5a24d4d3178fe", "9c1bbf47836f7125"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape3-7-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape3-7-4]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["e7926d6029ff7576", "631219fd0c7e7bcb"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape3-7-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape3-7-8]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["4948ca3122c75164", "308bffd1f48cabbd"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape3-1023-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape3-1023-1]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["f1b17b3b00e1f4ab", "5fee117bd7167179"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape3-1023-2]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape3-1023-2]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["cce5a24d4d3178fe", "9c1bbf47836f7125"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape3-1023-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape3-1023-4]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["e7926d6029ff7576", "631219fd0c7e7bcb"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape3-1023-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape3-1023-8]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["4948ca3122c75164", "308bffd1f48cabbd"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape3-4096-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape3-4096-1]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["f1b17b3b00e1f4ab", "5fee117bd7167179"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape3-4096-2]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape3-4096-2]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["cce5a24d4d3178fe", "9c1bbf47836f7125"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape3-4096-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape3-4096-4]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["e7926d6029ff7576", "631219fd0c7e7bcb"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape3-4096-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape3-4096-8]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["4948ca3122c75164", "308bffd1f48cabbd"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape3-32771-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape3-32771-1]", "outcome": "中断", "why": "OutOfMemoryError: HIP out of memory. Tried to allocate 4.00 GiB. GPU 0 has a total capacity of 47.98 GiB of which 2.42 GiB is free. 2.44 GiB allowed; Of the allocated memory 0 bytes is allocated by PyTorch, and 0 bytes is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYT（test_interleave_rows.py:53）", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape3-32771-2]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape3-32771-2]", "outcome": "中断", "why": "OutOfMemoryError: HIP out of memory. Tried to allocate 4.00 GiB. GPU 0 has a total capacity of 47.98 GiB of which 2.42 GiB is free. 2.44 GiB allowed; Of the allocated memory 0 bytes is allocated by PyTorch, and 0 bytes is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYT（test_interleave_rows.py:53）", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape3-32771-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape3-32771-4]", "outcome": "中断", "why": "OutOfMemoryError: HIP out of memory. Tried to allocate 4.00 GiB. GPU 0 has a total capacity of 47.98 GiB of which 2.42 GiB is free. 2.44 GiB allowed; Of the allocated memory 0 bytes is allocated by PyTorch, and 0 bytes is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYT（test_interleave_rows.py:53）", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape3-32771-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_round_trip_matches_reference[dtype2-row_shape3-32771-8]", "outcome": "中断", "why": "OutOfMemoryError: HIP out of memory. Tried to allocate 4.00 GiB. GPU 0 has a total capacity of 47.98 GiB of which 2.42 GiB is free. 2.44 GiB allowed; Of the allocated memory 0 bytes is allocated by PyTorch, and 0 bytes is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYT（test_interleave_rows.py:53）", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_offsets_past_int32[False]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_offsets_past_int32[False]", "outcome": "跳过", "why": "Skipped: needs 4.1 GiB of free GPU memory", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_offsets_past_int32[True]"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "test": "test_offsets_past_int32[True]", "outcome": "跳过", "why": "Skipped: needs 4.1 GiB of free GPU memory", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "file", "file": "test/registered/kernels/ops/memory/test_interleave_rows.py", "sec": 5.6, "rss_mb": 976}

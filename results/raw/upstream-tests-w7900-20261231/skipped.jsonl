@@ -1,0 +1,13 @@
+{"at":"2026-12-31T00:20:58Z","file":"test/registered/kernels/ops/communication/test_amd_custom_allreduce_expandable_segments.py","rc":-1,"sec":0,"limit":0,"card_mb":2500,"note":"没跑完就停了：离线把它跑完了，一次 Triton 启动都没有，只测 C++ 算子"}
+{"at":"2026-12-31T00:20:58Z","file":"test/registered/kernels/ops/communication/test_amd_deterministic_custom_allreduce.py","rc":-1,"sec":0,"limit":0,"card_mb":2500,"note":"没跑完就停了：离线把它跑完了，一次 Triton 启动都没有，只测 C++ 算子"}
+{"at":"2026-12-31T00:20:58Z","file":"test/registered/kernels/ops/communication/test_quick_allreduce_bf16_range.py","rc":-1,"sec":0,"limit":0,"card_mb":2500,"note":"没跑完就停了：离线把它跑完了，一次 Triton 启动都没有，只测 C++ 算子"}
+{"at":"2026-12-31T00:20:58Z","file":"test/registered/kernels/ops/diffusion/test_qknorm_rope_out_of_place.py","rc":-1,"sec":0,"limit":0,"card_mb":2500,"note":"没跑完就停了：离线把它跑完了，一次 Triton 启动都没有，只测 C++ 算子"}
+{"at":"2026-12-31T00:20:58Z","file":"test/registered/kernels/ops/elementwise/test_hc_combine.py","rc":-1,"sec":0,"limit":0,"card_mb":2500,"note":"没跑完就停了：离线把它跑完了，一次 Triton 启动都没有，只测 C++ 算子"}
+{"at":"2026-12-31T00:20:58Z","file":"test/registered/kernels/ops/kv_canary/test_canary_info_fuzz.py","rc":-1,"sec":0,"limit":0,"card_mb":2500,"note":"没跑完就停了：离线把它跑完了，一次 Triton 启动都没有，只测 C++ 算子"}
+{"at":"2026-12-31T00:20:59Z","file":"test/registered/kernels/ops/kv_canary/test_canary_info_hand.py","rc":-1,"sec":0,"limit":0,"card_mb":2500,"note":"没跑完就停了：离线把它跑完了，一次 Triton 启动都没有，只测 C++ 算子"}
+{"at":"2026-12-31T00:20:59Z","file":"test/registered/kernels/ops/kv_canary/test_const_sync.py","rc":-1,"sec":0,"limit":0,"card_mb":2500,"note":"没跑完就停了：离线把它跑完了，一次 Triton 启动都没有，只测 C++ 算子"}
+{"at":"2026-12-31T00:20:59Z","file":"test/registered/kernels/ops/kv_canary/test_verify_fuzz.py","rc":-1,"sec":0,"limit":0,"card_mb":2500,"note":"没跑完就停了：离线把它跑完了，一次 Triton 启动都没有，只测 C++ 算子"}
+{"at":"2026-12-31T00:20:59Z","file":"test/registered/kernels/ops/kv_canary/test_write_fuzz.py","rc":-1,"sec":0,"limit":0,"card_mb":2500,"note":"没跑完就停了：离线把它跑完了，一次 Triton 启动都没有，只测 C++ 算子"}
+{"at":"2026-12-31T00:20:59Z","file":"test/registered/kernels/ops/kv_canary/test_write_hand.py","rc":-1,"sec":0,"limit":0,"card_mb":2500,"note":"没跑完就停了：离线把它跑完了，一次 Triton 启动都没有，只测 C++ 算子"}
+{"at":"2026-12-31T00:20:59Z","file":"test/registered/kernels/ops/kvcache/test_store_cache.py","rc":-1,"sec":0,"limit":0,"card_mb":2500,"note":"没跑完就停了：离线把它跑完了，一次 Triton 启动都没有，只测 C++ 算子"}
+{"at":"2026-12-31T00:20:59Z","file":"test/registered/kernels/ops/layernorm/test_rmsnorm.py","rc":-1,"sec":0,"limit":0,"card_mb":2500,"note":"没跑完就停了：离线把它跑完了，一次 Triton 启动都没有，只测 C++ 算子"}

@@ -1,0 +1,125 @@
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_dspark_markov_sample.py", "test": "TestMarkovSampleStep::test_greedy_only_variant_matches_mixed_kernel"}
+{"event": "at", "step": "编译", "launch": "2ad7306e991a13d9", "kernel": "_markov_sample_partial_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "2ad7306e991a13d9", "kernel": "_markov_sample_partial_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "2ad7306e991a13d9", "kernel": "_markov_sample_partial_kernel"}
+{"event": "at", "step": "编译", "launch": "088cd54368eb47d0", "kernel": "_markov_sample_finish_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "088cd54368eb47d0", "kernel": "_markov_sample_finish_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "088cd54368eb47d0", "kernel": "_markov_sample_finish_kernel"}
+{"event": "at", "step": "编译", "launch": "cc911f609785cc83", "kernel": "_markov_sample_partial_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "cc911f609785cc83", "kernel": "_markov_sample_partial_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "cc911f609785cc83", "kernel": "_markov_sample_partial_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_dspark_markov_sample.py", "test": "TestMarkovSampleStep::test_greedy_only_variant_matches_mixed_kernel", "outcome": "跑完", "why": null, "calls": 4, "new": 3, "launches": ["2ad7306e991a13d9", "088cd54368eb47d0", "cc911f609785cc83"], "tried": [], "sec": 1.7}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_dspark_markov_sample.py", "test": "TestMarkovSampleStep::test_greedy_tie_across_blocks_takes_the_lower_index"}
+{"event": "at", "step": "编译", "launch": "9f59f5b365e3fb0b", "kernel": "_markov_sample_partial_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "9f59f5b365e3fb0b", "kernel": "_markov_sample_partial_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "9f59f5b365e3fb0b", "kernel": "_markov_sample_partial_kernel"}
+{"event": "at", "step": "编译", "launch": "a8008010bb050839", "kernel": "_markov_sample_finish_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "a8008010bb050839", "kernel": "_markov_sample_finish_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "a8008010bb050839", "kernel": "_markov_sample_finish_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_dspark_markov_sample.py", "test": "TestMarkovSampleStep::test_greedy_tie_across_blocks_takes_the_lower_index", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["9f59f5b365e3fb0b", "a8008010bb050839"], "tried": [], "sec": 0.5}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_dspark_markov_sample.py", "test": "TestMarkovSampleStep::test_kept_sharded_logits_match_full_vocab"}
+{"event": "at", "step": "编译", "launch": "cec83767df9e7f2c", "kernel": "_markov_sample_partial_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "cec83767df9e7f2c", "kernel": "_markov_sample_partial_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "cec83767df9e7f2c", "kernel": "_markov_sample_partial_kernel"}
+{"event": "at", "step": "编译", "launch": "1975a46f66d0fd31", "kernel": "_markov_sample_finish_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "1975a46f66d0fd31", "kernel": "_markov_sample_finish_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "1975a46f66d0fd31", "kernel": "_markov_sample_finish_kernel"}
+{"event": "at", "step": "编译", "launch": "8c789a0ed7e0ff51", "kernel": "_markov_sample_partial_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "8c789a0ed7e0ff51", "kernel": "_markov_sample_partial_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "8c789a0ed7e0ff51", "kernel": "_markov_sample_partial_kernel"}
+{"event": "at", "step": "编译", "launch": "faf42a79fe7a2d53", "kernel": "_markov_sample_partial_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "faf42a79fe7a2d53", "kernel": "_markov_sample_partial_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "faf42a79fe7a2d53", "kernel": "_markov_sample_partial_kernel"}
+{"event": "at", "step": "编译", "launch": "f64261f67ca7e468", "kernel": "_markov_sample_partial_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "f64261f67ca7e468", "kernel": "_markov_sample_partial_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "f64261f67ca7e468", "kernel": "_markov_sample_partial_kernel"}
+{"event": "at", "step": "编译", "launch": "b1e335f3a04b6998", "kernel": "_markov_sample_partial_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "b1e335f3a04b6998", "kernel": "_markov_sample_partial_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "b1e335f3a04b6998", "kernel": "_markov_sample_partial_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_dspark_markov_sample.py", "test": "TestMarkovSampleStep::test_kept_sharded_logits_match_full_vocab", "outcome": "跑完", "why": null, "calls": 20, "new": 6, "launches": ["cec83767df9e7f2c", "1975a46f66d0fd31", "8c789a0ed7e0ff51", "faf42a79fe7a2d53", "f64261f67ca7e468", "b1e335f3a04b6998"], "tried": [], "sec": 0.7}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_dspark_markov_sample.py", "test": "TestMarkovSampleStep::test_noise_changes_with_offset_row_and_step"}
+{"event": "at", "step": "编译", "launch": "36da689dad8aef04", "kernel": "_markov_sample_partial_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "36da689dad8aef04", "kernel": "_markov_sample_partial_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "36da689dad8aef04", "kernel": "_markov_sample_partial_kernel"}
+{"event": "at", "step": "编译", "launch": "100ad3424146e7c8", "kernel": "_markov_sample_finish_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "100ad3424146e7c8", "kernel": "_markov_sample_finish_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "100ad3424146e7c8", "kernel": "_markov_sample_finish_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_dspark_markov_sample.py", "test": "TestMarkovSampleStep::test_noise_changes_with_offset_row_and_step", "outcome": "跑完", "why": null, "calls": 6, "new": 2, "launches": ["36da689dad8aef04", "100ad3424146e7c8"], "tried": [], "sec": 0.6}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_dspark_markov_sample.py", "test": "TestMarkovSampleStep::test_resolve_draft_params_by_slot_cuda_dispatch"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_dspark_markov_sample.py", "test": "TestMarkovSampleStep::test_resolve_draft_params_by_slot_cuda_dispatch", "outcome": "中断", "why": "Exception: retry() exceed maximum number of retries.（common.py:457）", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 5.2}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_dspark_markov_sample.py", "test": "TestMarkovSampleStep::test_resolve_draft_params_by_slot_triton_matches_torch"}
+{"event": "at", "step": "编译", "launch": "f2601d9e7d095062", "kernel": "_resolve_draft_params_by_slot_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "f2601d9e7d095062", "kernel": "_resolve_draft_params_by_slot_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "f2601d9e7d095062", "kernel": "_resolve_draft_params_by_slot_kernel"}
+{"event": "at", "step": "编译", "launch": "f593a2f9095abd1e", "kernel": "_resolve_draft_params_by_slot_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "f593a2f9095abd1e", "kernel": "_resolve_draft_params_by_slot_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "f593a2f9095abd1e", "kernel": "_resolve_draft_params_by_slot_kernel"}
+{"event": "at", "step": "编译", "launch": "2c9a72c4493a23db", "kernel": "_resolve_draft_params_by_slot_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "2c9a72c4493a23db", "kernel": "_resolve_draft_params_by_slot_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "2c9a72c4493a23db", "kernel": "_resolve_draft_params_by_slot_kernel"}
+{"event": "at", "step": "编译", "launch": "daa7748529cdc416", "kernel": "_resolve_draft_params_by_slot_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "daa7748529cdc416", "kernel": "_resolve_draft_params_by_slot_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "daa7748529cdc416", "kernel": "_resolve_draft_params_by_slot_kernel"}
+{"event": "at", "step": "编译", "launch": "eb63cbfeaac177e5", "kernel": "_resolve_draft_params_by_slot_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "eb63cbfeaac177e5", "kernel": "_resolve_draft_params_by_slot_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "eb63cbfeaac177e5", "kernel": "_resolve_draft_params_by_slot_kernel"}
+{"event": "at", "step": "编译", "launch": "6816ddb75a6418b9", "kernel": "_resolve_draft_params_by_slot_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "6816ddb75a6418b9", "kernel": "_resolve_draft_params_by_slot_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "6816ddb75a6418b9", "kernel": "_resolve_draft_params_by_slot_kernel"}
+{"event": "at", "step": "编译", "launch": "44023534ccd98b7c", "kernel": "_resolve_draft_params_by_slot_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "44023534ccd98b7c", "kernel": "_resolve_draft_params_by_slot_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "44023534ccd98b7c", "kernel": "_resolve_draft_params_by_slot_kernel"}
+{"event": "at", "step": "编译", "launch": "4a3b947b38f8e4ab", "kernel": "_resolve_draft_params_by_slot_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "4a3b947b38f8e4ab", "kernel": "_resolve_draft_params_by_slot_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "4a3b947b38f8e4ab", "kernel": "_resolve_draft_params_by_slot_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_dspark_markov_sample.py", "test": "TestMarkovSampleStep::test_resolve_draft_params_by_slot_triton_matches_torch", "outcome": "跑完", "why": null, "calls": 13, "new": 8, "launches": ["f2601d9e7d095062", "f593a2f9095abd1e", "2c9a72c4493a23db", "daa7748529cdc416", "eb63cbfeaac177e5", "6816ddb75a6418b9", "44023534ccd98b7c", "4a3b947b38f8e4ab"], "tried": [], "sec": 0.8}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_dspark_markov_sample.py", "test": "TestMarkovSampleStep::test_sampling_follows_tempered_softmax"}
+{"event": "at", "step": "编译", "launch": "483cab058d9df7d2", "kernel": "_markov_sample_partial_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "483cab058d9df7d2", "kernel": "_markov_sample_partial_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "483cab058d9df7d2", "kernel": "_markov_sample_partial_kernel"}
+{"event": "at", "step": "编译", "launch": "59a40cc591ad26ed", "kernel": "_markov_sample_finish_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "59a40cc591ad26ed", "kernel": "_markov_sample_finish_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "59a40cc591ad26ed", "kernel": "_markov_sample_finish_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_dspark_markov_sample.py", "test": "TestMarkovSampleStep::test_sampling_follows_tempered_softmax", "outcome": "跑完", "why": null, "calls": 6, "new": 2, "launches": ["483cab058d9df7d2", "59a40cc591ad26ed"], "tried": [], "sec": 0.5}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_dspark_markov_sample.py", "test": "TestMarkovSampleStep::test_sharded_vocab_matches_full_vocab"}
+{"event": "at", "step": "编译", "launch": "b9a83fea4130efeb", "kernel": "_markov_sample_finish_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "b9a83fea4130efeb", "kernel": "_markov_sample_finish_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "b9a83fea4130efeb", "kernel": "_markov_sample_finish_kernel"}
+{"event": "at", "step": "编译", "launch": "ff790504bc00ec06", "kernel": "_markov_sample_partial_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "ff790504bc00ec06", "kernel": "_markov_sample_partial_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "ff790504bc00ec06", "kernel": "_markov_sample_partial_kernel"}
+{"event": "at", "step": "编译", "launch": "ec4264f14fce9337", "kernel": "_markov_sample_partial_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "ec4264f14fce9337", "kernel": "_markov_sample_partial_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "ec4264f14fce9337", "kernel": "_markov_sample_partial_kernel"}
+{"event": "at", "step": "编译", "launch": "56b1608a28d15f47", "kernel": "_markov_sample_finish_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "56b1608a28d15f47", "kernel": "_markov_sample_finish_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "56b1608a28d15f47", "kernel": "_markov_sample_finish_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_dspark_markov_sample.py", "test": "TestMarkovSampleStep::test_sharded_vocab_matches_full_vocab", "outcome": "跑完", "why": null, "calls": 14, "new": 4, "launches": ["9f59f5b365e3fb0b", "1975a46f66d0fd31", "b9a83fea4130efeb", "ff790504bc00ec06", "ec4264f14fce9337", "56b1608a28d15f47"], "tried": [], "sec": 0.6}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_dspark_markov_sample.py", "test": "TestMarkovSampleStep::test_special_values_follow_argmax"}
+{"event": "at", "step": "编译", "launch": "2bb293d32924b7f0", "kernel": "_markov_sample_partial_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "2bb293d32924b7f0", "kernel": "_markov_sample_partial_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "2bb293d32924b7f0", "kernel": "_markov_sample_partial_kernel"}
+{"event": "at", "step": "编译", "launch": "8ed21c5b5a463a21", "kernel": "_markov_sample_finish_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "8ed21c5b5a463a21", "kernel": "_markov_sample_finish_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "8ed21c5b5a463a21", "kernel": "_markov_sample_finish_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_dspark_markov_sample.py", "test": "TestMarkovSampleStep::test_special_values_follow_argmax", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["2bb293d32924b7f0", "8ed21c5b5a463a21"], "tried": [], "sec": 0.3}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_dspark_markov_sample.py", "test": "TestMarkovSampleStep::test_strided_rows_match_contiguous"}
+{"event": "at", "step": "编译", "launch": "f6cd64ab3ef1e3fa", "kernel": "_markov_sample_partial_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "f6cd64ab3ef1e3fa", "kernel": "_markov_sample_partial_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "f6cd64ab3ef1e3fa", "kernel": "_markov_sample_partial_kernel"}
+{"event": "at", "step": "编译", "launch": "28456c6220896c07", "kernel": "_markov_sample_finish_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "28456c6220896c07", "kernel": "_markov_sample_finish_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "28456c6220896c07", "kernel": "_markov_sample_finish_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_dspark_markov_sample.py", "test": "TestMarkovSampleStep::test_strided_rows_match_contiguous", "outcome": "跑完", "why": null, "calls": 4, "new": 2, "launches": ["f6cd64ab3ef1e3fa", "28456c6220896c07"], "tried": [], "sec": 0.3}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_dspark_markov_sample.py", "test": "TestMarkovSampleStep::test_triton_matches_torch_reference"}
+{"event": "at", "step": "编译", "launch": "562db53640e8b0b6", "kernel": "_markov_sample_partial_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "562db53640e8b0b6", "kernel": "_markov_sample_partial_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "562db53640e8b0b6", "kernel": "_markov_sample_partial_kernel"}
+{"event": "at", "step": "编译", "launch": "d4f6adcc64ea8351", "kernel": "_markov_sample_partial_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "d4f6adcc64ea8351", "kernel": "_markov_sample_partial_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "d4f6adcc64ea8351", "kernel": "_markov_sample_partial_kernel"}
+{"event": "at", "step": "编译", "launch": "93d47d86dabb1495", "kernel": "_markov_sample_partial_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "93d47d86dabb1495", "kernel": "_markov_sample_partial_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "93d47d86dabb1495", "kernel": "_markov_sample_partial_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_dspark_markov_sample.py", "test": "TestMarkovSampleStep::test_triton_matches_torch_reference", "outcome": "跑完", "why": null, "calls": 6, "new": 3, "launches": ["562db53640e8b0b6", "088cd54368eb47d0", "d4f6adcc64ea8351", "93d47d86dabb1495"], "tried": [], "sec": 1.0}
+{"event": "file", "file": "test/registered/kernels/ops/speculative/test_dspark_markov_sample.py", "sec": 20.2, "rss_mb": 1875}

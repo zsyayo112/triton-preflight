@@ -1,0 +1,102 @@
+F23-pre 没跑完的，只旧的有 /moe/test_gluon_moe_gfx950.py::TestGluonMoeGfx950::test_family_matches_reference | 入口自己报错，没走到启动：Timeout: 用例超时：用满 120 秒 CPU（__main__.py:79，raise Timeout(f'用例超时：用满 {self.cfg['test_sec']} 秒 CPU')）
+F23-pre 没跑完的，只旧的有 luon_moe_gfx950.py::TestGluonMoeGfx950::test_tp8_m32768_raw_partials_beyond_2gib | 用例没跑完：内存超过 # MB
+F23-pre 没跑完的，只旧的有 parse_decode.py::test_gluon_decode_hands_o_proj_the_separate_quant_bytes[fp8-16] | 用例没跑完：ModuleNotFoundError: No module named 'aiter.ops.triton.gemm'（quark_w4a4_mxfp4.py:168）
+F23-pre 没跑完的，只旧的有 parse_decode.py::test_gluon_decode_hands_o_proj_the_separate_quant_bytes[fp8-32] | 入口自己报错，没走到启动：SystemExit: [aiter] build [module_quant] under aiter/jit/build/module_quant/build failed !!!!!!（aiter/jit/core.py:628，raise SystemExit(f'[aiter] build [{md_name}] under {opbd_dir} failed 
+F23-pre 没跑完的，只旧的有 parse_decode.py::test_gluon_decode_hands_o_proj_the_separate_quant_bytes[fp8-64] | 入口自己报错，没走到启动：SystemExit: [aiter] build [module_quant] under aiter/jit/build/module_quant/build failed !!!!!!（aiter/jit/core.py:628，raise SystemExit(f'[aiter] build [{md_name}] under {opbd_dir} failed 
+F23-pre 没跑完的，只旧的有 arse_decode.py::test_gluon_decode_hands_o_proj_the_separate_quant_bytes[fp8-128] | 用例没跑完：ModuleNotFoundError: No module named 'aiter.jit.module_quant'（<frozen importlib._bootstrap>:1324）
+F23-pre 没跑完的，只旧的有 arse_decode.py::test_gluon_decode_hands_o_proj_the_separate_quant_bytes[fp8-512] | 入口自己报错，没走到启动：SystemExit: [aiter] build [module_quant] under aiter/jit/build/module_quant/build failed !!!!!!（aiter/jit/core.py:628，raise SystemExit(f'[aiter] build [{md_name}] under {opbd_dir} failed 
+F23-pre 没跑完的，只旧的有 de.py::test_gluon_decode_hands_o_proj_the_separate_quant_bytes[fp8_per_token-32] | 入口自己报错，没走到启动：SystemExit: [aiter] build [module_quant] under aiter/jit/build/module_quant/build failed !!!!!!（aiter/jit/core.py:628，raise SystemExit(f'[aiter] build [{md_name}] under {opbd_dir} failed 
+F23-pre 没跑完的，只旧的有 de.py::test_gluon_decode_hands_o_proj_the_separate_quant_bytes[fp8_per_token-64] | 入口自己报错，没走到启动：SystemExit: [aiter] build [module_quant] under aiter/jit/build/module_quant/build failed !!!!!!（aiter/jit/core.py:628，raise SystemExit(f'[aiter] build [{md_name}] under {opbd_dir} failed 
+F23-pre 没跑完的，只旧的有 e.py::test_gluon_decode_hands_o_proj_the_separate_quant_bytes[fp8_per_token-128] | 入口自己报错，没走到启动：SystemExit: [aiter] build [module_quant] under aiter/jit/build/module_quant/build failed !!!!!!（aiter/jit/core.py:628，raise SystemExit(f'[aiter] build [{md_name}] under {opbd_dir} failed 
+F23-pre 没跑完的，只旧的有 e.py::test_gluon_decode_hands_o_proj_the_separate_quant_bytes[fp8_per_token-512] | 入口自己报错，没走到启动：SystemExit: [aiter] build [module_quant] under aiter/jit/build/module_quant/build failed !!!!!!（aiter/jit/core.py:628，raise SystemExit(f'[aiter] build [{md_name}] under {opbd_dir} failed 
+F23-pre 没跑完的，只新的有 /moe/test_gluon_moe_gfx950.py::TestGluonMoeGfx950::test_family_matches_reference | 用例没跑完：内存超过 # MB
+F23-pre 没跑完的，只新的有 luon_moe_gfx950.py::TestGluonMoeGfx950::test_tp8_m32768_raw_partials_beyond_2gib | 用例没跑完：RuntimeError: [enforce fail at alloc_cpu.cpp:127] err == 0. DefaultCPUAllocator: can't allocate memory: you tried to allocate 17179869184 bytes. Error code 12 (Cannot allocate memory)（shadow.py:
+F23-pre 没跑完的，只新的有 parse_decode.py::test_gluon_decode_hands_o_proj_the_separate_quant_bytes[fp8-32] | 用例没跑完：缺 aiter，请装和目标机器一样的那一份（test_minimax_nvfp4_sparse_decode.py:123 要用 aiter.get_hip_quant）
+F23-pre 没跑完的，只新的有 parse_decode.py::test_gluon_decode_hands_o_proj_the_separate_quant_bytes[fp8-64] | 用例没跑完：缺 aiter，请装和目标机器一样的那一份（test_minimax_nvfp4_sparse_decode.py:123 要用 aiter.get_hip_quant）
+F23-pre 没跑完的，只新的有 arse_decode.py::test_gluon_decode_hands_o_proj_the_separate_quant_bytes[fp8-128] | 用例没跑完：缺 aiter，请装和目标机器一样的那一份（test_minimax_nvfp4_sparse_decode.py:123 要用 aiter.get_hip_quant）
+F23-pre 没跑完的，只新的有 arse_decode.py::test_gluon_decode_hands_o_proj_the_separate_quant_bytes[fp8-512] | 用例没跑完：缺 aiter，请装和目标机器一样的那一份（test_minimax_nvfp4_sparse_decode.py:123 要用 aiter.get_hip_quant）
+F23-pre 没跑完的，只新的有 de.py::test_gluon_decode_hands_o_proj_the_separate_quant_bytes[fp8_per_token-32] | 用例没跑完：缺 aiter，请装和目标机器一样的那一份（test_minimax_nvfp4_sparse_decode.py:127 要用 aiter.per_token_quant_hip）
+F23-pre 没跑完的，只新的有 de.py::test_gluon_decode_hands_o_proj_the_separate_quant_bytes[fp8_per_token-64] | 用例没跑完：缺 aiter，请装和目标机器一样的那一份（test_minimax_nvfp4_sparse_decode.py:127 要用 aiter.per_token_quant_hip）
+F23-pre 没跑完的，只新的有 e.py::test_gluon_decode_hands_o_proj_the_separate_quant_bytes[fp8_per_token-128] | 用例没跑完：缺 aiter，请装和目标机器一样的那一份（test_minimax_nvfp4_sparse_decode.py:127 要用 aiter.per_token_quant_hip）
+F23-pre 没跑完的，只新的有 e.py::test_gluon_decode_hands_o_proj_the_separate_quant_bytes[fp8_per_token-512] | 用例没跑完：缺 aiter，请装和目标机器一样的那一份（test_minimax_nvfp4_sparse_decode.py:127 要用 aiter.per_token_quant_hip）
+F23-post 没跑完的，只旧的有 /moe/test_gluon_moe_gfx950.py::TestGluonMoeGfx950::test_family_matches_reference | 入口自己报错，没走到启动：Timeout: 用例超时：用满 120 秒 CPU（__main__.py:79，raise Timeout(f'用例超时：用满 {self.cfg['test_sec']} 秒 CPU')）
+F23-post 没跑完的，只旧的有 luon_moe_gfx950.py::TestGluonMoeGfx950::test_tp8_m32768_raw_partials_beyond_2gib | 用例没跑完：内存超过 # MB
+F23-post 没跑完的，只旧的有 parse_decode.py::test_gluon_decode_hands_o_proj_the_separate_quant_bytes[fp8-16] | 用例没跑完：ModuleNotFoundError: No module named 'aiter.ops.triton.gemm'（quark_w4a4_mxfp4.py:168）
+F23-post 没跑完的，只旧的有 parse_decode.py::test_gluon_decode_hands_o_proj_the_separate_quant_bytes[fp8-32] | 用例没跑完：ModuleNotFoundError: No module named 'aiter.jit.module_quant'（<frozen importlib._bootstrap>:1324）
+F23-post 没跑完的，只旧的有 parse_decode.py::test_gluon_decode_hands_o_proj_the_separate_quant_bytes[fp8-64] | 入口自己报错，没走到启动：SystemExit: [aiter] build [module_quant] under aiter/jit/build/module_quant/build failed !!!!!!（aiter/jit/core.py:628，raise SystemExit(f'[aiter] build [{md_name}] under {opbd_dir} failed 
+F23-post 没跑完的，只旧的有 arse_decode.py::test_gluon_decode_hands_o_proj_the_separate_quant_bytes[fp8-128] | 入口自己报错，没走到启动：SystemExit: [aiter] build [module_quant] under aiter/jit/build/module_quant/build failed !!!!!!（aiter/jit/core.py:628，raise SystemExit(f'[aiter] build [{md_name}] under {opbd_dir} failed 
+F23-post 没跑完的，只旧的有 arse_decode.py::test_gluon_decode_hands_o_proj_the_separate_quant_bytes[fp8-512] | 入口自己报错，没走到启动：SystemExit: [aiter] build [module_quant] under aiter/jit/build/module_quant/build failed !!!!!!（aiter/jit/core.py:628，raise SystemExit(f'[aiter] build [{md_name}] under {opbd_dir} failed 
+F23-post 没跑完的，只旧的有 de.py::test_gluon_decode_hands_o_proj_the_separate_quant_bytes[fp8_per_token-32] | 入口自己报错，没走到启动：SystemExit: [aiter] build [module_quant] under aiter/jit/build/module_quant/build failed !!!!!!（aiter/jit/core.py:628，raise SystemExit(f'[aiter] build [{md_name}] under {opbd_dir} failed 
+F23-post 没跑完的，只旧的有 de.py::test_gluon_decode_hands_o_proj_the_separate_quant_bytes[fp8_per_token-64] | 入口自己报错，没走到启动：SystemExit: [aiter] build [module_quant] under aiter/jit/build/module_quant/build failed !!!!!!（aiter/jit/core.py:628，raise SystemExit(f'[aiter] build [{md_name}] under {opbd_dir} failed 
+F23-post 没跑完的，只旧的有 e.py::test_gluon_decode_hands_o_proj_the_separate_quant_bytes[fp8_per_token-128] | 入口自己报错，没走到启动：SystemExit: [aiter] build [module_quant] under aiter/jit/build/module_quant/build failed !!!!!!（aiter/jit/core.py:628，raise SystemExit(f'[aiter] build [{md_name}] under {opbd_dir} failed 
+F23-post 没跑完的，只旧的有 e.py::test_gluon_decode_hands_o_proj_the_separate_quant_bytes[fp8_per_token-512] | 入口自己报错，没走到启动：SystemExit: [aiter] build [module_quant] under aiter/jit/build/module_quant/build failed !!!!!!（aiter/jit/core.py:628，raise SystemExit(f'[aiter] build [{md_name}] under {opbd_dir} failed 
+F23-post 没跑完的，只新的有 /moe/test_gluon_moe_gfx950.py::TestGluonMoeGfx950::test_family_matches_reference | 用例没跑完：内存超过 # MB
+F23-post 没跑完的，只新的有 luon_moe_gfx950.py::TestGluonMoeGfx950::test_tp8_m32768_raw_partials_beyond_2gib | 用例没跑完：RuntimeError: [enforce fail at alloc_cpu.cpp:127] err == 0. DefaultCPUAllocator: can't allocate memory: you tried to allocate 17179869184 bytes. Error code 12 (Cannot allocate memory)（shadow.py:
+F23-post 没跑完的，只新的有 parse_decode.py::test_gluon_decode_hands_o_proj_the_separate_quant_bytes[fp8-32] | 用例没跑完：缺 aiter，请装和目标机器一样的那一份（test_minimax_nvfp4_sparse_decode.py:123 要用 aiter.get_hip_quant）
+F23-post 没跑完的，只新的有 parse_decode.py::test_gluon_decode_hands_o_proj_the_separate_quant_bytes[fp8-64] | 用例没跑完：缺 aiter，请装和目标机器一样的那一份（test_minimax_nvfp4_sparse_decode.py:123 要用 aiter.get_hip_quant）
+F23-post 没跑完的，只新的有 arse_decode.py::test_gluon_decode_hands_o_proj_the_separate_quant_bytes[fp8-128] | 用例没跑完：缺 aiter，请装和目标机器一样的那一份（test_minimax_nvfp4_sparse_decode.py:123 要用 aiter.get_hip_quant）
+F23-post 没跑完的，只新的有 arse_decode.py::test_gluon_decode_hands_o_proj_the_separate_quant_bytes[fp8-512] | 用例没跑完：缺 aiter，请装和目标机器一样的那一份（test_minimax_nvfp4_sparse_decode.py:123 要用 aiter.get_hip_quant）
+F23-post 没跑完的，只新的有 de.py::test_gluon_decode_hands_o_proj_the_separate_quant_bytes[fp8_per_token-32] | 用例没跑完：缺 aiter，请装和目标机器一样的那一份（test_minimax_nvfp4_sparse_decode.py:127 要用 aiter.per_token_quant_hip）
+F23-post 没跑完的，只新的有 de.py::test_gluon_decode_hands_o_proj_the_separate_quant_bytes[fp8_per_token-64] | 用例没跑完：缺 aiter，请装和目标机器一样的那一份（test_minimax_nvfp4_sparse_decode.py:127 要用 aiter.per_token_quant_hip）
+F23-post 没跑完的，只新的有 e.py::test_gluon_decode_hands_o_proj_the_separate_quant_bytes[fp8_per_token-128] | 用例没跑完：缺 aiter，请装和目标机器一样的那一份（test_minimax_nvfp4_sparse_decode.py:127 要用 aiter.per_token_quant_hip）
+F23-post 没跑完的，只新的有 e.py::test_gluon_decode_hands_o_proj_the_separate_quant_bytes[fp8_per_token-512] | 用例没跑完：缺 aiter，请装和目标机器一样的那一份（test_minimax_nvfp4_sparse_decode.py:127 要用 aiter.per_token_quant_hip）
+F17-post 新的多了 store_cache_4d_kernel 起得来 0 em_cache/test_store_cache_4d.py::TestStoreCache4DThroughSetKVBuffer::test_integration_ps64
+F17-post 新的多了 store_cache_4d_kernel 起得来 0 mem_cache/test_store_cache_4d.py::TestStoreCache4DThroughSetKVBuffer::test_integration_ps1
+F17-post 没跑完的，只旧的有 test_store_cache_4d.py::TestStoreCache4DThroughSetKVBuffer::test_integration_ps1 | 用例没跑完：ModuleNotFoundError: No module named 'aiter.ops.triton.gemm'（quark_w4a4_mxfp4.py:32）
+F17-post 没跑完的，只旧的有 est_store_cache_4d.py::TestStoreCache4DThroughSetKVBuffer::test_integration_ps64 | 用例没跑完：ModuleNotFoundError: No module named 'aiter.ops.triton.gemm'（quark_w4a4_mxfp4.py:32）
+F17-post 退出码 2 → 0 0
+{'段': 52, '旧启动': 1851, '新启动': 1853, '两边都有': 1851, '字节一样': 1851, '结论一样': 1851, '旧没跑完': 24, '新没跑完': 20, '新的多了': 2, '退出码变了': 1}
+
+F32-pre 标签变了 _per_token_group_quant_fp8_hopper_moe_mn_major 起不来·编译 会跳过 → 没标 CompilationError: at 1:0:
+F32-pre 标签变了 _per_token_group_quant_fp8_hopper_moe_mn_major 起不来·编译 会跳过 → 没标 CompilationError: at 1:0:
+F32-pre 没跑完的，只旧的有 faults/cases/F32.py::test_hopper_moe[bf16] | 用例没跑完：RuntimeError: 这一档编译不过（shadow.py:254）
+F32-pre 没跑完的，只旧的有 faults/cases/F32.py::test_hopper_moe[fp32] | 用例没跑完：RuntimeError: 这一档编译不过（shadow.py:254）
+F32-pre 没跑完的，只新的有 F32.py::test_hopper_moe[bf16] | 用例没跑完：RuntimeError: 这一档编译不过（shadow.py:247）
+F32-pre 没跑完的，只新的有 F32.py::test_hopper_moe[fp32] | 用例没跑完：RuntimeError: 这一档编译不过（shadow.py:247）
+F29-pre 没跑完的，只旧的有 faults/cases/F29.py::test_gpt_oss[8192] | 用例没跑完：AssertionError: （opt_flags.py:218）
+F29-pre 没跑完的，只新的有 F29.py::test_gpt_oss[8192] | 入口自己报错，没走到启动：AssertionError: （triton_kernels/matmul_ogs_details/opt_flags.py:218，assert num_stages >= 1）
+{'段': 27, '旧启动': 607, '新启动': 607, '两边都有': 607, '字节一样': 607, '结论一样': 607, '旧没跑完': 3, '新没跑完': 3, '标签变了': 2}
+
+F23-pre 没跑完的，只旧的有 /moe/test_gluon_moe_gfx950.py::TestGluonMoeGfx950::test_family_matches_reference | 用例没跑完：Timeout: 用例超时：用满 120 秒 CPU（worker.py:79）
+F23-pre 没跑完的，只旧的有 luon_moe_gfx950.py::TestGluonMoeGfx950::test_tp8_m32768_raw_partials_beyond_2gib | 用例没跑完：内存超过 # MB
+F23-pre 没跑完的，只旧的有 parse_decode.py::test_gluon_decode_hands_o_proj_the_separate_quant_bytes[fp8-16] | 用例没跑完：ModuleNotFoundError: No module named 'aiter.ops.triton.gemm'（quark_w4a4_mxfp4.py:168）
+F23-pre 没跑完的，只旧的有 parse_decode.py::test_gluon_decode_hands_o_proj_the_separate_quant_bytes[fp8-32] | 用例没跑完：SystemExit: [aiter] build [module_quant] under aiter/jit/build/module_quant/build failed !!!!!!（core.py:628）
+F23-pre 没跑完的，只旧的有 parse_decode.py::test_gluon_decode_hands_o_proj_the_separate_quant_bytes[fp8-64] | 用例没跑完：SystemExit: [aiter] build [module_quant] under aiter/jit/build/module_quant/build failed !!!!!!（core.py:628）
+F23-pre 没跑完的，只旧的有 arse_decode.py::test_gluon_decode_hands_o_proj_the_separate_quant_bytes[fp8-128] | 用例没跑完：SystemExit: [aiter] build [module_quant] under aiter/jit/build/module_quant/build failed !!!!!!（core.py:628）
+F23-pre 没跑完的，只旧的有 arse_decode.py::test_gluon_decode_hands_o_proj_the_separate_quant_bytes[fp8-512] | 用例没跑完：SystemExit: [aiter] build [module_quant] under aiter/jit/build/module_quant/build failed !!!!!!（core.py:628）
+F23-pre 没跑完的，只旧的有 de.py::test_gluon_decode_hands_o_proj_the_separate_quant_bytes[fp8_per_token-32] | 用例没跑完：SystemExit: [aiter] build [module_quant] under aiter/jit/build/module_quant/build failed !!!!!!（core.py:628）
+F23-pre 没跑完的，只旧的有 de.py::test_gluon_decode_hands_o_proj_the_separate_quant_bytes[fp8_per_token-64] | 用例没跑完：SystemExit: [aiter] build [module_quant] under aiter/jit/build/module_quant/build failed !!!!!!（core.py:628）
+F23-pre 没跑完的，只旧的有 e.py::test_gluon_decode_hands_o_proj_the_separate_quant_bytes[fp8_per_token-128] | 用例没跑完：SystemExit: [aiter] build [module_quant] under aiter/jit/build/module_quant/build failed !!!!!!（core.py:628）
+F23-pre 没跑完的，只旧的有 e.py::test_gluon_decode_hands_o_proj_the_separate_quant_bytes[fp8_per_token-512] | 用例没跑完：SystemExit: [aiter] build [module_quant] under aiter/jit/build/module_quant/build failed !!!!!!（core.py:628）
+F23-pre 没跑完的，只新的有 /moe/test_gluon_moe_gfx950.py::TestGluonMoeGfx950::test_family_matches_reference | 用例没跑完：内存超过 # MB
+F23-pre 没跑完的，只新的有 luon_moe_gfx950.py::TestGluonMoeGfx950::test_tp8_m32768_raw_partials_beyond_2gib | 用例没跑完：RuntimeError: [enforce fail at alloc_cpu.cpp:127] err == 0. DefaultCPUAllocator: can't allocate memory: you tried to allocate 17179869184 bytes. Error code 12 (Cannot allocate memory)（shadow.py:
+F23-pre 没跑完的，只新的有 parse_decode.py::test_gluon_decode_hands_o_proj_the_separate_quant_bytes[fp8-32] | 用例没跑完：缺 aiter，请装和目标机器一样的那一份（test_minimax_nvfp4_sparse_decode.py:123 要用 aiter.get_hip_quant）
+F23-pre 没跑完的，只新的有 parse_decode.py::test_gluon_decode_hands_o_proj_the_separate_quant_bytes[fp8-64] | 用例没跑完：缺 aiter，请装和目标机器一样的那一份（test_minimax_nvfp4_sparse_decode.py:123 要用 aiter.get_hip_quant）
+F23-pre 没跑完的，只新的有 arse_decode.py::test_gluon_decode_hands_o_proj_the_separate_quant_bytes[fp8-128] | 用例没跑完：缺 aiter，请装和目标机器一样的那一份（test_minimax_nvfp4_sparse_decode.py:123 要用 aiter.get_hip_quant）
+F23-pre 没跑完的，只新的有 arse_decode.py::test_gluon_decode_hands_o_proj_the_separate_quant_bytes[fp8-512] | 用例没跑完：缺 aiter，请装和目标机器一样的那一份（test_minimax_nvfp4_sparse_decode.py:123 要用 aiter.get_hip_quant）
+F23-pre 没跑完的，只新的有 de.py::test_gluon_decode_hands_o_proj_the_separate_quant_bytes[fp8_per_token-32] | 用例没跑完：缺 aiter，请装和目标机器一样的那一份（test_minimax_nvfp4_sparse_decode.py:127 要用 aiter.per_token_quant_hip）
+F23-pre 没跑完的，只新的有 de.py::test_gluon_decode_hands_o_proj_the_separate_quant_bytes[fp8_per_token-64] | 用例没跑完：缺 aiter，请装和目标机器一样的那一份（test_minimax_nvfp4_sparse_decode.py:127 要用 aiter.per_token_quant_hip）
+F23-pre 没跑完的，只新的有 e.py::test_gluon_decode_hands_o_proj_the_separate_quant_bytes[fp8_per_token-128] | 用例没跑完：缺 aiter，请装和目标机器一样的那一份（test_minimax_nvfp4_sparse_decode.py:127 要用 aiter.per_token_quant_hip）
+F23-pre 没跑完的，只新的有 e.py::test_gluon_decode_hands_o_proj_the_separate_quant_bytes[fp8_per_token-512] | 用例没跑完：缺 aiter，请装和目标机器一样的那一份（test_minimax_nvfp4_sparse_decode.py:127 要用 aiter.per_token_quant_hip）
+F23-post 没跑完的，只旧的有 /moe/test_gluon_moe_gfx950.py::TestGluonMoeGfx950::test_family_matches_reference | 用例没跑完：Timeout: 用例超时：用满 120 秒 CPU（worker.py:79）
+F23-post 没跑完的，只旧的有 luon_moe_gfx950.py::TestGluonMoeGfx950::test_tp8_m32768_raw_partials_beyond_2gib | 用例没跑完：内存超过 # MB
+F23-post 没跑完的，只旧的有 parse_decode.py::test_gluon_decode_hands_o_proj_the_separate_quant_bytes[fp8-16] | 用例没跑完：ModuleNotFoundError: No module named 'aiter.ops.triton.gemm'（quark_w4a4_mxfp4.py:168）
+F23-post 没跑完的，只旧的有 parse_decode.py::test_gluon_decode_hands_o_proj_the_separate_quant_bytes[fp8-32] | 用例没跑完：SystemExit: [aiter] build [module_quant] under aiter/jit/build/module_quant/build failed !!!!!!（core.py:628）
+F23-post 没跑完的，只旧的有 parse_decode.py::test_gluon_decode_hands_o_proj_the_separate_quant_bytes[fp8-64] | 用例没跑完：SystemExit: [aiter] build [module_quant] under aiter/jit/build/module_quant/build failed !!!!!!（core.py:628）
+F23-post 没跑完的，只旧的有 arse_decode.py::test_gluon_decode_hands_o_proj_the_separate_quant_bytes[fp8-128] | 用例没跑完：SystemExit: [aiter] build [module_quant] under aiter/jit/build/module_quant/build failed !!!!!!（core.py:628）
+F23-post 没跑完的，只旧的有 arse_decode.py::test_gluon_decode_hands_o_proj_the_separate_quant_bytes[fp8-512] | 用例没跑完：SystemExit: [aiter] build [module_quant] under aiter/jit/build/module_quant/build failed !!!!!!（core.py:628）
+F23-post 没跑完的，只旧的有 de.py::test_gluon_decode_hands_o_proj_the_separate_quant_bytes[fp8_per_token-32] | 用例没跑完：SystemExit: [aiter] build [module_quant] under aiter/jit/build/module_quant/build failed !!!!!!（core.py:628）
+F23-post 没跑完的，只旧的有 de.py::test_gluon_decode_hands_o_proj_the_separate_quant_bytes[fp8_per_token-64] | 用例没跑完：SystemExit: [aiter] build [module_quant] under aiter/jit/build/module_quant/build failed !!!!!!（core.py:628）
+F23-post 没跑完的，只旧的有 e.py::test_gluon_decode_hands_o_proj_the_separate_quant_bytes[fp8_per_token-128] | 用例没跑完：SystemExit: [aiter] build [module_quant] under aiter/jit/build/module_quant/build failed !!!!!!（core.py:628）
+F23-post 没跑完的，只旧的有 e.py::test_gluon_decode_hands_o_proj_the_separate_quant_bytes[fp8_per_token-512] | 用例没跑完：SystemExit: [aiter] build [module_quant] under aiter/jit/build/module_quant/build failed !!!!!!（core.py:628）
+F23-post 没跑完的，只新的有 /moe/test_gluon_moe_gfx950.py::TestGluonMoeGfx950::test_family_matches_reference | 用例没跑完：内存超过 # MB
+F23-post 没跑完的，只新的有 luon_moe_gfx950.py::TestGluonMoeGfx950::test_tp8_m32768_raw_partials_beyond_2gib | 用例没跑完：RuntimeError: [enforce fail at alloc_cpu.cpp:127] err == 0. DefaultCPUAllocator: can't allocate memory: you tried to allocate 17179869184 bytes. Error code 12 (Cannot allocate memory)（shadow.py:
+F23-post 没跑完的，只新的有 parse_decode.py::test_gluon_decode_hands_o_proj_the_separate_quant_bytes[fp8-32] | 用例没跑完：缺 aiter，请装和目标机器一样的那一份（test_minimax_nvfp4_sparse_decode.py:123 要用 aiter.get_hip_quant）
+F23-post 没跑完的，只新的有 parse_decode.py::test_gluon_decode_hands_o_proj_the_separate_quant_bytes[fp8-64] | 用例没跑完：缺 aiter，请装和目标机器一样的那一份（test_minimax_nvfp4_sparse_decode.py:123 要用 aiter.get_hip_quant）
+F23-post 没跑完的，只新的有 arse_decode.py::test_gluon_decode_hands_o_proj_the_separate_quant_bytes[fp8-128] | 用例没跑完：缺 aiter，请装和目标机器一样的那一份（test_minimax_nvfp4_sparse_decode.py:123 要用 aiter.get_hip_quant）
+F23-post 没跑完的，只新的有 arse_decode.py::test_gluon_decode_hands_o_proj_the_separate_quant_bytes[fp8-512] | 用例没跑完：缺 aiter，请装和目标机器一样的那一份（test_minimax_nvfp4_sparse_decode.py:123 要用 aiter.get_hip_quant）
+F23-post 没跑完的，只新的有 de.py::test_gluon_decode_hands_o_proj_the_separate_quant_bytes[fp8_per_token-32] | 用例没跑完：缺 aiter，请装和目标机器一样的那一份（test_minimax_nvfp4_sparse_decode.py:127 要用 aiter.per_token_quant_hip）
+F23-post 没跑完的，只新的有 de.py::test_gluon_decode_hands_o_proj_the_separate_quant_bytes[fp8_per_token-64] | 用例没跑完：缺 aiter，请装和目标机器一样的那一份（test_minimax_nvfp4_sparse_decode.py:127 要用 aiter.per_token_quant_hip）
+F23-post 没跑完的，只新的有 e.py::test_gluon_decode_hands_o_proj_the_separate_quant_bytes[fp8_per_token-128] | 用例没跑完：缺 aiter，请装和目标机器一样的那一份（test_minimax_nvfp4_sparse_decode.py:127 要用 aiter.per_token_quant_hip）
+F23-post 没跑完的，只新的有 e.py::test_gluon_decode_hands_o_proj_the_separate_quant_bytes[fp8_per_token-512] | 用例没跑完：缺 aiter，请装和目标机器一样的那一份（test_minimax_nvfp4_sparse_decode.py:127 要用 aiter.per_token_quant_hip）
+{'段': 2, '旧启动': 674, '新启动': 674, '两边都有': 674, '字节一样': 674, '结论一样': 674, '旧没跑完': 22, '新没跑完': 20}

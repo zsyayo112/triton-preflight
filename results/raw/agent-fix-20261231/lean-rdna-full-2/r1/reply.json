@@ -1,0 +1,32 @@
+{
+ "text": "```python\n<<<<<<< SEARCH\n_LEAN_BLOCK_M = 16\n\n\n_NUM_CU = None\n=======\n_LEAN_BLOCK_M = 16\n\n\n_NUM_CU = None\n\n# AMD GPU families where the Lean decode kernel is known to launch (fits shared memory\n# with its default tile sizes) and is validated for numerical correctness:\n#   gfx942 -- Instinct MI300X / MI325X\n#   gfx950 -- Instinct MI350X / MI355X\n# Other AMD families (RDNA: gfx1030 / gfx1100 / gfx1151 / gfx1200 / gfx1201, ...) have a\n# smaller per-block shared-memory budget (64 KiB) than the Lean kernel's LDS requirement\n# (~66 KiB at BLOCK_N=128, fp16, D=128), so launching it there raises OutOfResources and\n# the service fails to start. Those devices fall back to the standard (SplitK) kernels in\n# splitk.py, which launch within the limit and produce the same results.\n_LEAN_KNOWN_GOOD_ARCHS = frozenset({\"gfx942\", \"gfx950\"})\n\n\ndef _lean_gcn_arch() -> str:\n    \"\"\"Normalized gcnArchName of device 0 (e.g. \"gfx1201\"); \"\" if not AMD / unknown.\"\"\"\n    if not _is_hip:\n        return \"\"\n    try:\n        arch = getattr(torch.cuda.get_device_properties(0), \"gcnArchName\", \"\") or \"\"\n    except Exception:\n        return \"\"\n    # ROCm may append feature suffixes, e.g. \"gfx90a:sramecc+:xnack-\".\n    return arch.split(\":\", 1)[0].strip().lower()\n>>>>>>> REPLACE\n```\n\n```python\n<<<<<<< SEARCH\n    return qk_head_dim <= 128 and v_head_dim <= 128\n=======\n    return qk_head_dim <= 128 and v_head_dim <= 128\n\n\ndef _lean_device_supported() -> bool:\n    \"\"\"Whether the current device is an AMD GPU on which the Lean kernel can launch.\n\n    The Lean kernel's shared-memory requirement depends on the compiled codegen and is\n    only known to fit the 64 KiB per-block budget on CDNA3/CDNA4 (gfx942 / gfx950). On\n    other AMD families it overflows the budget at launch (OutOfResources), so the entry\n    point falls back to the standard kernels there instead of crashing. When the device\n    cannot be queried (e.g. CPU-only build) we conservatively refuse Lean rather than\n    risk an unrecoverable launch error.\n    \"\"\"\n    return _lean_gcn_arch() in _LEAN_KNOWN_GOOD_ARCHS\n>>>>>>> REPLACE\n```\n\n```python\n<<<<<<< SEARCH\n    if (\n        _is_hip\n        and _lean_head_dim_ok(k_buffer.shape[-1], v_buffer.shape[-1])\n        and _should_use_lean_decode(\n=======\n    if (\n        _is_hip\n        and _lean_device_supported()\n        and _lean_head_dim_ok(k_buffer.shape[-1], v_buffer.shape[-1])\n        and _should_use_lean_decode(\n>>>>>>> REPLACE\n```\n\n说明：gfx942/gfx950 走原 Lean 路径，`_lean_decode_launch_params` 等启动参数一字未动；gfx1100/gfx1151/gfx1201 在入口被 `_lean_device_supported()` 拦下，自动落到旁边已验证可用的 `decode_attention_fwd_normal/grouped`，解码照常、结果与 float64 参考误差不劣于原内核。查询失败时保守禁用 Lean，避免任何卡上再抛 OutOfResources。",
+ "usage": {
+  "completion_tokens": 16870,
+  "prompt_tokens": 9653,
+  "total_tokens": 26523,
+  "prompt_tokens_details": {
+   "cached_tokens": 46
+  }
+ },
+ "finish": "stop",
+ "model": "Qwen4-35B-A3B-UD-Q6_K",
+ "sec": 426.8,
+ "broken": 0,
+ "system": "你是写显卡算子的工程师，在改 SGLang 的 Triton 代码。只交改动，解释最多三句话。",
+ "seed": 161268473,
+ "max_tokens": 24000,
+ "think": 58152,
+ "capped": true,
+ "sent": 33732,
+ "bytes": 97103,
+ "ask": {
+  "model": "Qwen4-35B-A3B-UD-Q6_K",
+  "temperature": 1.0,
+  "top_p": 0.95,
+  "reasoning_effort": "high",
+  "top_k": 20,
+  "min_p": 0,
+  "reasoning_budget_tokens": 16000,
+  "reasoning_budget_message": "\n\nConsidering the limited time by the user, I have to give the solution based on the thinking directly now."
+ }
+}

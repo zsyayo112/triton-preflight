@@ -1,0 +1,101 @@
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_unlimited_ocr_dash_route.py", "test": "test_decode_route_full_width[96-1-False-6]"}
+{"event": "at", "step": "编译", "launch": "7bb5bf65270dc4cd", "kernel": "_score_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "7bb5bf65270dc4cd", "kernel": "_score_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "7bb5bf65270dc4cd", "kernel": "_score_kernel"}
+{"event": "at", "step": "编译", "launch": "ea4028e6d6887820", "kernel": "_entmax_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "ea4028e6d6887820", "kernel": "_entmax_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "ea4028e6d6887820", "kernel": "_entmax_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_unlimited_ocr_dash_route.py", "test": "test_decode_route_full_width[96-1-False-6]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["7bb5bf65270dc4cd", "ea4028e6d6887820"], "tried": [], "sec": 1.6}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_unlimited_ocr_dash_route.py", "test": "test_decode_route_full_width[200-2-False-8]"}
+{"event": "at", "step": "编译", "launch": "fa068f06e0779c6f", "kernel": "_score_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "fa068f06e0779c6f", "kernel": "_score_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "fa068f06e0779c6f", "kernel": "_score_kernel"}
+{"event": "at", "step": "编译", "launch": "829ddb1f92afefef", "kernel": "_entmax_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "829ddb1f92afefef", "kernel": "_entmax_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "829ddb1f92afefef", "kernel": "_entmax_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_unlimited_ocr_dash_route.py", "test": "test_decode_route_full_width[200-2-False-8]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["fa068f06e0779c6f", "829ddb1f92afefef"], "tried": [], "sec": 0.4}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_unlimited_ocr_dash_route.py", "test": "test_decode_route_full_width[300-1-True-6]"}
+{"event": "at", "step": "编译", "launch": "31d08164354735d3", "kernel": "_score_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "31d08164354735d3", "kernel": "_score_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "31d08164354735d3", "kernel": "_score_kernel"}
+{"event": "at", "step": "编译", "launch": "dfbe33b2969c2f3f", "kernel": "_entmax_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "dfbe33b2969c2f3f", "kernel": "_entmax_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "dfbe33b2969c2f3f", "kernel": "_entmax_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_unlimited_ocr_dash_route.py", "test": "test_decode_route_full_width[300-1-True-6]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["31d08164354735d3", "dfbe33b2969c2f3f"], "tried": [], "sec": 0.3}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_unlimited_ocr_dash_route.py", "test": "test_decode_route_full_width[300-1-True-64]"}
+{"event": "at", "step": "编译", "launch": "3b63ab33627ee936", "kernel": "_entmax_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "3b63ab33627ee936", "kernel": "_entmax_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "3b63ab33627ee936", "kernel": "_entmax_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_unlimited_ocr_dash_route.py", "test": "test_decode_route_full_width[300-1-True-64]", "outcome": "跑完", "why": null, "calls": 2, "new": 1, "launches": ["31d08164354735d3", "3b63ab33627ee936"], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_unlimited_ocr_dash_route.py", "test": "test_decode_route_windowed_scans[1000]"}
+{"event": "at", "step": "编译", "launch": "76385ab0f44ee107", "kernel": "_win_bounds_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "76385ab0f44ee107", "kernel": "_win_bounds_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "76385ab0f44ee107", "kernel": "_win_bounds_kernel"}
+{"event": "at", "step": "编译", "launch": "d71aae46d70fc22f", "kernel": "_score_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "d71aae46d70fc22f", "kernel": "_score_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "d71aae46d70fc22f", "kernel": "_score_kernel"}
+{"event": "at", "step": "编译", "launch": "aa803c1698b8e814", "kernel": "_entmax_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "aa803c1698b8e814", "kernel": "_entmax_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "aa803c1698b8e814", "kernel": "_entmax_kernel"}
+{"event": "at", "step": "编译", "launch": "4e97be3b9f8b55df", "kernel": "_score_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "4e97be3b9f8b55df", "kernel": "_score_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "4e97be3b9f8b55df", "kernel": "_score_kernel"}
+{"event": "at", "step": "编译", "launch": "947e808a631bab95", "kernel": "_entmax_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "947e808a631bab95", "kernel": "_entmax_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "947e808a631bab95", "kernel": "_entmax_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_unlimited_ocr_dash_route.py", "test": "test_decode_route_windowed_scans[1000]", "outcome": "跑完", "why": null, "calls": 5, "new": 5, "launches": ["76385ab0f44ee107", "d71aae46d70fc22f", "aa803c1698b8e814", "4e97be3b9f8b55df", "947e808a631bab95"], "tried": [], "sec": 0.9}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_unlimited_ocr_dash_route.py", "test": "test_decode_route_windowed_scans[4096]"}
+{"event": "at", "step": "编译", "launch": "173080c5377ed95e", "kernel": "_win_bounds_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "173080c5377ed95e", "kernel": "_win_bounds_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "173080c5377ed95e", "kernel": "_win_bounds_kernel"}
+{"event": "at", "step": "编译", "launch": "181e2c035ff3946f", "kernel": "_score_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "181e2c035ff3946f", "kernel": "_score_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "181e2c035ff3946f", "kernel": "_score_kernel"}
+{"event": "at", "step": "编译", "launch": "22af82d96cb714d7", "kernel": "_entmax_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "22af82d96cb714d7", "kernel": "_entmax_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "22af82d96cb714d7", "kernel": "_entmax_kernel"}
+{"event": "at", "step": "编译", "launch": "c34b91da409c26ea", "kernel": "_score_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "c34b91da409c26ea", "kernel": "_score_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "c34b91da409c26ea", "kernel": "_score_kernel"}
+{"event": "at", "step": "编译", "launch": "30cb3324061bebdf", "kernel": "_entmax_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "30cb3324061bebdf", "kernel": "_entmax_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "30cb3324061bebdf", "kernel": "_entmax_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_unlimited_ocr_dash_route.py", "test": "test_decode_route_windowed_scans[4096]", "outcome": "跑完", "why": null, "calls": 5, "new": 5, "launches": ["173080c5377ed95e", "181e2c035ff3946f", "22af82d96cb714d7", "c34b91da409c26ea", "30cb3324061bebdf"], "tried": [], "sec": 1.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_unlimited_ocr_dash_route.py", "test": "test_decode_route_windowed_scans[4097]"}
+{"event": "at", "step": "编译", "launch": "c6486d5d52af8be0", "kernel": "_score_tiled_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "c6486d5d52af8be0", "kernel": "_score_tiled_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "c6486d5d52af8be0", "kernel": "_score_tiled_kernel"}
+{"event": "at", "step": "编译", "launch": "57637454cc53a6a2", "kernel": "_entmax_tiled_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "57637454cc53a6a2", "kernel": "_entmax_tiled_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "57637454cc53a6a2", "kernel": "_entmax_tiled_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_unlimited_ocr_dash_route.py", "test": "test_decode_route_windowed_scans[4097]", "outcome": "跑完", "why": null, "calls": 3, "new": 2, "launches": ["76385ab0f44ee107", "c6486d5d52af8be0", "57637454cc53a6a2"], "tried": [], "sec": 1.1}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_unlimited_ocr_dash_route.py", "test": "test_decode_route_windowed_scans[6000]"}
+{"event": "at", "step": "编译", "launch": "cfe4b3a282cb6fbf", "kernel": "_score_tiled_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "cfe4b3a282cb6fbf", "kernel": "_score_tiled_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "cfe4b3a282cb6fbf", "kernel": "_score_tiled_kernel"}
+{"event": "at", "step": "编译", "launch": "2419992879e89237", "kernel": "_entmax_tiled_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "2419992879e89237", "kernel": "_entmax_tiled_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "2419992879e89237", "kernel": "_entmax_tiled_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_unlimited_ocr_dash_route.py", "test": "test_decode_route_windowed_scans[6000]", "outcome": "跑完", "why": null, "calls": 3, "new": 2, "launches": ["173080c5377ed95e", "cfe4b3a282cb6fbf", "2419992879e89237"], "tried": [], "sec": 0.7}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_unlimited_ocr_dash_route.py", "test": "test_tiled_router_boundary"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_unlimited_ocr_dash_route.py", "test": "test_tiled_router_boundary", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_unlimited_ocr_dash_route.py", "test": "test_prefill_route[2048-False]"}
+{"event": "at", "step": "编译", "launch": "3a676322c1878667", "kernel": "_score_prefill_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "3a676322c1878667", "kernel": "_score_prefill_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "3a676322c1878667", "kernel": "_score_prefill_kernel"}
+{"event": "at", "step": "编译", "launch": "0e584463b4c31ed7", "kernel": "_entmax_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "0e584463b4c31ed7", "kernel": "_entmax_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "0e584463b4c31ed7", "kernel": "_entmax_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_unlimited_ocr_dash_route.py", "test": "test_prefill_route[2048-False]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["3a676322c1878667", "0e584463b4c31ed7"], "tried": [], "sec": 0.5}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_unlimited_ocr_dash_route.py", "test": "test_prefill_route[2048-True]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_unlimited_ocr_dash_route.py", "test": "test_prefill_route[2048-True]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["3a676322c1878667", "dfbe33b2969c2f3f"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_unlimited_ocr_dash_route.py", "test": "test_prefill_route[16-False]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_unlimited_ocr_dash_route.py", "test": "test_prefill_route[16-False]", "outcome": "跑完", "why": null, "calls": 6, "new": 0, "launches": ["3a676322c1878667", "0e584463b4c31ed7"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_unlimited_ocr_dash_route.py", "test": "test_prefill_route[16-True]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_unlimited_ocr_dash_route.py", "test": "test_prefill_route[16-True]", "outcome": "跑完", "why": null, "calls": 6, "new": 0, "launches": ["3a676322c1878667", "dfbe33b2969c2f3f"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_unlimited_ocr_dash_route.py", "test": "test_kbar_refresh_summarizes_planned_pages_only"}
+{"event": "at", "step": "编译", "launch": "84c8d2fceafce9f9", "kernel": "_kbar_page_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "84c8d2fceafce9f9", "kernel": "_kbar_page_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "84c8d2fceafce9f9", "kernel": "_kbar_page_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_unlimited_ocr_dash_route.py", "test": "test_kbar_refresh_summarizes_planned_pages_only", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["84c8d2fceafce9f9"], "tried": [], "sec": 1.5}
+{"event": "file", "file": "test/registered/kernels/ops/attention/test_unlimited_ocr_dash_route.py", "sec": 8.9, "rss_mb": 1301}

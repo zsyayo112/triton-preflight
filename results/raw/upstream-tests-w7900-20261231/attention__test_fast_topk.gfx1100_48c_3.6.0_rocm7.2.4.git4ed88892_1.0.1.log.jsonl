@@ -1,0 +1,45 @@
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_fast_topk.py", "test": "test_fast_topk_long_rows[1-4096-512]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_fast_topk.py", "test": "test_fast_topk_long_rows[1-4096-512]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 4.8}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_fast_topk.py", "test": "test_fast_topk_long_rows[1-4096-2048]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_fast_topk.py", "test": "test_fast_topk_long_rows[1-4096-2048]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 4.3}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_fast_topk.py", "test": "test_fast_topk_long_rows[7-3000-512]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_fast_topk.py", "test": "test_fast_topk_long_rows[7-3000-512]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_fast_topk.py", "test": "test_fast_topk_long_rows[7-3000-2048]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_fast_topk.py", "test": "test_fast_topk_long_rows[7-3000-2048]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_fast_topk.py", "test": "test_fast_topk_long_rows[33-32768-512]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_fast_topk.py", "test": "test_fast_topk_long_rows[33-32768-512]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.9}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_fast_topk.py", "test": "test_fast_topk_long_rows[33-32768-2048]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_fast_topk.py", "test": "test_fast_topk_long_rows[33-32768-2048]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_fast_topk.py", "test": "test_fast_topk_long_rows[128-2050-512]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_fast_topk.py", "test": "test_fast_topk_long_rows[128-2050-512]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_fast_topk.py", "test": "test_fast_topk_long_rows[128-2050-2048]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_fast_topk.py", "test": "test_fast_topk_long_rows[128-2050-2048]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_fast_topk.py", "test": "test_fast_topk_short_and_mixed_rows[512]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_fast_topk.py", "test": "test_fast_topk_short_and_mixed_rows[512]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_fast_topk.py", "test": "test_fast_topk_short_and_mixed_rows[2048]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_fast_topk.py", "test": "test_fast_topk_short_and_mixed_rows[2048]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_fast_topk.py", "test": "test_fast_topk_ragged_with_row_starts[512]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_fast_topk.py", "test": "test_fast_topk_ragged_with_row_starts[512]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_fast_topk.py", "test": "test_fast_topk_ragged_with_row_starts[2048]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_fast_topk.py", "test": "test_fast_topk_ragged_with_row_starts[2048]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_fast_topk.py", "test": "test_fast_topk_row_stride[512]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_fast_topk.py", "test": "test_fast_topk_row_stride[512]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_fast_topk.py", "test": "test_fast_topk_row_stride[2048]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_fast_topk.py", "test": "test_fast_topk_row_stride[2048]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_fast_topk.py", "test": "test_fast_topk_duplicate_heavy[binary-512]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_fast_topk.py", "test": "test_fast_topk_duplicate_heavy[binary-512]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_fast_topk.py", "test": "test_fast_topk_duplicate_heavy[binary-2048]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_fast_topk.py", "test": "test_fast_topk_duplicate_heavy[binary-2048]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_fast_topk.py", "test": "test_fast_topk_duplicate_heavy[few_levels-512]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_fast_topk.py", "test": "test_fast_topk_duplicate_heavy[few_levels-512]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_fast_topk.py", "test": "test_fast_topk_duplicate_heavy[few_levels-2048]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_fast_topk.py", "test": "test_fast_topk_duplicate_heavy[few_levels-2048]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_fast_topk.py", "test": "test_fast_topk_duplicate_heavy[constant-512]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_fast_topk.py", "test": "test_fast_topk_duplicate_heavy[constant-512]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_fast_topk.py", "test": "test_fast_topk_duplicate_heavy[constant-2048]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_fast_topk.py", "test": "test_fast_topk_duplicate_heavy[constant-2048]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_fast_topk.py", "test": "test_fast_topk_negative_and_zero[512]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_fast_topk.py", "test": "test_fast_topk_negative_and_zero[512]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_fast_topk.py", "test": "test_fast_topk_negative_and_zero[2048]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_fast_topk.py", "test": "test_fast_topk_negative_and_zero[2048]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "file", "file": "test/registered/kernels/ops/attention/test_fast_topk.py", "sec": 12.3, "rss_mb": 1344}

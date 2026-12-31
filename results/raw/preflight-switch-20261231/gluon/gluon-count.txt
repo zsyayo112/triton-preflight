@@ -1,0 +1,24 @@
+SGLang 1.0.1 里 Gluon 写的内核：26 个文件，268 个
+agent-speed-shapes-20261231: 带启动参数的记录 48，其中 Gluon 0，照参数重编的 0
+agent-speed-small-m-20261231: 带启动参数的记录 14，其中 Gluon 0，照参数重编的 0
+blind-20261231.jsonl: 带启动参数的记录 162，其中 Gluon 0，照参数重编的 0
+faults-20261231: 带启动参数的记录 1908，其中 Gluon 617，照参数重编的 0
+faults-after-20261231: 带启动参数的记录 100，其中 Gluon 0，照参数重编的 0
+faults-again-20261231: 带启动参数的记录 2585，其中 Gluon 1232，照参数重编的 0
+faults-extra-20261231: 带启动参数的记录 3762，其中 Gluon 0，照参数重编的 0
+lean-int64-20261231.jsonl: 带启动参数的记录 4，其中 Gluon 0，照参数重编的 0
+rtx2070-20261231: 带启动参数的记录 72，其中 Gluon 0，照参数重编的 0
+scan-20261231: 带启动参数的记录 13850，其中 Gluon 357，照参数重编的 0
+scan-main-20261231: 带启动参数的记录 368，其中 Gluon 0，照参数重编的 0
+selftest-20261231.jsonl: 带启动参数的记录 17，其中 Gluon 0，照参数重编的 0
+small-copy-20261231: 带启动参数的记录 144，其中 Gluon 0，照参数重编的 0
+small-copy-rule-20261231: 带启动参数的记录 32，其中 Gluon 0，照参数重编的 0
+upstream-tests-offline-20261231: 带启动参数的记录 2171，其中 Gluon 0，照参数重编的 0
+upstream-tests-offline-after-20261231: 带启动参数的记录 257，其中 Gluon 0，照参数重编的 0
+upstream-tests-offline-new-20261231: 带启动参数的记录 2249，其中 Gluon 0，照参数重编的 0
+upstream-tests-w7900-20261231: 带启动参数的记录 2146，其中 Gluon 0，照参数重编的 0
+upstream-tests-w7900-8g-20261231: 带启动参数的记录 234，其中 Gluon 0，照参数重编的 0
+w7900-offline-20261231: 带启动参数的记录 470，其中 Gluon 0，照参数重编的 0
+w7900-offline-3.9.0-20261231: 带启动参数的记录 267，其中 Gluon 0，照参数重编的 0
+w7900-real-20261231: 带启动参数的记录 590，其中 Gluon 0，照参数重编的 0
+kernel-check-20261231：110 个文件，2138 次启动，都是照参数重编的。源码里有 @gluon.jit 的文件：一个都没有

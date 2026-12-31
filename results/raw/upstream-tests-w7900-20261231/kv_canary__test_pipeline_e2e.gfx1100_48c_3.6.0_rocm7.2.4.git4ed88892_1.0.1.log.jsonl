@@ -1,0 +1,45 @@
+{"event": "begin", "file": "test/registered/kernels/ops/kv_canary/test_pipeline_e2e.py", "test": "test_pipeline_basic_5_step_single_req"}
+{"event": "at", "step": "编译", "launch": "19f8c92c36fdea1b", "kernel": "_plan_offsets_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "19f8c92c36fdea1b", "kernel": "_plan_offsets_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "19f8c92c36fdea1b", "kernel": "_plan_offsets_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/kv_canary/test_pipeline_e2e.py", "test": "test_pipeline_basic_5_step_single_req", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["19f8c92c36fdea1b"], "tried": [], "sec": 1.2}
+{"event": "begin", "file": "test/registered/kernels/ops/kv_canary/test_pipeline_e2e.py", "test": "test_pipeline_multi_req_mixed_extend_decode"}
+{"event": "at", "step": "编译", "launch": "60a7a5c69c137f2a", "kernel": "_plan_offsets_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "60a7a5c69c137f2a", "kernel": "_plan_offsets_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "60a7a5c69c137f2a", "kernel": "_plan_offsets_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/kv_canary/test_pipeline_e2e.py", "test": "test_pipeline_multi_req_mixed_extend_decode", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["60a7a5c69c137f2a"], "tried": [], "sec": 0.5}
+{"event": "begin", "file": "test/registered/kernels/ops/kv_canary/test_pipeline_e2e.py", "test": "test_pipeline_swa_window"}
+{"event": "at", "step": "编译", "launch": "c1c3bcff5bc97fc3", "kernel": "_plan_offsets_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "c1c3bcff5bc97fc3", "kernel": "_plan_offsets_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "c1c3bcff5bc97fc3", "kernel": "_plan_offsets_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/kv_canary/test_pipeline_e2e.py", "test": "test_pipeline_swa_window", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["c1c3bcff5bc97fc3"], "tried": [], "sec": 5.1}
+{"event": "begin", "file": "test/registered/kernels/ops/kv_canary/test_pipeline_e2e.py", "test": "test_pipeline_sweep_no_write"}
+{"event": "test", "file": "test/registered/kernels/ops/kv_canary/test_pipeline_e2e.py", "test": "test_pipeline_sweep_no_write", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["19f8c92c36fdea1b"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/kv_canary/test_pipeline_e2e.py", "test": "test_pipeline_real_kv_mode[0]"}
+{"event": "test", "file": "test/registered/kernels/ops/kv_canary/test_pipeline_e2e.py", "test": "test_pipeline_real_kv_mode[0]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["19f8c92c36fdea1b"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/kv_canary/test_pipeline_e2e.py", "test": "test_pipeline_real_kv_mode[1]"}
+{"event": "test", "file": "test/registered/kernels/ops/kv_canary/test_pipeline_e2e.py", "test": "test_pipeline_real_kv_mode[1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["19f8c92c36fdea1b"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/kv_canary/test_pipeline_e2e.py", "test": "test_pipeline_real_kv_mode[2]"}
+{"event": "test", "file": "test/registered/kernels/ops/kv_canary/test_pipeline_e2e.py", "test": "test_pipeline_real_kv_mode[2]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["19f8c92c36fdea1b"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/kv_canary/test_pipeline_e2e.py", "test": "test_pipeline_pseudo_mode_on_match"}
+{"event": "test", "file": "test/registered/kernels/ops/kv_canary/test_pipeline_e2e.py", "test": "test_pipeline_pseudo_mode_on_match", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["19f8c92c36fdea1b"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/kv_canary/test_pipeline_e2e.py", "test": "test_pipeline_pseudo_mode_on_token_mismatch_then_verify_clean"}
+{"event": "test", "file": "test/registered/kernels/ops/kv_canary/test_pipeline_e2e.py", "test": "test_pipeline_pseudo_mode_on_token_mismatch_then_verify_clean", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["19f8c92c36fdea1b"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/kv_canary/test_pipeline_e2e.py", "test": "test_pipeline_empty_batch"}
+{"event": "test", "file": "test/registered/kernels/ops/kv_canary/test_pipeline_e2e.py", "test": "test_pipeline_empty_batch", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["19f8c92c36fdea1b"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/kv_canary/test_pipeline_e2e.py", "test": "test_pipeline_negative_slot_swa_out_of_window"}
+{"event": "test", "file": "test/registered/kernels/ops/kv_canary/test_pipeline_e2e.py", "test": "test_pipeline_negative_slot_swa_out_of_window", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["c1c3bcff5bc97fc3"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/kv_canary/test_pipeline_e2e.py", "test": "test_pipeline_ring_overflow_via_real_plan"}
+{"event": "at", "step": "编译", "launch": "6dfb8f81f1773e2d", "kernel": "_plan_offsets_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "6dfb8f81f1773e2d", "kernel": "_plan_offsets_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "6dfb8f81f1773e2d", "kernel": "_plan_offsets_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/kv_canary/test_pipeline_e2e.py", "test": "test_pipeline_ring_overflow_via_real_plan", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["6dfb8f81f1773e2d"], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "test/registered/kernels/ops/kv_canary/test_pipeline_e2e.py", "test": "test_pipeline_kernel_kind_propagates[0]"}
+{"event": "test", "file": "test/registered/kernels/ops/kv_canary/test_pipeline_e2e.py", "test": "test_pipeline_kernel_kind_propagates[0]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["19f8c92c36fdea1b"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/kv_canary/test_pipeline_e2e.py", "test": "test_pipeline_kernel_kind_propagates[11]"}
+{"event": "test", "file": "test/registered/kernels/ops/kv_canary/test_pipeline_e2e.py", "test": "test_pipeline_kernel_kind_propagates[11]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["19f8c92c36fdea1b"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/kv_canary/test_pipeline_e2e.py", "test": "test_pipeline_token_mismatch_detected_via_pool"}
+{"event": "test", "file": "test/registered/kernels/ops/kv_canary/test_pipeline_e2e.py", "test": "test_pipeline_token_mismatch_detected_via_pool", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["19f8c92c36fdea1b"], "tried": [], "sec": 4.9}
+{"event": "begin", "file": "test/registered/kernels/ops/kv_canary/test_pipeline_e2e.py", "test": "test_pipeline_eagle_offset_plus_1_byte_equal"}
+{"event": "test", "file": "test/registered/kernels/ops/kv_canary/test_pipeline_e2e.py", "test": "test_pipeline_eagle_offset_plus_1_byte_equal", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["19f8c92c36fdea1b"], "tried": [], "sec": 0.0}
+{"event": "file", "file": "test/registered/kernels/ops/kv_canary/test_pipeline_e2e.py", "sec": 14.0, "rss_mb": 1142}

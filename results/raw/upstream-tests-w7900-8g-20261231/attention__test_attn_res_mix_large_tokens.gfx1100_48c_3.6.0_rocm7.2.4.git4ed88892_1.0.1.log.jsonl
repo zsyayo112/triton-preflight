@@ -1,0 +1,3 @@
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_attn_res_mix_large_tokens.py", "test": "TestAttnResMixLargeTokens::test_rows_past_int32_offset"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_attn_res_mix_large_tokens.py", "test": "TestAttnResMixLargeTokens::test_rows_past_int32_offset", "outcome": "中断", "why": "Exception: retry() exceed maximum number of retries.（common.py:457）", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.1}
+{"event": "file", "file": "test/registered/kernels/ops/attention/test_attn_res_mix_large_tokens.py", "sec": 6.4, "rss_mb": 1150}

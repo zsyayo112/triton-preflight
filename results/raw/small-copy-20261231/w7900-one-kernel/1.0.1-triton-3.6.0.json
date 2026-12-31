@@ -1,0 +1,296 @@
+{
+ "when": "2026-12-31 03:17:02 UTC",
+ "card": "AMD Radeon Graphics",
+ "arch": "gfx1100",
+ "cores": 48,
+ "torch": "2.10.0+rocm7.2.4.git3d3aa833",
+ "rocm": "7.2.53211",
+ "cuda": null,
+ "triton": "3.6.0+rocm7.2.4.git4ed88892",
+ "triton_dir": "/opt/venv/lib/python3.12/site-packages/triton",
+ "sglang_dir": "/var/tmp/preflight-scan2/preflight-truth/sglang/sglang",
+ "small_copy_sha256": "6ab3af870dd0d85b670cdb82a2ecd23d86a3ace7a12129cd2b4c03346ea85b4c",
+ "registry_sha256": "895372aac4f55432d3a243c374b8618200c196c7c510c27a12df50791c79d51c",
+ "env": {
+  "TRITON_CACHE_DIR": "/var/tmp/preflight-final/realcopy/cache-1.0.1-triton-3.6.0",
+  "SGLANG_RDNA3_ENABLE": "0"
+ },
+ "steps": [
+  {
+   "what": "解码，1 路",
+   "ok": true,
+   "readback_same": {
+    "input_ids": true,
+    "positions": true,
+    "out_cache_loc": true,
+    "req_pool_indices": true,
+    "seq_lens": true,
+    "seq_lens_cpu": true
+   },
+   "sec": 0.72,
+   "try_small_copy": [
+    {
+     "fields": [
+      [
+       "int64",
+       "int64",
+       [
+        1
+       ]
+      ],
+      [
+       "int64",
+       "int64",
+       [
+        1
+       ]
+      ],
+      [
+       "int64",
+       "int64",
+       [
+        1
+       ]
+      ],
+      [
+       "int64",
+       "int64",
+       [
+        1
+       ]
+      ],
+      [
+       "int64",
+       "int64",
+       [
+        1
+       ]
+      ]
+     ],
+     "returned": true
+    }
+   ]
+  },
+  {
+   "what": "解码，4 路",
+   "ok": true,
+   "readback_same": {
+    "input_ids": true,
+    "positions": true,
+    "out_cache_loc": true,
+    "req_pool_indices": true,
+    "seq_lens": true,
+    "seq_lens_cpu": true
+   },
+   "sec": 0.39,
+   "try_small_copy": [
+    {
+     "fields": [
+      [
+       "int64",
+       "int64",
+       [
+        4
+       ]
+      ],
+      [
+       "int64",
+       "int64",
+       [
+        4
+       ]
+      ],
+      [
+       "int64",
+       "int64",
+       [
+        4
+       ]
+      ],
+      [
+       "int64",
+       "int64",
+       [
+        4
+       ]
+      ],
+      [
+       "int64",
+       "int64",
+       [
+        4
+       ]
+      ]
+     ],
+     "returned": true
+    }
+   ]
+  },
+  {
+   "what": "解码，16 路",
+   "ok": true,
+   "readback_same": {
+    "input_ids": true,
+    "positions": true,
+    "out_cache_loc": true,
+    "req_pool_indices": true,
+    "seq_lens": true,
+    "seq_lens_cpu": true
+   },
+   "sec": 0.06,
+   "try_small_copy": [
+    {
+     "fields": [
+      [
+       "int64",
+       "int64",
+       [
+        16
+       ]
+      ],
+      [
+       "int64",
+       "int64",
+       [
+        16
+       ]
+      ],
+      [
+       "int64",
+       "int64",
+       [
+        16
+       ]
+      ],
+      [
+       "int64",
+       "int64",
+       [
+        16
+       ]
+      ],
+      [
+       "int64",
+       "int64",
+       [
+        16
+       ]
+      ]
+     ],
+     "returned": true
+    }
+   ]
+  },
+  {
+   "what": "提示词 1 路 100 个 token",
+   "ok": true,
+   "readback_same": {
+    "input_ids": true,
+    "positions": true,
+    "out_cache_loc": true,
+    "req_pool_indices": true,
+    "seq_lens": true,
+    "seq_lens_cpu": true
+   },
+   "sec": 0.28,
+   "try_small_copy": [
+    {
+     "fields": [
+      [
+       "int64",
+       "int64",
+       [
+        100
+       ]
+      ],
+      [
+       "int64",
+       "int64",
+       [
+        100
+       ]
+      ],
+      [
+       "int64",
+       "int64",
+       [
+        100
+       ]
+      ],
+      [
+       "int64",
+       "int64",
+       [
+        1
+       ]
+      ],
+      [
+       "int64",
+       "int64",
+       [
+        1
+       ]
+      ]
+     ],
+     "returned": true
+    }
+   ]
+  },
+  {
+   "what": "提示词 4 路 2048 个 token",
+   "ok": true,
+   "readback_same": {
+    "input_ids": true,
+    "positions": true,
+    "out_cache_loc": true,
+    "req_pool_indices": true,
+    "seq_lens": true,
+    "seq_lens_cpu": true
+   },
+   "sec": 0.1,
+   "try_small_copy": [
+    {
+     "fields": [
+      [
+       "int64",
+       "int64",
+       [
+        2048
+       ]
+      ],
+      [
+       "int64",
+       "int64",
+       [
+        2048
+       ]
+      ],
+      [
+       "int64",
+       "int64",
+       [
+        2048
+       ]
+      ],
+      [
+       "int64",
+       "int64",
+       [
+        4
+       ]
+      ],
+      [
+       "int64",
+       "int64",
+       [
+        4
+       ]
+      ]
+     ],
+     "returned": true
+    }
+   ]
+  }
+ ],
+ "peak_mb": 2
+}

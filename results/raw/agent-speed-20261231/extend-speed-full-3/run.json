@@ -1,0 +1,10 @@
+{
+ "task": "extend-speed",
+ "group": "full",
+ "n": 3,
+ "fake": false,
+ "stop": "10 轮用完了",
+ "best": 10,
+ "score": 3.0443,
+ "model": "Qwen4-35B-A3B-UD-Q6_K"
+}

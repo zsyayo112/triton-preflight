@@ -1,0 +1,266 @@
+{
+ "when": "2026-12-31 03:16:52 UTC",
+ "card": "AMD Radeon Graphics",
+ "arch": "gfx1100",
+ "cores": 48,
+ "torch": "2.10.0+rocm7.2.4.git3d3aa833",
+ "rocm": "7.2.53211",
+ "cuda": null,
+ "triton": "3.5.1+rocm7.2.4.gita272dfa8",
+ "triton_dir": "/var/tmp/preflight-cache/triton-3.5.1+rocm7.2.4.gita272dfa8/site/triton",
+ "sglang_dir": "/var/tmp/preflight-scan2/preflight-truth/sglang/sglang",
+ "small_copy_sha256": "6ab3af870dd0d85b670cdb82a2ecd23d86a3ace7a12129cd2b4c03346ea85b4c",
+ "registry_sha256": "895372aac4f55432d3a243c374b8618200c196c7c510c27a12df50791c79d51c",
+ "env": {
+  "TRITON_CACHE_DIR": "/var/tmp/preflight-final/realcopy/cache-1.0.1-triton-3.5.1",
+  "SGLANG_RDNA3_ENABLE": "0"
+ },
+ "steps": [
+  {
+   "what": "解码，1 路",
+   "ok": false,
+   "error": "CompilationError: at 17:18:\n    source_strides,\n    dest_strides,\n    BIT_WIDTHS: tl.constexpr,\n    BLOCK: tl.constexpr,\n):\n    field = tl.program_id(0)\n    offsets = (tl.program_id(1) * BLOCK + tl.arange(0, BLOCK)).to(tl.int64)\n    for i in tl.static_range(len(BIT_WIDTHS)):\n        if field == i:\n            src_offset = (\n                offsets // cols[i] * source_strides[i][0]\n                + offsets % cols[i] * source_strides[i][1]\n                  ^\nAttributeError(\"'NoneType' object has no attribute 'type'\")",
+   "traceback": "Traceback (most recent call last):\n  File \"/var/tmp/preflight-final/realcopy/real_fill.py\", line 34, in <module>\n    reg.fill_from(fb, raw_bs=bs, padded_bs=bs, raw_num_tokens=tokens, padded_num_tokens=tokens)\n  File \"/var/tmp/preflight-scan2/preflight-truth/sglang/sglang/srt/model_executor/cuda_graph_buffer_registry.py\", line 541, in fill_from\n    _grouped_foreach_copy_(gpu_dsts, gpu_srcs)\n  File \"/var/tmp/preflight-scan2/preflight-truth/sglang/sglang/srt/model_executor/cuda_graph_buffer_registry.py\", line 75, in _grouped_foreach_copy_\n    if try_small_copy(dsts, srcs):\n       ^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/var/tmp/preflight-final/realcopy/real_fill.py\", line 14, in spy\n    calls[-1][\"returned\"] = real(dsts, srcs)\n                            ^^^^^^^^^^^^^^^^\n  File \"/var/tmp/preflight-scan2/preflight-truth/sglang/sglang/kernels/ops/memory/small_copy.py\", line 126, in try_small_copy\n    _small_copy_kernel[(len(dsts), triton.cdiv(largest, 256))](\n  File \"/var/tmp/preflight-cache/triton-3.5.1+rocm7.2.4.gita272dfa8/site/triton/runtime/jit.py\", line 419, in <lambda>\n    return lambda *args, **kwargs: self.run(grid=grid, warmup=False, *args, **kwargs)\n                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/var/tmp/preflight-cache/triton-3.5.1+rocm7.2.4.gita272dfa8/site/triton/runtime/jit.py\", line 733, in run\n    kernel = self._do_compile(key, signature, device, constexprs, options, attrs, warmup)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/var/tmp/preflight-cache/triton-3.5.1+rocm7.2.4.gita272dfa8/site/triton/runtime/jit.py\", line 861, in _do_compile\n    kernel = self.compile(src, target=target, options=options.__dict__)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/var/tmp/preflight-cache/triton-3.5.1+rocm7.2.4.gita272dfa8/site/triton/compiler/compiler.py\", line 300, in compile\n    module = src.make_ir(target, options, codegen_fns, module_map, context)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/var/tmp/preflight-cache/triton-3.5.1+rocm7.2.4.gita272dfa8/site/triton/compiler/compiler.py\", line 80, in make_ir\n    return ast_to_ttir(self.fn, self, context=context, options=options, codegen_fns=codegen_fns,\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\ntriton.compiler.errors.CompilationError: at 17:18:\n    source_strides,\n    dest_strides,\n    BIT_WIDTHS: tl.constexpr,\n    BLOCK: tl.constexpr,\n):\n    field = tl.program_id(0)\n    offsets = (tl.program_id(1) * BLOCK + tl.arange(0, BLOCK)).to(tl.int64)\n    for i in tl.static_range(len(BIT_WIDTHS)):\n        if field == i:\n            src_offset = (\n                offsets // cols[i] * source_strides[i][0]\n                + offsets % cols[i] * source_strides[i][1]\n                  ^\nAttributeError(\"'NoneType' object has no attribute 'type'\")\n",
+   "sec": 0.43,
+   "try_small_copy": [
+    {
+     "fields": [
+      [
+       "int64",
+       "int64",
+       [
+        1
+       ]
+      ],
+      [
+       "int64",
+       "int64",
+       [
+        1
+       ]
+      ],
+      [
+       "int64",
+       "int64",
+       [
+        1
+       ]
+      ],
+      [
+       "int64",
+       "int64",
+       [
+        1
+       ]
+      ],
+      [
+       "int64",
+       "int64",
+       [
+        1
+       ]
+      ]
+     ],
+     "returned": "没返回，抛了错"
+    }
+   ]
+  },
+  {
+   "what": "解码，4 路",
+   "ok": false,
+   "error": "CompilationError: at 21:18:\n):\n    field = tl.program_id(0)\n    offsets = (tl.program_id(1) * BLOCK + tl.arange(0, BLOCK)).to(tl.int64)\n    for i in tl.static_range(len(BIT_WIDTHS)):\n        if field == i:\n            src_offset = (\n                offsets // cols[i] * source_strides[i][0]\n                + offsets % cols[i] * source_strides[i][1]\n            )\n            dst_offset = (\n                offsets // cols[i] * dest_strides[i][0]\n                + offsets % cols[i] * dest_strides[i][1]\n                  ^\nAttributeError(\"'NoneType' object has no attribute 'type'\")",
+   "traceback": "Traceback (most recent call last):\n  File \"/var/tmp/preflight-final/realcopy/real_fill.py\", line 34, in <module>\n    reg.fill_from(fb, raw_bs=bs, padded_bs=bs, raw_num_tokens=tokens, padded_num_tokens=tokens)\n  File \"/var/tmp/preflight-scan2/preflight-truth/sglang/sglang/srt/model_executor/cuda_graph_buffer_registry.py\", line 541, in fill_from\n    _grouped_foreach_copy_(gpu_dsts, gpu_srcs)\n  File \"/var/tmp/preflight-scan2/preflight-truth/sglang/sglang/srt/model_executor/cuda_graph_buffer_registry.py\", line 75, in _grouped_foreach_copy_\n    if try_small_copy(dsts, srcs):\n       ^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/var/tmp/preflight-final/realcopy/real_fill.py\", line 14, in spy\n    calls[-1][\"returned\"] = real(dsts, srcs)\n                            ^^^^^^^^^^^^^^^^\n  File \"/var/tmp/preflight-scan2/preflight-truth/sglang/sglang/kernels/ops/memory/small_copy.py\", line 126, in try_small_copy\n    _small_copy_kernel[(len(dsts), triton.cdiv(largest, 256))](\n  File \"/var/tmp/preflight-cache/triton-3.5.1+rocm7.2.4.gita272dfa8/site/triton/runtime/jit.py\", line 419, in <lambda>\n    return lambda *args, **kwargs: self.run(grid=grid, warmup=False, *args, **kwargs)\n                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/var/tmp/preflight-cache/triton-3.5.1+rocm7.2.4.gita272dfa8/site/triton/runtime/jit.py\", line 733, in run\n    kernel = self._do_compile(key, signature, device, constexprs, options, attrs, warmup)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/var/tmp/preflight-cache/triton-3.5.1+rocm7.2.4.gita272dfa8/site/triton/runtime/jit.py\", line 861, in _do_compile\n    kernel = self.compile(src, target=target, options=options.__dict__)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/var/tmp/preflight-cache/triton-3.5.1+rocm7.2.4.gita272dfa8/site/triton/compiler/compiler.py\", line 300, in compile\n    module = src.make_ir(target, options, codegen_fns, module_map, context)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/var/tmp/preflight-cache/triton-3.5.1+rocm7.2.4.gita272dfa8/site/triton/compiler/compiler.py\", line 80, in make_ir\n    return ast_to_ttir(self.fn, self, context=context, options=options, codegen_fns=codegen_fns,\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\ntriton.compiler.errors.CompilationError: at 21:18:\n):\n    field = tl.program_id(0)\n    offsets = (tl.program_id(1) * BLOCK + tl.arange(0, BLOCK)).to(tl.int64)\n    for i in tl.static_range(len(BIT_WIDTHS)):\n        if field == i:\n            src_offset = (\n                offsets // cols[i] * source_strides[i][0]\n                + offsets % cols[i] * source_strides[i][1]\n            )\n            dst_offset = (\n                offsets // cols[i] * dest_strides[i][0]\n                + offsets % cols[i] * dest_strides[i][1]\n                  ^\nAttributeError(\"'NoneType' object has no attribute 'type'\")\n",
+   "sec": 0.01,
+   "try_small_copy": [
+    {
+     "fields": [
+      [
+       "int64",
+       "int64",
+       [
+        4
+       ]
+      ],
+      [
+       "int64",
+       "int64",
+       [
+        4
+       ]
+      ],
+      [
+       "int64",
+       "int64",
+       [
+        4
+       ]
+      ],
+      [
+       "int64",
+       "int64",
+       [
+        4
+       ]
+      ],
+      [
+       "int64",
+       "int64",
+       [
+        4
+       ]
+      ]
+     ],
+     "returned": "没返回，抛了错"
+    }
+   ]
+  },
+  {
+   "what": "解码，16 路",
+   "ok": false,
+   "error": "CompilationError: at 21:18:\n):\n    field = tl.program_id(0)\n    offsets = (tl.program_id(1) * BLOCK + tl.arange(0, BLOCK)).to(tl.int64)\n    for i in tl.static_range(len(BIT_WIDTHS)):\n        if field == i:\n            src_offset = (\n                offsets // cols[i] * source_strides[i][0]\n                + offsets % cols[i] * source_strides[i][1]\n            )\n            dst_offset = (\n                offsets // cols[i] * dest_strides[i][0]\n                + offsets % cols[i] * dest_strides[i][1]\n                  ^\nAttributeError(\"'NoneType' object has no attribute 'type'\")",
+   "traceback": "Traceback (most recent call last):\n  File \"/var/tmp/preflight-final/realcopy/real_fill.py\", line 34, in <module>\n    reg.fill_from(fb, raw_bs=bs, padded_bs=bs, raw_num_tokens=tokens, padded_num_tokens=tokens)\n  File \"/var/tmp/preflight-scan2/preflight-truth/sglang/sglang/srt/model_executor/cuda_graph_buffer_registry.py\", line 541, in fill_from\n    _grouped_foreach_copy_(gpu_dsts, gpu_srcs)\n  File \"/var/tmp/preflight-scan2/preflight-truth/sglang/sglang/srt/model_executor/cuda_graph_buffer_registry.py\", line 75, in _grouped_foreach_copy_\n    if try_small_copy(dsts, srcs):\n       ^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/var/tmp/preflight-final/realcopy/real_fill.py\", line 14, in spy\n    calls[-1][\"returned\"] = real(dsts, srcs)\n                            ^^^^^^^^^^^^^^^^\n  File \"/var/tmp/preflight-scan2/preflight-truth/sglang/sglang/kernels/ops/memory/small_copy.py\", line 126, in try_small_copy\n    _small_copy_kernel[(len(dsts), triton.cdiv(largest, 256))](\n  File \"/var/tmp/preflight-cache/triton-3.5.1+rocm7.2.4.gita272dfa8/site/triton/runtime/jit.py\", line 419, in <lambda>\n    return lambda *args, **kwargs: self.run(grid=grid, warmup=False, *args, **kwargs)\n                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/var/tmp/preflight-cache/triton-3.5.1+rocm7.2.4.gita272dfa8/site/triton/runtime/jit.py\", line 733, in run\n    kernel = self._do_compile(key, signature, device, constexprs, options, attrs, warmup)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/var/tmp/preflight-cache/triton-3.5.1+rocm7.2.4.gita272dfa8/site/triton/runtime/jit.py\", line 861, in _do_compile\n    kernel = self.compile(src, target=target, options=options.__dict__)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/var/tmp/preflight-cache/triton-3.5.1+rocm7.2.4.gita272dfa8/site/triton/compiler/compiler.py\", line 300, in compile\n    module = src.make_ir(target, options, codegen_fns, module_map, context)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/var/tmp/preflight-cache/triton-3.5.1+rocm7.2.4.gita272dfa8/site/triton/compiler/compiler.py\", line 80, in make_ir\n    return ast_to_ttir(self.fn, self, context=context, options=options, codegen_fns=codegen_fns,\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\ntriton.compiler.errors.CompilationError: at 21:18:\n):\n    field = tl.program_id(0)\n    offsets = (tl.program_id(1) * BLOCK + tl.arange(0, BLOCK)).to(tl.int64)\n    for i in tl.static_range(len(BIT_WIDTHS)):\n        if field == i:\n            src_offset = (\n                offsets // cols[i] * source_strides[i][0]\n                + offsets % cols[i] * source_strides[i][1]\n            )\n            dst_offset = (\n                offsets // cols[i] * dest_strides[i][0]\n                + offsets % cols[i] * dest_strides[i][1]\n                  ^\nAttributeError(\"'NoneType' object has no attribute 'type'\")\n",
+   "sec": 0.01,
+   "try_small_copy": [
+    {
+     "fields": [
+      [
+       "int64",
+       "int64",
+       [
+        16
+       ]
+      ],
+      [
+       "int64",
+       "int64",
+       [
+        16
+       ]
+      ],
+      [
+       "int64",
+       "int64",
+       [
+        16
+       ]
+      ],
+      [
+       "int64",
+       "int64",
+       [
+        16
+       ]
+      ],
+      [
+       "int64",
+       "int64",
+       [
+        16
+       ]
+      ]
+     ],
+     "returned": "没返回，抛了错"
+    }
+   ]
+  },
+  {
+   "what": "提示词 1 路 100 个 token",
+   "ok": false,
+   "error": "CompilationError: at 17:18:\n    source_strides,\n    dest_strides,\n    BIT_WIDTHS: tl.constexpr,\n    BLOCK: tl.constexpr,\n):\n    field = tl.program_id(0)\n    offsets = (tl.program_id(1) * BLOCK + tl.arange(0, BLOCK)).to(tl.int64)\n    for i in tl.static_range(len(BIT_WIDTHS)):\n        if field == i:\n            src_offset = (\n                offsets // cols[i] * source_strides[i][0]\n                + offsets % cols[i] * source_strides[i][1]\n                  ^\nAttributeError(\"'NoneType' object has no attribute 'type'\")",
+   "traceback": "Traceback (most recent call last):\n  File \"/var/tmp/preflight-final/realcopy/real_fill.py\", line 34, in <module>\n    reg.fill_from(fb, raw_bs=bs, padded_bs=bs, raw_num_tokens=tokens, padded_num_tokens=tokens)\n  File \"/var/tmp/preflight-scan2/preflight-truth/sglang/sglang/srt/model_executor/cuda_graph_buffer_registry.py\", line 541, in fill_from\n    _grouped_foreach_copy_(gpu_dsts, gpu_srcs)\n  File \"/var/tmp/preflight-scan2/preflight-truth/sglang/sglang/srt/model_executor/cuda_graph_buffer_registry.py\", line 75, in _grouped_foreach_copy_\n    if try_small_copy(dsts, srcs):\n       ^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/var/tmp/preflight-final/realcopy/real_fill.py\", line 14, in spy\n    calls[-1][\"returned\"] = real(dsts, srcs)\n                            ^^^^^^^^^^^^^^^^\n  File \"/var/tmp/preflight-scan2/preflight-truth/sglang/sglang/kernels/ops/memory/small_copy.py\", line 126, in try_small_copy\n    _small_copy_kernel[(len(dsts), triton.cdiv(largest, 256))](\n  File \"/var/tmp/preflight-cache/triton-3.5.1+rocm7.2.4.gita272dfa8/site/triton/runtime/jit.py\", line 419, in <lambda>\n    return lambda *args, **kwargs: self.run(grid=grid, warmup=False, *args, **kwargs)\n                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/var/tmp/preflight-cache/triton-3.5.1+rocm7.2.4.gita272dfa8/site/triton/runtime/jit.py\", line 733, in run\n    kernel = self._do_compile(key, signature, device, constexprs, options, attrs, warmup)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/var/tmp/preflight-cache/triton-3.5.1+rocm7.2.4.gita272dfa8/site/triton/runtime/jit.py\", line 861, in _do_compile\n    kernel = self.compile(src, target=target, options=options.__dict__)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/var/tmp/preflight-cache/triton-3.5.1+rocm7.2.4.gita272dfa8/site/triton/compiler/compiler.py\", line 300, in compile\n    module = src.make_ir(target, options, codegen_fns, module_map, context)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/var/tmp/preflight-cache/triton-3.5.1+rocm7.2.4.gita272dfa8/site/triton/compiler/compiler.py\", line 80, in make_ir\n    return ast_to_ttir(self.fn, self, context=context, options=options, codegen_fns=codegen_fns,\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\ntriton.compiler.errors.CompilationError: at 17:18:\n    source_strides,\n    dest_strides,\n    BIT_WIDTHS: tl.constexpr,\n    BLOCK: tl.constexpr,\n):\n    field = tl.program_id(0)\n    offsets = (tl.program_id(1) * BLOCK + tl.arange(0, BLOCK)).to(tl.int64)\n    for i in tl.static_range(len(BIT_WIDTHS)):\n        if field == i:\n            src_offset = (\n                offsets // cols[i] * source_strides[i][0]\n                + offsets % cols[i] * source_strides[i][1]\n                  ^\nAttributeError(\"'NoneType' object has no attribute 'type'\")\n",
+   "sec": 0.01,
+   "try_small_copy": [
+    {
+     "fields": [
+      [
+       "int64",
+       "int64",
+       [
+        100
+       ]
+      ],
+      [
+       "int64",
+       "int64",
+       [
+        100
+       ]
+      ],
+      [
+       "int64",
+       "int64",
+       [
+        100
+       ]
+      ],
+      [
+       "int64",
+       "int64",
+       [
+        1
+       ]
+      ],
+      [
+       "int64",
+       "int64",
+       [
+        1
+       ]
+      ]
+     ],
+     "returned": "没返回，抛了错"
+    }
+   ]
+  },
+  {
+   "what": "提示词 4 路 2048 个 token",
+   "ok": false,
+   "error": "CompilationError: at 21:18:\n):\n    field = tl.program_id(0)\n    offsets = (tl.program_id(1) * BLOCK + tl.arange(0, BLOCK)).to(tl.int64)\n    for i in tl.static_range(len(BIT_WIDTHS)):\n        if field == i:\n            src_offset = (\n                offsets // cols[i] * source_strides[i][0]\n                + offsets % cols[i] * source_strides[i][1]\n            )\n            dst_offset = (\n                offsets // cols[i] * dest_strides[i][0]\n                + offsets % cols[i] * dest_strides[i][1]\n                  ^\nAttributeError(\"'NoneType' object has no attribute 'type'\")",
+   "traceback": "Traceback (most recent call last):\n  File \"/var/tmp/preflight-final/realcopy/real_fill.py\", line 34, in <module>\n    reg.fill_from(fb, raw_bs=bs, padded_bs=bs, raw_num_tokens=tokens, padded_num_tokens=tokens)\n  File \"/var/tmp/preflight-scan2/preflight-truth/sglang/sglang/srt/model_executor/cuda_graph_buffer_registry.py\", line 541, in fill_from\n    _grouped_foreach_copy_(gpu_dsts, gpu_srcs)\n  File \"/var/tmp/preflight-scan2/preflight-truth/sglang/sglang/srt/model_executor/cuda_graph_buffer_registry.py\", line 75, in _grouped_foreach_copy_\n    if try_small_copy(dsts, srcs):\n       ^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/var/tmp/preflight-final/realcopy/real_fill.py\", line 14, in spy\n    calls[-1][\"returned\"] = real(dsts, srcs)\n                            ^^^^^^^^^^^^^^^^\n  File \"/var/tmp/preflight-scan2/preflight-truth/sglang/sglang/kernels/ops/memory/small_copy.py\", line 126, in try_small_copy\n    _small_copy_kernel[(len(dsts), triton.cdiv(largest, 256))](\n  File \"/var/tmp/preflight-cache/triton-3.5.1+rocm7.2.4.gita272dfa8/site/triton/runtime/jit.py\", line 419, in <lambda>\n    return lambda *args, **kwargs: self.run(grid=grid, warmup=False, *args, **kwargs)\n                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/var/tmp/preflight-cache/triton-3.5.1+rocm7.2.4.gita272dfa8/site/triton/runtime/jit.py\", line 733, in run\n    kernel = self._do_compile(key, signature, device, constexprs, options, attrs, warmup)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/var/tmp/preflight-cache/triton-3.5.1+rocm7.2.4.gita272dfa8/site/triton/runtime/jit.py\", line 861, in _do_compile\n    kernel = self.compile(src, target=target, options=options.__dict__)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/var/tmp/preflight-cache/triton-3.5.1+rocm7.2.4.gita272dfa8/site/triton/compiler/compiler.py\", line 300, in compile\n    module = src.make_ir(target, options, codegen_fns, module_map, context)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/var/tmp/preflight-cache/triton-3.5.1+rocm7.2.4.gita272dfa8/site/triton/compiler/compiler.py\", line 80, in make_ir\n    return ast_to_ttir(self.fn, self, context=context, options=options, codegen_fns=codegen_fns,\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\ntriton.compiler.errors.CompilationError: at 21:18:\n):\n    field = tl.program_id(0)\n    offsets = (tl.program_id(1) * BLOCK + tl.arange(0, BLOCK)).to(tl.int64)\n    for i in tl.static_range(len(BIT_WIDTHS)):\n        if field == i:\n            src_offset = (\n                offsets // cols[i] * source_strides[i][0]\n                + offsets % cols[i] * source_strides[i][1]\n            )\n            dst_offset = (\n                offsets // cols[i] * dest_strides[i][0]\n                + offsets % cols[i] * dest_strides[i][1]\n                  ^\nAttributeError(\"'NoneType' object has no attribute 'type'\")\n",
+   "sec": 0.01,
+   "try_small_copy": [
+    {
+     "fields": [
+      [
+       "int64",
+       "int64",
+       [
+        2048
+       ]
+      ],
+      [
+       "int64",
+       "int64",
+       [
+        2048
+       ]
+      ],
+      [
+       "int64",
+       "int64",
+       [
+        2048
+       ]
+      ],
+      [
+       "int64",
+       "int64",
+       [
+        4
+       ]
+      ],
+      [
+       "int64",
+       "int64",
+       [
+        4
+       ]
+      ]
+     ],
+     "returned": "没返回，抛了错"
+    }
+   ]
+  }
+ ],
+ "peak_mb": 2
+}

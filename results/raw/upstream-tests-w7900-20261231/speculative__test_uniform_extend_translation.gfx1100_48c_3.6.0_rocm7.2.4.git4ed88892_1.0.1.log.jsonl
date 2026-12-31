@@ -1,0 +1,6 @@
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_uniform_extend_translation.py", "test": "TestUniformExtendTranslation::test_pool_sizes_are_runtime_bounds"}
+{"event": "at", "step": "编译", "launch": "3fe2baab7adcc2ca", "kernel": "assign_extend_cache_locs_uniform"}
+{"event": "at", "step": "装进驱动", "launch": "3fe2baab7adcc2ca", "kernel": "assign_extend_cache_locs_uniform"}
+{"event": "at", "step": "跑完返回", "launch": "3fe2baab7adcc2ca", "kernel": "assign_extend_cache_locs_uniform"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_uniform_extend_translation.py", "test": "TestUniformExtendTranslation::test_pool_sizes_are_runtime_bounds", "outcome": "跑完", "why": null, "calls": 4, "new": 1, "launches": ["3fe2baab7adcc2ca"], "tried": [], "sec": 0.8}
+{"event": "file", "file": "test/registered/kernels/ops/speculative/test_uniform_extend_translation.py", "sec": 7.5, "rss_mb": 1199}

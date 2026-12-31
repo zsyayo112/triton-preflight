@@ -1,0 +1,32 @@
+{
+ "text": "```python\n<<<<<<< SEARCH\ndef _lean_decode_block_n(Lk: int) -> int:\n    \"\"\"KV block size for the Lean decode kernel.\n\n    Large head dims (MLA, Lk in {288, 576}) use a small KV block to bound LDS/register\n    usage; standard head dims use a large block since decode is memory-bound. The value\n    must be identical everywhere it is used so the tile schedule stays consistent.\n    \"\"\"\n    if not _is_hip:\n        return 64\n    return 16 if Lk > 256 else 128\n=======\ndef _lean_decode_is_rdna_small_lds() -> bool:\n    \"\"\"Whether this AMD GPU is an RDNA part with the tight 64 KiB LDS budget.\n\n    RDNA consumer/pro GPUs (gfx10xx/gfx11xx/gfx12xx, e.g. RX 9070 XT / gfx1201,\n    W7900 / gfx1100, Strix Halo / gfx1151) cap shared memory at 64 KiB, where the\n    Lean K/V tiles at BLOCK_N=128 need 66048 B and the launch raises OutOfResources.\n    CDNA parts (gfx9xx, MI300X/MI350X) keep the validated large-block configuration.\n    The query is intentionally NOT cached so per-device launch-parameter computation\n    (e.g. offline compile checks across several GPUs) stays correct.\n    \"\"\"\n    if not _is_hip:\n        return False\n    try:\n        arch = getattr(torch.cuda.get_device_properties(0), \"gcnArchName\", \"\") or \"\"\n    except Exception:\n        return False\n    return arch.startswith(\"gfx1\")\n\n\ndef _lean_decode_block_n(Lk: int) -> int:\n    \"\"\"KV block size for the Lean decode kernel.\n\n    Large head dims (MLA, Lk in {288, 576}) use a small KV block to bound LDS/register\n    usage; standard head dims use a large block since decode is memory-bound. On RDNA\n    parts with the 64 KiB LDS budget the BLOCK_N=128 tile overflows shared memory\n    (66048 B > 65536 B), so those use BLOCK_N=64 (~33 KiB). CDNA (gfx9xx) is unchanged.\n    The value must be identical everywhere it is used so the tile schedule stays\n    consistent.\n    \"\"\"\n    if not _is_hip:\n        return 64\n    if Lk > 256:\n        return 16\n    return 64 if _lean_decode_is_rdna_small_lds() else 128\n>>>>>>> REPLACE\n```\n\n```python\n<<<<<<< SEARCH\n        total_programs, XCD_REMAP, NUM_XCDS = _lean_decode_launch_params(\n            v_buffer.shape[-2], kv_group_num\n        )\n        _decode_lean_attention_fwd(\n            q,\n            k_buffer,\n            v_buffer,\n            o,\n            kv_indptr,\n            kv_indices,\n            total_programs,\n            # Fold k_scale into sm_scale and pass v_scale, exactly as the standard grouped\n            # kernel does, so Lean dequantizes fp8 KV consistently (both are 1.0 for bf16/fp16).\n            sm_scale * k_scale,\n            v_scale,\n            XCD_REMAP,\n            NUM_XCDS,\n            lean_Mp,\n            lean_Lp,\n            lean_Op,\n            lean_locks,\n            page_size=page_size,\n        )\n        return\n=======\n        total_programs, XCD_REMAP, NUM_XCDS = _lean_decode_launch_params(\n            v_buffer.shape[-2], kv_group_num\n        )\n        from triton.runtime.errors import OutOfResources\n\n        try:\n            _decode_lean_attention_fwd(\n                q,\n                k_buffer,\n                v_buffer,\n                o,\n                kv_indptr,\n                kv_indices,\n                total_programs,\n                # Fold k_scale into sm_scale and pass v_scale, exactly as the standard grouped\n                # kernel does, so Lean dequantizes fp8 KV consistently (both are 1.0 for bf16/fp16).\n                sm_scale * k_scale,\n                v_scale,\n                XCD_REMAP,\n                NUM_XCDS,\n                lean_Mp,\n                lean_Lp,\n                lean_Op,\n                lean_locks,\n                page_size=page_size,\n            )\n            return\n        except OutOfResources:\n            # Tile still doesn't fit this GPU's shared memory: fall through to the\n            # standard SplitK kernel below, which is correct on every target card.\n            pass\n>>>>>>> REPLACE\n```\n\ngfx942/gfx950（gfx9xx）走原路径，BLOCK_N=128、num_stages=2、grid 等启动参数一字未变；RDNA 三张卡 BLOCK_N 降到 64，K/V tile 共享内存约 33 KiB，稳稳低于 65,536。万一还有哪张卡编译放不下，OutOfResources 会被接住并落到标准内核，不会让服务起不来。",
+ "usage": {
+  "completion_tokens": 17215,
+  "prompt_tokens": 9653,
+  "total_tokens": 26868,
+  "prompt_tokens_details": {
+   "cached_tokens": 46
+  }
+ },
+ "finish": "stop",
+ "model": "Qwen4-35B-A3B-UD-Q6_K",
+ "sec": 427.8,
+ "broken": 0,
+ "system": "你是写显卡算子的工程师，在改 SGLang 的 Triton 代码。只交改动，解释最多三句话。",
+ "seed": 216997324,
+ "max_tokens": 24000,
+ "think": 53985,
+ "capped": true,
+ "sent": 33732,
+ "bytes": 93277,
+ "ask": {
+  "model": "Qwen4-35B-A3B-UD-Q6_K",
+  "temperature": 1.0,
+  "top_p": 0.95,
+  "reasoning_effort": "high",
+  "top_k": 20,
+  "min_p": 0,
+  "reasoning_budget_tokens": 16000,
+  "reasoning_budget_message": "\n\nConsidering the limited time by the user, I have to give the solution based on the thinking directly now."
+ }
+}

@@ -1,0 +1,93 @@
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_ep_scatter.py", "test": "TestEpScatter::test_prefix_and_padding"}
+{"event": "at", "step": "编译", "launch": "c47aa744e78c573e", "kernel": "_fwd_kernel_ep_scatter_1"}
+{"event": "at", "step": "装进驱动", "launch": "c47aa744e78c573e", "kernel": "_fwd_kernel_ep_scatter_1"}
+{"event": "at", "step": "跑完返回", "launch": "c47aa744e78c573e", "kernel": "_fwd_kernel_ep_scatter_1"}
+{"event": "at", "step": "编译", "launch": "1c2010145ec1fbe9", "kernel": "_fwd_kernel_ep_scatter_1"}
+{"event": "at", "step": "装进驱动", "launch": "1c2010145ec1fbe9", "kernel": "_fwd_kernel_ep_scatter_1"}
+{"event": "at", "step": "跑完返回", "launch": "1c2010145ec1fbe9", "kernel": "_fwd_kernel_ep_scatter_1"}
+{"event": "at", "step": "编译", "launch": "d9ed2db042f8dbf8", "kernel": "_fwd_kernel_ep_scatter_1"}
+{"event": "at", "step": "装进驱动", "launch": "d9ed2db042f8dbf8", "kernel": "_fwd_kernel_ep_scatter_1"}
+{"event": "at", "step": "跑完返回", "launch": "d9ed2db042f8dbf8", "kernel": "_fwd_kernel_ep_scatter_1"}
+{"event": "at", "step": "编译", "launch": "8ccd6798cf59707f", "kernel": "_fwd_kernel_ep_scatter_1"}
+{"event": "at", "step": "装进驱动", "launch": "8ccd6798cf59707f", "kernel": "_fwd_kernel_ep_scatter_1"}
+{"event": "at", "step": "跑完返回", "launch": "8ccd6798cf59707f", "kernel": "_fwd_kernel_ep_scatter_1"}
+{"event": "at", "step": "编译", "launch": "b86c6ec0df90186a", "kernel": "_fwd_kernel_ep_scatter_1"}
+{"event": "at", "step": "装进驱动", "launch": "b86c6ec0df90186a", "kernel": "_fwd_kernel_ep_scatter_1"}
+{"event": "at", "step": "跑完返回", "launch": "b86c6ec0df90186a", "kernel": "_fwd_kernel_ep_scatter_1"}
+{"event": "at", "step": "编译", "launch": "3e2cac696a31f99e", "kernel": "_fwd_kernel_ep_scatter_1"}
+{"event": "at", "step": "装进驱动", "launch": "3e2cac696a31f99e", "kernel": "_fwd_kernel_ep_scatter_1"}
+{"event": "at", "step": "跑完返回", "launch": "3e2cac696a31f99e", "kernel": "_fwd_kernel_ep_scatter_1"}
+{"event": "at", "step": "编译", "launch": "98ee57dc17f5a196", "kernel": "_fwd_kernel_ep_scatter_1"}
+{"event": "at", "step": "装进驱动", "launch": "98ee57dc17f5a196", "kernel": "_fwd_kernel_ep_scatter_1"}
+{"event": "at", "step": "跑完返回", "launch": "98ee57dc17f5a196", "kernel": "_fwd_kernel_ep_scatter_1"}
+{"event": "at", "step": "编译", "launch": "e27aad36fb6a3bee", "kernel": "_fwd_kernel_ep_scatter_1"}
+{"event": "at", "step": "装进驱动", "launch": "e27aad36fb6a3bee", "kernel": "_fwd_kernel_ep_scatter_1"}
+{"event": "at", "step": "跑完返回", "launch": "e27aad36fb6a3bee", "kernel": "_fwd_kernel_ep_scatter_1"}
+{"event": "at", "step": "编译", "launch": "52e1d42aafa3bcf0", "kernel": "_fwd_kernel_ep_scatter_1"}
+{"event": "at", "step": "装进驱动", "launch": "52e1d42aafa3bcf0", "kernel": "_fwd_kernel_ep_scatter_1"}
+{"event": "at", "step": "跑完返回", "launch": "52e1d42aafa3bcf0", "kernel": "_fwd_kernel_ep_scatter_1"}
+{"event": "at", "step": "编译", "launch": "6f27c01684123765", "kernel": "_fwd_kernel_ep_scatter_1"}
+{"event": "at", "step": "装进驱动", "launch": "6f27c01684123765", "kernel": "_fwd_kernel_ep_scatter_1"}
+{"event": "at", "step": "跑完返回", "launch": "6f27c01684123765", "kernel": "_fwd_kernel_ep_scatter_1"}
+{"event": "at", "step": "编译", "launch": "a3bb245bc5cdecaf", "kernel": "_fwd_kernel_ep_scatter_1"}
+{"event": "at", "step": "装进驱动", "launch": "a3bb245bc5cdecaf", "kernel": "_fwd_kernel_ep_scatter_1"}
+{"event": "at", "step": "跑完返回", "launch": "a3bb245bc5cdecaf", "kernel": "_fwd_kernel_ep_scatter_1"}
+{"event": "at", "step": "编译", "launch": "bdedb4a298af7fa6", "kernel": "_fwd_kernel_ep_scatter_1"}
+{"event": "at", "step": "装进驱动", "launch": "bdedb4a298af7fa6", "kernel": "_fwd_kernel_ep_scatter_1"}
+{"event": "at", "step": "跑完返回", "launch": "bdedb4a298af7fa6", "kernel": "_fwd_kernel_ep_scatter_1"}
+{"event": "at", "step": "编译", "launch": "f3e357b2b95d5a68", "kernel": "_fwd_kernel_ep_scatter_1"}
+{"event": "at", "step": "装进驱动", "launch": "f3e357b2b95d5a68", "kernel": "_fwd_kernel_ep_scatter_1"}
+{"event": "at", "step": "跑完返回", "launch": "f3e357b2b95d5a68", "kernel": "_fwd_kernel_ep_scatter_1"}
+{"event": "at", "step": "编译", "launch": "ca020ab3a4d9c8fa", "kernel": "_fwd_kernel_ep_scatter_1"}
+{"event": "at", "step": "装进驱动", "launch": "ca020ab3a4d9c8fa", "kernel": "_fwd_kernel_ep_scatter_1"}
+{"event": "at", "step": "跑完返回", "launch": "ca020ab3a4d9c8fa", "kernel": "_fwd_kernel_ep_scatter_1"}
+{"event": "at", "step": "编译", "launch": "5c815e7937917e3a", "kernel": "_fwd_kernel_ep_scatter_1"}
+{"event": "at", "step": "装进驱动", "launch": "5c815e7937917e3a", "kernel": "_fwd_kernel_ep_scatter_1"}
+{"event": "at", "step": "跑完返回", "launch": "5c815e7937917e3a", "kernel": "_fwd_kernel_ep_scatter_1"}
+{"event": "at", "step": "编译", "launch": "4db6b99e18423b2e", "kernel": "_fwd_kernel_ep_scatter_1"}
+{"event": "at", "step": "装进驱动", "launch": "4db6b99e18423b2e", "kernel": "_fwd_kernel_ep_scatter_1"}
+{"event": "at", "step": "跑完返回", "launch": "4db6b99e18423b2e", "kernel": "_fwd_kernel_ep_scatter_1"}
+{"event": "at", "step": "编译", "launch": "f60786ed3692ef2c", "kernel": "_fwd_kernel_ep_scatter_1"}
+{"event": "at", "step": "装进驱动", "launch": "f60786ed3692ef2c", "kernel": "_fwd_kernel_ep_scatter_1"}
+{"event": "at", "step": "跑完返回", "launch": "f60786ed3692ef2c", "kernel": "_fwd_kernel_ep_scatter_1"}
+{"event": "at", "step": "编译", "launch": "c2af57710c4d4ef5", "kernel": "_fwd_kernel_ep_scatter_1"}
+{"event": "at", "step": "装进驱动", "launch": "c2af57710c4d4ef5", "kernel": "_fwd_kernel_ep_scatter_1"}
+{"event": "at", "step": "跑完返回", "launch": "c2af57710c4d4ef5", "kernel": "_fwd_kernel_ep_scatter_1"}
+{"event": "at", "step": "编译", "launch": "d5eb1db23105b3d0", "kernel": "_fwd_kernel_ep_scatter_1"}
+{"event": "at", "step": "装进驱动", "launch": "d5eb1db23105b3d0", "kernel": "_fwd_kernel_ep_scatter_1"}
+{"event": "at", "step": "跑完返回", "launch": "d5eb1db23105b3d0", "kernel": "_fwd_kernel_ep_scatter_1"}
+{"event": "at", "step": "编译", "launch": "08ae92ce25a04c34", "kernel": "_fwd_kernel_ep_scatter_1"}
+{"event": "at", "step": "装进驱动", "launch": "08ae92ce25a04c34", "kernel": "_fwd_kernel_ep_scatter_1"}
+{"event": "at", "step": "跑完返回", "launch": "08ae92ce25a04c34", "kernel": "_fwd_kernel_ep_scatter_1"}
+{"event": "at", "step": "编译", "launch": "e70cd659b2c081e7", "kernel": "_fwd_kernel_ep_scatter_1"}
+{"event": "at", "step": "装进驱动", "launch": "e70cd659b2c081e7", "kernel": "_fwd_kernel_ep_scatter_1"}
+{"event": "at", "step": "跑完返回", "launch": "e70cd659b2c081e7", "kernel": "_fwd_kernel_ep_scatter_1"}
+{"event": "at", "step": "编译", "launch": "6421e6710ff9504a", "kernel": "_fwd_kernel_ep_scatter_1"}
+{"event": "at", "step": "装进驱动", "launch": "6421e6710ff9504a", "kernel": "_fwd_kernel_ep_scatter_1"}
+{"event": "at", "step": "跑完返回", "launch": "6421e6710ff9504a", "kernel": "_fwd_kernel_ep_scatter_1"}
+{"event": "at", "step": "编译", "launch": "5025fc19be4ef6cb", "kernel": "_fwd_kernel_ep_scatter_1"}
+{"event": "at", "step": "装进驱动", "launch": "5025fc19be4ef6cb", "kernel": "_fwd_kernel_ep_scatter_1"}
+{"event": "at", "step": "跑完返回", "launch": "5025fc19be4ef6cb", "kernel": "_fwd_kernel_ep_scatter_1"}
+{"event": "at", "step": "编译", "launch": "7fcc71e587fe8dcc", "kernel": "_fwd_kernel_ep_scatter_1"}
+{"event": "at", "step": "装进驱动", "launch": "7fcc71e587fe8dcc", "kernel": "_fwd_kernel_ep_scatter_1"}
+{"event": "at", "step": "跑完返回", "launch": "7fcc71e587fe8dcc", "kernel": "_fwd_kernel_ep_scatter_1"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_ep_scatter.py", "test": "TestEpScatter::test_prefix_and_padding", "outcome": "跑完", "why": null, "calls": 1584, "new": 24, "launches": ["c47aa744e78c573e", "1c2010145ec1fbe9", "d9ed2db042f8dbf8", "8ccd6798cf59707f", "b86c6ec0df90186a", "3e2cac696a31f99e", "98ee57dc17f5a196", "e27aad36fb6a3bee", "52e1d42aafa3bcf0", "6f27c01684123765", "a3bb245bc5cdecaf", "bdedb4a298af7fa6", "f3e357b2b95d5a68", "ca020ab3a4d9c8fa", "5c815e7937917e3a", "4db6b99e18423b2e", "f60786ed3692ef2c", "c2af57710c4d4ef5", "d5eb1db23105b3d0", "08ae92ce25a04c34", "e70cd659b2c081e7", "6421e6710ff9504a", "5025fc19be4ef6cb", "7fcc71e587fe8dcc"], "tried": [], "sec": 3.3}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_ep_scatter.py", "test": "TestEpScatter::test_prefix_cuda_graph"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_ep_scatter.py", "test": "TestEpScatter::test_prefix_cuda_graph", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["7fcc71e587fe8dcc"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_ep_scatter.py", "test": "TestEpScatter::test_prefix_tile_boundaries"}
+{"event": "at", "step": "编译", "launch": "76efc0ec4b641535", "kernel": "_fwd_kernel_ep_scatter_1"}
+{"event": "at", "step": "装进驱动", "launch": "76efc0ec4b641535", "kernel": "_fwd_kernel_ep_scatter_1"}
+{"event": "at", "step": "跑完返回", "launch": "76efc0ec4b641535", "kernel": "_fwd_kernel_ep_scatter_1"}
+{"event": "at", "step": "编译", "launch": "e27abe513e420203", "kernel": "_fwd_kernel_ep_scatter_1"}
+{"event": "at", "step": "装进驱动", "launch": "e27abe513e420203", "kernel": "_fwd_kernel_ep_scatter_1"}
+{"event": "at", "step": "跑完返回", "launch": "e27abe513e420203", "kernel": "_fwd_kernel_ep_scatter_1"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_ep_scatter.py", "test": "TestEpScatter::test_prefix_tile_boundaries", "outcome": "跑完", "why": null, "calls": 22, "new": 2, "launches": ["76efc0ec4b641535", "e27abe513e420203"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_ep_scatter.py", "test": "TestEpScatter::test_scatter_consumes_prefix"}
+{"event": "at", "step": "编译", "launch": "3c6f686591cf0b6f", "kernel": "_fwd_kernel_ep_scatter_2"}
+{"event": "at", "step": "装进驱动", "launch": "3c6f686591cf0b6f", "kernel": "_fwd_kernel_ep_scatter_2"}
+{"event": "at", "step": "跑完返回", "launch": "3c6f686591cf0b6f", "kernel": "_fwd_kernel_ep_scatter_2"}
+{"event": "at", "step": "编译", "launch": "380244777b380a82", "kernel": "_fwd_kernel_ep_scatter_2"}
+{"event": "at", "step": "装进驱动", "launch": "380244777b380a82", "kernel": "_fwd_kernel_ep_scatter_2"}
+{"event": "at", "step": "跑完返回", "launch": "380244777b380a82", "kernel": "_fwd_kernel_ep_scatter_2"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_ep_scatter.py", "test": "TestEpScatter::test_scatter_consumes_prefix", "outcome": "跑完", "why": null, "calls": 4, "new": 2, "launches": ["7fcc71e587fe8dcc", "3c6f686591cf0b6f", "380244777b380a82"], "tried": [], "sec": 0.6}
+{"event": "file", "file": "test/registered/kernels/ops/moe/test_ep_scatter.py", "sec": 10.2, "rss_mb": 1235}

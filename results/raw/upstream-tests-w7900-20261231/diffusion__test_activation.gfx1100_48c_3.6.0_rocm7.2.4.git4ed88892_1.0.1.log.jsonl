@@ -1,0 +1,100 @@
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_activation.py", "test": "test_silu_temporal_pad_preserves_rounding_and_reflected_corners[dtype0]"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_activation.py", "test": "test_silu_temporal_pad_preserves_rounding_and_reflected_corners[dtype0]", "outcome": "跳过", "why": "Skipped: CUDA libdevice arithmetic", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_activation.py", "test": "test_silu_temporal_pad_preserves_rounding_and_reflected_corners[dtype1]"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_activation.py", "test": "test_silu_temporal_pad_preserves_rounding_and_reflected_corners[dtype1]", "outcome": "跳过", "why": "Skipped: CUDA libdevice arithmetic", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_activation.py", "test": "test_silu_temporal_pad_preserves_rounding_and_reflected_corners[dtype2]"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_activation.py", "test": "test_silu_temporal_pad_preserves_rounding_and_reflected_corners[dtype2]", "outcome": "跳过", "why": "Skipped: CUDA libdevice arithmetic", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_activation.py", "test": "test_sana_bias_silu_is_bit_exact[2240]"}
+{"event": "at", "step": "编译", "launch": "7a91b5466a99493d", "kernel": "_bias_silu_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "7a91b5466a99493d", "kernel": "_bias_silu_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "7a91b5466a99493d", "kernel": "_bias_silu_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_activation.py", "test": "test_sana_bias_silu_is_bit_exact[2240]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["7a91b5466a99493d"], "tried": [], "sec": 0.9}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_activation.py", "test": "test_sana_bias_silu_is_bit_exact[11200]"}
+{"event": "at", "step": "编译", "launch": "f6c4ece12fabbe31", "kernel": "_bias_silu_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "f6c4ece12fabbe31", "kernel": "_bias_silu_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "f6c4ece12fabbe31", "kernel": "_bias_silu_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_activation.py", "test": "test_sana_bias_silu_is_bit_exact[11200]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["f6c4ece12fabbe31"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_activation.py", "test": "test_sana_bias_glu_is_bit_exact[2240]"}
+{"event": "at", "step": "编译", "launch": "6ac172e3fe73e22b", "kernel": "_bias_glu_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "6ac172e3fe73e22b", "kernel": "_bias_glu_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "6ac172e3fe73e22b", "kernel": "_bias_glu_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_activation.py", "test": "test_sana_bias_glu_is_bit_exact[2240]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["6ac172e3fe73e22b"], "tried": [], "sec": 0.3}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_activation.py", "test": "test_sana_bias_glu_is_bit_exact[5600]"}
+{"event": "at", "step": "编译", "launch": "189bab2e8f1e5bde", "kernel": "_bias_glu_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "189bab2e8f1e5bde", "kernel": "_bias_glu_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "189bab2e8f1e5bde", "kernel": "_bias_glu_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_activation.py", "test": "test_sana_bias_glu_is_bit_exact[5600]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["189bab2e8f1e5bde"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_activation.py", "test": "test_silu_mul_is_bit_exact[shape0]"}
+{"event": "at", "step": "编译", "launch": "7d3ec51d24c1f5a2", "kernel": "_silu_mul_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "7d3ec51d24c1f5a2", "kernel": "_silu_mul_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "7d3ec51d24c1f5a2", "kernel": "_silu_mul_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_activation.py", "test": "test_silu_mul_is_bit_exact[shape0]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["7d3ec51d24c1f5a2"], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_activation.py", "test": "test_silu_mul_is_bit_exact[shape1]"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_activation.py", "test": "test_silu_mul_is_bit_exact[shape1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["7d3ec51d24c1f5a2"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_activation.py", "test": "test_packed_silu_mul_is_bit_exact[False-384]"}
+{"event": "at", "step": "编译", "launch": "60d67eac978c1662", "kernel": "_packed_silu_mul_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "60d67eac978c1662", "kernel": "_packed_silu_mul_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "60d67eac978c1662", "kernel": "_packed_silu_mul_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_activation.py", "test": "test_packed_silu_mul_is_bit_exact[False-384]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["60d67eac978c1662"], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_activation.py", "test": "test_packed_silu_mul_is_bit_exact[False-3072]"}
+{"event": "at", "step": "编译", "launch": "3d62964a831d573f", "kernel": "_packed_silu_mul_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "3d62964a831d573f", "kernel": "_packed_silu_mul_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "3d62964a831d573f", "kernel": "_packed_silu_mul_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_activation.py", "test": "test_packed_silu_mul_is_bit_exact[False-3072]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["3d62964a831d573f"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_activation.py", "test": "test_packed_silu_mul_is_bit_exact[True-384]"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_activation.py", "test": "test_packed_silu_mul_is_bit_exact[True-384]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["60d67eac978c1662"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_activation.py", "test": "test_packed_silu_mul_is_bit_exact[True-3072]"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_activation.py", "test": "test_packed_silu_mul_is_bit_exact[True-3072]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["3d62964a831d573f"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_activation.py", "test": "test_situ_preserves_bf16_rounding_and_projection_strides[False-shape0]"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_activation.py", "test": "test_situ_preserves_bf16_rounding_and_projection_strides[False-shape0]", "outcome": "跳过", "why": "Skipped: Requires CUDA PTX", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_activation.py", "test": "test_situ_preserves_bf16_rounding_and_projection_strides[False-shape1]"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_activation.py", "test": "test_situ_preserves_bf16_rounding_and_projection_strides[False-shape1]", "outcome": "跳过", "why": "Skipped: Requires CUDA PTX", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_activation.py", "test": "test_situ_preserves_bf16_rounding_and_projection_strides[False-shape2]"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_activation.py", "test": "test_situ_preserves_bf16_rounding_and_projection_strides[False-shape2]", "outcome": "跳过", "why": "Skipped: Requires CUDA PTX", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_activation.py", "test": "test_situ_preserves_bf16_rounding_and_projection_strides[True-shape0]"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_activation.py", "test": "test_situ_preserves_bf16_rounding_and_projection_strides[True-shape0]", "outcome": "跳过", "why": "Skipped: Requires CUDA PTX", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_activation.py", "test": "test_situ_preserves_bf16_rounding_and_projection_strides[True-shape1]"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_activation.py", "test": "test_situ_preserves_bf16_rounding_and_projection_strides[True-shape1]", "outcome": "跳过", "why": "Skipped: Requires CUDA PTX", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_activation.py", "test": "test_situ_preserves_bf16_rounding_and_projection_strides[True-shape2]"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_activation.py", "test": "test_situ_preserves_bf16_rounding_and_projection_strides[True-shape2]", "outcome": "跳过", "why": "Skipped: Requires CUDA PTX", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_activation.py", "test": "test_situ_all_bf16_encodings[-25.0-hidden]"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_activation.py", "test": "test_situ_all_bf16_encodings[-25.0-hidden]", "outcome": "跳过", "why": "Skipped: Requires CUDA PTX", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_activation.py", "test": "test_situ_all_bf16_encodings[-25.0-gate]"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_activation.py", "test": "test_situ_all_bf16_encodings[-25.0-gate]", "outcome": "跳过", "why": "Skipped: Requires CUDA PTX", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_activation.py", "test": "test_situ_all_bf16_encodings[-4.0-hidden]"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_activation.py", "test": "test_situ_all_bf16_encodings[-4.0-hidden]", "outcome": "跳过", "why": "Skipped: Requires CUDA PTX", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_activation.py", "test": "test_situ_all_bf16_encodings[-4.0-gate]"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_activation.py", "test": "test_situ_all_bf16_encodings[-4.0-gate]", "outcome": "跳过", "why": "Skipped: Requires CUDA PTX", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_activation.py", "test": "test_situ_all_bf16_encodings[-1.0-hidden]"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_activation.py", "test": "test_situ_all_bf16_encodings[-1.0-hidden]", "outcome": "跳过", "why": "Skipped: Requires CUDA PTX", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_activation.py", "test": "test_situ_all_bf16_encodings[-1.0-gate]"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_activation.py", "test": "test_situ_all_bf16_encodings[-1.0-gate]", "outcome": "跳过", "why": "Skipped: Requires CUDA PTX", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_activation.py", "test": "test_situ_all_bf16_encodings[0.0-hidden]"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_activation.py", "test": "test_situ_all_bf16_encodings[0.0-hidden]", "outcome": "跳过", "why": "Skipped: Requires CUDA PTX", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_activation.py", "test": "test_situ_all_bf16_encodings[0.0-gate]"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_activation.py", "test": "test_situ_all_bf16_encodings[0.0-gate]", "outcome": "跳过", "why": "Skipped: Requires CUDA PTX", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_activation.py", "test": "test_situ_all_bf16_encodings[1.0-hidden]"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_activation.py", "test": "test_situ_all_bf16_encodings[1.0-hidden]", "outcome": "跳过", "why": "Skipped: Requires CUDA PTX", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_activation.py", "test": "test_situ_all_bf16_encodings[1.0-gate]"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_activation.py", "test": "test_situ_all_bf16_encodings[1.0-gate]", "outcome": "跳过", "why": "Skipped: Requires CUDA PTX", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_activation.py", "test": "test_situ_all_bf16_encodings[4.0-hidden]"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_activation.py", "test": "test_situ_all_bf16_encodings[4.0-hidden]", "outcome": "跳过", "why": "Skipped: Requires CUDA PTX", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_activation.py", "test": "test_situ_all_bf16_encodings[4.0-gate]"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_activation.py", "test": "test_situ_all_bf16_encodings[4.0-gate]", "outcome": "跳过", "why": "Skipped: Requires CUDA PTX", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_activation.py", "test": "test_situ_all_bf16_encodings[25.0-hidden]"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_activation.py", "test": "test_situ_all_bf16_encodings[25.0-hidden]", "outcome": "跳过", "why": "Skipped: Requires CUDA PTX", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_activation.py", "test": "test_situ_all_bf16_encodings[25.0-gate]"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_activation.py", "test": "test_situ_all_bf16_encodings[25.0-gate]", "outcome": "跳过", "why": "Skipped: Requires CUDA PTX", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_activation.py", "test": "test_situ_all_bf16_encodings[inf-hidden]"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_activation.py", "test": "test_situ_all_bf16_encodings[inf-hidden]", "outcome": "跳过", "why": "Skipped: Requires CUDA PTX", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_activation.py", "test": "test_situ_all_bf16_encodings[inf-gate]"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_activation.py", "test": "test_situ_all_bf16_encodings[inf-gate]", "outcome": "跳过", "why": "Skipped: Requires CUDA PTX", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_activation.py", "test": "test_situ_all_bf16_encodings[-inf-hidden]"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_activation.py", "test": "test_situ_all_bf16_encodings[-inf-hidden]", "outcome": "跳过", "why": "Skipped: Requires CUDA PTX", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_activation.py", "test": "test_situ_all_bf16_encodings[-inf-gate]"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_activation.py", "test": "test_situ_all_bf16_encodings[-inf-gate]", "outcome": "跳过", "why": "Skipped: Requires CUDA PTX", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_activation.py", "test": "test_situ_cold_and_warm_tables_preserve_cuda_graph_replay"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_activation.py", "test": "test_situ_cold_and_warm_tables_preserve_cuda_graph_replay", "outcome": "跳过", "why": "Skipped: Requires CUDA PTX", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_activation.py", "test": "test_situ_tables_are_ready_for_other_streams"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_activation.py", "test": "test_situ_tables_are_ready_for_other_streams", "outcome": "跳过", "why": "Skipped: Requires CUDA PTX", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "file", "file": "test/registered/kernels/ops/diffusion/test_activation.py", "sec": 2.8, "rss_mb": 1016}

@@ -1,0 +1,3 @@
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_tma_cache.py", "test": "test_descriptor_does_not_follow_a_rebound_parameter"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_tma_cache.py", "test": "test_descriptor_does_not_follow_a_rebound_parameter", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "file", "file": "test/registered/kernels/ops/moe/test_moe_tma_cache.py", "sec": 2.1, "rss_mb": 821}

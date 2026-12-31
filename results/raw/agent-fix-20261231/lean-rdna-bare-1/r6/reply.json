@@ -1,0 +1,32 @@
+{
+ "text": "<<<<<<< SEARCH\ndef _lean_head_dim_ok(qk_head_dim: int, v_head_dim: int) -> bool:\n=======\ndef _lean_lds_ok() -> bool:\n    \"\"\"Whether this device's shared memory can hold the Lean decode kernel's tiles.\n\n    The Lean kernel's BLOCK_N=128 tiles need ~66 KB of LDS, over the 64 KB per-block\n    limit on RDNA parts (gfx1201/gfx1100/gfx1151), where the launch raises\n    OutOfResources. MI300X (gfx942) and MI350X (gfx950) are the validated targets and\n    must keep their exact launch parameters, so they are always allowed.\n    \"\"\"\n    if not _is_hip:\n        return True\n    try:\n        props = torch.cuda.get_device_properties(0)\n        arch = props.gcnArchName\n        lds = props.shared_memory_per_block\n    except Exception:\n        return True\n    if arch.startswith(\"gfx942\") or arch.startswith(\"gfx950\"):\n        return True\n    return lds > 65536\n\n\ndef _lean_head_dim_ok(qk_head_dim: int, v_head_dim: int) -> bool:\n>>>>>>> REPLACE\n\n<<<<<<< SEARCH\n    if qk_head_dim in (288, 576):  # MLA rope-split, special-cased in the kernel\n        return True\n    return qk_head_dim <= 128 and v_head_dim <= 128\n=======\n    if not _lean_lds_ok():\n        return False\n    if qk_head_dim in (288, 576):  # MLA rope-split, special-cased in the kernel\n        return True\n    return qk_head_dim <= 128 and v_head_dim <= 128\n>>>>>>> REPLACE\n\n新增 `_lean_lds_ok` 按 gcnArchName/共享内存上限把关：gfx942/gfx950 无条件放行（启动参数逐字不变），64 KiB LDS 的消费级 AMD 卡返回 False，使 `decode_attention_fwd` 落到旁边已验证可用的标准内核。入口、其余函数和内核正文均未改动，所有目标卡都能解码且走标准内核时数值与 float64 参考的误差不劣于原路径。",
+ "usage": {
+  "completion_tokens": 5290,
+  "prompt_tokens": 9872,
+  "total_tokens": 15162,
+  "prompt_tokens_details": {
+   "cached_tokens": 9302
+  }
+ },
+ "finish": "stop",
+ "model": "Qwen4-35B-A3B-UD-Q6_K",
+ "sec": 128.5,
+ "broken": 0,
+ "system": "你是写显卡算子的工程师，在改 SGLang 的 Triton 代码。只交改动，解释最多三句话。",
+ "seed": 219926943,
+ "max_tokens": 24000,
+ "think": 16190,
+ "capped": false,
+ "sent": 34458,
+ "bytes": 52912,
+ "ask": {
+  "model": "Qwen4-35B-A3B-UD-Q6_K",
+  "temperature": 1.0,
+  "top_p": 0.95,
+  "reasoning_effort": "high",
+  "top_k": 20,
+  "min_p": 0,
+  "reasoning_budget_tokens": 16000,
+  "reasoning_budget_message": "\n\nConsidering the limited time by the user, I have to give the solution based on the thinking directly now."
+ }
+}

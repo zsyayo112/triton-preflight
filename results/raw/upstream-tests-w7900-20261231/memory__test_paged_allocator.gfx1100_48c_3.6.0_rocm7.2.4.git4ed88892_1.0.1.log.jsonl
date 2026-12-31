@@ -1,0 +1,41 @@
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_paged_allocator.py", "test": "TestPagedAllocator::test_batch_growth_does_not_compile_new_variants"}
+{"event": "at", "step": "编译", "launch": "d77ba8a7831375f9", "kernel": "alloc_extend_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "d77ba8a7831375f9", "kernel": "alloc_extend_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "d77ba8a7831375f9", "kernel": "alloc_extend_kernel"}
+{"event": "at", "step": "编译", "launch": "17f9fd3e97f9ac8d", "kernel": "alloc_decode_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "17f9fd3e97f9ac8d", "kernel": "alloc_decode_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "17f9fd3e97f9ac8d", "kernel": "alloc_decode_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_paged_allocator.py", "test": "TestPagedAllocator::test_batch_growth_does_not_compile_new_variants", "outcome": "跑完", "why": null, "calls": 600, "new": 2, "launches": ["d77ba8a7831375f9", "17f9fd3e97f9ac8d"], "tried": [], "sec": 1.8}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_paged_allocator.py", "test": "TestPagedAllocator::test_masked_batch_scan_matches_reference"}
+{"event": "at", "step": "编译", "launch": "478a42c611866467", "kernel": "alloc_extend_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "478a42c611866467", "kernel": "alloc_extend_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "478a42c611866467", "kernel": "alloc_extend_kernel"}
+{"event": "at", "step": "编译", "launch": "06242d5d324bf59f", "kernel": "alloc_decode_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "06242d5d324bf59f", "kernel": "alloc_decode_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "06242d5d324bf59f", "kernel": "alloc_decode_kernel"}
+{"event": "at", "step": "编译", "launch": "4f30fe0c217d0b1c", "kernel": "alloc_extend_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "4f30fe0c217d0b1c", "kernel": "alloc_extend_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "4f30fe0c217d0b1c", "kernel": "alloc_extend_kernel"}
+{"event": "at", "step": "编译", "launch": "8c2a4baf846855fc", "kernel": "alloc_decode_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "8c2a4baf846855fc", "kernel": "alloc_decode_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "8c2a4baf846855fc", "kernel": "alloc_decode_kernel"}
+{"event": "at", "step": "编译", "launch": "dcb5de29b16a9e4e", "kernel": "alloc_extend_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "dcb5de29b16a9e4e", "kernel": "alloc_extend_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "dcb5de29b16a9e4e", "kernel": "alloc_extend_kernel"}
+{"event": "at", "step": "编译", "launch": "4f50e0255f6b0e9c", "kernel": "alloc_decode_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "4f50e0255f6b0e9c", "kernel": "alloc_decode_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "4f50e0255f6b0e9c", "kernel": "alloc_decode_kernel"}
+{"event": "at", "step": "编译", "launch": "93f33c1fec18b11d", "kernel": "alloc_extend_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "93f33c1fec18b11d", "kernel": "alloc_extend_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "93f33c1fec18b11d", "kernel": "alloc_extend_kernel"}
+{"event": "at", "step": "编译", "launch": "1b10ce163e191a32", "kernel": "alloc_decode_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "1b10ce163e191a32", "kernel": "alloc_decode_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "1b10ce163e191a32", "kernel": "alloc_decode_kernel"}
+{"event": "at", "step": "编译", "launch": "b89429c300df1a1e", "kernel": "alloc_extend_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "b89429c300df1a1e", "kernel": "alloc_extend_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "b89429c300df1a1e", "kernel": "alloc_extend_kernel"}
+{"event": "at", "step": "编译", "launch": "87ca7f0329df9d97", "kernel": "alloc_decode_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "87ca7f0329df9d97", "kernel": "alloc_decode_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "87ca7f0329df9d97", "kernel": "alloc_decode_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_paged_allocator.py", "test": "TestPagedAllocator::test_masked_batch_scan_matches_reference", "outcome": "跑完", "why": null, "calls": 240, "new": 10, "launches": ["478a42c611866467", "06242d5d324bf59f", "4f30fe0c217d0b1c", "8c2a4baf846855fc", "dcb5de29b16a9e4e", "4f50e0255f6b0e9c", "d77ba8a7831375f9", "17f9fd3e97f9ac8d", "93f33c1fec18b11d", "1b10ce163e191a32", "b89429c300df1a1e", "87ca7f0329df9d97"], "tried": [], "sec": 1.5}
+{"event": "file", "file": "test/registered/kernels/ops/memory/test_paged_allocator.py", "sec": 9.2, "rss_mb": 1237}

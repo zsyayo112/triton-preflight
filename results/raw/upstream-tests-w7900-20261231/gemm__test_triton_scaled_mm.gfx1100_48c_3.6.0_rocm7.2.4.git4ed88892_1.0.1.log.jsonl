@@ -1,0 +1,13 @@
+{"event": "begin", "file": "test/registered/kernels/ops/gemm/test_triton_scaled_mm.py", "test": "TestScaledMM::test_basic_cases"}
+{"event": "at", "step": "编译", "launch": "b86c5864233f5199", "kernel": "scaled_mm_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "b86c5864233f5199", "kernel": "scaled_mm_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "b86c5864233f5199", "kernel": "scaled_mm_kernel"}
+{"event": "at", "step": "编译", "launch": "44758389b69f4f25", "kernel": "scaled_mm_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "44758389b69f4f25", "kernel": "scaled_mm_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "44758389b69f4f25", "kernel": "scaled_mm_kernel"}
+{"event": "at", "step": "编译", "launch": "2e54fc15c3ecfb00", "kernel": "scaled_mm_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "2e54fc15c3ecfb00", "kernel": "scaled_mm_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "2e54fc15c3ecfb00", "kernel": "scaled_mm_kernel"}
+{"event": "at", "step": "编译", "launch": "baff6d945711bd18", "kernel": "scaled_mm_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/gemm/test_triton_scaled_mm.py", "test": "TestScaledMM::test_basic_cases", "outcome": "中断", "why": "420 秒没有动静", "calls": 0, "new": 0}
+{"event": "file", "file": "test/registered/kernels/ops/gemm/test_triton_scaled_mm.py", "sec": 6.6, "rss_mb": 1001}

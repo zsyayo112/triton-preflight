@@ -1,0 +1,6 @@
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_dsa_kpool_metadata_fusion.py", "test": "TestKPoolMetadataFusion::test_verify_replay_boundaries_and_request_remapping"}
+{"event": "at", "step": "编译", "launch": "7e59d91ec3fe4d23", "kernel": "_fused_dsa_target_verify_metadata_kpool_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "7e59d91ec3fe4d23", "kernel": "_fused_dsa_target_verify_metadata_kpool_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "7e59d91ec3fe4d23", "kernel": "_fused_dsa_target_verify_metadata_kpool_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_dsa_kpool_metadata_fusion.py", "test": "TestKPoolMetadataFusion::test_verify_replay_boundaries_and_request_remapping", "outcome": "跑完", "why": null, "calls": 2, "new": 1, "launches": ["7e59d91ec3fe4d23"], "tried": [], "sec": 1.6}
+{"event": "file", "file": "test/registered/kernels/ops/attention/test_dsa_kpool_metadata_fusion.py", "sec": 8.4, "rss_mb": 1410}

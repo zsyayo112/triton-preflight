@@ -1,0 +1,32 @@
+{
+ "text": "<<<<<<< SEARCH\n    if is_gfx95_supported():\n        if dtype == torch.bfloat16:\n            return {\n                \"BLOCK_SIZE_M\": 128,\n                \"BLOCK_SIZE_N\": 128,\n                \"BLOCK_SIZE_K\": 128,\n                \"GROUP_SIZE_M\": 8,\n                \"num_stages\": 3,\n                \"num_warps\": 8,\n                \"matrix_instr_nonkdim\": 16,\n            }\n=======\n    if is_gfx95_supported():\n        if dtype == torch.bfloat16:\n            return {\n                \"BLOCK_SIZE_M\": 128,\n                \"BLOCK_SIZE_N\": 128,\n                \"BLOCK_SIZE_K\": 128,\n                \"GROUP_SIZE_M\": 8,\n                \"num_stages\": 2,\n                \"num_warps\": 8,\n                \"matrix_instr_nonkdim\": 16,\n            }\n>>>>>>> REPLACE\n\ngfx950 的 bf16 用 128×128×128、3 级流水时每级要 64 KiB 双缓冲，总计 196,608+ 字节，超 160 KiB。只把流水降到 2 级（131,072+ 开销），保持 K 方向分块不变，所以数值与原来逐位一致，其余卡片的配置一字未动。",
+ "usage": {
+  "completion_tokens": 1340,
+  "prompt_tokens": 6043,
+  "total_tokens": 7383,
+  "prompt_tokens_details": {
+   "cached_tokens": 46
+  }
+ },
+ "finish": "stop",
+ "model": "Qwen4-35B-A3B-UD-Q6_K",
+ "sec": 34.2,
+ "broken": 0,
+ "system": "你是写显卡算子的工程师，在改 SGLang 的 Triton 代码。只交改动，解释最多三句话。",
+ "seed": 39003912,
+ "max_tokens": 24000,
+ "think": 2745,
+ "capped": false,
+ "sent": 19532,
+ "bytes": 23328,
+ "ask": {
+  "model": "Qwen4-35B-A3B-UD-Q6_K",
+  "temperature": 1.0,
+  "top_p": 0.95,
+  "reasoning_effort": "high",
+  "top_k": 20,
+  "min_p": 0,
+  "reasoning_budget_tokens": 16000,
+  "reasoning_budget_message": "\n\nConsidering the limited time by the user, I have to give the solution based on the thinking directly now."
+ }
+}

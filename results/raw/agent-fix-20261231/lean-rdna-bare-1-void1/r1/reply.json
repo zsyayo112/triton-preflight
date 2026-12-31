@@ -1,0 +1,32 @@
+{
+ "text": "```python\n<<<<<<< SEARCH\ndef decode_attention_fwd(\n=======\n# Set once a Lean launch has failed for lack of shared memory (consumer RDNA cards cap\n# per-block LDS at 64 KiB while the Lean KV tiles need slightly more). Later decode steps\n# then go straight to the standard kernel instead of re-paying the compile-and-fail cost.\n_LEAN_SMEM_FALLBACK = {\"active\": False}\n\n\ndef _is_lean_out_of_resources(exc) -> bool:\n    \"\"\"True if ``exc`` is Triton's shared-memory OutOfResources launch failure.\"\"\"\n    try:\n        from triton.runtime.errors import OutOfResources\n    except Exception:\n        return False\n    return isinstance(exc, OutOfResources)\n\n\ndef _try_lean_decode_launch(\n    q,\n    k_buffer,\n    v_buffer,\n    o,\n    kv_indptr,\n    kv_indices,\n    total_programs,\n    sm_scale,\n    v_scale,\n    XCD_REMAP,\n    NUM_XCDS,\n    lean_Mp,\n    lean_Lp,\n    lean_Op,\n    lean_locks,\n    page_size,\n) -> bool:\n    \"\"\"Launch the Lean kernel; ``False`` means it cannot run here and the caller must\n    fall through to the standard (SplitK) kernel.\n\n    Only an OutOfResources launch error is converted into a fallback (cached in\n    :data:`_LEAN_SMEM_FALLBACK`); any other exception is re-raised so real bugs stay\n    visible. MI300X/MI350X launches never raise here, so their path is untouched.\n    \"\"\"\n    try:\n        _decode_lean_attention_fwd(\n            q,\n            k_buffer,\n            v_buffer,\n            o,\n            kv_indptr,\n            kv_indices,\n            total_programs,\n            sm_scale,\n            v_scale,\n            XCD_REMAP,\n            NUM_XCDS,\n            lean_Mp,\n            lean_Lp,\n            lean_Op,\n            lean_locks,\n            page_size=page_size,\n        )\n    except Exception as exc:\n        if _is_lean_out_of_resources(exc):\n            _LEAN_SMEM_FALLBACK[\"active\"] = True\n            return False\n        raise\n    return True\n\n\ndef decode_attention_fwd(\n>>>>>>> REPLACE\n```\n\n```python\n<<<<<<< SEARCH\n    if (\n        _is_hip\n        and _lean_head_dim_ok(k_buffer.shape[-1], v_buffer.shape[-1])\n=======\n    if (\n        _is_hip\n        and not _LEAN_SMEM_FALLBACK[\"active\"]\n        and _lean_head_dim_ok(k_buffer.shape[-1], v_buffer.shape[-1])\n>>>>>>> REPLACE\n```\n\n```python\n<<<<<<< SEARCH\n        total_programs, XCD_REMAP, NUM_XCDS = _lean_decode_launch_params(\n            v_buffer.shape[-2], kv_group_num\n        )\n        _decode_lean_attention_fwd(\n            q,\n            k_buffer,\n            v_buffer,\n            o,\n            kv_indptr,\n            kv_indices,\n            total_programs,\n            # Fold k_scale into sm_scale and pass v_scale, exactly as the standard grouped\n            # kernel does, so Lean dequantizes fp8 KV consistently (both are 1.0 for bf16/fp16).\n            sm_scale * k_scale,\n            v_scale,\n            XCD_REMAP,\n            NUM_XCDS,\n            lean_Mp,\n            lean_Lp,\n            lean_Op,\n            lean_locks,\n            page_size=page_size,\n        )\n        return\n=======\n        total_programs, XCD_REMAP, NUM_XCDS = _lean_decode_launch_params(\n            v_buffer.shape[-2], kv_group_num\n        )\n        # Fold k_scale into sm_scale and pass v_scale, exactly as the standard grouped\n        # kernel does, so Lean dequantizes fp8 KV consistently (both are 1.0 for bf16/fp16).\n        if _try_lean_decode_launch(\n            q,\n            k_buffer,\n            v_buffer,\n            o,\n            kv_indptr,\n            kv_indices,\n            total_programs,\n            sm_scale * k_scale,\n            v_scale,\n            XCD_REMAP,\n            NUM_XCDS,\n            lean_Mp,\n            lean_Lp,\n            lean_Op,\n            lean_locks,\n            page_size,\n        ):\n            return\n        # Lean could not launch here (shared memory); fall through to the standard\n        # kernel, which runs on every target card.\n>>>>>>> REPLACE\n```",
+ "usage": {
+  "completion_tokens": 11518,
+  "prompt_tokens": 9681,
+  "total_tokens": 21199,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  }
+ },
+ "finish": "stop",
+ "model": "Qwen4-35B-A3B-UD-Q6_K",
+ "sec": 366.4,
+ "broken": 0,
+ "system": "你是写显卡算子的工程师，在改 SGLang 的 Triton 代码。只交改动，解释最多三句话。",
+ "seed": 4732727,
+ "max_tokens": 24000,
+ "think": 40779,
+ "capped": false,
+ "sent": 33762,
+ "bytes": 79437,
+ "ask": {
+  "model": "Qwen4-35B-A3B-UD-Q6_K",
+  "temperature": 1.0,
+  "top_p": 0.95,
+  "reasoning_effort": "high",
+  "top_k": 20,
+  "min_p": 0,
+  "reasoning_budget_tokens": 16000,
+  "reasoning_budget_message": "\n\nConsidering the limited time by the user, I have to give the solution based on the thinking directly now."
+ }
+}

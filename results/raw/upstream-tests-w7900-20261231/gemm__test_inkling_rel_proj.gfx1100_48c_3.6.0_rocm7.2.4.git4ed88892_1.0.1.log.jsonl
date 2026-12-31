@@ -1,0 +1,43 @@
+{"event": "begin", "file": "test/registered/kernels/ops/gemm/test_inkling_rel_proj.py", "test": "test_rel_proj_small_t[False-False-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/gemm/test_inkling_rel_proj.py", "test": "test_rel_proj_small_t[False-False-1]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 4.7}
+{"event": "begin", "file": "test/registered/kernels/ops/gemm/test_inkling_rel_proj.py", "test": "test_rel_proj_small_t[False-False-2]"}
+{"event": "test", "file": "test/registered/kernels/ops/gemm/test_inkling_rel_proj.py", "test": "test_rel_proj_small_t[False-False-2]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/gemm/test_inkling_rel_proj.py", "test": "test_rel_proj_small_t[False-False-5]"}
+{"event": "test", "file": "test/registered/kernels/ops/gemm/test_inkling_rel_proj.py", "test": "test_rel_proj_small_t[False-False-5]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/gemm/test_inkling_rel_proj.py", "test": "test_rel_proj_small_t[False-False-16]"}
+{"event": "test", "file": "test/registered/kernels/ops/gemm/test_inkling_rel_proj.py", "test": "test_rel_proj_small_t[False-False-16]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/gemm/test_inkling_rel_proj.py", "test": "test_rel_proj_small_t[False-False-32]"}
+{"event": "test", "file": "test/registered/kernels/ops/gemm/test_inkling_rel_proj.py", "test": "test_rel_proj_small_t[False-False-32]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/gemm/test_inkling_rel_proj.py", "test": "test_rel_proj_small_t[False-True-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/gemm/test_inkling_rel_proj.py", "test": "test_rel_proj_small_t[False-True-1]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/gemm/test_inkling_rel_proj.py", "test": "test_rel_proj_small_t[False-True-2]"}
+{"event": "test", "file": "test/registered/kernels/ops/gemm/test_inkling_rel_proj.py", "test": "test_rel_proj_small_t[False-True-2]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/gemm/test_inkling_rel_proj.py", "test": "test_rel_proj_small_t[False-True-5]"}
+{"event": "test", "file": "test/registered/kernels/ops/gemm/test_inkling_rel_proj.py", "test": "test_rel_proj_small_t[False-True-5]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/gemm/test_inkling_rel_proj.py", "test": "test_rel_proj_small_t[False-True-16]"}
+{"event": "test", "file": "test/registered/kernels/ops/gemm/test_inkling_rel_proj.py", "test": "test_rel_proj_small_t[False-True-16]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/gemm/test_inkling_rel_proj.py", "test": "test_rel_proj_small_t[False-True-32]"}
+{"event": "test", "file": "test/registered/kernels/ops/gemm/test_inkling_rel_proj.py", "test": "test_rel_proj_small_t[False-True-32]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/gemm/test_inkling_rel_proj.py", "test": "test_rel_proj_small_t[True-False-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/gemm/test_inkling_rel_proj.py", "test": "test_rel_proj_small_t[True-False-1]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/gemm/test_inkling_rel_proj.py", "test": "test_rel_proj_small_t[True-False-2]"}
+{"event": "test", "file": "test/registered/kernels/ops/gemm/test_inkling_rel_proj.py", "test": "test_rel_proj_small_t[True-False-2]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/gemm/test_inkling_rel_proj.py", "test": "test_rel_proj_small_t[True-False-5]"}
+{"event": "test", "file": "test/registered/kernels/ops/gemm/test_inkling_rel_proj.py", "test": "test_rel_proj_small_t[True-False-5]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/gemm/test_inkling_rel_proj.py", "test": "test_rel_proj_small_t[True-False-16]"}
+{"event": "test", "file": "test/registered/kernels/ops/gemm/test_inkling_rel_proj.py", "test": "test_rel_proj_small_t[True-False-16]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/gemm/test_inkling_rel_proj.py", "test": "test_rel_proj_small_t[True-False-32]"}
+{"event": "test", "file": "test/registered/kernels/ops/gemm/test_inkling_rel_proj.py", "test": "test_rel_proj_small_t[True-False-32]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/gemm/test_inkling_rel_proj.py", "test": "test_rel_proj_small_t[True-True-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/gemm/test_inkling_rel_proj.py", "test": "test_rel_proj_small_t[True-True-1]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/gemm/test_inkling_rel_proj.py", "test": "test_rel_proj_small_t[True-True-2]"}
+{"event": "test", "file": "test/registered/kernels/ops/gemm/test_inkling_rel_proj.py", "test": "test_rel_proj_small_t[True-True-2]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/gemm/test_inkling_rel_proj.py", "test": "test_rel_proj_small_t[True-True-5]"}
+{"event": "test", "file": "test/registered/kernels/ops/gemm/test_inkling_rel_proj.py", "test": "test_rel_proj_small_t[True-True-5]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/gemm/test_inkling_rel_proj.py", "test": "test_rel_proj_small_t[True-True-16]"}
+{"event": "test", "file": "test/registered/kernels/ops/gemm/test_inkling_rel_proj.py", "test": "test_rel_proj_small_t[True-True-16]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/gemm/test_inkling_rel_proj.py", "test": "test_rel_proj_small_t[True-True-32]"}
+{"event": "test", "file": "test/registered/kernels/ops/gemm/test_inkling_rel_proj.py", "test": "test_rel_proj_small_t[True-True-32]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/gemm/test_inkling_rel_proj.py", "test": "test_rel_proj_tau_isolation"}
+{"event": "test", "file": "test/registered/kernels/ops/gemm/test_inkling_rel_proj.py", "test": "test_rel_proj_tau_isolation", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.1}
+{"event": "file", "file": "test/registered/kernels/ops/gemm/test_inkling_rel_proj.py", "sec": 6.5, "rss_mb": 1096}

@@ -1,0 +1,53 @@
+{"event": "begin", "file": "test/registered/kernels/ops/quantization/test_w4a16_skinny_triton.py", "test": "test_repack_awq_w4_to_skinny_matches_reference[256-64-False]"}
+{"event": "at", "step": "编译", "launch": "f5bc160cc9b025a5", "kernel": "_repack_awq_w4_to_skinny_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "f5bc160cc9b025a5", "kernel": "_repack_awq_w4_to_skinny_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "f5bc160cc9b025a5", "kernel": "_repack_awq_w4_to_skinny_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/quantization/test_w4a16_skinny_triton.py", "test": "test_repack_awq_w4_to_skinny_matches_reference[256-64-False]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["f5bc160cc9b025a5"], "tried": [], "sec": 1.3}
+{"event": "begin", "file": "test/registered/kernels/ops/quantization/test_w4a16_skinny_triton.py", "test": "test_repack_awq_w4_to_skinny_matches_reference[256-64-True]"}
+{"event": "at", "step": "编译", "launch": "3301a1c0981ac3ae", "kernel": "_repack_awq_w4_to_skinny_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "3301a1c0981ac3ae", "kernel": "_repack_awq_w4_to_skinny_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "3301a1c0981ac3ae", "kernel": "_repack_awq_w4_to_skinny_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/quantization/test_w4a16_skinny_triton.py", "test": "test_repack_awq_w4_to_skinny_matches_reference[256-64-True]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["3301a1c0981ac3ae"], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "test/registered/kernels/ops/quantization/test_w4a16_skinny_triton.py", "test": "test_repack_awq_w4_to_skinny_matches_reference[5120-1024-False]"}
+{"event": "test", "file": "test/registered/kernels/ops/quantization/test_w4a16_skinny_triton.py", "test": "test_repack_awq_w4_to_skinny_matches_reference[5120-1024-False]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["f5bc160cc9b025a5"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/quantization/test_w4a16_skinny_triton.py", "test": "test_repack_awq_w4_to_skinny_matches_reference[5120-1024-True]"}
+{"event": "test", "file": "test/registered/kernels/ops/quantization/test_w4a16_skinny_triton.py", "test": "test_repack_awq_w4_to_skinny_matches_reference[5120-1024-True]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["3301a1c0981ac3ae"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/quantization/test_w4a16_skinny_triton.py", "test": "test_repack_awq_w4_to_skinny_matches_reference[384-136-False]"}
+{"event": "at", "step": "编译", "launch": "e1ae9b75ad411240", "kernel": "_repack_awq_w4_to_skinny_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "e1ae9b75ad411240", "kernel": "_repack_awq_w4_to_skinny_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "e1ae9b75ad411240", "kernel": "_repack_awq_w4_to_skinny_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/quantization/test_w4a16_skinny_triton.py", "test": "test_repack_awq_w4_to_skinny_matches_reference[384-136-False]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["e1ae9b75ad411240"], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "test/registered/kernels/ops/quantization/test_w4a16_skinny_triton.py", "test": "test_repack_awq_w4_to_skinny_matches_reference[384-136-True]"}
+{"event": "at", "step": "编译", "launch": "b6e4adfd12ab831e", "kernel": "_repack_awq_w4_to_skinny_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "b6e4adfd12ab831e", "kernel": "_repack_awq_w4_to_skinny_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "b6e4adfd12ab831e", "kernel": "_repack_awq_w4_to_skinny_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/quantization/test_w4a16_skinny_triton.py", "test": "test_repack_awq_w4_to_skinny_matches_reference[384-136-True]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["b6e4adfd12ab831e"], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "test/registered/kernels/ops/quantization/test_w4a16_skinny_triton.py", "test": "test_skinny_gemm_matches_dequantized_matmul[1-False]"}
+{"event": "at", "step": "编译", "launch": "1848f4a52d0a6b46", "kernel": "_w4a16_skinny_gemm_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "1848f4a52d0a6b46", "kernel": "_w4a16_skinny_gemm_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "1848f4a52d0a6b46", "kernel": "_w4a16_skinny_gemm_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/quantization/test_w4a16_skinny_triton.py", "test": "test_skinny_gemm_matches_dequantized_matmul[1-False]", "outcome": "跑完", "why": null, "calls": 2, "new": 1, "launches": ["3301a1c0981ac3ae", "1848f4a52d0a6b46"], "tried": [], "sec": 0.7}
+{"event": "begin", "file": "test/registered/kernels/ops/quantization/test_w4a16_skinny_triton.py", "test": "test_skinny_gemm_matches_dequantized_matmul[1-True]"}
+{"event": "test", "file": "test/registered/kernels/ops/quantization/test_w4a16_skinny_triton.py", "test": "test_skinny_gemm_matches_dequantized_matmul[1-True]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["3301a1c0981ac3ae", "1848f4a52d0a6b46"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/quantization/test_w4a16_skinny_triton.py", "test": "test_skinny_gemm_matches_dequantized_matmul[8-False]"}
+{"event": "at", "step": "编译", "launch": "8c692e74419ab558", "kernel": "_w4a16_skinny_gemm_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "8c692e74419ab558", "kernel": "_w4a16_skinny_gemm_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "8c692e74419ab558", "kernel": "_w4a16_skinny_gemm_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/quantization/test_w4a16_skinny_triton.py", "test": "test_skinny_gemm_matches_dequantized_matmul[8-False]", "outcome": "跑完", "why": null, "calls": 2, "new": 1, "launches": ["3301a1c0981ac3ae", "8c692e74419ab558"], "tried": [], "sec": 0.4}
+{"event": "begin", "file": "test/registered/kernels/ops/quantization/test_w4a16_skinny_triton.py", "test": "test_skinny_gemm_matches_dequantized_matmul[8-True]"}
+{"event": "test", "file": "test/registered/kernels/ops/quantization/test_w4a16_skinny_triton.py", "test": "test_skinny_gemm_matches_dequantized_matmul[8-True]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["3301a1c0981ac3ae", "8c692e74419ab558"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/quantization/test_w4a16_skinny_triton.py", "test": "test_skinny_gemm_matches_dequantized_matmul[33-False]"}
+{"event": "at", "step": "编译", "launch": "97765083eae3db87", "kernel": "_w4a16_skinny_gemm_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "97765083eae3db87", "kernel": "_w4a16_skinny_gemm_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "97765083eae3db87", "kernel": "_w4a16_skinny_gemm_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/quantization/test_w4a16_skinny_triton.py", "test": "test_skinny_gemm_matches_dequantized_matmul[33-False]", "outcome": "跑完", "why": null, "calls": 2, "new": 1, "launches": ["3301a1c0981ac3ae", "97765083eae3db87"], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "test/registered/kernels/ops/quantization/test_w4a16_skinny_triton.py", "test": "test_skinny_gemm_matches_dequantized_matmul[33-True]"}
+{"event": "test", "file": "test/registered/kernels/ops/quantization/test_w4a16_skinny_triton.py", "test": "test_skinny_gemm_matches_dequantized_matmul[33-True]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["3301a1c0981ac3ae", "97765083eae3db87"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/quantization/test_w4a16_skinny_triton.py", "test": "test_skinny_gemm_matches_dequantized_matmul[300-False]"}
+{"event": "at", "step": "编译", "launch": "f843a59d04c32032", "kernel": "_w4a16_skinny_gemm_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "f843a59d04c32032", "kernel": "_w4a16_skinny_gemm_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "f843a59d04c32032", "kernel": "_w4a16_skinny_gemm_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/quantization/test_w4a16_skinny_triton.py", "test": "test_skinny_gemm_matches_dequantized_matmul[300-False]", "outcome": "跑完", "why": null, "calls": 2, "new": 1, "launches": ["3301a1c0981ac3ae", "f843a59d04c32032"], "tried": [], "sec": 0.3}
+{"event": "begin", "file": "test/registered/kernels/ops/quantization/test_w4a16_skinny_triton.py", "test": "test_skinny_gemm_matches_dequantized_matmul[300-True]"}
+{"event": "test", "file": "test/registered/kernels/ops/quantization/test_w4a16_skinny_triton.py", "test": "test_skinny_gemm_matches_dequantized_matmul[300-True]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["3301a1c0981ac3ae", "f843a59d04c32032"], "tried": [], "sec": 0.0}
+{"event": "file", "file": "test/registered/kernels/ops/quantization/test_w4a16_skinny_triton.py", "sec": 4.6, "rss_mb": 1233}

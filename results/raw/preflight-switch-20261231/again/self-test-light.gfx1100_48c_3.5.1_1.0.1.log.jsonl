@@ -1,0 +1,4 @@
+{"event": "begin", "file": "case:inputs", "test": ""}
+{"event": "test", "file": "case:inputs", "test": "", "outcome": "中断", "why": "ModuleNotFoundError: No module named 'tvm_ffi'（all_reduce.py:7）", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.6}
+{"event": "begin", "file": "case:inputs:new", "test": ""}
+{"event": "test", "file": "case:inputs:new", "test": "", "outcome": "中断", "why": "ModuleNotFoundError: No module named 'tvm_ffi'（all_reduce.py:7）", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}

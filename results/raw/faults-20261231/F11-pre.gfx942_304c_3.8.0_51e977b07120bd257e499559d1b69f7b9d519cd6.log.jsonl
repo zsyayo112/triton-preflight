@@ -1,0 +1,11 @@
+{"event": "begin", "file": "faults/cases/F11.py", "test": "test_muse_spark_router[513]"}
+{"event": "test", "file": "faults/cases/F11.py", "test": "test_muse_spark_router[513]", "outcome": "跑完", "why": null, "calls": 3, "new": 3, "launches": ["2136f456013daf91", "a9b8aaed236d681b", "48163e19ef1626a3"], "tried": [], "sec": 0.3}
+{"event": "begin", "file": "faults/cases/F11.py", "test": "test_muse_spark_router[514]"}
+{"event": "test", "file": "faults/cases/F11.py", "test": "test_muse_spark_router[514]", "outcome": "跑完", "why": null, "calls": 3, "new": 0, "launches": ["2136f456013daf91", "a9b8aaed236d681b", "48163e19ef1626a3"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F11.py", "test": "test_muse_spark_router[1024]"}
+{"event": "test", "file": "faults/cases/F11.py", "test": "test_muse_spark_router[1024]", "outcome": "跑完", "why": null, "calls": 3, "new": 2, "launches": ["2136f456013daf91", "3a100f93b034128b", "75528ea8ca954cd7"], "tried": [], "sec": 0.3}
+{"event": "begin", "file": "faults/cases/F11.py", "test": "test_muse_spark_router[3000]"}
+{"event": "test", "file": "faults/cases/F11.py", "test": "test_muse_spark_router[3000]", "outcome": "跑完", "why": null, "calls": 3, "new": 0, "launches": ["2136f456013daf91", "a9b8aaed236d681b", "48163e19ef1626a3"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F11.py", "test": "test_muse_spark_router[8192]"}
+{"event": "test", "file": "faults/cases/F11.py", "test": "test_muse_spark_router[8192]", "outcome": "跑完", "why": null, "calls": 3, "new": 0, "launches": ["2136f456013daf91", "3a100f93b034128b", "75528ea8ca954cd7"], "tried": [], "sec": 0.1}
+{"event": "file", "file": "faults/cases/F11.py", "sec": 1.7, "rss_mb": 844}

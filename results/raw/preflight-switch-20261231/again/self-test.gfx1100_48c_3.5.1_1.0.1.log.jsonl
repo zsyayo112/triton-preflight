@@ -1,0 +1,4 @@
+{"event": "begin", "file": "case:inputs", "test": ""}
+{"event": "test", "file": "case:inputs", "test": "", "outcome": "跑完", "why": null, "calls": 5, "new": 5, "launches": ["fe59d9b9c2cdbb86", "66ac6eae21a247b1", "d0ac0a00d4861d89", "1893bdcdb8991a54", "a0fd512e821b9646"], "tried": [], "sec": 4.9}
+{"event": "begin", "file": "case:inputs:new", "test": ""}
+{"event": "test", "file": "case:inputs:new", "test": "", "outcome": "跑完", "why": null, "calls": 5, "new": 1, "launches": ["e0b43e29ae50800d"], "tried": [], "sec": 0.2}

@@ -1,0 +1,2 @@
+{"event": "test", "file": "F22.py", "test": "test_tuned_config[14336-4096-None]", "outcome": "中断", "why": "内存超过 3000 MB", "calls": 0, "new": 0}
+{"event": "file", "file": "F22.py", "sec": 146.3, "rss_mb": 257}

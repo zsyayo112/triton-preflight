@@ -1,0 +1,36 @@
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_combine_topk_swa_indices.py", "test": "test_trailing_extend_matches_reference[seq_lens0-extend_lens0-4]"}
+{"event": "at", "step": "编译", "launch": "ec43c7f157c6b978", "kernel": "_combine_topk_swa_indices_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "ec43c7f157c6b978", "kernel": "_combine_topk_swa_indices_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "ec43c7f157c6b978", "kernel": "_combine_topk_swa_indices_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_combine_topk_swa_indices.py", "test": "test_trailing_extend_matches_reference[seq_lens0-extend_lens0-4]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["ec43c7f157c6b978"], "tried": [], "sec": 1.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_combine_topk_swa_indices.py", "test": "test_trailing_extend_matches_reference[seq_lens0-extend_lens0-128]"}
+{"event": "at", "step": "编译", "launch": "726629a04e76812d", "kernel": "_combine_topk_swa_indices_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "726629a04e76812d", "kernel": "_combine_topk_swa_indices_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "726629a04e76812d", "kernel": "_combine_topk_swa_indices_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_combine_topk_swa_indices.py", "test": "test_trailing_extend_matches_reference[seq_lens0-extend_lens0-128]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["726629a04e76812d"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_combine_topk_swa_indices.py", "test": "test_trailing_extend_matches_reference[seq_lens1-extend_lens1-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_combine_topk_swa_indices.py", "test": "test_trailing_extend_matches_reference[seq_lens1-extend_lens1-4]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["ec43c7f157c6b978"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_combine_topk_swa_indices.py", "test": "test_trailing_extend_matches_reference[seq_lens1-extend_lens1-128]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_combine_topk_swa_indices.py", "test": "test_trailing_extend_matches_reference[seq_lens1-extend_lens1-128]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["726629a04e76812d"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_combine_topk_swa_indices.py", "test": "test_trailing_extend_matches_reference[seq_lens2-extend_lens2-4]"}
+{"event": "at", "step": "编译", "launch": "83b4ff29da78f647", "kernel": "_combine_topk_swa_indices_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "83b4ff29da78f647", "kernel": "_combine_topk_swa_indices_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "83b4ff29da78f647", "kernel": "_combine_topk_swa_indices_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_combine_topk_swa_indices.py", "test": "test_trailing_extend_matches_reference[seq_lens2-extend_lens2-4]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["83b4ff29da78f647"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_combine_topk_swa_indices.py", "test": "test_trailing_extend_matches_reference[seq_lens2-extend_lens2-128]"}
+{"event": "at", "step": "编译", "launch": "4b8cde7422a9d967", "kernel": "_combine_topk_swa_indices_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "4b8cde7422a9d967", "kernel": "_combine_topk_swa_indices_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "4b8cde7422a9d967", "kernel": "_combine_topk_swa_indices_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_combine_topk_swa_indices.py", "test": "test_trailing_extend_matches_reference[seq_lens2-extend_lens2-128]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["4b8cde7422a9d967"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_combine_topk_swa_indices.py", "test": "test_negative_one_holes_are_kept"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_combine_topk_swa_indices.py", "test": "test_negative_one_holes_are_kept", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["ec43c7f157c6b978"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_combine_topk_swa_indices.py", "test": "test_non_trailing_query_positions"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_combine_topk_swa_indices.py", "test": "test_non_trailing_query_positions", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["ec43c7f157c6b978"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_combine_topk_swa_indices.py", "test": "test_reused_buffers_are_overwritten_whole"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_combine_topk_swa_indices.py", "test": "test_reused_buffers_are_overwritten_whole", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["ec43c7f157c6b978"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_combine_topk_swa_indices.py", "test": "test_swa_only_layer"}
+{"event": "at", "step": "编译", "launch": "26c1f74e1d4a9d5c", "kernel": "_combine_topk_swa_indices_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "26c1f74e1d4a9d5c", "kernel": "_combine_topk_swa_indices_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "26c1f74e1d4a9d5c", "kernel": "_combine_topk_swa_indices_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_combine_topk_swa_indices.py", "test": "test_swa_only_layer", "outcome": "跑完", "why": null, "calls": 2, "new": 1, "launches": ["26c1f74e1d4a9d5c"], "tried": [], "sec": 0.3}
+{"event": "file", "file": "test/registered/kernels/ops/attention/test_combine_topk_swa_indices.py", "sec": 3.7, "rss_mb": 1096}

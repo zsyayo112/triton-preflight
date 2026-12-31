@@ -1,0 +1,3 @@
+{"event": "begin", "file": "faults/cases/F07_1.py", "test": "test_stablelm_3b"}
+{"event": "test", "file": "faults/cases/F07_1.py", "test": "test_stablelm_3b", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["925a68ef7c125b11", "0bc6e8f4b6fd430d"], "tried": [], "sec": 0.1}
+{"event": "file", "file": "faults/cases/F07_1.py", "sec": 1.9, "rss_mb": 916}

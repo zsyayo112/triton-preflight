@@ -1,0 +1,46 @@
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_blake3.py", "test": "TestBLAKE3::test_current_stream"}
+{"event": "at", "step": "编译", "launch": "b6881c38be9c8828", "kernel": "_chunk_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "b6881c38be9c8828", "kernel": "_chunk_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "b6881c38be9c8828", "kernel": "_chunk_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_blake3.py", "test": "TestBLAKE3::test_current_stream", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["b6881c38be9c8828"], "tried": [], "sec": 2.2}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_blake3.py", "test": "TestBLAKE3::test_official_vectors"}
+{"event": "at", "step": "编译", "launch": "270340c92f6ed3eb", "kernel": "_chunk_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "270340c92f6ed3eb", "kernel": "_chunk_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "270340c92f6ed3eb", "kernel": "_chunk_kernel"}
+{"event": "at", "step": "编译", "launch": "43480f31514d46dc", "kernel": "_chunk_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "43480f31514d46dc", "kernel": "_chunk_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "43480f31514d46dc", "kernel": "_chunk_kernel"}
+{"event": "at", "step": "编译", "launch": "083b89a70ebda2a1", "kernel": "_chunk_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "083b89a70ebda2a1", "kernel": "_chunk_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "083b89a70ebda2a1", "kernel": "_chunk_kernel"}
+{"event": "at", "step": "编译", "launch": "ba37d47ea90c173c", "kernel": "_chunk_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "ba37d47ea90c173c", "kernel": "_chunk_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "ba37d47ea90c173c", "kernel": "_chunk_kernel"}
+{"event": "at", "step": "编译", "launch": "12b2b120ff5a1a8d", "kernel": "_chunk_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "12b2b120ff5a1a8d", "kernel": "_chunk_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "12b2b120ff5a1a8d", "kernel": "_chunk_kernel"}
+{"event": "at", "step": "编译", "launch": "1a7e23bbfe6b51fb", "kernel": "_chunk_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "1a7e23bbfe6b51fb", "kernel": "_chunk_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "1a7e23bbfe6b51fb", "kernel": "_chunk_kernel"}
+{"event": "at", "step": "编译", "launch": "35faa3cd09977a2e", "kernel": "_chunk_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "35faa3cd09977a2e", "kernel": "_chunk_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "35faa3cd09977a2e", "kernel": "_chunk_kernel"}
+{"event": "at", "step": "编译", "launch": "1eb94890435a8448", "kernel": "_chunk_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "1eb94890435a8448", "kernel": "_chunk_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "1eb94890435a8448", "kernel": "_chunk_kernel"}
+{"event": "at", "step": "编译", "launch": "d15b8844230851c0", "kernel": "_chunk_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "d15b8844230851c0", "kernel": "_chunk_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "d15b8844230851c0", "kernel": "_chunk_kernel"}
+{"event": "at", "step": "编译", "launch": "7ced57c9d8040b96", "kernel": "_chunk_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "7ced57c9d8040b96", "kernel": "_chunk_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "7ced57c9d8040b96", "kernel": "_chunk_kernel"}
+{"event": "at", "step": "编译", "launch": "c40f38dfb250efc2", "kernel": "_chunk_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "c40f38dfb250efc2", "kernel": "_chunk_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "c40f38dfb250efc2", "kernel": "_chunk_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_blake3.py", "test": "TestBLAKE3::test_official_vectors", "outcome": "跑完", "why": null, "calls": 35, "new": 11, "launches": ["270340c92f6ed3eb", "43480f31514d46dc", "083b89a70ebda2a1", "ba37d47ea90c173c", "b6881c38be9c8828", "12b2b120ff5a1a8d", "1a7e23bbfe6b51fb", "35faa3cd09977a2e", "1eb94890435a8448", "d15b8844230851c0", "7ced57c9d8040b96", "c40f38dfb250efc2"], "tried": [], "sec": 11.8}
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_blake3.py", "test": "TestBLAKE3::test_storage_views"}
+{"event": "at", "step": "编译", "launch": "3ff27469ad58ac7c", "kernel": "_chunk_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "3ff27469ad58ac7c", "kernel": "_chunk_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "3ff27469ad58ac7c", "kernel": "_chunk_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_blake3.py", "test": "TestBLAKE3::test_storage_views", "outcome": "跑完", "why": null, "calls": 8, "new": 1, "launches": ["3ff27469ad58ac7c", "270340c92f6ed3eb"], "tried": [], "sec": 1.2}
+{"event": "file", "file": "test/registered/kernels/ops/memory/test_blake3.py", "sec": 21.1, "rss_mb": 1320}

@@ -1,0 +1,3 @@
+{"event": "begin", "file": "F05.py", "test": "test_mla_prefix_hit"}
+{"event": "test", "file": "F05.py", "test": "test_mla_prefix_hit", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["9e8ce33a84b49bfe", "7d9d7e70adb29957"], "tried": [], "sec": 0.1}
+{"event": "file", "file": "F05.py", "sec": 6.9, "rss_mb": 772}

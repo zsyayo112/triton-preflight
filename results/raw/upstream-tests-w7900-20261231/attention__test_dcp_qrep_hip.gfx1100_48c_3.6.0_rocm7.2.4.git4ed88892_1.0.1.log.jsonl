@@ -1,0 +1,21 @@
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_dcp_qrep_hip.py", "test": "test_project_before_merge_matches_merge_then_project[3-2]"}
+{"event": "at", "step": "编译", "launch": "4b85d4d71c8050bc", "kernel": "_dcp_lse_combine_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "4b85d4d71c8050bc", "kernel": "_dcp_lse_combine_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "4b85d4d71c8050bc", "kernel": "_dcp_lse_combine_kernel"}
+{"event": "at", "step": "编译", "launch": "3fc7a64a873f96c8", "kernel": "_dcp_lse_combine_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "3fc7a64a873f96c8", "kernel": "_dcp_lse_combine_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "3fc7a64a873f96c8", "kernel": "_dcp_lse_combine_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_dcp_qrep_hip.py", "test": "test_project_before_merge_matches_merge_then_project[3-2]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["4b85d4d71c8050bc", "3fc7a64a873f96c8"], "tried": [], "sec": 1.4}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_dcp_qrep_hip.py", "test": "test_project_before_merge_matches_merge_then_project[3-4]"}
+{"event": "at", "step": "编译", "launch": "948ae40c0c5bc97a", "kernel": "_dcp_lse_combine_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "948ae40c0c5bc97a", "kernel": "_dcp_lse_combine_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "948ae40c0c5bc97a", "kernel": "_dcp_lse_combine_kernel"}
+{"event": "at", "step": "编译", "launch": "2c99a9af5d32c7cc", "kernel": "_dcp_lse_combine_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "2c99a9af5d32c7cc", "kernel": "_dcp_lse_combine_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "2c99a9af5d32c7cc", "kernel": "_dcp_lse_combine_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_dcp_qrep_hip.py", "test": "test_project_before_merge_matches_merge_then_project[3-4]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["948ae40c0c5bc97a", "2c99a9af5d32c7cc"], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_dcp_qrep_hip.py", "test": "test_project_before_merge_matches_merge_then_project[144-2]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_dcp_qrep_hip.py", "test": "test_project_before_merge_matches_merge_then_project[144-2]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["4b85d4d71c8050bc", "3fc7a64a873f96c8"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_dcp_qrep_hip.py", "test": "test_project_before_merge_matches_merge_then_project[144-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_dcp_qrep_hip.py", "test": "test_project_before_merge_matches_merge_then_project[144-4]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["948ae40c0c5bc97a", "2c99a9af5d32c7cc"], "tried": [], "sec": 0.0}
+{"event": "file", "file": "test/registered/kernels/ops/attention/test_dcp_qrep_hip.py", "sec": 2.3, "rss_mb": 1103}

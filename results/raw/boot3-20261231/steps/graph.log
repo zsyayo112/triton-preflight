@@ -1,0 +1,57 @@
+起服务：-m sglang.launch_server --model-path Qwen3-8B --host 127.0.0.1 --port 30037 --max-total-tokens 44768 --mem-fraction-static 0.9 --attention-backend triton --disable-prefill-cuda-graph --max-running-requests 8
+{"arm": "原样", "what": "起来了", "sec": 73, "went_boot": [1595, 0, 0, 0], "padded": 144}
+{"arm": "原样", "what": "解码", "n": 1, "round": 0, "tok_s": 19.26}
+{"arm": "原样", "what": "解码", "n": 8, "round": 0, "tok_s": 161.546}
+{"arm": "原样", "what": "解码", "n": 1, "round": 1, "tok_s": 19.412}
+{"arm": "原样", "what": "解码", "n": 8, "round": 1, "tok_s": 161.124}
+{"arm": "原样", "what": "解码", "n": 1, "round": 2, "tok_s": 19.257}
+{"arm": "原样", "what": "解码", "n": 8, "round": 2, "tok_s": 161.401}
+{"arm": "原样", "what": "解码", "n": 1, "round": 3, "tok_s": 19.424}
+{"arm": "原样", "what": "解码", "n": 8, "round": 3, "tok_s": 161.262}
+{"arm": "原样", "what": "走了几次", "went": [116870, 0, 0, 0]}
+{"arm": "原样", "what": "日志", "graph_on": 0, "decode_graph_off": 19, "capture": []}
+起服务：-m sglang.launch_server --model-path Qwen3-8B --host 127.0.0.1 --port 30037 --max-total-tokens 44768 --mem-fraction-static 0.9 --attention-backend triton --disable-prefill-cuda-graph --max-running-requests 8
+{"arm": "新核", "what": "起来了", "sec": 43, "went_boot": [0, 0, 1595, 0], "padded": 145}
+{"arm": "新核", "what": "解码", "n": 1, "round": 0, "tok_s": 32.325}
+{"arm": "新核", "what": "解码", "n": 8, "round": 0, "tok_s": 262.152}
+{"arm": "新核", "what": "解码", "n": 1, "round": 1, "tok_s": 32.349}
+{"arm": "新核", "what": "解码", "n": 8, "round": 1, "tok_s": 262.032}
+{"arm": "新核", "what": "解码", "n": 1, "round": 2, "tok_s": 32.348}
+{"arm": "新核", "what": "解码", "n": 8, "round": 2, "tok_s": 262.151}
+{"arm": "新核", "what": "解码", "n": 1, "round": 3, "tok_s": 32.351}
+{"arm": "新核", "what": "解码", "n": 8, "round": 3, "tok_s": 262.127}
+{"arm": "新核", "what": "走了几次", "went": [0, 0, 116725, 0]}
+{"arm": "新核", "what": "日志", "graph_on": 0, "decode_graph_off": 19, "capture": []}
+起服务：-m sglang.launch_server --model-path Qwen3-8B --host 127.0.0.1 --port 30037 --max-total-tokens 44768 --mem-fraction-static 0.9 --attention-backend triton --disable-prefill-cuda-graph --max-running-requests 8
+{"arm": "只改设置", "what": "起来了", "sec": 73, "went_boot": [0, 1595, 0, 0], "padded": 145}
+{"arm": "只改设置", "what": "解码", "n": 1, "round": 0, "tok_s": 23.323}
+{"arm": "只改设置", "what": "解码", "n": 8, "round": 0, "tok_s": 187.819}
+{"arm": "只改设置", "what": "解码", "n": 1, "round": 1, "tok_s": 23.331}
+{"arm": "只改设置", "what": "解码", "n": 8, "round": 1, "tok_s": 187.755}
+{"arm": "只改设置", "what": "解码", "n": 1, "round": 2, "tok_s": 23.612}
+{"arm": "只改设置", "what": "解码", "n": 8, "round": 2, "tok_s": 187.785}
+{"arm": "只改设置", "what": "解码", "n": 1, "round": 3, "tok_s": 23.581}
+{"arm": "只改设置", "what": "解码", "n": 8, "round": 3, "tok_s": 187.747}
+{"arm": "只改设置", "what": "走了几次", "went": [0, 116725, 0, 0]}
+{"arm": "只改设置", "what": "日志", "graph_on": 0, "decode_graph_off": 19, "capture": []}
+起服务：-m sglang.launch_server --model-path Qwen3-8B --host 127.0.0.1 --port 30037 --max-total-tokens 44768 --mem-fraction-static 0.9 --attention-backend triton --disable-prefill-cuda-graph --max-running-requests 8
+{"arm": "原样（再测）", "what": "起来了", "sec": 45, "went_boot": [1595, 0, 0, 0], "padded": 144}
+{"arm": "原样（再测）", "what": "解码", "n": 1, "round": 0, "tok_s": 19.268}
+{"arm": "原样（再测）", "what": "解码", "n": 8, "round": 0, "tok_s": 161.402}
+{"arm": "原样（再测）", "what": "解码", "n": 1, "round": 1, "tok_s": 19.454}
+{"arm": "原样（再测）", "what": "解码", "n": 8, "round": 1, "tok_s": 160.926}
+{"arm": "原样（再测）", "what": "解码", "n": 1, "round": 2, "tok_s": 19.282}
+{"arm": "原样（再测）", "what": "解码", "n": 8, "round": 2, "tok_s": 161.103}
+{"arm": "原样（再测）", "what": "解码", "n": 1, "round": 3, "tok_s": 19.456}
+{"arm": "原样（再测）", "what": "解码", "n": 8, "round": 3, "tok_s": 161.351}
+{"arm": "原样（再测）", "what": "走了几次", "went": [116870, 0, 0, 0]}
+{"arm": "原样（再测）", "what": "日志", "graph_on": 0, "decode_graph_off": 19, "capture": []}
+## 探索：开着解码图捕获，每种走法单独起服务
+
+- 解码 1 路，每秒 token 数：原样 19.3（4 轮，19.3–19.4）；新核 32.3（4 轮，32.3–32.4）；只改设置 23.5（4 轮，23.3–23.6）；原样（再测） 19.4（4 轮，19.3–19.5）。新核是原样的 1.673 倍，只改设置是原样的 1.213 倍，原样（再测）是原样的 1.002 倍
+- 解码 8 路，每秒 token 数：原样 161.3（4 轮，161.1–161.5）；新核 262.1（4 轮，262.0–262.2）；只改设置 187.8（4 轮，187.7–187.8）；原样（再测） 161.2（4 轮，160.9–161.4）。新核是原样的 1.625 倍，只改设置是原样的 1.164 倍，原样（再测）是原样的 0.999 倍
+- 原样：{"what": "日志", "graph_on": 0, "decode_graph_off": 19, "capture": []}
+- 新核：{"what": "日志", "graph_on": 0, "decode_graph_off": 19, "capture": []}
+- 只改设置：{"what": "日志", "graph_on": 0, "decode_graph_off": 19, "capture": []}
+- 原样（再测）：{"what": "日志", "graph_on": 0, "decode_graph_off": 19, "capture": []}
+2026-12-31 23:37:47 图捕获探索，退出码 0

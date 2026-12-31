@@ -1,0 +1,32 @@
+{
+ "text": "```python\n<<<<<<< SEARCH\n    global _NUM_CU\n    if _NUM_CU is None:\n        try:\n            _NUM_CU = current_arch().num_sms\n        except Exception:\n            _NUM_CU = 304\n    return _NUM_CU\n=======\n    global _NUM_CU\n    if _NUM_CU is None:\n        try:\n            _NUM_CU = current_arch().num_sms\n        except Exception:\n            _NUM_CU = 304\n    return _NUM_CU\n\n\ndef _lean_lds_fits_device() -> bool:\n    \"\"\"Whether the Lean decode kernel's LDS requirement fits this device (cached).\n\n    The kernel's BLOCK_N=128 tiles need ~66 KB of shared memory: it launches on CDNA\n    (gfx9xx, e.g. MI300X/MI350X) but overflows the 64 KB per-block LDS limit of the\n    RDNA cards (gfx10xx/gfx11xx/gfx12xx, e.g. 9070 XT/W7900/8060S), raising\n    OutOfResources at the very first launch. On those parts decode_attention_fwd falls\n    back to the standard SplitK kernels instead of failing to start. If the device\n    cannot be queried we keep the previous behavior (assume it fits).\n    \"\"\"\n    cached = getattr(_lean_lds_fits_device, \"_cached\", None)\n    if cached is None:\n        cached = True\n        try:\n            arch = torch.cuda.get_device_properties(0).gcnArchName or \"\"\n            if arch:\n                cached = arch.startswith(\"gfx9\")\n        except Exception:\n            cached = True\n        _lean_lds_fits_device._cached = cached\n    return cached\n>>>>>>> REPLACE\n```\n\n```python\n<<<<<<< SEARCH\n    if not enable_lean:  # False or None\n        return False\n    if logit_cap and logit_cap > 0:\n        return False\n=======\n    if not enable_lean:  # False or None\n        return False\n    # Lean's tiles overflow the 64 KB per-block LDS limit on RDNA parts; those cards\n    # must still decode, so route them to the standard SplitK kernels.\n    if not _lean_lds_fits_device():\n        return False\n    if logit_cap and logit_cap > 0:\n        return False\n>>>>>>> REPLACE\n```\n\nLean 内核在 gfx9xx（MI300X/MI350X）上原样启动，参数一个没变；gfx1100/gfx1151/gfx1201 经 `_should_use_lean_decode` 落到旁边已验证的 SplitK 标准内核，无主机同步、可被 CUDA graph 捕获。判定结果按设备缓存，查不到显卡时保持旧行为。",
+ "usage": {
+  "completion_tokens": 11623,
+  "prompt_tokens": 9648,
+  "total_tokens": 21271,
+  "prompt_tokens_details": {
+   "cached_tokens": 46
+  }
+ },
+ "finish": "stop",
+ "model": "Qwen4-35B-A3B-UD-Q6_K",
+ "sec": 293.8,
+ "broken": 0,
+ "system": "你是写显卡算子的工程师，在改 SGLang 的 Triton 代码。只交改动，解释最多三句话。",
+ "seed": 56054992,
+ "max_tokens": 24000,
+ "think": 39571,
+ "capped": false,
+ "sent": 33708,
+ "bytes": 76997,
+ "ask": {
+  "model": "Qwen4-35B-A3B-UD-Q6_K",
+  "temperature": 1.0,
+  "top_p": 0.95,
+  "reasoning_effort": "high",
+  "top_k": 20,
+  "min_p": 0,
+  "reasoning_budget_tokens": 16000,
+  "reasoning_budget_message": "\n\nConsidering the limited time by the user, I have to give the solution based on the thinking directly now."
+ }
+}

@@ -1,0 +1,37 @@
+{"event": "begin", "file": "test/registered/kernels/ops/attention/dsv4/test_dsv4_fused_metadata_refresh.py", "test": "test_refresh_dspark_draft_block_metadata_inplace_matches_rebuild[out_dtype0-raw_dtype0-False]"}
+{"event": "at", "step": "编译", "launch": "0ff03431f903f186", "kernel": "_expand_prefill_causally_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "0ff03431f903f186", "kernel": "_expand_prefill_causally_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "0ff03431f903f186", "kernel": "_expand_prefill_causally_kernel"}
+{"event": "at", "step": "编译", "launch": "232405534540f9f6", "kernel": "_page_table_positions_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "232405534540f9f6", "kernel": "_page_table_positions_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "232405534540f9f6", "kernel": "_page_table_positions_kernel"}
+{"event": "at", "step": "编译", "launch": "b2c70e260e3a82de", "kernel": "_refresh_dspark_draft_block_metadata_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "b2c70e260e3a82de", "kernel": "_refresh_dspark_draft_block_metadata_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "b2c70e260e3a82de", "kernel": "_refresh_dspark_draft_block_metadata_kernel"}
+{"event": "at", "step": "编译", "launch": "4f2432707b7a0308", "kernel": "_expand_prefill_causally_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "4f2432707b7a0308", "kernel": "_expand_prefill_causally_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "4f2432707b7a0308", "kernel": "_expand_prefill_causally_kernel"}
+{"event": "at", "step": "编译", "launch": "01a259d4085f536f", "kernel": "_expand_prefill_causally_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "01a259d4085f536f", "kernel": "_expand_prefill_causally_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "01a259d4085f536f", "kernel": "_expand_prefill_causally_kernel"}
+{"event": "at", "step": "编译", "launch": "37c4b20d942e4f0f", "kernel": "_refresh_dspark_draft_block_metadata_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "37c4b20d942e4f0f", "kernel": "_refresh_dspark_draft_block_metadata_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "37c4b20d942e4f0f", "kernel": "_refresh_dspark_draft_block_metadata_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/dsv4/test_dsv4_fused_metadata_refresh.py", "test": "test_refresh_dspark_draft_block_metadata_inplace_matches_rebuild[out_dtype0-raw_dtype0-False]", "outcome": "跑完", "why": null, "calls": 9, "new": 6, "launches": ["0ff03431f903f186", "232405534540f9f6", "b2c70e260e3a82de", "4f2432707b7a0308", "01a259d4085f536f", "37c4b20d942e4f0f"], "tried": [], "sec": 2.6}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/dsv4/test_dsv4_fused_metadata_refresh.py", "test": "test_refresh_dspark_draft_block_metadata_inplace_matches_rebuild[out_dtype1-raw_dtype1-False]"}
+{"event": "at", "step": "编译", "launch": "235a2205cfaa4d03", "kernel": "_refresh_dspark_draft_block_metadata_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "235a2205cfaa4d03", "kernel": "_refresh_dspark_draft_block_metadata_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "235a2205cfaa4d03", "kernel": "_refresh_dspark_draft_block_metadata_kernel"}
+{"event": "at", "step": "编译", "launch": "d22923492f6d19e6", "kernel": "_refresh_dspark_draft_block_metadata_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "d22923492f6d19e6", "kernel": "_refresh_dspark_draft_block_metadata_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "d22923492f6d19e6", "kernel": "_refresh_dspark_draft_block_metadata_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/dsv4/test_dsv4_fused_metadata_refresh.py", "test": "test_refresh_dspark_draft_block_metadata_inplace_matches_rebuild[out_dtype1-raw_dtype1-False]", "outcome": "跑完", "why": null, "calls": 9, "new": 2, "launches": ["0ff03431f903f186", "232405534540f9f6", "235a2205cfaa4d03", "4f2432707b7a0308", "01a259d4085f536f", "d22923492f6d19e6"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/dsv4/test_dsv4_fused_metadata_refresh.py", "test": "test_refresh_dspark_draft_block_metadata_inplace_matches_rebuild[out_dtype2-raw_dtype2-True]"}
+{"event": "at", "step": "编译", "launch": "8205a8d059bdd33e", "kernel": "_refresh_dspark_draft_block_metadata_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "8205a8d059bdd33e", "kernel": "_refresh_dspark_draft_block_metadata_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "8205a8d059bdd33e", "kernel": "_refresh_dspark_draft_block_metadata_kernel"}
+{"event": "at", "step": "编译", "launch": "99c7358a05e3c922", "kernel": "_refresh_dspark_draft_block_metadata_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "99c7358a05e3c922", "kernel": "_refresh_dspark_draft_block_metadata_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "99c7358a05e3c922", "kernel": "_refresh_dspark_draft_block_metadata_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/dsv4/test_dsv4_fused_metadata_refresh.py", "test": "test_refresh_dspark_draft_block_metadata_inplace_matches_rebuild[out_dtype2-raw_dtype2-True]", "outcome": "跑完", "why": null, "calls": 9, "new": 2, "launches": ["0ff03431f903f186", "232405534540f9f6", "8205a8d059bdd33e", "4f2432707b7a0308", "01a259d4085f536f", "99c7358a05e3c922"], "tried": [], "sec": 0.1}
+{"event": "file", "file": "test/registered/kernels/ops/attention/dsv4/test_dsv4_fused_metadata_refresh.py", "sec": 3.6, "rss_mb": 1081}

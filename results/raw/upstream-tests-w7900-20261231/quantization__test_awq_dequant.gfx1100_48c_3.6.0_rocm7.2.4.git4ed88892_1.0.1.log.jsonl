@@ -1,0 +1,6 @@
+{"event": "begin", "file": "test/registered/kernels/ops/quantization/test_awq_dequant.py", "test": "TestAWQTriton::test_dequantize"}
+{"event": "at", "step": "编译", "launch": "9e68d0b2bb5f64fd", "kernel": "awq_dequantize_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "9e68d0b2bb5f64fd", "kernel": "awq_dequantize_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "9e68d0b2bb5f64fd", "kernel": "awq_dequantize_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/quantization/test_awq_dequant.py", "test": "TestAWQTriton::test_dequantize", "outcome": "中断", "why": "OutOfMemoryError: HIP out of memory. Tried to allocate 5.35 GiB. GPU 0 has a total capacity of 47.98 GiB of which 4.93 GiB is free. 2.44 GiB allowed; Of the allocated memory 1.43 GiB is allocated by PyTorch, and 263.32 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting（test_awq_dequant.py:48）", "calls": 164, "new": 1, "launches": ["9e68d0b2bb5f64fd"], "tried": [], "sec": 2.3}
+{"event": "file", "file": "test/registered/kernels/ops/quantization/test_awq_dequant.py", "sec": 8.0, "rss_mb": 1296}

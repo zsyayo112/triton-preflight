@@ -1,0 +1,3 @@
+{"event": "begin", "file": "test/registered/kernels/ops/kvcache/test_mxfp8_host_allocation.py", "test": "(导入)"}
+{"event": "test", "file": "test/registered/kernels/ops/kvcache/test_mxfp8_host_allocation.py", "test": "(导入)", "outcome": "中断", "why": "E   ModuleNotFoundError: No module named 'aiter.ops.triton.gemm'", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "file", "file": "test/registered/kernels/ops/kvcache/test_mxfp8_host_allocation.py", "sec": 7.8, "rss_mb": 1101}

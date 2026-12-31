@@ -1,0 +1,3 @@
+{"event": "begin", "file": "faults/cases/F06_1.py", "test": "test_kimi_k2"}
+{"event": "test", "file": "faults/cases/F06_1.py", "test": "test_kimi_k2", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["e797a86deff5d9bf", "0a73705ca8a41cab"], "tried": [], "sec": 0.2}
+{"event": "file", "file": "faults/cases/F06_1.py", "sec": 1.6, "rss_mb": 790}

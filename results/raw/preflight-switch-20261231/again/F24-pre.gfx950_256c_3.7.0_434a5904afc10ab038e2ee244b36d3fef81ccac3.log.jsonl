@@ -1,0 +1,5 @@
+{"event": "begin", "file": "F24.py", "test": "test_gdn_prefill"}
+{"event": "test", "file": "F24.py", "test": "test_gdn_prefill", "outcome": "启动被拒", "why": "KeyError: 'Keyword argument llvm_fn_attrs was specified but unrecognised'（jit.py:697）", "calls": 1, "new": 1, "launches": [], "tried": [], "sec": 0.3}
+{"event": "begin", "file": "F24.py", "test": "test_kda_prefill"}
+{"event": "test", "file": "F24.py", "test": "test_kda_prefill", "outcome": "启动被拒", "why": "KeyError: 'Keyword argument llvm_fn_attrs was specified but unrecognised'（jit.py:697）", "calls": 1, "new": 1, "launches": [], "tried": [], "sec": 0.3}
+{"event": "file", "file": "F24.py", "sec": 1.6, "rss_mb": 930}

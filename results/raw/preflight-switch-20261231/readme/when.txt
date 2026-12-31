@@ -1,0 +1,2 @@
+19:27:50 python -m preflight run --gpu gfx1151 --triton 3.6.0 --tests case:lean:int64 → 退出码 1，40 秒
+19:39:36 python -m preflight selftest → 退出码 2，705 秒

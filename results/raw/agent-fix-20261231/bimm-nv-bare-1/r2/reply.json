@@ -1,0 +1,32 @@
+{
+ "text": "问题在于估算公式 `_tile_smem_bytes` 漏算了输出 tile 的 shared memory（`tl.store` 前的布局转换需要额外 `BM*BN*elems`），导致 sm_89 上 bf16/fp32 的第一档实际超出 101,376 字节；同时 `b_transposed` 参数传入后从未使用。两处一起修：\n\n<<<<<<< SEARCH\ndef _tile_smem_bytes(tile, elems: int) -> int:\n    bm, bn, _bk, _gsm, stages, _warps = tile\n    return stages * (bm * _bk + _bk * bn) * elems\n=======\ndef _tile_smem_bytes(tile, elems: int, b_transposed: bool = False) -> int:\n    bm, bn, _bk, _gsm, stages, _warps = tile\n    # 流水线阶段缓冲 + 输出 tile 布局转换缓冲（tl.store 前经 smem 转置）\n    smem = stages * (bm * _bk + _bk * bn) * elems + bm * bn * elems\n    if b_transposed:\n        # 转置视图无法直接向量化加载，额外一块 BK*BN 缓冲\n        smem += _bk * bn * elems\n    return smem\n>>>>>>> REPLACE\n\n<<<<<<< SEARCH\n    base_fits = limit <= 0 or _tile_smem_bytes(base, elems) <= limit\n    headroom = 0 if base_fits else base[2] * base[1] * elems\n    configs = []\n    for tile in ladder:\n        if limit > 0 and _tile_smem_bytes(tile, elems) + headroom > limit:\n=======\n    base_fits = limit <= 0 or _tile_smem_bytes(base, elems, b_transposed) <= limit\n    headroom = 0 if base_fits else base[2] * base[1] * elems\n    configs = []\n    for tile in ladder:\n        if limit > 0 and _tile_smem_bytes(tile, elems, b_transposed) + headroom > limit:\n>>>>>>> REPLACE\n\n改动说明：`_tile_smem_bytes` 补上了输出 tile 的 `BM*BN*elems` 和转置布局额外的 `BK*BN*elems`，使估算更准确，sm_89 上 bf16/fp32 不再误选超规的第一档；`b_transposed` 参数不再被忽略。sm_80/sm_90 上限远大于估算值，第一档始终命中，启动参数不变。",
+ "usage": {
+  "completion_tokens": 16588,
+  "prompt_tokens": 6322,
+  "total_tokens": 22910,
+  "prompt_tokens_details": {
+   "cached_tokens": 46
+  }
+ },
+ "finish": "stop",
+ "model": "Qwen4-35B-A3B-UD-Q6_K",
+ "sec": 416.5,
+ "broken": 0,
+ "system": "你是写显卡算子的工程师，在改 SGLang 的 Triton 代码。只交改动，解释最多三句话。",
+ "seed": 31518989,
+ "max_tokens": 24000,
+ "think": 49132,
+ "capped": true,
+ "sent": 20841,
+ "bytes": 73155,
+ "ask": {
+  "model": "Qwen4-35B-A3B-UD-Q6_K",
+  "temperature": 1.0,
+  "top_p": 0.95,
+  "reasoning_effort": "high",
+  "top_k": 20,
+  "min_p": 0,
+  "reasoning_budget_tokens": 16000,
+  "reasoning_budget_message": "\n\nConsidering the limited time by the user, I have to give the solution based on the thinking directly now."
+ }
+}

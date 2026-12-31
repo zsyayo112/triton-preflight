@@ -1,0 +1,101 @@
+{"event": "begin", "file": "test/registered/kernels/ops/elementwise/test_row_scale.py", "test": "test_row_scale_bitexact[False-8-1]"}
+{"event": "at", "step": "编译", "launch": "4a86761d7d310089", "kernel": "_apply_log_scaling_tau_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "4a86761d7d310089", "kernel": "_apply_log_scaling_tau_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "4a86761d7d310089", "kernel": "_apply_log_scaling_tau_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/elementwise/test_row_scale.py", "test": "test_row_scale_bitexact[False-8-1]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["4a86761d7d310089"], "tried": [], "sec": 5.4}
+{"event": "begin", "file": "test/registered/kernels/ops/elementwise/test_row_scale.py", "test": "test_row_scale_bitexact[False-8-3]"}
+{"event": "test", "file": "test/registered/kernels/ops/elementwise/test_row_scale.py", "test": "test_row_scale_bitexact[False-8-3]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["4a86761d7d310089"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/elementwise/test_row_scale.py", "test": "test_row_scale_bitexact[False-8-16]"}
+{"event": "at", "step": "编译", "launch": "925d3ec5ca621bd2", "kernel": "_apply_log_scaling_tau_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "925d3ec5ca621bd2", "kernel": "_apply_log_scaling_tau_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "925d3ec5ca621bd2", "kernel": "_apply_log_scaling_tau_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/elementwise/test_row_scale.py", "test": "test_row_scale_bitexact[False-8-16]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["925d3ec5ca621bd2"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/elementwise/test_row_scale.py", "test": "test_row_scale_bitexact[False-8-200]"}
+{"event": "test", "file": "test/registered/kernels/ops/elementwise/test_row_scale.py", "test": "test_row_scale_bitexact[False-8-200]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["925d3ec5ca621bd2"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/elementwise/test_row_scale.py", "test": "test_row_scale_bitexact[False-8-4096]"}
+{"event": "test", "file": "test/registered/kernels/ops/elementwise/test_row_scale.py", "test": "test_row_scale_bitexact[False-8-4096]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["925d3ec5ca621bd2"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/elementwise/test_row_scale.py", "test": "test_row_scale_bitexact[False-256-1]"}
+{"event": "at", "step": "编译", "launch": "1b0a076496c291e2", "kernel": "_apply_log_scaling_tau_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "1b0a076496c291e2", "kernel": "_apply_log_scaling_tau_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "1b0a076496c291e2", "kernel": "_apply_log_scaling_tau_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/elementwise/test_row_scale.py", "test": "test_row_scale_bitexact[False-256-1]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["1b0a076496c291e2"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/elementwise/test_row_scale.py", "test": "test_row_scale_bitexact[False-256-3]"}
+{"event": "test", "file": "test/registered/kernels/ops/elementwise/test_row_scale.py", "test": "test_row_scale_bitexact[False-256-3]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["1b0a076496c291e2"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/elementwise/test_row_scale.py", "test": "test_row_scale_bitexact[False-256-16]"}
+{"event": "test", "file": "test/registered/kernels/ops/elementwise/test_row_scale.py", "test": "test_row_scale_bitexact[False-256-16]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["1b0a076496c291e2"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/elementwise/test_row_scale.py", "test": "test_row_scale_bitexact[False-256-200]"}
+{"event": "test", "file": "test/registered/kernels/ops/elementwise/test_row_scale.py", "test": "test_row_scale_bitexact[False-256-200]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["1b0a076496c291e2"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/elementwise/test_row_scale.py", "test": "test_row_scale_bitexact[False-256-4096]"}
+{"event": "test", "file": "test/registered/kernels/ops/elementwise/test_row_scale.py", "test": "test_row_scale_bitexact[False-256-4096]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["1b0a076496c291e2"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/elementwise/test_row_scale.py", "test": "test_row_scale_bitexact[False-2048-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/elementwise/test_row_scale.py", "test": "test_row_scale_bitexact[False-2048-1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["1b0a076496c291e2"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/elementwise/test_row_scale.py", "test": "test_row_scale_bitexact[False-2048-3]"}
+{"event": "test", "file": "test/registered/kernels/ops/elementwise/test_row_scale.py", "test": "test_row_scale_bitexact[False-2048-3]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["1b0a076496c291e2"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/elementwise/test_row_scale.py", "test": "test_row_scale_bitexact[False-2048-16]"}
+{"event": "test", "file": "test/registered/kernels/ops/elementwise/test_row_scale.py", "test": "test_row_scale_bitexact[False-2048-16]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["1b0a076496c291e2"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/elementwise/test_row_scale.py", "test": "test_row_scale_bitexact[False-2048-200]"}
+{"event": "test", "file": "test/registered/kernels/ops/elementwise/test_row_scale.py", "test": "test_row_scale_bitexact[False-2048-200]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["1b0a076496c291e2"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/elementwise/test_row_scale.py", "test": "test_row_scale_bitexact[False-2048-4096]"}
+{"event": "test", "file": "test/registered/kernels/ops/elementwise/test_row_scale.py", "test": "test_row_scale_bitexact[False-2048-4096]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["1b0a076496c291e2"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/elementwise/test_row_scale.py", "test": "test_row_scale_bitexact[False-16384-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/elementwise/test_row_scale.py", "test": "test_row_scale_bitexact[False-16384-1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["1b0a076496c291e2"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/elementwise/test_row_scale.py", "test": "test_row_scale_bitexact[False-16384-3]"}
+{"event": "test", "file": "test/registered/kernels/ops/elementwise/test_row_scale.py", "test": "test_row_scale_bitexact[False-16384-3]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["1b0a076496c291e2"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/elementwise/test_row_scale.py", "test": "test_row_scale_bitexact[False-16384-16]"}
+{"event": "test", "file": "test/registered/kernels/ops/elementwise/test_row_scale.py", "test": "test_row_scale_bitexact[False-16384-16]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["1b0a076496c291e2"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/elementwise/test_row_scale.py", "test": "test_row_scale_bitexact[False-16384-200]"}
+{"event": "test", "file": "test/registered/kernels/ops/elementwise/test_row_scale.py", "test": "test_row_scale_bitexact[False-16384-200]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["1b0a076496c291e2"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/elementwise/test_row_scale.py", "test": "test_row_scale_bitexact[False-16384-4096]"}
+{"event": "test", "file": "test/registered/kernels/ops/elementwise/test_row_scale.py", "test": "test_row_scale_bitexact[False-16384-4096]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["1b0a076496c291e2"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/elementwise/test_row_scale.py", "test": "test_row_scale_bitexact[True-8-1]"}
+{"event": "at", "step": "编译", "launch": "c089aa54c9a5bcdc", "kernel": "_apply_log_scaling_tau_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "c089aa54c9a5bcdc", "kernel": "_apply_log_scaling_tau_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "c089aa54c9a5bcdc", "kernel": "_apply_log_scaling_tau_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/elementwise/test_row_scale.py", "test": "test_row_scale_bitexact[True-8-1]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["c089aa54c9a5bcdc"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/elementwise/test_row_scale.py", "test": "test_row_scale_bitexact[True-8-3]"}
+{"event": "test", "file": "test/registered/kernels/ops/elementwise/test_row_scale.py", "test": "test_row_scale_bitexact[True-8-3]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["c089aa54c9a5bcdc"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/elementwise/test_row_scale.py", "test": "test_row_scale_bitexact[True-8-16]"}
+{"event": "at", "step": "编译", "launch": "bd9e083d100a8eb2", "kernel": "_apply_log_scaling_tau_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "bd9e083d100a8eb2", "kernel": "_apply_log_scaling_tau_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "bd9e083d100a8eb2", "kernel": "_apply_log_scaling_tau_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/elementwise/test_row_scale.py", "test": "test_row_scale_bitexact[True-8-16]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["bd9e083d100a8eb2"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/elementwise/test_row_scale.py", "test": "test_row_scale_bitexact[True-8-200]"}
+{"event": "test", "file": "test/registered/kernels/ops/elementwise/test_row_scale.py", "test": "test_row_scale_bitexact[True-8-200]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["bd9e083d100a8eb2"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/elementwise/test_row_scale.py", "test": "test_row_scale_bitexact[True-8-4096]"}
+{"event": "test", "file": "test/registered/kernels/ops/elementwise/test_row_scale.py", "test": "test_row_scale_bitexact[True-8-4096]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["bd9e083d100a8eb2"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/elementwise/test_row_scale.py", "test": "test_row_scale_bitexact[True-256-1]"}
+{"event": "at", "step": "编译", "launch": "59b258700ef85246", "kernel": "_apply_log_scaling_tau_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "59b258700ef85246", "kernel": "_apply_log_scaling_tau_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "59b258700ef85246", "kernel": "_apply_log_scaling_tau_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/elementwise/test_row_scale.py", "test": "test_row_scale_bitexact[True-256-1]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["59b258700ef85246"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/elementwise/test_row_scale.py", "test": "test_row_scale_bitexact[True-256-3]"}
+{"event": "test", "file": "test/registered/kernels/ops/elementwise/test_row_scale.py", "test": "test_row_scale_bitexact[True-256-3]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["59b258700ef85246"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/elementwise/test_row_scale.py", "test": "test_row_scale_bitexact[True-256-16]"}
+{"event": "test", "file": "test/registered/kernels/ops/elementwise/test_row_scale.py", "test": "test_row_scale_bitexact[True-256-16]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["59b258700ef85246"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/elementwise/test_row_scale.py", "test": "test_row_scale_bitexact[True-256-200]"}
+{"event": "test", "file": "test/registered/kernels/ops/elementwise/test_row_scale.py", "test": "test_row_scale_bitexact[True-256-200]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["59b258700ef85246"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/elementwise/test_row_scale.py", "test": "test_row_scale_bitexact[True-256-4096]"}
+{"event": "test", "file": "test/registered/kernels/ops/elementwise/test_row_scale.py", "test": "test_row_scale_bitexact[True-256-4096]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["59b258700ef85246"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/elementwise/test_row_scale.py", "test": "test_row_scale_bitexact[True-2048-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/elementwise/test_row_scale.py", "test": "test_row_scale_bitexact[True-2048-1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["59b258700ef85246"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/elementwise/test_row_scale.py", "test": "test_row_scale_bitexact[True-2048-3]"}
+{"event": "test", "file": "test/registered/kernels/ops/elementwise/test_row_scale.py", "test": "test_row_scale_bitexact[True-2048-3]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["59b258700ef85246"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/elementwise/test_row_scale.py", "test": "test_row_scale_bitexact[True-2048-16]"}
+{"event": "test", "file": "test/registered/kernels/ops/elementwise/test_row_scale.py", "test": "test_row_scale_bitexact[True-2048-16]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["59b258700ef85246"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/elementwise/test_row_scale.py", "test": "test_row_scale_bitexact[True-2048-200]"}
+{"event": "test", "file": "test/registered/kernels/ops/elementwise/test_row_scale.py", "test": "test_row_scale_bitexact[True-2048-200]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["59b258700ef85246"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/elementwise/test_row_scale.py", "test": "test_row_scale_bitexact[True-2048-4096]"}
+{"event": "test", "file": "test/registered/kernels/ops/elementwise/test_row_scale.py", "test": "test_row_scale_bitexact[True-2048-4096]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["59b258700ef85246"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/elementwise/test_row_scale.py", "test": "test_row_scale_bitexact[True-16384-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/elementwise/test_row_scale.py", "test": "test_row_scale_bitexact[True-16384-1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["59b258700ef85246"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/elementwise/test_row_scale.py", "test": "test_row_scale_bitexact[True-16384-3]"}
+{"event": "test", "file": "test/registered/kernels/ops/elementwise/test_row_scale.py", "test": "test_row_scale_bitexact[True-16384-3]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["59b258700ef85246"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/elementwise/test_row_scale.py", "test": "test_row_scale_bitexact[True-16384-16]"}
+{"event": "test", "file": "test/registered/kernels/ops/elementwise/test_row_scale.py", "test": "test_row_scale_bitexact[True-16384-16]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["59b258700ef85246"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/elementwise/test_row_scale.py", "test": "test_row_scale_bitexact[True-16384-200]"}
+{"event": "test", "file": "test/registered/kernels/ops/elementwise/test_row_scale.py", "test": "test_row_scale_bitexact[True-16384-200]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["59b258700ef85246"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/elementwise/test_row_scale.py", "test": "test_row_scale_bitexact[True-16384-4096]"}
+{"event": "test", "file": "test/registered/kernels/ops/elementwise/test_row_scale.py", "test": "test_row_scale_bitexact[True-16384-4096]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["59b258700ef85246"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/elementwise/test_row_scale.py", "test": "test_dispatch_through_apply_log_scaling_tau"}
+{"event": "test", "file": "test/registered/kernels/ops/elementwise/test_row_scale.py", "test": "test_dispatch_through_apply_log_scaling_tau", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["1b0a076496c291e2"], "tried": [], "sec": 0.0}
+{"event": "file", "file": "test/registered/kernels/ops/elementwise/test_row_scale.py", "sec": 7.8, "rss_mb": 1052}

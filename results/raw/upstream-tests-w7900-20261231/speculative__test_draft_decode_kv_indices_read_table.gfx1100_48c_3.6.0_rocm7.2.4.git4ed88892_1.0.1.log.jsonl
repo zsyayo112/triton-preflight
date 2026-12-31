@@ -1,0 +1,23 @@
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_draft_decode_kv_indices_read_table.py", "test": "TestDraftDecodeKVIndicesReadTable::test_page_size_one"}
+{"event": "at", "step": "编译", "launch": "19ef0af6e82dc224", "kernel": "generate_draft_decode_kv_indices"}
+{"event": "at", "step": "装进驱动", "launch": "19ef0af6e82dc224", "kernel": "generate_draft_decode_kv_indices"}
+{"event": "at", "step": "跑完返回", "launch": "19ef0af6e82dc224", "kernel": "generate_draft_decode_kv_indices"}
+{"event": "at", "step": "编译", "launch": "fb30965af124fe40", "kernel": "generate_draft_decode_kv_indices"}
+{"event": "at", "step": "装进驱动", "launch": "fb30965af124fe40", "kernel": "generate_draft_decode_kv_indices"}
+{"event": "at", "step": "跑完返回", "launch": "fb30965af124fe40", "kernel": "generate_draft_decode_kv_indices"}
+{"event": "at", "step": "编译", "launch": "87135459169bcacf", "kernel": "generate_draft_decode_kv_indices"}
+{"event": "at", "step": "装进驱动", "launch": "87135459169bcacf", "kernel": "generate_draft_decode_kv_indices"}
+{"event": "at", "step": "跑完返回", "launch": "87135459169bcacf", "kernel": "generate_draft_decode_kv_indices"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_draft_decode_kv_indices_read_table.py", "test": "TestDraftDecodeKVIndicesReadTable::test_page_size_one", "outcome": "跑完", "why": null, "calls": 3, "new": 3, "launches": ["19ef0af6e82dc224", "fb30965af124fe40", "87135459169bcacf"], "tried": [], "sec": 2.2}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_draft_decode_kv_indices_read_table.py", "test": "TestDraftDecodeKVIndicesReadTable::test_page_size_two"}
+{"event": "at", "step": "编译", "launch": "a929eb17e04b21d2", "kernel": "generate_draft_decode_kv_indices"}
+{"event": "at", "step": "装进驱动", "launch": "a929eb17e04b21d2", "kernel": "generate_draft_decode_kv_indices"}
+{"event": "at", "step": "跑完返回", "launch": "a929eb17e04b21d2", "kernel": "generate_draft_decode_kv_indices"}
+{"event": "at", "step": "编译", "launch": "b001a23371dcf081", "kernel": "generate_draft_decode_kv_indices"}
+{"event": "at", "step": "装进驱动", "launch": "b001a23371dcf081", "kernel": "generate_draft_decode_kv_indices"}
+{"event": "at", "step": "跑完返回", "launch": "b001a23371dcf081", "kernel": "generate_draft_decode_kv_indices"}
+{"event": "at", "step": "编译", "launch": "33e0e988c36f61a5", "kernel": "generate_draft_decode_kv_indices"}
+{"event": "at", "step": "装进驱动", "launch": "33e0e988c36f61a5", "kernel": "generate_draft_decode_kv_indices"}
+{"event": "at", "step": "跑完返回", "launch": "33e0e988c36f61a5", "kernel": "generate_draft_decode_kv_indices"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_draft_decode_kv_indices_read_table.py", "test": "TestDraftDecodeKVIndicesReadTable::test_page_size_two", "outcome": "跑完", "why": null, "calls": 3, "new": 3, "launches": ["a929eb17e04b21d2", "b001a23371dcf081", "33e0e988c36f61a5"], "tried": [], "sec": 0.3}
+{"event": "file", "file": "test/registered/kernels/ops/speculative/test_draft_decode_kv_indices_read_table.py", "sec": 9.2, "rss_mb": 1502}

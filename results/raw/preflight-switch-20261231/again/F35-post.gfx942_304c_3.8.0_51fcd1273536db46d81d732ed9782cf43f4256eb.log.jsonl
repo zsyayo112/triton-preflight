@@ -1,0 +1,21 @@
+{"event": "begin", "file": "F35.py", "test": "TestMagi2FusedRouter::test_declines_what_it_cannot_route"}
+{"event": "test", "file": "F35.py", "test": "TestMagi2FusedRouter::test_declines_what_it_cannot_route", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "F35.py", "test": "TestMagi2FusedRouter::test_matches_the_torch_router"}
+{"event": "test", "file": "F35.py", "test": "TestMagi2FusedRouter::test_matches_the_torch_router", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["56d91b351be3bf90"], "tried": [], "sec": 0.3}
+{"event": "begin", "file": "F35.py", "test": "TestMagi2FusedRouter::test_ranked_gemm_rejects_hip_cuda_devices"}
+{"event": "test", "file": "F35.py", "test": "TestMagi2FusedRouter::test_ranked_gemm_rejects_hip_cuda_devices", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "F35.py", "test": "TestMagi2MoeQualityGate::test_paths_by_request"}
+{"event": "test", "file": "F35.py", "test": "TestMagi2MoeQualityGate::test_paths_by_request", "outcome": "跳过", "why": "Skipped: requires sm90 with Gluon or sm100", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "F35.py", "test": "TestMagi2MoeQualityGate::test_ranked_module_matches_the_reference"}
+{"event": "test", "file": "F35.py", "test": "TestMagi2MoeQualityGate::test_ranked_module_matches_the_reference", "outcome": "跳过", "why": "Skipped: requires sm90 with Gluon or sm100", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "F35.py", "test": "TestMagi2MoeRanked::test_head_dim_128"}
+{"event": "test", "file": "F35.py", "test": "TestMagi2MoeRanked::test_head_dim_128", "outcome": "跳过", "why": "Skipped: requires sm90 with Gluon or sm100", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "F35.py", "test": "TestMagi2MoeRanked::test_matches_the_fp32_reference"}
+{"event": "test", "file": "F35.py", "test": "TestMagi2MoeRanked::test_matches_the_fp32_reference", "outcome": "跳过", "why": "Skipped: requires sm90 with Gluon or sm100", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "F35.py", "test": "TestMagi2MoeRanked::test_past_the_align_limit"}
+{"event": "test", "file": "F35.py", "test": "TestMagi2MoeRanked::test_past_the_align_limit", "outcome": "跳过", "why": "Skipped: requires sm90 with Gluon or sm100", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "F35.py", "test": "TestMagi2MoeRanked::test_rank_order_within_an_expert_does_not_change_the_bits"}
+{"event": "test", "file": "F35.py", "test": "TestMagi2MoeRanked::test_rank_order_within_an_expert_does_not_change_the_bits", "outcome": "跳过", "why": "Skipped: requires sm90 with Gluon or sm100", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "F35.py", "test": "test_gate_then_launch"}
+{"event": "test", "file": "F35.py", "test": "test_gate_then_launch", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "file", "file": "F35.py", "sec": 2.5, "rss_mb": 839}

@@ -1,0 +1,73 @@
+{"event": "begin", "file": "faults/cases/F19.py", "test": "test_fused_moe_lora[-6-16-fp32]"}
+{"event": "test", "file": "faults/cases/F19.py", "test": "test_fused_moe_lora[-6-16-fp32]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["3022715af54073a4", "1bead15626373e4d"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "faults/cases/F19.py", "test": "test_fused_moe_lora[-6-16-fp16]"}
+{"event": "test", "file": "faults/cases/F19.py", "test": "test_fused_moe_lora[-6-16-fp16]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["3849ea21abc6f534", "2ac1ad0d42882294"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "faults/cases/F19.py", "test": "test_fused_moe_lora[-6-16-bf16]"}
+{"event": "test", "file": "faults/cases/F19.py", "test": "test_fused_moe_lora[-6-16-bf16]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["904f3b128f828255", "aa91324ad239763f"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "faults/cases/F19.py", "test": "test_fused_moe_lora[-6-32-fp32]"}
+{"event": "test", "file": "faults/cases/F19.py", "test": "test_fused_moe_lora[-6-32-fp32]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["3022715af54073a4", "1bead15626373e4d"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "faults/cases/F19.py", "test": "test_fused_moe_lora[-6-32-fp16]"}
+{"event": "test", "file": "faults/cases/F19.py", "test": "test_fused_moe_lora[-6-32-fp16]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["3849ea21abc6f534", "2ac1ad0d42882294"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F19.py", "test": "test_fused_moe_lora[-6-32-bf16]"}
+{"event": "test", "file": "faults/cases/F19.py", "test": "test_fused_moe_lora[-6-32-bf16]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["904f3b128f828255", "aa91324ad239763f"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F19.py", "test": "test_fused_moe_lora[-6-64-fp32]"}
+{"event": "test", "file": "faults/cases/F19.py", "test": "test_fused_moe_lora[-6-64-fp32]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["3022715af54073a4", "1bead15626373e4d"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "faults/cases/F19.py", "test": "test_fused_moe_lora[-6-64-fp16]"}
+{"event": "test", "file": "faults/cases/F19.py", "test": "test_fused_moe_lora[-6-64-fp16]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["3849ea21abc6f534", "2ac1ad0d42882294"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "faults/cases/F19.py", "test": "test_fused_moe_lora[-6-64-bf16]"}
+{"event": "test", "file": "faults/cases/F19.py", "test": "test_fused_moe_lora[-6-64-bf16]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["904f3b128f828255", "aa91324ad239763f"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "faults/cases/F19.py", "test": "test_fused_moe_lora[-12-16-fp32]"}
+{"event": "test", "file": "faults/cases/F19.py", "test": "test_fused_moe_lora[-12-16-fp32]", "outcome": "跑完", "why": null, "calls": 2, "new": 1, "launches": ["027ca79c20eb0fb3", "1bead15626373e4d"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "faults/cases/F19.py", "test": "test_fused_moe_lora[-12-16-fp16]"}
+{"event": "test", "file": "faults/cases/F19.py", "test": "test_fused_moe_lora[-12-16-fp16]", "outcome": "跑完", "why": null, "calls": 2, "new": 1, "launches": ["7fc4659bd9b7431f", "2ac1ad0d42882294"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F19.py", "test": "test_fused_moe_lora[-12-16-bf16]"}
+{"event": "test", "file": "faults/cases/F19.py", "test": "test_fused_moe_lora[-12-16-bf16]", "outcome": "跑完", "why": null, "calls": 2, "new": 1, "launches": ["2fc955852b9ba83e", "aa91324ad239763f"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F19.py", "test": "test_fused_moe_lora[-12-32-fp32]"}
+{"event": "test", "file": "faults/cases/F19.py", "test": "test_fused_moe_lora[-12-32-fp32]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["027ca79c20eb0fb3", "1bead15626373e4d"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "faults/cases/F19.py", "test": "test_fused_moe_lora[-12-32-fp16]"}
+{"event": "test", "file": "faults/cases/F19.py", "test": "test_fused_moe_lora[-12-32-fp16]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["7fc4659bd9b7431f", "2ac1ad0d42882294"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F19.py", "test": "test_fused_moe_lora[-12-32-bf16]"}
+{"event": "test", "file": "faults/cases/F19.py", "test": "test_fused_moe_lora[-12-32-bf16]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["2fc955852b9ba83e", "aa91324ad239763f"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F19.py", "test": "test_fused_moe_lora[-12-64-fp32]"}
+{"event": "test", "file": "faults/cases/F19.py", "test": "test_fused_moe_lora[-12-64-fp32]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["027ca79c20eb0fb3", "1bead15626373e4d"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "faults/cases/F19.py", "test": "test_fused_moe_lora[-12-64-fp16]"}
+{"event": "test", "file": "faults/cases/F19.py", "test": "test_fused_moe_lora[-12-64-fp16]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["7fc4659bd9b7431f", "2ac1ad0d42882294"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "faults/cases/F19.py", "test": "test_fused_moe_lora[-12-64-bf16]"}
+{"event": "test", "file": "faults/cases/F19.py", "test": "test_fused_moe_lora[-12-64-bf16]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["2fc955852b9ba83e", "aa91324ad239763f"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "faults/cases/F19.py", "test": "test_fused_moe_lora[routed-6-16-fp32]"}
+{"event": "test", "file": "faults/cases/F19.py", "test": "test_fused_moe_lora[routed-6-16-fp32]", "outcome": "跑完", "why": null, "calls": 2, "new": 1, "launches": ["3022715af54073a4", "f5c6908d3fdfd757"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "faults/cases/F19.py", "test": "test_fused_moe_lora[routed-6-16-fp16]"}
+{"event": "test", "file": "faults/cases/F19.py", "test": "test_fused_moe_lora[routed-6-16-fp16]", "outcome": "跑完", "why": null, "calls": 2, "new": 1, "launches": ["3849ea21abc6f534", "3b56d74855c2def6"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "faults/cases/F19.py", "test": "test_fused_moe_lora[routed-6-16-bf16]"}
+{"event": "test", "file": "faults/cases/F19.py", "test": "test_fused_moe_lora[routed-6-16-bf16]", "outcome": "跑完", "why": null, "calls": 2, "new": 1, "launches": ["904f3b128f828255", "5227be1914e42931"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "faults/cases/F19.py", "test": "test_fused_moe_lora[routed-6-32-fp32]"}
+{"event": "test", "file": "faults/cases/F19.py", "test": "test_fused_moe_lora[routed-6-32-fp32]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["3022715af54073a4", "f5c6908d3fdfd757"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "faults/cases/F19.py", "test": "test_fused_moe_lora[routed-6-32-fp16]"}
+{"event": "test", "file": "faults/cases/F19.py", "test": "test_fused_moe_lora[routed-6-32-fp16]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["3849ea21abc6f534", "3b56d74855c2def6"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F19.py", "test": "test_fused_moe_lora[routed-6-32-bf16]"}
+{"event": "test", "file": "faults/cases/F19.py", "test": "test_fused_moe_lora[routed-6-32-bf16]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["904f3b128f828255", "5227be1914e42931"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F19.py", "test": "test_fused_moe_lora[routed-6-64-fp32]"}
+{"event": "test", "file": "faults/cases/F19.py", "test": "test_fused_moe_lora[routed-6-64-fp32]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["3022715af54073a4", "f5c6908d3fdfd757"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "faults/cases/F19.py", "test": "test_fused_moe_lora[routed-6-64-fp16]"}
+{"event": "test", "file": "faults/cases/F19.py", "test": "test_fused_moe_lora[routed-6-64-fp16]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["3849ea21abc6f534", "3b56d74855c2def6"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "faults/cases/F19.py", "test": "test_fused_moe_lora[routed-6-64-bf16]"}
+{"event": "test", "file": "faults/cases/F19.py", "test": "test_fused_moe_lora[routed-6-64-bf16]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["904f3b128f828255", "5227be1914e42931"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "faults/cases/F19.py", "test": "test_fused_moe_lora[routed-12-16-fp32]"}
+{"event": "test", "file": "faults/cases/F19.py", "test": "test_fused_moe_lora[routed-12-16-fp32]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["027ca79c20eb0fb3", "f5c6908d3fdfd757"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F19.py", "test": "test_fused_moe_lora[routed-12-16-fp16]"}
+{"event": "test", "file": "faults/cases/F19.py", "test": "test_fused_moe_lora[routed-12-16-fp16]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["7fc4659bd9b7431f", "3b56d74855c2def6"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F19.py", "test": "test_fused_moe_lora[routed-12-16-bf16]"}
+{"event": "test", "file": "faults/cases/F19.py", "test": "test_fused_moe_lora[routed-12-16-bf16]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["2fc955852b9ba83e", "5227be1914e42931"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F19.py", "test": "test_fused_moe_lora[routed-12-32-fp32]"}
+{"event": "test", "file": "faults/cases/F19.py", "test": "test_fused_moe_lora[routed-12-32-fp32]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["027ca79c20eb0fb3", "f5c6908d3fdfd757"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "faults/cases/F19.py", "test": "test_fused_moe_lora[routed-12-32-fp16]"}
+{"event": "test", "file": "faults/cases/F19.py", "test": "test_fused_moe_lora[routed-12-32-fp16]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["7fc4659bd9b7431f", "3b56d74855c2def6"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F19.py", "test": "test_fused_moe_lora[routed-12-32-bf16]"}
+{"event": "test", "file": "faults/cases/F19.py", "test": "test_fused_moe_lora[routed-12-32-bf16]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["2fc955852b9ba83e", "5227be1914e42931"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F19.py", "test": "test_fused_moe_lora[routed-12-64-fp32]"}
+{"event": "test", "file": "faults/cases/F19.py", "test": "test_fused_moe_lora[routed-12-64-fp32]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["027ca79c20eb0fb3", "f5c6908d3fdfd757"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "faults/cases/F19.py", "test": "test_fused_moe_lora[routed-12-64-fp16]"}
+{"event": "test", "file": "faults/cases/F19.py", "test": "test_fused_moe_lora[routed-12-64-fp16]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["7fc4659bd9b7431f", "3b56d74855c2def6"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "faults/cases/F19.py", "test": "test_fused_moe_lora[routed-12-64-bf16]"}
+{"event": "test", "file": "faults/cases/F19.py", "test": "test_fused_moe_lora[routed-12-64-bf16]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["2fc955852b9ba83e", "5227be1914e42931"], "tried": [], "sec": 0.1}
+{"event": "file", "file": "faults/cases/F19.py", "sec": 4.3, "rss_mb": 955}

@@ -1,0 +1,15 @@
+2026-12-31，北京时间，都在同一台没有 AMD 显卡的电脑上。
+15:51:16  写好 shapes.py：16 种形状，都不在原来那 34 次里。每次启动由 SGLang 1.0.1 自己的 try_small_copy 算参数
+15:52:13  在 Triton 3.6.0 上跑一遍，截到 16 次启动的参数（gfx1151-3.6.0.jsonl，16 次都起得来）
+15:52:29  rule.py 只看这 16 次的参数，写下预测 predictions.json：6 次编不过、10 次编得过
+15:53:10  在 Triton 3.5.1+rocm7.2.4.gita272dfa8 上编完同样的 16 次（gfx1151-3.5.1+rocm7.2.4.gita272dfa8.jsonl）
+结果：16 次都和预测一样。
+
+重跑（在仓库根，自己换路径）：
+  python -m preflight run --gpu gfx1151 --triton 3.5.1+rocm7.2.4.gita272dfa8 --tests results/raw/small-copy-rule-20261231/shapes.py --out x.jsonl
+  python results/raw/small-copy-rule-20261231/rule.py old
+  python results/raw/small-copy-rule-20261231/rule.py say 3.6.0那份.jsonl 新预测.json
+  python results/raw/small-copy-rule-20261231/rule.py check results/raw/small-copy-rule-20261231/predictions.json x.jsonl
+
+体检工具的版本：4a02e25050c986d518ae09e246a6396eefc37985ff546f318150620c8fd76570
+rule.py 只把封存记录的位置从本机路径改成了相对路径，别的和当时跑的那份一样。

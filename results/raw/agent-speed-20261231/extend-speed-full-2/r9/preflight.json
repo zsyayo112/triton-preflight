@@ -1,0 +1,269 @@
+[
+ {
+  "gpu": "gfx1100",
+  "triton": "3.6.0",
+  "case": "32x8x128:32768:16",
+  "launches": [
+   {
+    "kernel": "_fwd_split_kernel",
+    "consts": {
+     "ROW_Q": 16,
+     "ROWS": 64,
+     "KV_GROUP": 4,
+     "BLOCK_N": 64,
+     "BLOCK_DMODEL": 128,
+     "BLOCK_DV": 128
+    },
+    "opts": {
+     "num_warps": 4,
+     "num_stages": 1,
+     "waves_per_eu": 1,
+     "matrix_instr_nonkdim": 16,
+     "kpack": 2
+    },
+    "shared": null,
+    "margin": null,
+    "verdict": "起不来·编译",
+    "vgpr_spill": null,
+    "sgpr_spill": null,
+    "matmul": null,
+    "insts": null
+   }
+  ],
+  "shared": null,
+  "limit": 65536,
+  "margin": null,
+  "why": "CompilationError: at 53:22:\n    seq_len_prefix = tl.load(kv_indptr + 1) - kv_start\n\n    offs_r = tl.arange(0, ROWS)\n    offs_hg = offs_r // ROW_Q\n    offs_qrow = offs_r % ROW_Q\n    q_idx = cur_m_tile * ROW_Q + offs_qrow\n    mask_q = q_idx < seq_len_extend\n    cur_head = cur_kv_head * KV_GROUP + offs_hg\n\n    offs_d = tl.arange(0, BLOCK_DMODEL)\n    offs_dv = tl.arange(0, BLOCK_DV)\n    mask_d = offs_d < Lq_\n                      ^\nNameError('Lq_ is not defined')\ncandidate.py:543 _fwd_split_kernel[(kv_head_num, num_m_tiles, num_splits)](",
+  "tried": [
+   [
+    1,
+    null
+   ]
+  ],
+  "verdict": "起不来·编译"
+ },
+ {
+  "gpu": "gfx1100",
+  "triton": "3.6.0",
+  "case": "32x8x128:32768:64",
+  "launches": [
+   {
+    "kernel": "_fwd_split_kernel",
+    "consts": {
+     "ROW_Q": 32,
+     "ROWS": 128,
+     "KV_GROUP": 4,
+     "BLOCK_N": 64,
+     "BLOCK_DMODEL": 128,
+     "BLOCK_DV": 128
+    },
+    "opts": {
+     "num_warps": 8,
+     "num_stages": 1,
+     "waves_per_eu": 1,
+     "matrix_instr_nonkdim": 16,
+     "kpack": 2
+    },
+    "shared": null,
+    "margin": null,
+    "verdict": "起不来·编译",
+    "vgpr_spill": null,
+    "sgpr_spill": null,
+    "matmul": null,
+    "insts": null
+   }
+  ],
+  "shared": null,
+  "limit": 65536,
+  "margin": null,
+  "why": "CompilationError: at 53:22:\n    seq_len_prefix = tl.load(kv_indptr + 1) - kv_start\n\n    offs_r = tl.arange(0, ROWS)\n    offs_hg = offs_r // ROW_Q\n    offs_qrow = offs_r % ROW_Q\n    q_idx = cur_m_tile * ROW_Q + offs_qrow\n    mask_q = q_idx < seq_len_extend\n    cur_head = cur_kv_head * KV_GROUP + offs_hg\n\n    offs_d = tl.arange(0, BLOCK_DMODEL)\n    offs_dv = tl.arange(0, BLOCK_DV)\n    mask_d = offs_d < Lq_\n                      ^\nNameError('Lq_ is not defined')\ncandidate.py:543 _fwd_split_kernel[(kv_head_num, num_m_tiles, num_splits)](",
+  "tried": [
+   [
+    1,
+    null
+   ]
+  ],
+  "verdict": "起不来·编译"
+ },
+ {
+  "gpu": "gfx1100",
+  "triton": "3.6.0",
+  "case": "32x8x128:32768:256",
+  "launches": [
+   {
+    "kernel": "_fwd_split_kernel",
+    "consts": {
+     "ROW_Q": 32,
+     "ROWS": 128,
+     "KV_GROUP": 4,
+     "BLOCK_N": 64,
+     "BLOCK_DMODEL": 128,
+     "BLOCK_DV": 128
+    },
+    "opts": {
+     "num_warps": 8,
+     "num_stages": 1,
+     "waves_per_eu": 1,
+     "matrix_instr_nonkdim": 16,
+     "kpack": 2
+    },
+    "shared": null,
+    "margin": null,
+    "verdict": "起不来·编译",
+    "vgpr_spill": null,
+    "sgpr_spill": null,
+    "matmul": null,
+    "insts": null
+   }
+  ],
+  "shared": null,
+  "limit": 65536,
+  "margin": null,
+  "why": "CompilationError: at 53:22:\n    seq_len_prefix = tl.load(kv_indptr + 1) - kv_start\n\n    offs_r = tl.arange(0, ROWS)\n    offs_hg = offs_r // ROW_Q\n    offs_qrow = offs_r % ROW_Q\n    q_idx = cur_m_tile * ROW_Q + offs_qrow\n    mask_q = q_idx < seq_len_extend\n    cur_head = cur_kv_head * KV_GROUP + offs_hg\n\n    offs_d = tl.arange(0, BLOCK_DMODEL)\n    offs_dv = tl.arange(0, BLOCK_DV)\n    mask_d = offs_d < Lq_\n                      ^\nNameError('Lq_ is not defined')\ncandidate.py:543 _fwd_split_kernel[(kv_head_num, num_m_tiles, num_splits)](",
+  "tried": [
+   [
+    1,
+    null
+   ]
+  ],
+  "verdict": "起不来·编译"
+ },
+ {
+  "gpu": "gfx1100",
+  "triton": "3.6.0",
+  "case": "24x4x256:4096:64",
+  "launches": [
+   {
+    "kernel": "_fwd_kernel",
+    "consts": {
+     "Lq": 256,
+     "Lv": 256,
+     "BLOCK_DMODEL": 256,
+     "BLOCK_DV": 256,
+     "BLOCK_M": 64,
+     "BLOCK_N": 64,
+     "USE_COMPACT_TILE_GRID": false
+    },
+    "opts": {
+     "num_warps": 4,
+     "num_stages": 1,
+     "waves_per_eu": 1,
+     "matrix_instr_nonkdim": 16,
+     "kpack": 2
+    },
+    "shared": 32768,
+    "margin": 32768,
+    "verdict": "起得来",
+    "vgpr_spill": 613,
+    "sgpr_spill": 5,
+    "matmul": [
+     "v_wmma_f32_16x16x16_bf16"
+    ],
+    "insts": 11304
+   }
+  ],
+  "shared": 32768,
+  "limit": 65536,
+  "margin": 32768,
+  "why": null,
+  "tried": [
+   [
+    1,
+    32768
+   ]
+  ],
+  "verdict": "起得来"
+ },
+ {
+  "gpu": "gfx1100",
+  "triton": "3.6.0",
+  "case": "28x4x128:4096:64",
+  "launches": [
+   {
+    "kernel": "_fwd_kernel",
+    "consts": {
+     "Lq": 128,
+     "Lv": 128,
+     "BLOCK_DMODEL": 128,
+     "BLOCK_DV": 128,
+     "BLOCK_M": 64,
+     "BLOCK_N": 64,
+     "USE_COMPACT_TILE_GRID": false
+    },
+    "opts": {
+     "num_warps": 4,
+     "num_stages": 1,
+     "waves_per_eu": 1,
+     "matrix_instr_nonkdim": 16,
+     "kpack": 2
+    },
+    "shared": 16384,
+    "margin": 49152,
+    "verdict": "起得来",
+    "vgpr_spill": 106,
+    "sgpr_spill": 7,
+    "matmul": [
+     "v_wmma_f32_16x16x16_bf16"
+    ],
+    "insts": 6337
+   }
+  ],
+  "shared": 16384,
+  "limit": 65536,
+  "margin": 49152,
+  "why": null,
+  "tried": [
+   [
+    1,
+    16384
+   ]
+  ],
+  "verdict": "起得来"
+ },
+ {
+  "gpu": "gfx1100",
+  "triton": "3.6.0",
+  "case": "32x8x128:4096:64:4",
+  "launches": [
+   {
+    "kernel": "_fwd_kernel",
+    "consts": {
+     "Lq": 128,
+     "Lv": 128,
+     "BLOCK_DMODEL": 128,
+     "BLOCK_DV": 128,
+     "BLOCK_M": 64,
+     "BLOCK_N": 64,
+     "USE_COMPACT_TILE_GRID": false
+    },
+    "opts": {
+     "num_warps": 4,
+     "num_stages": 1,
+     "waves_per_eu": 1,
+     "matrix_instr_nonkdim": 16,
+     "kpack": 2
+    },
+    "shared": 16384,
+    "margin": 49152,
+    "verdict": "起得来",
+    "vgpr_spill": 106,
+    "sgpr_spill": 7,
+    "matmul": [
+     "v_wmma_f32_16x16x16_bf16"
+    ],
+    "insts": 6337
+   }
+  ],
+  "shared": 16384,
+  "limit": 65536,
+  "margin": 49152,
+  "why": null,
+  "tried": [
+   [
+    1,
+    16384
+   ]
+  ],
+  "verdict": "起得来"
+ }
+]

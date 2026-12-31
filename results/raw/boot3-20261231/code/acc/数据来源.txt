@@ -1,0 +1,5 @@
+GSM8K，OpenAI，MIT 许可证，https://github.com/openai/grade-school-math
+gsm8k-test.jsonl 是原仓库的 test.jsonl，一个字没改，sha256 3730d312f6e3440559ace48831e51066acaca737f6eabec99bccb9e4b3c39d14
+gsm8k-train-120.jsonl 是原仓库 train.jsonl 的前 120 行，整个文件的 sha256 17f347dc51477c50d4efb83959dbb7c56297aba886e5544ee2aaed3024813465
+2026-12-31 下载
+许可证原文在 LICENSE-gsm8k.txt

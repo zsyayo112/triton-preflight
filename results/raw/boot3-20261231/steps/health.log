@@ -1,0 +1,16 @@
+AMD Radeon Graphics（gfx1100，48 个核心单元，47.98 GB）  驱动 amdgpu 7.1.3.31500000  ROCm 7.2.53211
+torch 2.10.0+rocm7.2.4.git3d3aa833  triton 3.6.0+rocm7.2.4.git4ed88892  numpy 2.4.6  Python 3.12.3  CPU 可用 16 核  算子精度 bfloat16  状态读取：sysfs
+  显存读带宽 GB/s：720.0（p10 718.9，p90 720.8）  核心 2228 MHz  显存 1124 MHz  46°C  181 W
+  显存复制带宽（读加写）GB/s：709.5（p10 708.2，p90 711.7）  核心 2228 MHz  显存 1124 MHz  47°C  186 W
+  fp16 矩阵乘 TFLOPS：66.2（p10 63.7，p90 70.0）  核心 1996 MHz  显存 1124 MHz  49°C  255 W  顶到功耗上限
+  bf16 矩阵乘 TFLOPS：65.3（p10 64.0，p90 67.4）  核心 1967 MHz  显存 1124 MHz  50°C  242 W  顶到功耗上限
+  普通乘加 fp32 TFLOPS：46.5（p10 42.7，p90 47.1）  核心 2054 MHz  显存 1124 MHz  50°C  232 W
+  普通乘加 fp16 TFLOPS：47.7（p10 45.4，p90 48.0）  核心 2122 MHz  显存 1124 MHz  49°C  187 W
+[aiter] merge tuned file under model_configs/ and configs/ /opt/venv/lib/python3.12/site-packages/aiter/configs/a8w8_bpreshuffle_tuned_gemm.csv:/opt/venv/lib/python3.12/site-packages/aiter/configs/model_configs/a8w8_bpreshuffle_tuned_gemm_dsv3.csv
+[aiter] merge tuned file under model_configs/ and configs/ /opt/venv/lib/python3.12/site-packages/aiter/configs/a8w8_blockscale_tuned_gemm.csv:/opt/venv/lib/python3.12/site-packages/aiter/configs/model_configs/a8w8_blockscale_tuned_gemm_ds_v3.csv
+[aiter] merge tuned file under model_configs/ and configs/ /opt/venv/lib/python3.12/site-packages/aiter/configs/a8w8_blockscale_bpreshuffle_tuned_gemm.csv:/opt/venv/lib/python3.12/site-packages/aiter/configs/model_configs/a8w8_blockscale_bpreshuffle_tuned_gemm_dsv3.csv
+[aiter] import [module_aiter_enum] under /opt/venv/lib/python3.12/site-packages/aiter/jit/module_aiter_enum.so
+  默认算子 control_dot：矩阵指令 16 条，普通乘加 0 条（静态条数）
+  默认算子 extend：矩阵指令 128 条，普通乘加 455 条（静态条数）
+  默认算子 decode_stage1：矩阵指令 20 条，普通乘加 104 条（静态条数）
+体检通过，可以正式计时

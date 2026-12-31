@@ -1,0 +1,47 @@
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_boundary_kv_fix_kernels.py", "test": "TestBoundaryKvFixKernels::test_kernels_vs_reference"}
+{"event": "at", "step": "编译", "launch": "2c93fd1f1900a438", "kernel": "compute_widened_draft_extend_locs_positions_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "2c93fd1f1900a438", "kernel": "compute_widened_draft_extend_locs_positions_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "2c93fd1f1900a438", "kernel": "compute_widened_draft_extend_locs_positions_kernel"}
+{"event": "at", "step": "编译", "launch": "dc3ed304254b1ae8", "kernel": "fill_widened_draft_extend_inputs_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "dc3ed304254b1ae8", "kernel": "fill_widened_draft_extend_inputs_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "dc3ed304254b1ae8", "kernel": "fill_widened_draft_extend_inputs_kernel"}
+{"event": "at", "step": "编译", "launch": "d29fafcc897aea3b", "kernel": "stash_append_boundary_state_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "d29fafcc897aea3b", "kernel": "stash_append_boundary_state_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "d29fafcc897aea3b", "kernel": "stash_append_boundary_state_kernel"}
+{"event": "at", "step": "编译", "launch": "4163eb1e03c18bc3", "kernel": "stash_append_boundary_state_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "4163eb1e03c18bc3", "kernel": "stash_append_boundary_state_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "4163eb1e03c18bc3", "kernel": "stash_append_boundary_state_kernel"}
+{"event": "at", "step": "编译", "launch": "c915cc80d1c51c58", "kernel": "compute_widened_draft_extend_locs_positions_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "c915cc80d1c51c58", "kernel": "compute_widened_draft_extend_locs_positions_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "c915cc80d1c51c58", "kernel": "compute_widened_draft_extend_locs_positions_kernel"}
+{"event": "at", "step": "编译", "launch": "626219b3f82f0e39", "kernel": "fill_widened_draft_extend_inputs_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "626219b3f82f0e39", "kernel": "fill_widened_draft_extend_inputs_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "626219b3f82f0e39", "kernel": "fill_widened_draft_extend_inputs_kernel"}
+{"event": "at", "step": "编译", "launch": "986199214c0969df", "kernel": "stash_append_boundary_state_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "986199214c0969df", "kernel": "stash_append_boundary_state_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "986199214c0969df", "kernel": "stash_append_boundary_state_kernel"}
+{"event": "at", "step": "编译", "launch": "daea96d5f21c8de2", "kernel": "stash_append_boundary_state_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "daea96d5f21c8de2", "kernel": "stash_append_boundary_state_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "daea96d5f21c8de2", "kernel": "stash_append_boundary_state_kernel"}
+{"event": "at", "step": "编译", "launch": "b93f42c9b66bbfe6", "kernel": "compute_widened_draft_extend_locs_positions_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "b93f42c9b66bbfe6", "kernel": "compute_widened_draft_extend_locs_positions_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "b93f42c9b66bbfe6", "kernel": "compute_widened_draft_extend_locs_positions_kernel"}
+{"event": "at", "step": "编译", "launch": "b0a9632dbc22078f", "kernel": "fill_widened_draft_extend_inputs_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "b0a9632dbc22078f", "kernel": "fill_widened_draft_extend_inputs_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "b0a9632dbc22078f", "kernel": "fill_widened_draft_extend_inputs_kernel"}
+{"event": "at", "step": "编译", "launch": "c5e395315fd212af", "kernel": "stash_append_boundary_state_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "c5e395315fd212af", "kernel": "stash_append_boundary_state_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "c5e395315fd212af", "kernel": "stash_append_boundary_state_kernel"}
+{"event": "at", "step": "编译", "launch": "09352fdcf1fea913", "kernel": "stash_append_boundary_state_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "09352fdcf1fea913", "kernel": "stash_append_boundary_state_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "09352fdcf1fea913", "kernel": "stash_append_boundary_state_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_boundary_kv_fix_kernels.py", "test": "TestBoundaryKvFixKernels::test_kernels_vs_reference", "outcome": "跑完", "why": null, "calls": 16, "new": 12, "launches": ["2c93fd1f1900a438", "dc3ed304254b1ae8", "d29fafcc897aea3b", "4163eb1e03c18bc3", "c915cc80d1c51c58", "626219b3f82f0e39", "986199214c0969df", "daea96d5f21c8de2", "b93f42c9b66bbfe6", "b0a9632dbc22078f", "c5e395315fd212af", "09352fdcf1fea913"], "tried": [], "sec": 2.8}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_boundary_kv_fix_kernels.py", "test": "TestRotateInputIds::test_in_place_shift_across_blocks"}
+{"event": "at", "step": "编译", "launch": "81b43fe9dd1bf887", "kernel": "rotate_input_ids_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "81b43fe9dd1bf887", "kernel": "rotate_input_ids_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "81b43fe9dd1bf887", "kernel": "rotate_input_ids_kernel"}
+{"event": "at", "step": "编译", "launch": "e43cc7d62f712a50", "kernel": "rotate_input_ids_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "e43cc7d62f712a50", "kernel": "rotate_input_ids_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "e43cc7d62f712a50", "kernel": "rotate_input_ids_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_boundary_kv_fix_kernels.py", "test": "TestRotateInputIds::test_in_place_shift_across_blocks", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["81b43fe9dd1bf887", "e43cc7d62f712a50"], "tried": [], "sec": 0.5}
+{"event": "file", "file": "test/registered/kernels/ops/speculative/test_boundary_kv_fix_kernels.py", "sec": 9.6, "rss_mb": 1370}

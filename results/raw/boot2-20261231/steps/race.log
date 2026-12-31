@@ -1,0 +1,107 @@
+2026-12-31 17:49:06 开始
+2026-12-31 17:49:30 编完
+  拦下 vllm_segmented / 漏掉最后一段：段长向下取整，尾巴没人算：32x8x128-新17-前缀4095-平，均方根误差是比较对象的 54.53 倍；最大误差多了 56.32 个 ULP
+  拦下 vllm_segmented / 最大值变了，前面累加的没跟着缩：32x8x128-新17-前缀4095-平，均方根误差是比较对象的 178.79 倍；最大误差多了 181.00 个 ULP
+  拦下 vllm_segmented / 合并时只看每段的最大值，忘了段内总权重：32x8x128-新17-前缀4095-平，均方根误差是比较对象的 188.24 倍；最大误差多了 278.11 个 ULP
+  拦下 vllm_segmented / 因果掩码差一位：看到了下一个新 token：32x8x128-新17-前缀4095-平，均方根误差是比较对象的 8.08 倍；最大误差多了 18.50 个 ULP
+  拦下 vllm_segmented / 空段直接返回，没置零：32x8x128-新17-前缀4095-平，有 69632 个数是 NaN、无穷大或没写到
+  拦下 vllm_segmented / 新 token 不满一格就没看到：32x8x128-新17-前缀4095-平，均方根误差是比较对象的 27.18 倍；最大误差多了 43.41 个 ULP
+  拦下 vllm_segmented / 不满一块的尾巴没遮住：32x8x128-新17-前缀4097-平，均方根误差是比较对象的 4.68 倍；最大误差多了 1.46 个 ULP
+  拦下 vllm_segmented / 查询头配错 KV 头：32x8x128-新17-前缀4095-平，均方根误差是比较对象的 426.14 倍；最大误差多了 275.22 个 ULP
+  拦下 vllm_segmented / V 不看槽位表，按顺序读：32x8x128-新17-前缀4095-平，均方根误差是比较对象的 443.03 倍；最大误差多了 271.05 个 ULP
+  拦下 vllm_segmented / 批里每个请求都从第一个请求的前缀读起：32x8x128-新1_17_5_64-前缀4097_0_1_4095-平，均方根误差是比较对象的 576.91 倍；最大误差多了 162.36 个 ULP
+  拦下 vllm_segmented / 头维分几次归并时，每次都写在开头：32x8x128-新1-前缀4095-平，有 32768 个数是 NaN、无穷大或没写到
+  拦下 sgl_splitkv / 漏掉最后一段：段长向下取整，尾巴没人算：32x8x128-新17-前缀4095-平，均方根误差是比较对象的 77.68 倍；最大误差多了 65.79 个 ULP
+  拦下 sgl_splitkv / 合并时没按同一个最大值缩放：32x8x128-新17-前缀4095-平，均方根误差是比较对象的 4153.87 倍；最大误差多了 2550.11 个 ULP
+  拦下 sgl_splitkv / 因果掩码差一位：看到了下一个新 token：32x8x128-新17-前缀4095-平，有 12 个数是 NaN、无穷大或没写到
+  拦下 sgl_splitkv / 空段不置零：没跑的段，结果照样读进来：32x8x128-新17-前缀0-平，有 69632 个数是 NaN、无穷大或没写到
+  拦下 sgl_splitkv / 空段没写 log 权重：32x8x128-新17-前缀0-平，有 69632 个数是 NaN、无穷大或没写到
+  拦下 sgl_splitkv / 不满一块的尾巴没遮住：32x8x128-新17-前缀4097-平，均方根误差是比较对象的 2.46 倍
+  拦下 sgl_splitkv / 查询头配错 KV 头：32x8x128-新17-前缀4095-平，均方根误差是比较对象的 579.80 倍；最大误差多了 329.95 个 ULP
+  拦下 sgl_splitkv / V 不看槽位表，按顺序读：32x8x128-新17-前缀4095-平，均方根误差是比较对象的 443.03 倍；最大误差多了 271.05 个 ULP
+  拦下 sgl_splitkv / 按补齐后的行数启动，写出界：32x8x128-新17-前缀4095-平，写到输出范围外面了
+  拦下 sgl_splitkv / 多请求合并时，都拿第一个请求的前缀结果：32x8x128-新1_17_5_64-前缀4097_0_1_4095-平，均方根误差是比较对象的 47537.77 倍；最大误差多了 1243.24 个 ULP
+  拦下 sgl_splitkv / 一个请求拆成几块时，中间结果没错开，后一块盖住前一块：32x8x128-新65-前缀4096-平，有 4096 个数是 NaN、无穷大或没写到
+  拦下 sgl_splitkv / 多请求时，前缀核都从第一个请求的前缀读起：32x8x128-新1_17_5_64-前缀4097_0_1_4095-平，均方根误差是比较对象的 576.91 倍；最大误差多了 162.35 个 ULP
+  拦下 sgl_splitkv / 8 行以内那条路：前缀和新 token 两边的权重没换算：32x8x128-新5-前缀4095-平，均方根误差是比较对象的 9201.91 倍；最大误差多了 2882.24 个 ULP
+  拦下 sgl_splitkv / 8 行以内那条路：因果掩码差一位，看不到自己：32x8x128-新5-前缀4095-平，均方根误差是比较对象的 11.28 倍；最大误差多了 20.70 个 ULP
+  拦下 flaggems_packed / 前缀的尾巴没算：32x8x128-新17-前缀4095-平，均方根误差是比较对象的 38.73 倍；最大误差多了 50.73 个 ULP
+  拦下 flaggems_packed / 最大值变了，前面累加的没跟着缩：32x8x128-新17-前缀4095-平，均方根误差是比较对象的 304.09 倍；最大误差多了 465.49 个 ULP
+  拦下 flaggems_packed / 因果掩码差一位：看到了下一个新 token：32x8x128-新17-前缀4095-平，均方根误差是比较对象的 8.96 倍；最大误差多了 37.43 个 ULP
+  拦下 flaggems_packed / 新 token 的范围少算一块，看不到自己：32x8x128-新17-前缀4095-平，均方根误差是比较对象的 25.97 倍；最大误差多了 43.41 个 ULP
+  拦下 flaggems_packed / 新 token 除不尽时，最后几行没写：32x8x128-新17-前缀4095-平，有 4096 个数是 NaN、无穷大或没写到
+  拦下 flaggems_packed / 查询头配错 KV 头：32x8x128-新17-前缀4095-平，均方根误差是比较对象的 574.17 倍；最大误差多了 391.02 个 ULP
+  拦下 flaggems_packed / 不看槽位表，按顺序读缓存：32x8x128-新17-前缀4095-平，均方根误差是比较对象的 76.49 倍；最大误差多了 72.72 个 ULP
+  拦下 flaggems_packed / 批里每个请求都从第一个请求的前缀读起：32x8x128-新1_17_5_64-前缀4097_0_1_4095-平，均方根误差是比较对象的 576.91 倍；最大误差多了 162.36 个 ULP
+过   默认核   90 个用例，0 个不过；最差：均方根误差 1.000 倍，最大误差 +0.15 ULP
+过   own_blocks   90 个用例，0 个不过；最差：均方根误差 1.011 倍，最大误差 +0.12 ULP
+过   own_blocks {"GROUPS": 4096}  90 个用例，0 个不过；最差：均方根误差 1.011 倍，最大误差 +0.12 ULP
+过   vllm_segmented   90 个用例，0 个不过；最差：均方根误差 1.011 倍，最大误差 +0.09 ULP
+过   vllm_segmented {"GROUPS": 256}  90 个用例，0 个不过；最差：均方根误差 1.011 倍，最大误差 +0.12 ULP
+过   vllm_segmented {"GROUPS": 4096}  90 个用例，0 个不过；最差：均方根误差 1.011 倍，最大误差 +0.12 ULP
+过   sgl_splitkv   82 个用例，0 个不过，8 个不支持；最差：均方根误差 1.000 倍，最大误差 +0.08 ULP
+过   sgl_splitkv {"SPLITS": 32}  82 个用例，0 个不过，8 个不支持；最差：均方根误差 1.000 倍，最大误差 +0.04 ULP
+过   sgl_splitkv {"SPLITS": 8, "COLS": 64, "TILE": 64}  82 个用例，0 个不过，8 个不支持；最差：均方根误差 1.000 倍，最大误差 +0.08 ULP
+过   flaggems_packed   90 个用例，0 个不过；最差：均方根误差 1.001 倍，最大误差 +0.12 ULP
+过   agent_1   90 个用例，0 个不过；最差：均方根误差 1.000 倍，最大误差 +0.09 ULP
+过   agent_2   90 个用例，0 个不过；最差：均方根误差 1.000 倍，最大误差 +0.09 ULP
+过   agent_3   90 个用例，0 个不过；最差：均方根误差 1.000 倍，最大误差 +0.09 ULP
+故意写错的 33 个，拦下 33 个
+2026-12-31 17:49:57 对错第 1 段，退出码 0
+  拦下 vllm_segmented / 漏掉最后一段：段长向下取整，尾巴没人算：32x8x128-新17-前缀4095-平，均方根误差是比较对象的 54.53 倍；最大误差多了 56.32 个 ULP
+  拦下 vllm_segmented / 最大值变了，前面累加的没跟着缩：32x8x128-新17-前缀4095-平，均方根误差是比较对象的 178.79 倍；最大误差多了 181.00 个 ULP
+  拦下 vllm_segmented / 合并时只看每段的最大值，忘了段内总权重：32x8x128-新17-前缀4095-平，均方根误差是比较对象的 188.24 倍；最大误差多了 278.11 个 ULP
+  拦下 vllm_segmented / 因果掩码差一位：看到了下一个新 token：32x8x128-新17-前缀4095-平，均方根误差是比较对象的 8.08 倍；最大误差多了 18.50 个 ULP
+  拦下 vllm_segmented / 空段直接返回，没置零：32x8x128-新17-前缀4095-平，有 69632 个数是 NaN、无穷大或没写到
+  拦下 vllm_segmented / 新 token 不满一格就没看到：32x8x128-新17-前缀4095-平，均方根误差是比较对象的 27.18 倍；最大误差多了 43.41 个 ULP
+  拦下 vllm_segmented / 不满一块的尾巴没遮住：32x8x128-新17-前缀4097-平，均方根误差是比较对象的 4.68 倍；最大误差多了 1.46 个 ULP
+  拦下 vllm_segmented / 查询头配错 KV 头：32x8x128-新17-前缀4095-平，均方根误差是比较对象的 426.14 倍；最大误差多了 275.22 个 ULP
+  拦下 vllm_segmented / V 不看槽位表，按顺序读：32x8x128-新17-前缀4095-平，均方根误差是比较对象的 443.03 倍；最大误差多了 271.05 个 ULP
+  拦下 vllm_segmented / 批里每个请求都从第一个请求的前缀读起：32x8x128-新1_17_5_64-前缀4097_0_1_4095-平，均方根误差是比较对象的 576.91 倍；最大误差多了 162.36 个 ULP
+  拦下 vllm_segmented / 头维分几次归并时，每次都写在开头：32x8x128-新1-前缀4095-平，有 32768 个数是 NaN、无穷大或没写到
+  拦下 sgl_splitkv / 漏掉最后一段：段长向下取整，尾巴没人算：32x8x128-新17-前缀4095-平，均方根误差是比较对象的 77.68 倍；最大误差多了 65.79 个 ULP
+  拦下 sgl_splitkv / 合并时没按同一个最大值缩放：32x8x128-新17-前缀4095-平，均方根误差是比较对象的 4153.87 倍；最大误差多了 2550.11 个 ULP
+  拦下 sgl_splitkv / 因果掩码差一位：看到了下一个新 token：32x8x128-新17-前缀4095-平，有 12 个数是 NaN、无穷大或没写到
+  拦下 sgl_splitkv / 空段不置零：没跑的段，结果照样读进来：32x8x128-新17-前缀0-平，有 69632 个数是 NaN、无穷大或没写到
+  拦下 sgl_splitkv / 空段没写 log 权重：32x8x128-新17-前缀0-平，有 69632 个数是 NaN、无穷大或没写到
+  拦下 sgl_splitkv / 不满一块的尾巴没遮住：32x8x128-新17-前缀4097-平，均方根误差是比较对象的 2.46 倍
+  拦下 sgl_splitkv / 查询头配错 KV 头：32x8x128-新17-前缀4095-平，均方根误差是比较对象的 579.80 倍；最大误差多了 329.95 个 ULP
+  拦下 sgl_splitkv / V 不看槽位表，按顺序读：32x8x128-新17-前缀4095-平，均方根误差是比较对象的 443.03 倍；最大误差多了 271.05 个 ULP
+  拦下 sgl_splitkv / 按补齐后的行数启动，写出界：32x8x128-新17-前缀4095-平，写到输出范围外面了
+  拦下 sgl_splitkv / 多请求合并时，都拿第一个请求的前缀结果：32x8x128-新1_17_5_64-前缀4097_0_1_4095-平，均方根误差是比较对象的 47537.77 倍；最大误差多了 1243.24 个 ULP
+  拦下 sgl_splitkv / 一个请求拆成几块时，中间结果没错开，后一块盖住前一块：32x8x128-新65-前缀4096-平，有 4096 个数是 NaN、无穷大或没写到
+  拦下 sgl_splitkv / 多请求时，前缀核都从第一个请求的前缀读起：32x8x128-新1_17_5_64-前缀4097_0_1_4095-平，均方根误差是比较对象的 576.91 倍；最大误差多了 162.35 个 ULP
+  拦下 sgl_splitkv / 8 行以内那条路：前缀和新 token 两边的权重没换算：32x8x128-新5-前缀4095-平，均方根误差是比较对象的 9201.91 倍；最大误差多了 2882.24 个 ULP
+  拦下 sgl_splitkv / 8 行以内那条路：因果掩码差一位，看不到自己：32x8x128-新5-前缀4095-平，均方根误差是比较对象的 11.28 倍；最大误差多了 20.70 个 ULP
+  拦下 flaggems_packed / 前缀的尾巴没算：32x8x128-新17-前缀4095-平，均方根误差是比较对象的 38.73 倍；最大误差多了 50.73 个 ULP
+  拦下 flaggems_packed / 最大值变了，前面累加的没跟着缩：32x8x128-新17-前缀4095-平，均方根误差是比较对象的 304.09 倍；最大误差多了 465.49 个 ULP
+  拦下 flaggems_packed / 因果掩码差一位：看到了下一个新 token：32x8x128-新17-前缀4095-平，均方根误差是比较对象的 8.96 倍；最大误差多了 37.43 个 ULP
+  拦下 flaggems_packed / 新 token 的范围少算一块，看不到自己：32x8x128-新17-前缀4095-平，均方根误差是比较对象的 25.97 倍；最大误差多了 43.41 个 ULP
+  拦下 flaggems_packed / 新 token 除不尽时，最后几行没写：32x8x128-新17-前缀4095-平，有 4096 个数是 NaN、无穷大或没写到
+  拦下 flaggems_packed / 查询头配错 KV 头：32x8x128-新17-前缀4095-平，均方根误差是比较对象的 574.17 倍；最大误差多了 391.02 个 ULP
+  拦下 flaggems_packed / 不看槽位表，按顺序读缓存：32x8x128-新17-前缀4095-平，均方根误差是比较对象的 76.49 倍；最大误差多了 72.72 个 ULP
+  拦下 flaggems_packed / 批里每个请求都从第一个请求的前缀读起：32x8x128-新1_17_5_64-前缀4097_0_1_4095-平，均方根误差是比较对象的 576.91 倍；最大误差多了 162.36 个 ULP
+过   默认核   90 个用例，0 个不过；最差：均方根误差 1.000 倍，最大误差 +0.15 ULP
+过   own_blocks   90 个用例，0 个不过；最差：均方根误差 1.011 倍，最大误差 +0.12 ULP
+过   own_blocks {"GROUPS": 4096}  90 个用例，0 个不过；最差：均方根误差 1.011 倍，最大误差 +0.12 ULP
+过   vllm_segmented   90 个用例，0 个不过；最差：均方根误差 1.011 倍，最大误差 +0.09 ULP
+过   vllm_segmented {"GROUPS": 256}  90 个用例，0 个不过；最差：均方根误差 1.011 倍，最大误差 +0.12 ULP
+过   vllm_segmented {"GROUPS": 4096}  90 个用例，0 个不过；最差：均方根误差 1.011 倍，最大误差 +0.12 ULP
+过   sgl_splitkv   82 个用例，0 个不过，8 个不支持；最差：均方根误差 1.000 倍，最大误差 +0.08 ULP
+过   sgl_splitkv {"SPLITS": 32}  82 个用例，0 个不过，8 个不支持；最差：均方根误差 1.000 倍，最大误差 +0.04 ULP
+过   sgl_splitkv {"SPLITS": 8, "COLS": 64, "TILE": 64}  82 个用例，0 个不过，8 个不支持；最差：均方根误差 1.000 倍，最大误差 +0.08 ULP
+过   flaggems_packed   90 个用例，0 个不过；最差：均方根误差 1.001 倍，最大误差 +0.12 ULP
+过   agent_1   90 个用例，0 个不过；最差：均方根误差 1.000 倍，最大误差 +0.09 ULP
+过   agent_2   90 个用例，0 个不过；最差：均方根误差 1.000 倍，最大误差 +0.09 ULP
+过   agent_3   90 个用例，0 个不过；最差：均方根误差 1.000 倍，最大误差 +0.09 ULP
+故意写错的 33 个，拦下 33 个
+32/8/128 前缀 32768 新 16：默认核 3.124 ms，自比 0.9993；own_blocks 0.233；vllm_segmented 0.354；vllm_segmented GROUPS=256 0.291；sgl_splitkv 0.553；flaggems_packed 2.642；agent_1 0.895；agent_2 0.354；agent_3 0.396；默认核 32×64/4 2.040；默认核 32×64/4　去提示 2.369；默认核 64×64/8 2.766；默认核 64×64/4　去提示 2.629；默认核 64×32/4 3.332；默认核 32×32/4 2.379；sgl_splitkv SPLITS=8 0.662；sgl_splitkv SPLITS=4 COLS=64 0.672；sgl_splitkv SPLITS=8 COLS=64 0.663；sgl_splitkv SPLITS=16 COLS=64 0.539；sgl_splitkv SPLITS=32 COLS=64 0.497；sgl_splitkv SPLITS=64 COLS=64 0.492；sgl_splitkv SPLITS=8 COLS=64 TILE=64 0.663；sgl_splitkv SPLITS=16 COLS=64 TILE=64 0.540；sgl_splitkv SPLITS=32 COLS=64 TILE=64 0.497；vllm_segmented TRY=0 0.354；vllm_segmented TRY=1 0.573；vllm_segmented TRY=2 0.979；vllm_segmented TRY=3 1.930；vllm_segmented TRY=4 0.778；vllm_segmented TRY=5 0.699；vllm_segmented TRY=6 0.468；vllm_segmented TRY=7 0.523；vllm_segmented TRY=8 0.588；vllm_segmented TRY=9 0.839；vllm_segmented TRY=10 0.758；vllm_segmented TRY=11 0.812；vllm_segmented TRY=12 0.374；vllm_segmented TRY=13 0.341；vllm_segmented TRY=14 0.354  作废 0  {'显存最低': 1124, '核心中位': 2197, '热点最高': 52, '功耗中位': 180}
+32/8/128 前缀 32768 新 64：默认核 3.131 ms，自比 0.9999；own_blocks 0.702；vllm_segmented 1.206；vllm_segmented GROUPS=256 1.141；sgl_splitkv 0.784；flaggems_packed 2.670；agent_1 0.915；agent_2 1.028；agent_3 0.977；默认核 32×64/4 2.044；默认核 32×64/4　去提示 2.597；默认核 64×64/8 2.799；默认核 64×64/4　去提示 2.606；默认核 64×32/4 3.341；默认核 32×32/4 2.391；sgl_splitkv SPLITS=8 0.903；sgl_splitkv SPLITS=4 COLS=64 0.942；sgl_splitkv SPLITS=8 COLS=64 0.958；sgl_splitkv SPLITS=16 COLS=64 0.797；sgl_splitkv SPLITS=32 COLS=64 0.744；sgl_splitkv SPLITS=64 COLS=64 0.788；sgl_splitkv SPLITS=8 COLS=64 TILE=64 0.959；sgl_splitkv SPLITS=16 COLS=64 TILE=64 0.801；sgl_splitkv SPLITS=32 COLS=64 TILE=64 0.745；vllm_segmented TRY=0 1.206；vllm_segmented TRY=1 1.834；vllm_segmented TRY=2 3.062；vllm_segmented TRY=3 2.812；vllm_segmented TRY=4 1.606；vllm_segmented TRY=5 1.234；vllm_segmented TRY=6 1.904；vllm_segmented TRY=7 1.906；vllm_segmented TRY=8 3.161；vllm_segmented TRY=9 2.820；vllm_segmented TRY=10 2.852；vllm_segmented TRY=11 1.290；vllm_segmented TRY=12 1.205  作废 0  {'显存最低': 1124, '核心中位': 2182, '热点最高': 57, '功耗中位': 176}
+32/8/128 前缀 32768 新 256：默认核 4.183 ms，自比 1.0017；own_blocks 2.644；vllm_segmented 2.826；vllm_segmented GROUPS=256 2.823；sgl_splitkv 4.212；flaggems_packed 3.588；agent_1 3.305；agent_2 3.452；agent_3 3.666；默认核 32×64/4 5.345；默认核 32×64/4　去提示 6.248；默认核 64×64/8 6.319；默认核 64×64/4　去提示 4.069；默认核 64×32/4 4.108；默认核 32×32/4 5.870；sgl_splitkv SPLITS=8 4.152；sgl_splitkv SPLITS=4 COLS=64 3.595；sgl_splitkv SPLITS=8 COLS=64 3.683；sgl_splitkv SPLITS=16 COLS=64 3.793；sgl_splitkv SPLITS=32 COLS=64 3.884；sgl_splitkv SPLITS=64 COLS=64 4.085；sgl_splitkv SPLITS=8 COLS=64 TILE=64 3.200；sgl_splitkv SPLITS=16 COLS=64 TILE=64 3.363；sgl_splitkv SPLITS=32 COLS=64 TILE=64 3.385；vllm_segmented TRY=0 2.825；vllm_segmented TRY=1 2.807；vllm_segmented TRY=2 4.149；vllm_segmented TRY=3 7.820；vllm_segmented TRY=4 7.468；vllm_segmented TRY=5 4.683；vllm_segmented TRY=6 3.745；vllm_segmented TRY=7 2.677；vllm_segmented TRY=8 8.208；vllm_segmented TRY=9 7.813；vllm_segmented TRY=10 5.162；vllm_segmented TRY=11 2.762；vllm_segmented TRY=12 2.816  作废 0  {'显存最低': 1124, '核心中位': 2147, '热点最高': 68, '功耗中位': 198}
+32/8/128 前缀 8192 新 64：默认核 0.797 ms，自比 1.0004；own_blocks 0.213；vllm_segmented 0.314；vllm_segmented GROUPS=256 0.303；sgl_splitkv 0.248；flaggems_packed 0.680；agent_1 0.273；agent_2 0.395；agent_3 0.279；默认核 32×64/4 0.532；默认核 32×64/4　去提示 0.665；默认核 64×64/8 0.711；默认核 64×64/4　去提示 0.687；默认核 64×32/4 0.852；默认核 32×32/4 0.611；sgl_splitkv SPLITS=8 0.271；sgl_splitkv SPLITS=4 COLS=64 0.279；sgl_splitkv SPLITS=8 COLS=64 0.288；sgl_splitkv SPLITS=16 COLS=64 0.258；sgl_splitkv SPLITS=32 COLS=64 0.275；sgl_splitkv SPLITS=64 COLS=64 0.333；sgl_splitkv SPLITS=8 COLS=64 TILE=64 0.288；sgl_splitkv SPLITS=16 COLS=64 TILE=64 0.258；sgl_splitkv SPLITS=32 COLS=64 TILE=64 0.275；vllm_segmented TRY=0 0.314；vllm_segmented TRY=1 0.472；vllm_segmented TRY=2 0.755；vllm_segmented TRY=3 0.697；vllm_segmented TRY=4 0.412；vllm_segmented TRY=5 0.320；vllm_segmented TRY=6 0.475；vllm_segmented TRY=7 0.475；vllm_segmented TRY=8 0.768；vllm_segmented TRY=9 0.681；vllm_segmented TRY=10 0.711；vllm_segmented TRY=11 0.338；vllm_segmented TRY=12 0.315  作废 0  {'显存最低': 1124, '核心中位': 2191, '热点最高': 60, '功耗中位': 181}
+32/8/128 前缀 131072 新 64：默认核 12.296 ms，自比 1.0006；own_blocks 2.718；vllm_segmented 4.784；vllm_segmented GROUPS=256 4.591；sgl_splitkv 2.886；flaggems_packed 10.550；agent_1 3.461；agent_2 3.598；agent_3 3.770；默认核 32×64/4 8.119；默认核 32×64/4　去提示 10.512；默认核 64×64/8 11.055；默认核 64×64/4　去提示 10.308；默认核 64×32/4 13.224；默认核 32×32/4 9.481；sgl_splitkv SPLITS=8 3.402；sgl_splitkv SPLITS=4 COLS=64 3.556；sgl_splitkv SPLITS=8 COLS=64 3.627；sgl_splitkv SPLITS=16 COLS=64 2.954；sgl_splitkv SPLITS=32 COLS=64 2.699；sgl_splitkv SPLITS=64 COLS=64 2.652；sgl_splitkv SPLITS=8 COLS=64 TILE=64 3.629；sgl_splitkv SPLITS=16 COLS=64 TILE=64 2.949；sgl_splitkv SPLITS=32 COLS=64 TILE=64 2.695；vllm_segmented TRY=0 4.800；vllm_segmented TRY=1 7.535；vllm_segmented TRY=2 13.081；vllm_segmented TRY=3 11.815；vllm_segmented TRY=4 6.297；vllm_segmented TRY=5 4.938；vllm_segmented TRY=6 7.483；vllm_segmented TRY=7 7.491；vllm_segmented TRY=8 12.570；vllm_segmented TRY=9 11.199；vllm_segmented TRY=10 11.308；vllm_segmented TRY=11 5.151；vllm_segmented TRY=12 4.789  作废 0  {'显存最低': 1124, '核心中位': 2184, '热点最高': 64, '功耗中位': 161}
+32/8/128 前缀 32768 新 1024：默认核 13.584 ms，自比 0.9994；own_blocks 10.289；vllm_segmented 11.248；vllm_segmented GROUPS=256 11.215；flaggems_packed 11.505；agent_1 13.578；agent_2 14.767；agent_3 14.615；默认核 32×64/4 17.717；默认核 32×64/4　去提示 19.762；默认核 64×64/8 21.276；默认核 64×64/4　去提示 13.120；默认核 64×32/4 14.129；默认核 32×32/4 19.050；vllm_segmented TRY=0 11.192；vllm_segmented TRY=1 31.214；vllm_segmented TRY=2 29.142；vllm_segmented TRY=3 19.051；vllm_segmented TRY=4 15.187；vllm_segmented TRY=5 10.952；vllm_segmented TRY=6 11.098；vllm_segmented TRY=7 11.230  作废 0  {'显存最低': 1124, '核心中位': 2121, '热点最高': 78, '功耗中位': 217}
+24/4/256 前缀 32768 新 64：默认核 9.912 ms，自比 1.0011；own_blocks 1.128；vllm_segmented 2.772；vllm_segmented GROUPS=256 1.833；sgl_splitkv 1.282；flaggems_packed 6.144；agent_1 3.207；agent_2 9.931；agent_3 9.906；默认核 32×64/4 5.325；默认核 32×64/4　去提示 5.158；默认核 64×64/8 5.212；默认核 64×64/4　去提示 12.126；默认核 64×32/4 14.549；默认核 32×32/4 6.172；sgl_splitkv SPLITS=8 1.247；sgl_splitkv SPLITS=4 COLS=64 1.840；sgl_splitkv SPLITS=8 COLS=64 1.204；sgl_splitkv SPLITS=16 COLS=64 1.252；sgl_splitkv SPLITS=32 COLS=64 1.324；sgl_splitkv SPLITS=64 COLS=64 1.640；sgl_splitkv SPLITS=8 COLS=64 TILE=64 1.205；sgl_splitkv SPLITS=16 COLS=64 TILE=64 1.252；sgl_splitkv SPLITS=32 COLS=64 TILE=64 1.324；vllm_segmented TRY=0 2.776；vllm_segmented TRY=1 4.909；vllm_segmented TRY=2 2.628；vllm_segmented TRY=3 1.994；vllm_segmented TRY=4 2.426；vllm_segmented TRY=5 2.713；vllm_segmented TRY=6 7.034；vllm_segmented TRY=7 7.694；vllm_segmented TRY=8 4.569；vllm_segmented TRY=9 2.993；vllm_segmented TRY=10 4.302；vllm_segmented TRY=11 3.364；vllm_segmented TRY=12 2.771  作废 0  {'显存最低': 1124, '核心中位': 2209, '热点最高': 63, '功耗中位': 149}
+32/8/128 前缀 8192 新 64 × 4 个请求：默认核 1.105 ms，自比 0.9973；own_blocks 0.791；vllm_segmented 1.174；vllm_segmented GROUPS=256 1.177；sgl_splitkv 0.901；flaggems_packed 0.951；agent_1 0.933；agent_2 1.103；agent_3 1.107；默认核 32×64/4 1.377；默认核 32×64/4　去提示 1.617；默认核 64×64/8 1.643；默认核 64×64/4　去提示 1.050；默认核 64×32/4 1.174；默认核 32×32/4 1.523；sgl_splitkv SPLITS=8 0.885；sgl_splitkv SPLITS=4 COLS=64 0.916；sgl_splitkv SPLITS=8 COLS=64 0.866；sgl_splitkv SPLITS=16 COLS=64 0.889；sgl_splitkv SPLITS=32 COLS=64 1.054；sgl_splitkv SPLITS=64 COLS=64 1.460；sgl_splitkv SPLITS=8 COLS=64 TILE=64 0.869；sgl_splitkv SPLITS=16 COLS=64 TILE=64 0.888；sgl_splitkv SPLITS=32 COLS=64 TILE=64 1.053；vllm_segmented TRY=0 1.177；vllm_segmented TRY=1 2.515；vllm_segmented TRY=2 2.332；vllm_segmented TRY=3 1.653；vllm_segmented TRY=4 1.239；vllm_segmented TRY=5 1.016；vllm_segmented TRY=6 1.080；vllm_segmented TRY=7 1.047；vllm_segmented TRY=8 1.175  作废 0  {'显存最低': 1124, '核心中位': 2175, '热点最高': 64, '功耗中位': 200}
+2026-12-31 17:53:16 计时第 1 段，退出码 0
+2026-12-31 17:53:16 汇总在 /workspace/out/bing/retest/summary.md

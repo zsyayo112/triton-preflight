@@ -1,0 +1,3 @@
+{"event": "begin", "file": "faults/cases/F04_1.py", "test": "test_mla_first_prefill"}
+{"event": "test", "file": "faults/cases/F04_1.py", "test": "test_mla_first_prefill", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["2e943ebcd935fe32"], "tried": [], "sec": 0.0}
+{"event": "file", "file": "faults/cases/F04_1.py", "sec": 2.5, "rss_mb": 744}

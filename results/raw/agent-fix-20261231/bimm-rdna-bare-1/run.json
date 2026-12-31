@@ -1,0 +1,8 @@
+{
+ "task": "bimm-rdna",
+ "group": "bare",
+ "n": 1,
+ "fake": false,
+ "stop": "6 轮用完了",
+ "model": "Qwen4-35B-A3B-UD-Q6_K"
+}

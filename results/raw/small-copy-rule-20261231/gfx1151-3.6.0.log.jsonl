@@ -1,0 +1,33 @@
+{"event": "begin", "file": "rule_new.py", "test": "test_rule[\\u4e09\\u4e2a\\u8fde\\u7740\\u7684]"}
+{"event": "test", "file": "rule_new.py", "test": "test_rule[\\u4e09\\u4e2a\\u8fde\\u7740\\u7684]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["52d86501b8ca1c94"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "rule_new.py", "test": "test_rule[\\u4e09\\u4e2a\\uff0c\\u6765\\u6e90\\u90fd\\u9694\\u7740\\u653e]"}
+{"event": "test", "file": "rule_new.py", "test": "test_rule[\\u4e09\\u4e2a\\uff0c\\u6765\\u6e90\\u90fd\\u9694\\u7740\\u653e]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["ddd42e4509ce4516"], "tried": [], "sec": 0.7}
+{"event": "begin", "file": "rule_new.py", "test": "test_rule[\\u4e09\\u4e2a\\uff0c\\u53bb\\u5904\\u90fd\\u9694\\u7740\\u653e]"}
+{"event": "test", "file": "rule_new.py", "test": "test_rule[\\u4e09\\u4e2a\\uff0c\\u53bb\\u5904\\u90fd\\u9694\\u7740\\u653e]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["d7e521a21b6884a6"], "tried": [], "sec": 1.2}
+{"event": "begin", "file": "rule_new.py", "test": "test_rule[\\u4e09\\u4e2a\\uff0c\\u4e24\\u8fb9\\u90fd\\u9694\\u7740\\u653e]"}
+{"event": "test", "file": "rule_new.py", "test": "test_rule[\\u4e09\\u4e2a\\uff0c\\u4e24\\u8fb9\\u90fd\\u9694\\u7740\\u653e]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["e6624e8bc35d3bac"], "tried": [], "sec": 1.0}
+{"event": "begin", "file": "rule_new.py", "test": "test_rule[\\u4e09\\u4e2a\\uff0c\\u6765\\u6e90\\u53ea\\u6709\\u4e00\\u4e2a\\u8fde\\u7740\\uff0c\\u53bb\\u5904\\u90fd\\u8fde\\u7740]"}
+{"event": "test", "file": "rule_new.py", "test": "test_rule[\\u4e09\\u4e2a\\uff0c\\u6765\\u6e90\\u53ea\\u6709\\u4e00\\u4e2a\\u8fde\\u7740\\uff0c\\u53bb\\u5904\\u90fd\\u8fde\\u7740]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["222c4df7fa1e4661"], "tried": [], "sec": 0.9}
+{"event": "begin", "file": "rule_new.py", "test": "test_rule[\\u4e09\\u4e2a\\uff0c\\u6765\\u6e90\\u53ea\\u6709\\u4e00\\u4e2a\\u8fde\\u7740\\uff0c\\u53bb\\u5904\\u90fd\\u9694\\u7740]"}
+{"event": "test", "file": "rule_new.py", "test": "test_rule[\\u4e09\\u4e2a\\uff0c\\u6765\\u6e90\\u53ea\\u6709\\u4e00\\u4e2a\\u8fde\\u7740\\uff0c\\u53bb\\u5904\\u90fd\\u9694\\u7740]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["3eb38b1eebf0dc5c"], "tried": [], "sec": 0.8}
+{"event": "begin", "file": "rule_new.py", "test": "test_rule[\\u4e24\\u4e2a\\uff0c\\u4e00\\u4e2a\\u957f\\u5ea6 1\\uff0c\\u53e6\\u4e00\\u4e2a\\u9694\\u7740\\u653e]"}
+{"event": "test", "file": "rule_new.py", "test": "test_rule[\\u4e24\\u4e2a\\uff0c\\u4e00\\u4e2a\\u957f\\u5ea6 1\\uff0c\\u53e6\\u4e00\\u4e2a\\u9694\\u7740\\u653e]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["c3f8374f642c1fe0"], "tried": [], "sec": 0.7}
+{"event": "begin", "file": "rule_new.py", "test": "test_rule[\\u4e24\\u4e2a\\u957f\\u5ea6 1\\uff0c\\u90fd\\u9694\\u7740\\u653e]"}
+{"event": "test", "file": "rule_new.py", "test": "test_rule[\\u4e24\\u4e2a\\u957f\\u5ea6 1\\uff0c\\u90fd\\u9694\\u7740\\u653e]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["3b8fffcd1a3e9945"], "tried": [], "sec": 0.5}
+{"event": "begin", "file": "rule_new.py", "test": "test_rule[\\u4e24\\u4e2a\\u957f\\u5ea6 1\\uff0c\\u6765\\u6e90\\u9694\\u7740\\u653e\\uff0c\\u53bb\\u5904\\u8fde\\u7740]"}
+{"event": "test", "file": "rule_new.py", "test": "test_rule[\\u4e24\\u4e2a\\u957f\\u5ea6 1\\uff0c\\u6765\\u6e90\\u9694\\u7740\\u653e\\uff0c\\u53bb\\u5904\\u8fde\\u7740]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["85ad3079ca5c0ced"], "tried": [], "sec": 0.5}
+{"event": "begin", "file": "rule_new.py", "test": "test_rule[\\u4e24\\u4e2a\\u957f\\u5ea6 1\\uff0c\\u6765\\u6e90\\u8fde\\u7740\\uff0c\\u53bb\\u5904\\u9694\\u7740\\u653e]"}
+{"event": "test", "file": "rule_new.py", "test": "test_rule[\\u4e24\\u4e2a\\u957f\\u5ea6 1\\uff0c\\u6765\\u6e90\\u8fde\\u7740\\uff0c\\u53bb\\u5904\\u9694\\u7740\\u653e]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["cc2228767afdb4d9"], "tried": [], "sec": 0.4}
+{"event": "begin", "file": "rule_new.py", "test": "test_rule[\\u4e8c\\u7ef4\\uff0c\\u4e24\\u4e2a\\uff0c\\u8fde\\u7740\\u653e]"}
+{"event": "test", "file": "rule_new.py", "test": "test_rule[\\u4e8c\\u7ef4\\uff0c\\u4e24\\u4e2a\\uff0c\\u8fde\\u7740\\u653e]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["1b81c9cf0f4bbaa4"], "tried": [], "sec": 0.6}
+{"event": "begin", "file": "rule_new.py", "test": "test_rule[\\u4e8c\\u7ef4\\uff0c\\u4e24\\u4e2a\\uff0c\\u5217\\u90fd\\u9694\\u7740]"}
+{"event": "test", "file": "rule_new.py", "test": "test_rule[\\u4e8c\\u7ef4\\uff0c\\u4e24\\u4e2a\\uff0c\\u5217\\u90fd\\u9694\\u7740]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["6c3243848424478d"], "tried": [], "sec": 0.6}
+{"event": "begin", "file": "rule_new.py", "test": "test_rule[\\u4e8c\\u7ef4\\u5355\\u5217\\uff0c\\u4e24\\u4e2a]"}
+{"event": "test", "file": "rule_new.py", "test": "test_rule[\\u4e8c\\u7ef4\\u5355\\u5217\\uff0c\\u4e24\\u4e2a]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["3b865b625a090152"], "tried": [], "sec": 0.4}
+{"event": "begin", "file": "rule_new.py", "test": "test_rule[\\u4e8c\\u7ef4\\u5355\\u5217\\uff0c\\u6765\\u6e90\\u9694\\u7740\\uff0c\\u53bb\\u5904\\u9694\\u7740]"}
+{"event": "test", "file": "rule_new.py", "test": "test_rule[\\u4e8c\\u7ef4\\u5355\\u5217\\uff0c\\u6765\\u6e90\\u9694\\u7740\\uff0c\\u53bb\\u5904\\u9694\\u7740]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["c7f4ea8117dfbbac"], "tried": [], "sec": 0.3}
+{"event": "begin", "file": "rule_new.py", "test": "test_rule[\\u56db\\u4e2a\\uff0c\\u7c7b\\u578b\\u4e0d\\u4e00\\u6837\\uff0c\\u6765\\u6e90\\u4e00\\u4e2a\\u8fde\\u7740]"}
+{"event": "test", "file": "rule_new.py", "test": "test_rule[\\u56db\\u4e2a\\uff0c\\u7c7b\\u578b\\u4e0d\\u4e00\\u6837\\uff0c\\u6765\\u6e90\\u4e00\\u4e2a\\u8fde\\u7740]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["224fd1fca5d2a615"], "tried": [], "sec": 0.3}
+{"event": "begin", "file": "rule_new.py", "test": "test_rule[\\u4e03\\u4e2a\\u8fde\\u7740\\u7684]"}
+{"event": "test", "file": "rule_new.py", "test": "test_rule[\\u4e03\\u4e2a\\u8fde\\u7740\\u7684]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["56fb7a899d86d251"], "tried": [], "sec": 0.5}
+{"event": "file", "file": "rule_new.py", "sec": 13.4, "rss_mb": 801}

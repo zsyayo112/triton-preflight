@@ -1,0 +1,50 @@
+/var/tmp/preflight-scan2/preflight-truth/sglang/sglang/launch_server.py:60: UserWarning: 'python -m sglang.launch_server' is still supported, but 'sglang serve' is the recommended entrypoint.
+  Example: sglang serve --model-path <model> [options]
+  warnings.warn(
+[aiter] merge tuned file under model_configs/ and configs/ /opt/venv/lib/python3.12/site-packages/aiter/configs/a8w8_bpreshuffle_tuned_gemm.csv:/opt/venv/lib/python3.12/site-packages/aiter/configs/model_configs/a8w8_bpreshuffle_tuned_gemm_dsv3.csv
+[2026-12-31 05:02:34] merge tuned file under model_configs/ and configs/ /opt/venv/lib/python3.12/site-packages/aiter/configs/a8w8_bpreshuffle_tuned_gemm.csv:/opt/venv/lib/python3.12/site-packages/aiter/configs/model_configs/a8w8_bpreshuffle_tuned_gemm_dsv3.csv
+[aiter] merge tuned file under model_configs/ and configs/ /opt/venv/lib/python3.12/site-packages/aiter/configs/a8w8_blockscale_tuned_gemm.csv:/opt/venv/lib/python3.12/site-packages/aiter/configs/model_configs/a8w8_blockscale_tuned_gemm_ds_v3.csv
+[2026-12-31 05:02:34] merge tuned file under model_configs/ and configs/ /opt/venv/lib/python3.12/site-packages/aiter/configs/a8w8_blockscale_tuned_gemm.csv:/opt/venv/lib/python3.12/site-packages/aiter/configs/model_configs/a8w8_blockscale_tuned_gemm_ds_v3.csv
+[aiter] merge tuned file under model_configs/ and configs/ /opt/venv/lib/python3.12/site-packages/aiter/configs/a8w8_blockscale_bpreshuffle_tuned_gemm.csv:/opt/venv/lib/python3.12/site-packages/aiter/configs/model_configs/a8w8_blockscale_bpreshuffle_tuned_gemm_dsv3.csv
+[2026-12-31 05:02:34] merge tuned file under model_configs/ and configs/ /opt/venv/lib/python3.12/site-packages/aiter/configs/a8w8_blockscale_bpreshuffle_tuned_gemm.csv:/opt/venv/lib/python3.12/site-packages/aiter/configs/model_configs/a8w8_blockscale_bpreshuffle_tuned_gemm_dsv3.csv
+[aiter] import [module_aiter_enum] under /opt/venv/lib/python3.12/site-packages/aiter/jit/module_aiter_enum.so
+[2026-12-31 05:02:35] import [module_aiter_enum] under /opt/venv/lib/python3.12/site-packages/aiter/jit/module_aiter_enum.so
+[2026-12-31 05:02:35] kill_process_tree called: parent_pid=938302, include_parent=False, pid=938302
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/var/tmp/preflight-scan2/preflight-truth/sglang/sglang/launch_server.py", line 73, in <module>
+    run_server(server_args)
+  File "/var/tmp/preflight-scan2/preflight-truth/sglang/sglang/launch_server.py", line 26, in run_server
+    server_args.resolve_once()
+  File "/var/tmp/preflight-scan2/preflight-truth/sglang/sglang/srt/server_args.py", line 325, in resolve_once
+    run_resolution_pipeline(self)
+  File "/var/tmp/preflight-scan2/preflight-truth/sglang/sglang/srt/arg_groups/pipeline.py", line 157, in run_resolution_pipeline
+    from sglang.srt.arg_groups.expert_pack_hook import handle_expert_pack
+  File "/var/tmp/preflight-scan2/preflight-truth/sglang/sglang/srt/arg_groups/expert_pack_hook.py", line 19, in <module>
+    from sglang.srt.model_loader.expert_pack_config import (
+  File "/var/tmp/preflight-scan2/preflight-truth/sglang/sglang/srt/model_loader/__init__.py", line 11, in <module>
+    from sglang.srt.model_loader.loader import BaseModelLoader, get_model_loader
+  File "/var/tmp/preflight-scan2/preflight-truth/sglang/sglang/srt/model_loader/loader.py", line 96, in <module>
+    from sglang.srt.layers.layer_boundary.stage import check_stage_producers
+  File "/var/tmp/preflight-scan2/preflight-truth/sglang/sglang/srt/layers/layer_boundary/__init__.py", line 16, in <module>
+    from sglang.srt.layers.layer_boundary.adapters.attention import (
+  File "/var/tmp/preflight-scan2/preflight-truth/sglang/sglang/srt/layers/layer_boundary/adapters/attention.py", line 27, in <module>
+    from sglang.srt.layers.layer_boundary.layout import (
+  File "/var/tmp/preflight-scan2/preflight-truth/sglang/sglang/srt/layers/layer_boundary/layout.py", line 27, in <module>
+    from sglang.srt.layers.cp.utils import is_mla_cp_active, is_mla_cp_enabled
+  File "/var/tmp/preflight-scan2/preflight-truth/sglang/sglang/srt/layers/cp/__init__.py", line 33, in <module>
+    from sglang.srt.layers.cp.zigzag import (
+  File "/var/tmp/preflight-scan2/preflight-truth/sglang/sglang/srt/layers/cp/zigzag.py", line 55, in <module>
+    from sglang.srt.mem_cache.memory_pool import KVWriteLoc
+  File "/var/tmp/preflight-scan2/preflight-truth/sglang/sglang/srt/mem_cache/memory_pool.py", line 70, in <module>
+    from sglang.srt.layers.quantization.fp4_kv_cache_quant_method import (
+  File "/var/tmp/preflight-scan2/preflight-truth/sglang/sglang/srt/layers/quantization/__init__.py", line 45, in <module>
+    from sglang.srt.layers.quantization.quark.quark import QuarkConfig
+  File "/var/tmp/preflight-scan2/preflight-truth/sglang/sglang/srt/layers/quantization/quark/quark.py", line 24, in <module>
+    from sglang.srt.layers.quantization.quark.schemes import (
+  File "/var/tmp/preflight-scan2/preflight-truth/sglang/sglang/srt/layers/quantization/quark/schemes/__init__.py", line 4, in <module>
+    from .quark_w4a4_mxfp4 import QuarkW4A4MXFP4
+  File "/var/tmp/preflight-scan2/preflight-truth/sglang/sglang/srt/layers/quantization/quark/schemes/quark_w4a4_mxfp4.py", line 168, in <module>
+    from aiter.ops.triton.gemm.fused.fused_gemm_afp4wfp4_split_cat import (
+ModuleNotFoundError: No module named 'aiter.ops.triton.gemm'

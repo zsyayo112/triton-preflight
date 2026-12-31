@@ -1,0 +1,14 @@
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_kda_replayssm_fold.py", "test": "TestKDAReplaySSMFoldParity::test_safe_gate"}
+{"event": "at", "step": "编译", "launch": "2e6acafa08d279b6", "kernel": "fused_sigmoid_gating_delta_rule_update_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "2e6acafa08d279b6", "kernel": "fused_sigmoid_gating_delta_rule_update_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "2e6acafa08d279b6", "kernel": "fused_sigmoid_gating_delta_rule_update_kernel"}
+{"event": "at", "step": "编译", "launch": "4fd631bcf2e9c019", "kernel": "kda_replayssm_exact_fold_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "4fd631bcf2e9c019", "kernel": "kda_replayssm_exact_fold_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "4fd631bcf2e9c019", "kernel": "kda_replayssm_exact_fold_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_kda_replayssm_fold.py", "test": "TestKDAReplaySSMFoldParity::test_safe_gate", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["2e6acafa08d279b6", "4fd631bcf2e9c019"], "tried": [], "sec": 1.7}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_kda_replayssm_fold.py", "test": "TestKDAReplaySSMFoldParity::test_softplus_gate"}
+{"event": "at", "step": "编译", "launch": "8bf4b89327b0f4c7", "kernel": "fused_sigmoid_gating_delta_rule_update_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "8bf4b89327b0f4c7", "kernel": "fused_sigmoid_gating_delta_rule_update_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "8bf4b89327b0f4c7", "kernel": "fused_sigmoid_gating_delta_rule_update_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_kda_replayssm_fold.py", "test": "TestKDAReplaySSMFoldParity::test_softplus_gate", "outcome": "跑完", "why": null, "calls": 2, "new": 1, "launches": ["8bf4b89327b0f4c7", "4fd631bcf2e9c019"], "tried": [], "sec": 0.5}
+{"event": "file", "file": "test/registered/kernels/ops/attention/test_kda_replayssm_fold.py", "sec": 8.3, "rss_mb": 1333}

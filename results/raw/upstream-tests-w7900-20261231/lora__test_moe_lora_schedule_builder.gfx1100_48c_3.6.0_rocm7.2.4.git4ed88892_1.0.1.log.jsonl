@@ -1,0 +1,8 @@
+{"event": "begin", "file": "test/registered/kernels/ops/lora/test_moe_lora_schedule_builder.py", "test": "TestMoeLoraScheduleBuilder::test_ragged_tiles_and_output_reuse"}
+{"event": "at", "step": "编译", "launch": "23567dd3f2626d9f", "kernel": "_dual_schedule_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "23567dd3f2626d9f", "kernel": "_dual_schedule_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "23567dd3f2626d9f", "kernel": "_dual_schedule_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/lora/test_moe_lora_schedule_builder.py", "test": "TestMoeLoraScheduleBuilder::test_ragged_tiles_and_output_reuse", "outcome": "跑完", "why": null, "calls": 2, "new": 1, "launches": ["23567dd3f2626d9f"], "tried": [], "sec": 0.7}
+{"event": "begin", "file": "test/registered/kernels/ops/lora/test_moe_lora_schedule_builder.py", "test": "TestMoeLoraScheduleBuilder::test_rejects_geometry_the_packing_cannot_represent"}
+{"event": "test", "file": "test/registered/kernels/ops/lora/test_moe_lora_schedule_builder.py", "test": "TestMoeLoraScheduleBuilder::test_rejects_geometry_the_packing_cannot_represent", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "file", "file": "test/registered/kernels/ops/lora/test_moe_lora_schedule_builder.py", "sec": 7.0, "rss_mb": 1175}

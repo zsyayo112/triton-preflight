@@ -1,0 +1,41 @@
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_kda_replayssm_fold_batched.py", "test": "test_fold_batched_matches_per_layer[square]"}
+{"event": "at", "step": "编译", "launch": "f502e8562710e6b6", "kernel": "kda_replayssm_exact_fold_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "f502e8562710e6b6", "kernel": "kda_replayssm_exact_fold_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "f502e8562710e6b6", "kernel": "kda_replayssm_exact_fold_kernel"}
+{"event": "at", "step": "编译", "launch": "57e6f811ca5c81d7", "kernel": "kda_replayssm_exact_fold_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "57e6f811ca5c81d7", "kernel": "kda_replayssm_exact_fold_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "57e6f811ca5c81d7", "kernel": "kda_replayssm_exact_fold_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_kda_replayssm_fold_batched.py", "test": "test_fold_batched_matches_per_layer[square]", "outcome": "跑完", "why": null, "calls": 4, "new": 2, "launches": ["f502e8562710e6b6", "57e6f811ca5c81d7"], "tried": [], "sec": 0.9}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_kda_replayssm_fold_batched.py", "test": "test_fold_batched_matches_per_layer[gqa4-track]"}
+{"event": "at", "step": "编译", "launch": "33751ba96e013102", "kernel": "kda_replayssm_exact_fold_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "33751ba96e013102", "kernel": "kda_replayssm_exact_fold_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "33751ba96e013102", "kernel": "kda_replayssm_exact_fold_kernel"}
+{"event": "at", "step": "编译", "launch": "7b025cb9099d6ba8", "kernel": "kda_replayssm_exact_fold_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "7b025cb9099d6ba8", "kernel": "kda_replayssm_exact_fold_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "7b025cb9099d6ba8", "kernel": "kda_replayssm_exact_fold_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_kda_replayssm_fold_batched.py", "test": "test_fold_batched_matches_per_layer[gqa4-track]", "outcome": "跑完", "why": null, "calls": 3, "new": 2, "launches": ["33751ba96e013102", "7b025cb9099d6ba8"], "tried": [], "sec": 0.3}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_kda_replayssm_fold_batched.py", "test": "test_fold_batched_matches_per_layer[nonpow2]"}
+{"event": "at", "step": "编译", "launch": "6aa3972ec692364e", "kernel": "kda_replayssm_exact_fold_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "6aa3972ec692364e", "kernel": "kda_replayssm_exact_fold_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "6aa3972ec692364e", "kernel": "kda_replayssm_exact_fold_kernel"}
+{"event": "at", "step": "编译", "launch": "bb4e31f31069f364", "kernel": "kda_replayssm_exact_fold_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "bb4e31f31069f364", "kernel": "kda_replayssm_exact_fold_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "bb4e31f31069f364", "kernel": "kda_replayssm_exact_fold_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_kda_replayssm_fold_batched.py", "test": "test_fold_batched_matches_per_layer[nonpow2]", "outcome": "跑完", "why": null, "calls": 5, "new": 2, "launches": ["6aa3972ec692364e", "bb4e31f31069f364"], "tried": [], "sec": 0.3}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_kda_replayssm_fold_batched.py", "test": "test_fold_batched_matches_per_layer[track]"}
+{"event": "at", "step": "编译", "launch": "4355e236206531d2", "kernel": "kda_replayssm_exact_fold_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "4355e236206531d2", "kernel": "kda_replayssm_exact_fold_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "4355e236206531d2", "kernel": "kda_replayssm_exact_fold_kernel"}
+{"event": "at", "step": "编译", "launch": "47f847bc9e798865", "kernel": "kda_replayssm_exact_fold_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "47f847bc9e798865", "kernel": "kda_replayssm_exact_fold_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "47f847bc9e798865", "kernel": "kda_replayssm_exact_fold_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_kda_replayssm_fold_batched.py", "test": "test_fold_batched_matches_per_layer[track]", "outcome": "跑完", "why": null, "calls": 3, "new": 2, "launches": ["4355e236206531d2", "47f847bc9e798865"], "tried": [], "sec": 0.3}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_kda_replayssm_fold_batched.py", "test": "test_fold_batched_matches_per_layer[single-layer]"}
+{"event": "at", "step": "编译", "launch": "a2f3cf63466728e0", "kernel": "kda_replayssm_exact_fold_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "a2f3cf63466728e0", "kernel": "kda_replayssm_exact_fold_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "a2f3cf63466728e0", "kernel": "kda_replayssm_exact_fold_kernel"}
+{"event": "at", "step": "编译", "launch": "08fd320dd5b02173", "kernel": "kda_replayssm_exact_fold_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "08fd320dd5b02173", "kernel": "kda_replayssm_exact_fold_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "08fd320dd5b02173", "kernel": "kda_replayssm_exact_fold_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_kda_replayssm_fold_batched.py", "test": "test_fold_batched_matches_per_layer[single-layer]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["a2f3cf63466728e0", "08fd320dd5b02173"], "tried": [], "sec": 0.2}
+{"event": "file", "file": "test/registered/kernels/ops/attention/test_kda_replayssm_fold_batched.py", "sec": 2.7, "rss_mb": 984}

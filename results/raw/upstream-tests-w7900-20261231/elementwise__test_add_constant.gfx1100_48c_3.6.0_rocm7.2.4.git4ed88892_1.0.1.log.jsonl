@@ -1,0 +1,89 @@
+{"event": "begin", "file": "test/registered/kernels/ops/elementwise/test_add_constant.py", "test": "test_add_constant[0-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/elementwise/test_add_constant.py", "test": "test_add_constant[0-1]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 4.3}
+{"event": "begin", "file": "test/registered/kernels/ops/elementwise/test_add_constant.py", "test": "test_add_constant[0-2]"}
+{"event": "test", "file": "test/registered/kernels/ops/elementwise/test_add_constant.py", "test": "test_add_constant[0-2]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/elementwise/test_add_constant.py", "test": "test_add_constant[0-127]"}
+{"event": "test", "file": "test/registered/kernels/ops/elementwise/test_add_constant.py", "test": "test_add_constant[0-127]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/elementwise/test_add_constant.py", "test": "test_add_constant[0-128]"}
+{"event": "test", "file": "test/registered/kernels/ops/elementwise/test_add_constant.py", "test": "test_add_constant[0-128]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/elementwise/test_add_constant.py", "test": "test_add_constant[0-1024]"}
+{"event": "test", "file": "test/registered/kernels/ops/elementwise/test_add_constant.py", "test": "test_add_constant[0-1024]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/elementwise/test_add_constant.py", "test": "test_add_constant[0-1025]"}
+{"event": "test", "file": "test/registered/kernels/ops/elementwise/test_add_constant.py", "test": "test_add_constant[0-1025]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/elementwise/test_add_constant.py", "test": "test_add_constant[0-4096]"}
+{"event": "test", "file": "test/registered/kernels/ops/elementwise/test_add_constant.py", "test": "test_add_constant[0-4096]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/elementwise/test_add_constant.py", "test": "test_add_constant[0-4097]"}
+{"event": "test", "file": "test/registered/kernels/ops/elementwise/test_add_constant.py", "test": "test_add_constant[0-4097]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/elementwise/test_add_constant.py", "test": "test_add_constant[1-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/elementwise/test_add_constant.py", "test": "test_add_constant[1-1]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 4.2}
+{"event": "begin", "file": "test/registered/kernels/ops/elementwise/test_add_constant.py", "test": "test_add_constant[1-2]"}
+{"event": "test", "file": "test/registered/kernels/ops/elementwise/test_add_constant.py", "test": "test_add_constant[1-2]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/elementwise/test_add_constant.py", "test": "test_add_constant[1-127]"}
+{"event": "test", "file": "test/registered/kernels/ops/elementwise/test_add_constant.py", "test": "test_add_constant[1-127]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/elementwise/test_add_constant.py", "test": "test_add_constant[1-128]"}
+{"event": "test", "file": "test/registered/kernels/ops/elementwise/test_add_constant.py", "test": "test_add_constant[1-128]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/elementwise/test_add_constant.py", "test": "test_add_constant[1-1024]"}
+{"event": "test", "file": "test/registered/kernels/ops/elementwise/test_add_constant.py", "test": "test_add_constant[1-1024]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/elementwise/test_add_constant.py", "test": "test_add_constant[1-1025]"}
+{"event": "test", "file": "test/registered/kernels/ops/elementwise/test_add_constant.py", "test": "test_add_constant[1-1025]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/elementwise/test_add_constant.py", "test": "test_add_constant[1-4096]"}
+{"event": "test", "file": "test/registered/kernels/ops/elementwise/test_add_constant.py", "test": "test_add_constant[1-4096]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/elementwise/test_add_constant.py", "test": "test_add_constant[1-4097]"}
+{"event": "test", "file": "test/registered/kernels/ops/elementwise/test_add_constant.py", "test": "test_add_constant[1-4097]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/elementwise/test_add_constant.py", "test": "test_add_constant[7-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/elementwise/test_add_constant.py", "test": "test_add_constant[7-1]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 4.0}
+{"event": "begin", "file": "test/registered/kernels/ops/elementwise/test_add_constant.py", "test": "test_add_constant[7-2]"}
+{"event": "test", "file": "test/registered/kernels/ops/elementwise/test_add_constant.py", "test": "test_add_constant[7-2]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/elementwise/test_add_constant.py", "test": "test_add_constant[7-127]"}
+{"event": "test", "file": "test/registered/kernels/ops/elementwise/test_add_constant.py", "test": "test_add_constant[7-127]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/elementwise/test_add_constant.py", "test": "test_add_constant[7-128]"}
+{"event": "test", "file": "test/registered/kernels/ops/elementwise/test_add_constant.py", "test": "test_add_constant[7-128]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/elementwise/test_add_constant.py", "test": "test_add_constant[7-1024]"}
+{"event": "test", "file": "test/registered/kernels/ops/elementwise/test_add_constant.py", "test": "test_add_constant[7-1024]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/elementwise/test_add_constant.py", "test": "test_add_constant[7-1025]"}
+{"event": "test", "file": "test/registered/kernels/ops/elementwise/test_add_constant.py", "test": "test_add_constant[7-1025]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/elementwise/test_add_constant.py", "test": "test_add_constant[7-4096]"}
+{"event": "test", "file": "test/registered/kernels/ops/elementwise/test_add_constant.py", "test": "test_add_constant[7-4096]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/elementwise/test_add_constant.py", "test": "test_add_constant[7-4097]"}
+{"event": "test", "file": "test/registered/kernels/ops/elementwise/test_add_constant.py", "test": "test_add_constant[7-4097]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/elementwise/test_add_constant.py", "test": "test_add_constant[1024-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/elementwise/test_add_constant.py", "test": "test_add_constant[1024-1]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 4.0}
+{"event": "begin", "file": "test/registered/kernels/ops/elementwise/test_add_constant.py", "test": "test_add_constant[1024-2]"}
+{"event": "test", "file": "test/registered/kernels/ops/elementwise/test_add_constant.py", "test": "test_add_constant[1024-2]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/elementwise/test_add_constant.py", "test": "test_add_constant[1024-127]"}
+{"event": "test", "file": "test/registered/kernels/ops/elementwise/test_add_constant.py", "test": "test_add_constant[1024-127]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/elementwise/test_add_constant.py", "test": "test_add_constant[1024-128]"}
+{"event": "test", "file": "test/registered/kernels/ops/elementwise/test_add_constant.py", "test": "test_add_constant[1024-128]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/elementwise/test_add_constant.py", "test": "test_add_constant[1024-1024]"}
+{"event": "test", "file": "test/registered/kernels/ops/elementwise/test_add_constant.py", "test": "test_add_constant[1024-1024]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/elementwise/test_add_constant.py", "test": "test_add_constant[1024-1025]"}
+{"event": "test", "file": "test/registered/kernels/ops/elementwise/test_add_constant.py", "test": "test_add_constant[1024-1025]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/elementwise/test_add_constant.py", "test": "test_add_constant[1024-4096]"}
+{"event": "test", "file": "test/registered/kernels/ops/elementwise/test_add_constant.py", "test": "test_add_constant[1024-4096]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/elementwise/test_add_constant.py", "test": "test_add_constant[1024-4097]"}
+{"event": "test", "file": "test/registered/kernels/ops/elementwise/test_add_constant.py", "test": "test_add_constant[1024-4097]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/elementwise/test_add_constant.py", "test": "test_add_constant[-3-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/elementwise/test_add_constant.py", "test": "test_add_constant[-3-1]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 4.1}
+{"event": "begin", "file": "test/registered/kernels/ops/elementwise/test_add_constant.py", "test": "test_add_constant[-3-2]"}
+{"event": "test", "file": "test/registered/kernels/ops/elementwise/test_add_constant.py", "test": "test_add_constant[-3-2]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/elementwise/test_add_constant.py", "test": "test_add_constant[-3-127]"}
+{"event": "test", "file": "test/registered/kernels/ops/elementwise/test_add_constant.py", "test": "test_add_constant[-3-127]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/elementwise/test_add_constant.py", "test": "test_add_constant[-3-128]"}
+{"event": "test", "file": "test/registered/kernels/ops/elementwise/test_add_constant.py", "test": "test_add_constant[-3-128]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/elementwise/test_add_constant.py", "test": "test_add_constant[-3-1024]"}
+{"event": "test", "file": "test/registered/kernels/ops/elementwise/test_add_constant.py", "test": "test_add_constant[-3-1024]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/elementwise/test_add_constant.py", "test": "test_add_constant[-3-1025]"}
+{"event": "test", "file": "test/registered/kernels/ops/elementwise/test_add_constant.py", "test": "test_add_constant[-3-1025]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/elementwise/test_add_constant.py", "test": "test_add_constant[-3-4096]"}
+{"event": "test", "file": "test/registered/kernels/ops/elementwise/test_add_constant.py", "test": "test_add_constant[-3-4096]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/elementwise/test_add_constant.py", "test": "test_add_constant[-3-4097]"}
+{"event": "test", "file": "test/registered/kernels/ops/elementwise/test_add_constant.py", "test": "test_add_constant[-3-4097]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/elementwise/test_add_constant.py", "test": "test_add_constant_unaligned_input"}
+{"event": "test", "file": "test/registered/kernels/ops/elementwise/test_add_constant.py", "test": "test_add_constant_unaligned_input", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/elementwise/test_add_constant.py", "test": "test_add_constant_large_aligned_input[1048576]"}
+{"event": "test", "file": "test/registered/kernels/ops/elementwise/test_add_constant.py", "test": "test_add_constant_large_aligned_input[1048576]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/elementwise/test_add_constant.py", "test": "test_add_constant_large_aligned_input[1048579]"}
+{"event": "test", "file": "test/registered/kernels/ops/elementwise/test_add_constant.py", "test": "test_add_constant_large_aligned_input[1048579]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/elementwise/test_add_constant.py", "test": "test_add_constant_large_unaligned_input"}
+{"event": "test", "file": "test/registered/kernels/ops/elementwise/test_add_constant.py", "test": "test_add_constant_large_unaligned_input", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "file", "file": "test/registered/kernels/ops/elementwise/test_add_constant.py", "sec": 22.7, "rss_mb": 983}

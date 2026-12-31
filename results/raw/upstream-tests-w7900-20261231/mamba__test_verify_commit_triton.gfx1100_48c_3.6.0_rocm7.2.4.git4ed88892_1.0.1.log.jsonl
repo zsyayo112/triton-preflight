@@ -1,0 +1,83 @@
+{"event": "begin", "file": "test/registered/kernels/ops/mamba/test_verify_commit_triton.py", "test": "test_verify_commit_steps_matches_eager[4-0-1]"}
+{"event": "at", "step": "编译", "launch": "1f212451a2fd5782", "kernel": "_fused_commit_track_indices_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "1f212451a2fd5782", "kernel": "_fused_commit_track_indices_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "1f212451a2fd5782", "kernel": "_fused_commit_track_indices_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/mamba/test_verify_commit_triton.py", "test": "test_verify_commit_steps_matches_eager[4-0-1]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["1f212451a2fd5782"], "tried": [], "sec": 0.9}
+{"event": "begin", "file": "test/registered/kernels/ops/mamba/test_verify_commit_triton.py", "test": "test_verify_commit_steps_matches_eager[4-0-3]"}
+{"event": "test", "file": "test/registered/kernels/ops/mamba/test_verify_commit_triton.py", "test": "test_verify_commit_steps_matches_eager[4-0-3]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["1f212451a2fd5782"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/mamba/test_verify_commit_triton.py", "test": "test_verify_commit_steps_matches_eager[4-0-48]"}
+{"event": "test", "file": "test/registered/kernels/ops/mamba/test_verify_commit_triton.py", "test": "test_verify_commit_steps_matches_eager[4-0-48]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["1f212451a2fd5782"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/mamba/test_verify_commit_triton.py", "test": "test_verify_commit_steps_matches_eager[4-0-257]"}
+{"event": "test", "file": "test/registered/kernels/ops/mamba/test_verify_commit_triton.py", "test": "test_verify_commit_steps_matches_eager[4-0-257]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["1f212451a2fd5782"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/mamba/test_verify_commit_triton.py", "test": "test_verify_commit_steps_matches_eager[4-64-1]"}
+{"event": "at", "step": "编译", "launch": "1532ba2d65ef551c", "kernel": "_fused_commit_track_indices_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "1532ba2d65ef551c", "kernel": "_fused_commit_track_indices_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "1532ba2d65ef551c", "kernel": "_fused_commit_track_indices_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/mamba/test_verify_commit_triton.py", "test": "test_verify_commit_steps_matches_eager[4-64-1]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["1532ba2d65ef551c"], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "test/registered/kernels/ops/mamba/test_verify_commit_triton.py", "test": "test_verify_commit_steps_matches_eager[4-64-3]"}
+{"event": "test", "file": "test/registered/kernels/ops/mamba/test_verify_commit_triton.py", "test": "test_verify_commit_steps_matches_eager[4-64-3]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["1532ba2d65ef551c"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/mamba/test_verify_commit_triton.py", "test": "test_verify_commit_steps_matches_eager[4-64-48]"}
+{"event": "test", "file": "test/registered/kernels/ops/mamba/test_verify_commit_triton.py", "test": "test_verify_commit_steps_matches_eager[4-64-48]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["1532ba2d65ef551c"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/mamba/test_verify_commit_triton.py", "test": "test_verify_commit_steps_matches_eager[4-64-257]"}
+{"event": "test", "file": "test/registered/kernels/ops/mamba/test_verify_commit_triton.py", "test": "test_verify_commit_steps_matches_eager[4-64-257]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["1532ba2d65ef551c"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/mamba/test_verify_commit_triton.py", "test": "test_verify_commit_steps_matches_eager[3-0-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/mamba/test_verify_commit_triton.py", "test": "test_verify_commit_steps_matches_eager[3-0-1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["1f212451a2fd5782"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/mamba/test_verify_commit_triton.py", "test": "test_verify_commit_steps_matches_eager[3-0-3]"}
+{"event": "test", "file": "test/registered/kernels/ops/mamba/test_verify_commit_triton.py", "test": "test_verify_commit_steps_matches_eager[3-0-3]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["1f212451a2fd5782"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/mamba/test_verify_commit_triton.py", "test": "test_verify_commit_steps_matches_eager[3-0-48]"}
+{"event": "test", "file": "test/registered/kernels/ops/mamba/test_verify_commit_triton.py", "test": "test_verify_commit_steps_matches_eager[3-0-48]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["1f212451a2fd5782"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/mamba/test_verify_commit_triton.py", "test": "test_verify_commit_steps_matches_eager[3-0-257]"}
+{"event": "test", "file": "test/registered/kernels/ops/mamba/test_verify_commit_triton.py", "test": "test_verify_commit_steps_matches_eager[3-0-257]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["1f212451a2fd5782"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/mamba/test_verify_commit_triton.py", "test": "test_verify_commit_steps_matches_eager[3-64-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/mamba/test_verify_commit_triton.py", "test": "test_verify_commit_steps_matches_eager[3-64-1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["1532ba2d65ef551c"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/mamba/test_verify_commit_triton.py", "test": "test_verify_commit_steps_matches_eager[3-64-3]"}
+{"event": "test", "file": "test/registered/kernels/ops/mamba/test_verify_commit_triton.py", "test": "test_verify_commit_steps_matches_eager[3-64-3]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["1532ba2d65ef551c"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/mamba/test_verify_commit_triton.py", "test": "test_verify_commit_steps_matches_eager[3-64-48]"}
+{"event": "test", "file": "test/registered/kernels/ops/mamba/test_verify_commit_triton.py", "test": "test_verify_commit_steps_matches_eager[3-64-48]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["1532ba2d65ef551c"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/mamba/test_verify_commit_triton.py", "test": "test_verify_commit_steps_matches_eager[3-64-257]"}
+{"event": "test", "file": "test/registered/kernels/ops/mamba/test_verify_commit_triton.py", "test": "test_verify_commit_steps_matches_eager[3-64-257]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["1532ba2d65ef551c"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/mamba/test_verify_commit_triton.py", "test": "test_chain_commit_steps_matches_eager[commit_dtype0-0-1]"}
+{"event": "at", "step": "编译", "launch": "b86852782c218bf1", "kernel": "_fused_commit_track_indices_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "b86852782c218bf1", "kernel": "_fused_commit_track_indices_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "b86852782c218bf1", "kernel": "_fused_commit_track_indices_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/mamba/test_verify_commit_triton.py", "test": "test_chain_commit_steps_matches_eager[commit_dtype0-0-1]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["b86852782c218bf1"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/mamba/test_verify_commit_triton.py", "test": "test_chain_commit_steps_matches_eager[commit_dtype0-0-3]"}
+{"event": "test", "file": "test/registered/kernels/ops/mamba/test_verify_commit_triton.py", "test": "test_chain_commit_steps_matches_eager[commit_dtype0-0-3]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["b86852782c218bf1"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/mamba/test_verify_commit_triton.py", "test": "test_chain_commit_steps_matches_eager[commit_dtype0-0-48]"}
+{"event": "test", "file": "test/registered/kernels/ops/mamba/test_verify_commit_triton.py", "test": "test_chain_commit_steps_matches_eager[commit_dtype0-0-48]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["b86852782c218bf1"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/mamba/test_verify_commit_triton.py", "test": "test_chain_commit_steps_matches_eager[commit_dtype0-0-257]"}
+{"event": "test", "file": "test/registered/kernels/ops/mamba/test_verify_commit_triton.py", "test": "test_chain_commit_steps_matches_eager[commit_dtype0-0-257]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["b86852782c218bf1"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/mamba/test_verify_commit_triton.py", "test": "test_chain_commit_steps_matches_eager[commit_dtype0-64-1]"}
+{"event": "at", "step": "编译", "launch": "2d89d4be4d75d17b", "kernel": "_fused_commit_track_indices_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "2d89d4be4d75d17b", "kernel": "_fused_commit_track_indices_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "2d89d4be4d75d17b", "kernel": "_fused_commit_track_indices_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/mamba/test_verify_commit_triton.py", "test": "test_chain_commit_steps_matches_eager[commit_dtype0-64-1]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["2d89d4be4d75d17b"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/mamba/test_verify_commit_triton.py", "test": "test_chain_commit_steps_matches_eager[commit_dtype0-64-3]"}
+{"event": "test", "file": "test/registered/kernels/ops/mamba/test_verify_commit_triton.py", "test": "test_chain_commit_steps_matches_eager[commit_dtype0-64-3]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["2d89d4be4d75d17b"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/mamba/test_verify_commit_triton.py", "test": "test_chain_commit_steps_matches_eager[commit_dtype0-64-48]"}
+{"event": "test", "file": "test/registered/kernels/ops/mamba/test_verify_commit_triton.py", "test": "test_chain_commit_steps_matches_eager[commit_dtype0-64-48]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["2d89d4be4d75d17b"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/mamba/test_verify_commit_triton.py", "test": "test_chain_commit_steps_matches_eager[commit_dtype0-64-257]"}
+{"event": "test", "file": "test/registered/kernels/ops/mamba/test_verify_commit_triton.py", "test": "test_chain_commit_steps_matches_eager[commit_dtype0-64-257]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["2d89d4be4d75d17b"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/mamba/test_verify_commit_triton.py", "test": "test_chain_commit_steps_matches_eager[commit_dtype1-0-1]"}
+{"event": "at", "step": "编译", "launch": "36ba7fdf963b3aee", "kernel": "_fused_commit_track_indices_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "36ba7fdf963b3aee", "kernel": "_fused_commit_track_indices_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "36ba7fdf963b3aee", "kernel": "_fused_commit_track_indices_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/mamba/test_verify_commit_triton.py", "test": "test_chain_commit_steps_matches_eager[commit_dtype1-0-1]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["36ba7fdf963b3aee"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/mamba/test_verify_commit_triton.py", "test": "test_chain_commit_steps_matches_eager[commit_dtype1-0-3]"}
+{"event": "test", "file": "test/registered/kernels/ops/mamba/test_verify_commit_triton.py", "test": "test_chain_commit_steps_matches_eager[commit_dtype1-0-3]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["36ba7fdf963b3aee"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/mamba/test_verify_commit_triton.py", "test": "test_chain_commit_steps_matches_eager[commit_dtype1-0-48]"}
+{"event": "test", "file": "test/registered/kernels/ops/mamba/test_verify_commit_triton.py", "test": "test_chain_commit_steps_matches_eager[commit_dtype1-0-48]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["36ba7fdf963b3aee"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/mamba/test_verify_commit_triton.py", "test": "test_chain_commit_steps_matches_eager[commit_dtype1-0-257]"}
+{"event": "test", "file": "test/registered/kernels/ops/mamba/test_verify_commit_triton.py", "test": "test_chain_commit_steps_matches_eager[commit_dtype1-0-257]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["36ba7fdf963b3aee"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/mamba/test_verify_commit_triton.py", "test": "test_chain_commit_steps_matches_eager[commit_dtype1-64-1]"}
+{"event": "at", "step": "编译", "launch": "e66e29e760b1399b", "kernel": "_fused_commit_track_indices_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "e66e29e760b1399b", "kernel": "_fused_commit_track_indices_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "e66e29e760b1399b", "kernel": "_fused_commit_track_indices_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/mamba/test_verify_commit_triton.py", "test": "test_chain_commit_steps_matches_eager[commit_dtype1-64-1]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["e66e29e760b1399b"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/mamba/test_verify_commit_triton.py", "test": "test_chain_commit_steps_matches_eager[commit_dtype1-64-3]"}
+{"event": "test", "file": "test/registered/kernels/ops/mamba/test_verify_commit_triton.py", "test": "test_chain_commit_steps_matches_eager[commit_dtype1-64-3]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["e66e29e760b1399b"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/mamba/test_verify_commit_triton.py", "test": "test_chain_commit_steps_matches_eager[commit_dtype1-64-48]"}
+{"event": "test", "file": "test/registered/kernels/ops/mamba/test_verify_commit_triton.py", "test": "test_chain_commit_steps_matches_eager[commit_dtype1-64-48]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["e66e29e760b1399b"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/mamba/test_verify_commit_triton.py", "test": "test_chain_commit_steps_matches_eager[commit_dtype1-64-257]"}
+{"event": "test", "file": "test/registered/kernels/ops/mamba/test_verify_commit_triton.py", "test": "test_chain_commit_steps_matches_eager[commit_dtype1-64-257]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["e66e29e760b1399b"], "tried": [], "sec": 0.0}
+{"event": "file", "file": "test/registered/kernels/ops/mamba/test_verify_commit_triton.py", "sec": 2.6, "rss_mb": 1103}

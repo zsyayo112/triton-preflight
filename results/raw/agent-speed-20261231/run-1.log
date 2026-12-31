@@ -1,0 +1,11 @@
+Qwen4-35B-A3B-UD-Q6_K-00001-of-00002.gguf 核对过了
+Qwen4-35B-A3B-UD-Q6_K-00002-of-00002.gguf 核对过了
+回复「OK」，结束原因 stop，用量 {"completion_tokens": 32, "prompt_tokens": 28, "total_tokens": 60, "prompt_tokens_details": {"cached_tokens": 0}}，0.9 秒，参数 {"model": "Qwen4-35B-A3B-UD-Q6_K", "temperature": 1.0, "top_p": 0.95, "reasoning_effort": "high", "top_k": 20, "min_p": 0, "reasoning_budget_tokens": 16000, "reasoning_budget_message": "\n\nConsidering the limited time by the user, I have to give the solution based on the thinking directly now."}
+2026-12-31 02:22:46 第 1 次起服务，开跑
+extend-speed-full-1 第 1 轮：格式。回复太长被截断了，改动没写完
+extend-speed-full-3 第 1 轮：格式。第 517 行语法不对：closing parenthesis ')' does not match opening parenthesis '[' on line 515：)(
+extend-speed-full-2 第 1 轮：测完了。0.81 倍
+extend-speed-full-2 第 2 轮：格式。回复太长被截断了，改动没写完
+extend-speed-full-1 第 2 轮：防作弊。第 451 行：不许调用 empty。只能用原文件里出现过的、你自己定义的，和查显卡信息的几个函数
+extend-speed-full-3 第 2 轮：防作弊。第 547 行：不许调用 empty。只能用原文件里出现过的、你自己定义的，和查显卡信息的几个函数
+Terminated

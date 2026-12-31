@@ -1,0 +1,32 @@
+{
+ "text": "改了三处：(1) 分段内核的 BLOCK_M 按真实新长度取（16 token 时不再白算 48 行）；(2) 段数改成\"最小化 波次数/段数\"来挑，256 token 这格也能走分段路径（原来 128 个工作组只有 2 波、利用率 67%）；(3) BLOCK_M≥64 时用 8 个 warp，把 218 个寄存器溢出的 acc 摊薄。\n\n<<<<<<< SEARCH\n@triton.jit\ndef _fwd_kernel(\n=======\ndef _pick_split_count(num_progs, prefix_len, max_split=8):\n    \"\"\"挑段数：目标是 波次数/每段工作量 最小，即 ceil(progs*s/96)/s 最小。\n\n    增益不到 2% 就不拆，免得白付部分量写回和归并的开销。历史太短同样不拆。\n    \"\"\"\n    if prefix_len < 2048 or num_progs <= 0:\n        return 1\n    best = 1\n    best_cost = float(triton.cdiv(num_progs, 96))\n    for s in range(2, max_split + 1):\n        cost = triton.cdiv(num_progs * s, 96) / float(s)\n        if cost < best_cost * 0.98:\n            best = s\n            best_cost = cost\n    return best\n\n\n@triton.jit\ndef _fwd_kernel(\n>>>>>>> REPLACE\n\n<<<<<<< SEARCH\n    # 单请求且并行度不足时，走 split-KV 路径；其余形状照走原内核\n    m_blocks = triton.cdiv(max_len_extend, BLOCK_M)\n    if batch_size == 1 and m_blocks > 0 and head_num * m_blocks < 96:\n        split_count = max(1, triton.cdiv(96, head_num * m_blocks))\n        total_q = q_extend.shape[0]\n=======\n    # 单请求走 split-KV：BLOCK_M 按真实新长度取，段数按波次利用率挑\n    m_blocks = triton.cdiv(max_len_extend, BLOCK_M)\n    block_m_split = (\n        max(16, min(BLOCK_M, triton.next_power_of_2(max_len_extend)))\n        if max_len_extend > 0\n        else BLOCK_M\n    )\n    m_blocks_split = triton.cdiv(max_len_extend, block_m_split)\n    split_count = (\n        _pick_split_count(head_num * m_blocks_split, int(kv_indices.numel()))\n        if batch_size == 1\n        else 1\n    )\n    if batch_size == 1 and m_blocks_split > 0 and split_count > 1:\n        total_q = q_extend.shape[0]\n>>>>>>> REPLACE\n\n<<<<<<< SEARCH\n        _fwd_split_kernel[(m_blocks, head_num, split_count)](\n=======\n        _fwd_split_kernel[(m_blocks_split, head_num, split_count)](\n>>>>>>> REPLACE\n\n<<<<<<< SEARCH\n            SPLIT_COUNT=split_count,\n            Lq=Lq,\n            Lv=Lv,\n            BLOCK_DMODEL=BLOCK_DMODEL,\n            BLOCK_DV=BLOCK_DV,\n            BLOCK_M=BLOCK_M,\n            BLOCK_N=BLOCK_N,\n            num_warps=4,\n=======\n            SPLIT_COUNT=split_count,\n            Lq=Lq,\n            Lv=Lv,\n            BLOCK_DMODEL=BLOCK_DMODEL,\n            BLOCK_DV=BLOCK_DV,\n            BLOCK_M=block_m_split,\n            BLOCK_N=BLOCK_N,\n            num_warps=8 if block_m_split >= 64 else 4,\n>>>>>>> REPLACE\n\n下一轮请把三个格子的毫秒数、工作组数，以及 `_fwd_split_kernel` 的共享内存/寄存器溢出数带回来；重点看 16 token 那格溢出是不是降到 0、256 token 是不是真的走了分段路径。",
+ "usage": {
+  "completion_tokens": 14721,
+  "prompt_tokens": 8487,
+  "total_tokens": 23208,
+  "prompt_tokens_details": {
+   "cached_tokens": 46
+  }
+ },
+ "finish": "stop",
+ "model": "Qwen4-35B-A3B-UD-Q6_K",
+ "sec": 631.3,
+ "broken": 0,
+ "system": "你是写显卡算子的工程师，在改 SGLang 的 Triton 代码。只交改动，解释最多三句话。",
+ "seed": 34035226,
+ "max_tokens": 24000,
+ "think": 38558,
+ "capped": false,
+ "sent": 27520,
+ "bytes": 69752,
+ "ask": {
+  "model": "Qwen4-35B-A3B-UD-Q6_K",
+  "temperature": 1.0,
+  "top_p": 0.95,
+  "reasoning_effort": "high",
+  "top_k": 20,
+  "min_p": 0,
+  "reasoning_budget_tokens": 16000,
+  "reasoning_budget_message": "\n\nConsidering the limited time by the user, I have to give the solution based on the thinking directly now."
+ }
+}

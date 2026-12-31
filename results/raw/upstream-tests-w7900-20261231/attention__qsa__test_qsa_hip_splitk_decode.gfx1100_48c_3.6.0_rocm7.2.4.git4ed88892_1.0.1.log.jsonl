@@ -1,0 +1,9 @@
+{"event": "begin", "file": "test/registered/kernels/ops/attention/qsa/test_qsa_hip_splitk_decode.py", "test": "TestQsaHipSplitkDecode::test_splitk_matches_torch_reference"}
+{"event": "at", "step": "编译", "launch": "4297d50c9e51c65a", "kernel": "_sparse_gqa_decode_split"}
+{"event": "at", "step": "装进驱动", "launch": "4297d50c9e51c65a", "kernel": "_sparse_gqa_decode_split"}
+{"event": "at", "step": "跑完返回", "launch": "4297d50c9e51c65a", "kernel": "_sparse_gqa_decode_split"}
+{"event": "at", "step": "编译", "launch": "9c29fe1c3f0d2bdd", "kernel": "_sparse_gqa_decode_combine"}
+{"event": "at", "step": "装进驱动", "launch": "9c29fe1c3f0d2bdd", "kernel": "_sparse_gqa_decode_combine"}
+{"event": "at", "step": "跑完返回", "launch": "9c29fe1c3f0d2bdd", "kernel": "_sparse_gqa_decode_combine"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/qsa/test_qsa_hip_splitk_decode.py", "test": "TestQsaHipSplitkDecode::test_splitk_matches_torch_reference", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["4297d50c9e51c65a", "9c29fe1c3f0d2bdd"], "tried": [], "sec": 2.1}
+{"event": "file", "file": "test/registered/kernels/ops/attention/qsa/test_qsa_hip_splitk_decode.py", "sec": 8.4, "rss_mb": 1460}

@@ -1,0 +1,32 @@
+{
+ "text": "<details><summary>-thinking/>\n\nWait—let me verify the gfx950 bf16 shared memory budget and confirm the remaining 64 KiB configs still fit before I commit to a single-line revert.\n\n**gfx950 (163,840 B limit), bf16, reverting to BN=128/BK=64/stages=3:**\n- A tile: 128×64×2×3 = 49,152 B\n- B tile: 64×128×2×3 = 49,152 B\n- Total ≈ 98,304 B ✓ (well under 163,840)\n\nThe previous round's BN=64/BK=128 also fit (147,456 B) but changed a config that already worked upstream — the health check forbids that. The 64 KiB-card branch is untouched and the closest cell (fp32:C at 57,344 B) still has 8 KiB headroom.\n\nOne targeted change: restore the gfx950 bf16 tiles to the upstream values.\n\n```python\n<<<<<<< SEARCH\n        if dtype == torch.bfloat16:\n            return {\n                \"BLOCK_SIZE_M\": 128,\n                \"BLOCK_SIZE_N\": 64,\n                \"BLOCK_SIZE_K\": 128,\n                \"GROUP_SIZE_M\": 8,\n                \"num_stages\": 3,\n                \"num_warps\": 8,\n                \"matrix_instr_nonkdim\": 16,\n            }\n=======\n        if dtype == torch.bfloat16:\n            return {\n                \"BLOCK_SIZE_M\": 128,\n                \"BLOCK_SIZE_N\": 128,\n                \"BLOCK_SIZE_K\": 64,\n                \"GROUP_SIZE_M\": 8,\n                \"num_stages\": 3,\n                \"num_warps\": 8,\n                \"matrix_instr_nonkdim\": 16,\n            }\n>>>>>>> REPLACE\n```\n\ngfx950 bf16 恢复为上游的 BN=128/BK=64（共享内存 ≈98 KiB，远低于 160 KiB 上限）；其余分支不动，64 KiB 卡最近的格子仍有 8 KiB 余量。",
+ "usage": {
+  "completion_tokens": 13284,
+  "prompt_tokens": 5803,
+  "total_tokens": 19087,
+  "prompt_tokens_details": {
+   "cached_tokens": 46
+  }
+ },
+ "finish": "stop",
+ "model": "Qwen4-35B-A3B-UD-Q6_K",
+ "sec": 322.4,
+ "broken": 0,
+ "system": "你是写显卡算子的工程师，在改 SGLang 的 Triton 代码。只交改动，解释最多三句话。",
+ "seed": 10244780,
+ "max_tokens": 24000,
+ "think": 39530,
+ "capped": false,
+ "sent": 18940,
+ "bytes": 60803,
+ "ask": {
+  "model": "Qwen4-35B-A3B-UD-Q6_K",
+  "temperature": 1.0,
+  "top_p": 0.95,
+  "reasoning_effort": "high",
+  "top_k": 20,
+  "min_p": 0,
+  "reasoning_budget_tokens": 16000,
+  "reasoning_budget_message": "\n\nConsidering the limited time by the user, I have to give the solution based on the thinking directly now."
+ }
+}

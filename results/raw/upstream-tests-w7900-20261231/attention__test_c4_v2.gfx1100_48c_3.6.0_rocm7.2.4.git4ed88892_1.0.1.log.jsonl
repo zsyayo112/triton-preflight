@@ -1,0 +1,71 @@
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_c4_v2.py", "test": "test_unified_request_ring_plans_ignore_full_to_state[False-False-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_c4_v2.py", "test": "test_unified_request_ring_plans_ignore_full_to_state[False-False-8]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_c4_v2.py", "test": "test_unified_request_ring_plans_ignore_full_to_state[False-False-16]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_c4_v2.py", "test": "test_unified_request_ring_plans_ignore_full_to_state[False-False-16]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_c4_v2.py", "test": "test_unified_request_ring_plans_ignore_full_to_state[True-False-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_c4_v2.py", "test": "test_unified_request_ring_plans_ignore_full_to_state[True-False-8]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_c4_v2.py", "test": "test_unified_request_ring_plans_ignore_full_to_state[True-False-16]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_c4_v2.py", "test": "test_unified_request_ring_plans_ignore_full_to_state[True-False-16]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_c4_v2.py", "test": "test_unified_request_ring_plans_ignore_full_to_state[True-True-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_c4_v2.py", "test": "test_unified_request_ring_plans_ignore_full_to_state[True-True-8]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_c4_v2.py", "test": "test_unified_request_ring_plans_ignore_full_to_state[True-True-16]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_c4_v2.py", "test": "test_unified_request_ring_plans_ignore_full_to_state[True-True-16]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_c4_v2.py", "test": "test_prefill_no_context[4-legacy]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_c4_v2.py", "test": "test_prefill_no_context[4-legacy]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 4.4}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_c4_v2.py", "test": "test_prefill_no_context[4-paged]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_c4_v2.py", "test": "test_prefill_no_context[4-paged]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_c4_v2.py", "test": "test_prefill_no_context[8-legacy]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_c4_v2.py", "test": "test_prefill_no_context[8-legacy]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_c4_v2.py", "test": "test_prefill_no_context[8-paged]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_c4_v2.py", "test": "test_prefill_no_context[8-paged]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_c4_v2.py", "test": "test_prefill_no_context[32-legacy]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_c4_v2.py", "test": "test_prefill_no_context[32-legacy]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_c4_v2.py", "test": "test_prefill_no_context[32-paged]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_c4_v2.py", "test": "test_prefill_no_context[32-paged]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_c4_v2.py", "test": "test_prefill_no_context[256-legacy]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_c4_v2.py", "test": "test_prefill_no_context[256-legacy]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_c4_v2.py", "test": "test_prefill_no_context[256-paged]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_c4_v2.py", "test": "test_prefill_no_context[256-paged]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_c4_v2.py", "test": "test_prefill_no_context[1024-legacy]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_c4_v2.py", "test": "test_prefill_no_context[1024-legacy]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_c4_v2.py", "test": "test_prefill_no_context[1024-paged]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_c4_v2.py", "test": "test_prefill_no_context[1024-paged]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_c4_v2.py", "test": "test_prefill_then_decode[4-legacy]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_c4_v2.py", "test": "test_prefill_then_decode[4-legacy]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_c4_v2.py", "test": "test_prefill_then_decode[4-paged]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_c4_v2.py", "test": "test_prefill_then_decode[4-paged]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_c4_v2.py", "test": "test_prefill_then_decode[256-legacy]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_c4_v2.py", "test": "test_prefill_then_decode[256-legacy]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_c4_v2.py", "test": "test_prefill_then_decode[256-paged]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_c4_v2.py", "test": "test_prefill_then_decode[256-paged]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_c4_v2.py", "test": "test_prefill_then_extend[4-256-legacy]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_c4_v2.py", "test": "test_prefill_then_extend[4-256-legacy]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_c4_v2.py", "test": "test_prefill_then_extend[4-256-paged]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_c4_v2.py", "test": "test_prefill_then_extend[4-256-paged]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_c4_v2.py", "test": "test_prefill_then_extend[4-512-legacy]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_c4_v2.py", "test": "test_prefill_then_extend[4-512-legacy]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_c4_v2.py", "test": "test_prefill_then_extend[4-512-paged]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_c4_v2.py", "test": "test_prefill_then_extend[4-512-paged]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_c4_v2.py", "test": "test_prefill_then_extend[4-768-legacy]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_c4_v2.py", "test": "test_prefill_then_extend[4-768-legacy]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_c4_v2.py", "test": "test_prefill_then_extend[4-768-paged]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_c4_v2.py", "test": "test_prefill_then_extend[4-768-paged]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_c4_v2.py", "test": "test_prefill_then_extend[32-256-legacy]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_c4_v2.py", "test": "test_prefill_then_extend[32-256-legacy]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_c4_v2.py", "test": "test_prefill_then_extend[32-256-paged]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_c4_v2.py", "test": "test_prefill_then_extend[32-256-paged]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_c4_v2.py", "test": "test_prefill_then_extend[32-512-legacy]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_c4_v2.py", "test": "test_prefill_then_extend[32-512-legacy]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_c4_v2.py", "test": "test_prefill_then_extend[32-512-paged]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_c4_v2.py", "test": "test_prefill_then_extend[32-512-paged]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_c4_v2.py", "test": "test_prefill_then_extend[32-768-legacy]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_c4_v2.py", "test": "test_prefill_then_extend[32-768-legacy]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_c4_v2.py", "test": "test_prefill_then_extend[32-768-paged]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_c4_v2.py", "test": "test_prefill_then_extend[32-768-paged]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_c4_v2.py", "test": "test_paged_buffer_intermediate"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_c4_v2.py", "test": "test_paged_buffer_intermediate", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_c4_v2.py", "test": "test_prefill_multibatch[legacy]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_c4_v2.py", "test": "test_prefill_multibatch[legacy]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_c4_v2.py", "test": "test_prefill_multibatch[paged]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_c4_v2.py", "test": "test_prefill_multibatch[paged]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.1}
+{"event": "file", "file": "test/registered/kernels/ops/attention/test_c4_v2.py", "sec": 7.1, "rss_mb": 975}

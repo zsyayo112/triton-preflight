@@ -1,0 +1,19 @@
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_dcp_owned_asm_hip.py", "test": "test_build_dcp_csr_packs_owned_slots"}
+{"event": "at", "step": "编译", "launch": "710a881a696f3b68", "kernel": "transform_index_page_table_dcp_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "710a881a696f3b68", "kernel": "transform_index_page_table_dcp_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "710a881a696f3b68", "kernel": "transform_index_page_table_dcp_kernel"}
+{"event": "at", "step": "编译", "launch": "3a6566f9eaef3f04", "kernel": "_dcp_csr_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "3a6566f9eaef3f04", "kernel": "_dcp_csr_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "3a6566f9eaef3f04", "kernel": "_dcp_csr_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_dcp_owned_asm_hip.py", "test": "test_build_dcp_csr_packs_owned_slots", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["710a881a696f3b68", "3a6566f9eaef3f04"], "tried": [], "sec": 1.6}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_dcp_owned_asm_hip.py", "test": "test_fused_rope_cat_and_cache_matches_dcp_write[24-0]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_dcp_owned_asm_hip.py", "test": "test_fused_rope_cat_and_cache_matches_dcp_write[24-0]", "outcome": "中断", "why": "ModuleNotFoundError: No module named 'aiter.ops.triton.fusions'（test_dcp_owned_asm_hip.py:77）", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_dcp_owned_asm_hip.py", "test": "test_fused_rope_cat_and_cache_matches_dcp_write[144-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_dcp_owned_asm_hip.py", "test": "test_fused_rope_cat_and_cache_matches_dcp_write[144-1]", "outcome": "中断", "why": "ModuleNotFoundError: No module named 'aiter.ops.triton.fusions'（test_dcp_owned_asm_hip.py:77）", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_dcp_owned_asm_hip.py", "test": "test_fused_rope_cat_and_cache_matches_dcp_write[2304-3]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_dcp_owned_asm_hip.py", "test": "test_fused_rope_cat_and_cache_matches_dcp_write[2304-3]", "outcome": "中断", "why": "ModuleNotFoundError: No module named 'aiter.ops.triton.fusions'（test_dcp_owned_asm_hip.py:77）", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_dcp_owned_asm_hip.py", "test": "test_packed_topk_row_slice_matches_whole_batch[24]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_dcp_owned_asm_hip.py", "test": "test_packed_topk_row_slice_matches_whole_batch[24]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 18.4}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_dcp_owned_asm_hip.py", "test": "test_packed_topk_row_slice_matches_whole_batch[144]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_dcp_owned_asm_hip.py", "test": "test_packed_topk_row_slice_matches_whole_batch[144]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.3}
+{"event": "file", "file": "test/registered/kernels/ops/attention/test_dcp_owned_asm_hip.py", "sec": 23.3, "rss_mb": 1423}

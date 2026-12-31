@@ -1,0 +1,11 @@
+{"event": "begin", "file": "F29.py", "test": "test_gpt_oss[1]"}
+{"event": "test", "file": "F29.py", "test": "test_gpt_oss[1]", "outcome": "中断", "why": "AssertionError: （deep_ep/__init__.py:50，assert cuda_home is not None）", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 30.3}
+{"event": "begin", "file": "F29.py", "test": "test_gpt_oss[64]"}
+{"event": "test", "file": "F29.py", "test": "test_gpt_oss[64]", "outcome": "中断", "why": "AssertionError: （deep_ep/__init__.py:50，assert cuda_home is not None）", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.4}
+{"event": "begin", "file": "F29.py", "test": "test_gpt_oss[512]"}
+{"event": "test", "file": "F29.py", "test": "test_gpt_oss[512]", "outcome": "中断", "why": "AssertionError: （deep_ep/__init__.py:50，assert cuda_home is not None）", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.5}
+{"event": "begin", "file": "F29.py", "test": "test_gpt_oss[2048]"}
+{"event": "test", "file": "F29.py", "test": "test_gpt_oss[2048]", "outcome": "中断", "why": "AssertionError: （deep_ep/__init__.py:50，assert cuda_home is not None）", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.5}
+{"event": "begin", "file": "F29.py", "test": "test_gpt_oss[8192]"}
+{"event": "test", "file": "F29.py", "test": "test_gpt_oss[8192]", "outcome": "中断", "why": "AssertionError: （deep_ep/__init__.py:50，assert cuda_home is not None）", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.5}
+{"event": "file", "file": "F29.py", "sec": 34.7, "rss_mb": 929}

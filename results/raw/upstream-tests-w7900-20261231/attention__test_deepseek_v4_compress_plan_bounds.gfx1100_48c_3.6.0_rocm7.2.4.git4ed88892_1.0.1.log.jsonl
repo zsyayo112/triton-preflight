@@ -1,0 +1,7 @@
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_deepseek_v4_compress_plan_bounds.py", "test": "TestCompressWritePlanBounds::test_64k_prefill_preserves_last_token"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_deepseek_v4_compress_plan_bounds.py", "test": "TestCompressWritePlanBounds::test_64k_prefill_preserves_last_token", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 5.1}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_deepseek_v4_compress_plan_bounds.py", "test": "TestCompressWritePlanBounds::test_prefill_rejects_packed_invalid_sentinel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_deepseek_v4_compress_plan_bounds.py", "test": "TestCompressWritePlanBounds::test_prefill_rejects_packed_invalid_sentinel", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_deepseek_v4_compress_plan_bounds.py", "test": "TestCompressWritePlanBounds::test_prefill_rejects_uint16_index_overflow"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_deepseek_v4_compress_plan_bounds.py", "test": "TestCompressWritePlanBounds::test_prefill_rejects_uint16_index_overflow", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "file", "file": "test/registered/kernels/ops/attention/test_deepseek_v4_compress_plan_bounds.py", "sec": 11.3, "rss_mb": 1162}

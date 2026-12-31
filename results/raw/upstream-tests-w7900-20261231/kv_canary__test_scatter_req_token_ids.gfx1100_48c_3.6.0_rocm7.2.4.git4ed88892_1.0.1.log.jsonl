@@ -1,0 +1,24 @@
+{"event": "begin", "file": "test/registered/kernels/ops/kv_canary/test_scatter_req_token_ids.py", "test": "TestScatterReqTokenIds::test_scatter_byte_equal_basic"}
+{"event": "at", "step": "编译", "launch": "fda87ccbb9384138", "kernel": "_scatter_req_token_ids_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "fda87ccbb9384138", "kernel": "_scatter_req_token_ids_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "fda87ccbb9384138", "kernel": "_scatter_req_token_ids_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/kv_canary/test_scatter_req_token_ids.py", "test": "TestScatterReqTokenIds::test_scatter_byte_equal_basic", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["fda87ccbb9384138"], "tried": [], "sec": 4.8}
+{"event": "begin", "file": "test/registered/kernels/ops/kv_canary/test_scatter_req_token_ids.py", "test": "TestScatterReqTokenIds::test_scatter_empty_batch_no_op"}
+{"event": "test", "file": "test/registered/kernels/ops/kv_canary/test_scatter_req_token_ids.py", "test": "TestScatterReqTokenIds::test_scatter_empty_batch_no_op", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/kv_canary/test_scatter_req_token_ids.py", "test": "TestScatterReqTokenIds::test_scatter_mixed_empty_and_nonempty_reqs"}
+{"event": "at", "step": "编译", "launch": "94d897100b019f50", "kernel": "_scatter_req_token_ids_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "94d897100b019f50", "kernel": "_scatter_req_token_ids_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "94d897100b019f50", "kernel": "_scatter_req_token_ids_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/kv_canary/test_scatter_req_token_ids.py", "test": "TestScatterReqTokenIds::test_scatter_mixed_empty_and_nonempty_reqs", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["94d897100b019f50"], "tried": [], "sec": 4.1}
+{"event": "begin", "file": "test/registered/kernels/ops/kv_canary/test_scatter_req_token_ids.py", "test": "TestScatterReqTokenIds::test_scatter_random_byte_equal"}
+{"event": "at", "step": "编译", "launch": "fca6eddf211ff7e3", "kernel": "_scatter_req_token_ids_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "fca6eddf211ff7e3", "kernel": "_scatter_req_token_ids_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "fca6eddf211ff7e3", "kernel": "_scatter_req_token_ids_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/kv_canary/test_scatter_req_token_ids.py", "test": "TestScatterReqTokenIds::test_scatter_random_byte_equal", "outcome": "跑完", "why": null, "calls": 8, "new": 1, "launches": ["fda87ccbb9384138", "fca6eddf211ff7e3"], "tried": [], "sec": 4.4}
+{"event": "begin", "file": "test/registered/kernels/ops/kv_canary/test_scatter_req_token_ids.py", "test": "TestScatterReqTokenIds::test_scatter_single_req"}
+{"event": "test", "file": "test/registered/kernels/ops/kv_canary/test_scatter_req_token_ids.py", "test": "TestScatterReqTokenIds::test_scatter_single_req", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["fca6eddf211ff7e3"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/kv_canary/test_scatter_req_token_ids.py", "test": "TestScatterReqTokenIds::test_scatter_truncates_at_max_context_len"}
+{"event": "test", "file": "test/registered/kernels/ops/kv_canary/test_scatter_req_token_ids.py", "test": "TestScatterReqTokenIds::test_scatter_truncates_at_max_context_len", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["94d897100b019f50"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/kv_canary/test_scatter_req_token_ids.py", "test": "TestScatterInputValidation::test_raises_on_bs_plus_one_exceeds_batch_block"}
+{"event": "test", "file": "test/registered/kernels/ops/kv_canary/test_scatter_req_token_ids.py", "test": "TestScatterInputValidation::test_raises_on_bs_plus_one_exceeds_batch_block", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "file", "file": "test/registered/kernels/ops/kv_canary/test_scatter_req_token_ids.py", "sec": 20.0, "rss_mb": 1285}

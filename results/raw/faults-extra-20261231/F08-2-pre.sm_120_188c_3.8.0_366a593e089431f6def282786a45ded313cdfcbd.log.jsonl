@@ -1,0 +1,17 @@
+{"event": "begin", "file": "faults/cases/F08_2.py", "test": "test_vision[64-one]"}
+{"event": "test", "file": "faults/cases/F08_2.py", "test": "test_vision[64-one]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["c8e03ac3dccb2bfe"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "faults/cases/F08_2.py", "test": "test_vision[64-258x64]"}
+{"event": "test", "file": "faults/cases/F08_2.py", "test": "test_vision[64-258x64]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["c8e03ac3dccb2bfe"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "faults/cases/F08_2.py", "test": "test_vision[96-one]"}
+{"event": "test", "file": "faults/cases/F08_2.py", "test": "test_vision[96-one]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["5dae316c1a8b6300"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "faults/cases/F08_2.py", "test": "test_vision[96-258x64]"}
+{"event": "test", "file": "faults/cases/F08_2.py", "test": "test_vision[96-258x64]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["5dae316c1a8b6300"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "faults/cases/F08_2.py", "test": "test_vision[128-one]"}
+{"event": "test", "file": "faults/cases/F08_2.py", "test": "test_vision[128-one]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["0d6b35901d537c65"], "tried": [], "sec": 0.8}
+{"event": "begin", "file": "faults/cases/F08_2.py", "test": "test_vision[128-258x64]"}
+{"event": "test", "file": "faults/cases/F08_2.py", "test": "test_vision[128-258x64]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["0d6b35901d537c65"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "faults/cases/F08_2.py", "test": "test_vision[256-one]"}
+{"event": "test", "file": "faults/cases/F08_2.py", "test": "test_vision[256-one]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["b4666d500e323f13"], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "faults/cases/F08_2.py", "test": "test_vision[256-258x64]"}
+{"event": "test", "file": "faults/cases/F08_2.py", "test": "test_vision[256-258x64]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["b4666d500e323f13"], "tried": [], "sec": 0.2}
+{"event": "file", "file": "faults/cases/F08_2.py", "sec": 9.2, "rss_mb": 1139}

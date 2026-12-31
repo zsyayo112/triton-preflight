@@ -1,0 +1,178 @@
+{"event": "begin", "file": "test/registered/kernels/ops/mamba/test_sconv_tracking.py", "test": "test_tracking_windows_and_padding[False-dtype0-0]"}
+{"event": "test", "file": "test/registered/kernels/ops/mamba/test_sconv_tracking.py", "test": "test_tracking_windows_and_padding[False-dtype0-0]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/mamba/test_sconv_tracking.py", "test": "test_tracking_windows_and_padding[False-dtype0-1]"}
+{"event": "at", "step": "编译", "launch": "4dd3ca5e58cb8c76", "kernel": "_track_conv_indices_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "4dd3ca5e58cb8c76", "kernel": "_track_conv_indices_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "4dd3ca5e58cb8c76", "kernel": "_track_conv_indices_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/mamba/test_sconv_tracking.py", "test": "test_tracking_windows_and_padding[False-dtype0-1]", "outcome": "跑完", "why": null, "calls": 2, "new": 1, "launches": ["4dd3ca5e58cb8c76"], "tried": [], "sec": 1.1}
+{"event": "begin", "file": "test/registered/kernels/ops/mamba/test_sconv_tracking.py", "test": "test_tracking_windows_and_padding[False-dtype0-7]"}
+{"event": "at", "step": "编译", "launch": "1783eb8b046ac211", "kernel": "_track_conv_indices_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "1783eb8b046ac211", "kernel": "_track_conv_indices_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "1783eb8b046ac211", "kernel": "_track_conv_indices_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/mamba/test_sconv_tracking.py", "test": "test_tracking_windows_and_padding[False-dtype0-7]", "outcome": "跑完", "why": null, "calls": 3, "new": 1, "launches": ["1783eb8b046ac211"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/mamba/test_sconv_tracking.py", "test": "test_tracking_windows_and_padding[False-dtype0-32]"}
+{"event": "at", "step": "编译", "launch": "e7a33797ad4a11f1", "kernel": "_track_conv_indices_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "e7a33797ad4a11f1", "kernel": "_track_conv_indices_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "e7a33797ad4a11f1", "kernel": "_track_conv_indices_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/mamba/test_sconv_tracking.py", "test": "test_tracking_windows_and_padding[False-dtype0-32]", "outcome": "跑完", "why": null, "calls": 3, "new": 1, "launches": ["e7a33797ad4a11f1"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/mamba/test_sconv_tracking.py", "test": "test_tracking_windows_and_padding[False-dtype0-129]"}
+{"event": "at", "step": "编译", "launch": "739883282879b673", "kernel": "_track_conv_indices_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "739883282879b673", "kernel": "_track_conv_indices_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "739883282879b673", "kernel": "_track_conv_indices_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/mamba/test_sconv_tracking.py", "test": "test_tracking_windows_and_padding[False-dtype0-129]", "outcome": "跑完", "why": null, "calls": 3, "new": 1, "launches": ["739883282879b673"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/mamba/test_sconv_tracking.py", "test": "test_tracking_windows_and_padding[False-dtype0-1024]"}
+{"event": "at", "step": "编译", "launch": "980ffea0532879a7", "kernel": "_track_conv_indices_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "980ffea0532879a7", "kernel": "_track_conv_indices_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "980ffea0532879a7", "kernel": "_track_conv_indices_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/mamba/test_sconv_tracking.py", "test": "test_tracking_windows_and_padding[False-dtype0-1024]", "outcome": "跑完", "why": null, "calls": 3, "new": 1, "launches": ["980ffea0532879a7"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/mamba/test_sconv_tracking.py", "test": "test_tracking_windows_and_padding[False-dtype1-0]"}
+{"event": "test", "file": "test/registered/kernels/ops/mamba/test_sconv_tracking.py", "test": "test_tracking_windows_and_padding[False-dtype1-0]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/mamba/test_sconv_tracking.py", "test": "test_tracking_windows_and_padding[False-dtype1-1]"}
+{"event": "at", "step": "编译", "launch": "ebcf57544eba5ffc", "kernel": "_track_conv_indices_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "ebcf57544eba5ffc", "kernel": "_track_conv_indices_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "ebcf57544eba5ffc", "kernel": "_track_conv_indices_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/mamba/test_sconv_tracking.py", "test": "test_tracking_windows_and_padding[False-dtype1-1]", "outcome": "跑完", "why": null, "calls": 2, "new": 1, "launches": ["ebcf57544eba5ffc"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/mamba/test_sconv_tracking.py", "test": "test_tracking_windows_and_padding[False-dtype1-7]"}
+{"event": "at", "step": "编译", "launch": "2b67efe092af5ea9", "kernel": "_track_conv_indices_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "2b67efe092af5ea9", "kernel": "_track_conv_indices_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "2b67efe092af5ea9", "kernel": "_track_conv_indices_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/mamba/test_sconv_tracking.py", "test": "test_tracking_windows_and_padding[False-dtype1-7]", "outcome": "跑完", "why": null, "calls": 3, "new": 1, "launches": ["2b67efe092af5ea9"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/mamba/test_sconv_tracking.py", "test": "test_tracking_windows_and_padding[False-dtype1-32]"}
+{"event": "at", "step": "编译", "launch": "96994bf97dbd69ed", "kernel": "_track_conv_indices_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "96994bf97dbd69ed", "kernel": "_track_conv_indices_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "96994bf97dbd69ed", "kernel": "_track_conv_indices_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/mamba/test_sconv_tracking.py", "test": "test_tracking_windows_and_padding[False-dtype1-32]", "outcome": "跑完", "why": null, "calls": 3, "new": 1, "launches": ["96994bf97dbd69ed"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/mamba/test_sconv_tracking.py", "test": "test_tracking_windows_and_padding[False-dtype1-129]"}
+{"event": "at", "step": "编译", "launch": "8dff67bf37dab684", "kernel": "_track_conv_indices_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "8dff67bf37dab684", "kernel": "_track_conv_indices_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "8dff67bf37dab684", "kernel": "_track_conv_indices_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/mamba/test_sconv_tracking.py", "test": "test_tracking_windows_and_padding[False-dtype1-129]", "outcome": "跑完", "why": null, "calls": 3, "new": 1, "launches": ["8dff67bf37dab684"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/mamba/test_sconv_tracking.py", "test": "test_tracking_windows_and_padding[False-dtype1-1024]"}
+{"event": "at", "step": "编译", "launch": "ce15b6b035bfa0bf", "kernel": "_track_conv_indices_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "ce15b6b035bfa0bf", "kernel": "_track_conv_indices_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "ce15b6b035bfa0bf", "kernel": "_track_conv_indices_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/mamba/test_sconv_tracking.py", "test": "test_tracking_windows_and_padding[False-dtype1-1024]", "outcome": "跑完", "why": null, "calls": 3, "new": 1, "launches": ["ce15b6b035bfa0bf"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/mamba/test_sconv_tracking.py", "test": "test_tracking_windows_and_padding[True-dtype0-0]"}
+{"event": "test", "file": "test/registered/kernels/ops/mamba/test_sconv_tracking.py", "test": "test_tracking_windows_and_padding[True-dtype0-0]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/mamba/test_sconv_tracking.py", "test": "test_tracking_windows_and_padding[True-dtype0-1]"}
+{"event": "at", "step": "编译", "launch": "c3c1594529fa9204", "kernel": "_track_conv_indices_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "c3c1594529fa9204", "kernel": "_track_conv_indices_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "c3c1594529fa9204", "kernel": "_track_conv_indices_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/mamba/test_sconv_tracking.py", "test": "test_tracking_windows_and_padding[True-dtype0-1]", "outcome": "跑完", "why": null, "calls": 2, "new": 1, "launches": ["c3c1594529fa9204"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/mamba/test_sconv_tracking.py", "test": "test_tracking_windows_and_padding[True-dtype0-7]"}
+{"event": "at", "step": "编译", "launch": "e8137b1a74a8f7b3", "kernel": "_track_conv_indices_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "e8137b1a74a8f7b3", "kernel": "_track_conv_indices_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "e8137b1a74a8f7b3", "kernel": "_track_conv_indices_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/mamba/test_sconv_tracking.py", "test": "test_tracking_windows_and_padding[True-dtype0-7]", "outcome": "跑完", "why": null, "calls": 3, "new": 1, "launches": ["e8137b1a74a8f7b3"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/mamba/test_sconv_tracking.py", "test": "test_tracking_windows_and_padding[True-dtype0-32]"}
+{"event": "at", "step": "编译", "launch": "e0578a76354d12ee", "kernel": "_track_conv_indices_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "e0578a76354d12ee", "kernel": "_track_conv_indices_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "e0578a76354d12ee", "kernel": "_track_conv_indices_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/mamba/test_sconv_tracking.py", "test": "test_tracking_windows_and_padding[True-dtype0-32]", "outcome": "跑完", "why": null, "calls": 3, "new": 1, "launches": ["e0578a76354d12ee"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/mamba/test_sconv_tracking.py", "test": "test_tracking_windows_and_padding[True-dtype0-129]"}
+{"event": "at", "step": "编译", "launch": "cb9c1a955cfdd086", "kernel": "_track_conv_indices_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "cb9c1a955cfdd086", "kernel": "_track_conv_indices_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "cb9c1a955cfdd086", "kernel": "_track_conv_indices_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/mamba/test_sconv_tracking.py", "test": "test_tracking_windows_and_padding[True-dtype0-129]", "outcome": "跑完", "why": null, "calls": 3, "new": 1, "launches": ["cb9c1a955cfdd086"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/mamba/test_sconv_tracking.py", "test": "test_tracking_windows_and_padding[True-dtype0-1024]"}
+{"event": "at", "step": "编译", "launch": "582d0579c028aa46", "kernel": "_track_conv_indices_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "582d0579c028aa46", "kernel": "_track_conv_indices_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "582d0579c028aa46", "kernel": "_track_conv_indices_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/mamba/test_sconv_tracking.py", "test": "test_tracking_windows_and_padding[True-dtype0-1024]", "outcome": "跑完", "why": null, "calls": 3, "new": 1, "launches": ["582d0579c028aa46"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/mamba/test_sconv_tracking.py", "test": "test_tracking_windows_and_padding[True-dtype1-0]"}
+{"event": "test", "file": "test/registered/kernels/ops/mamba/test_sconv_tracking.py", "test": "test_tracking_windows_and_padding[True-dtype1-0]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/mamba/test_sconv_tracking.py", "test": "test_tracking_windows_and_padding[True-dtype1-1]"}
+{"event": "at", "step": "编译", "launch": "92e9b78a9a3a3c8d", "kernel": "_track_conv_indices_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "92e9b78a9a3a3c8d", "kernel": "_track_conv_indices_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "92e9b78a9a3a3c8d", "kernel": "_track_conv_indices_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/mamba/test_sconv_tracking.py", "test": "test_tracking_windows_and_padding[True-dtype1-1]", "outcome": "跑完", "why": null, "calls": 2, "new": 1, "launches": ["92e9b78a9a3a3c8d"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/mamba/test_sconv_tracking.py", "test": "test_tracking_windows_and_padding[True-dtype1-7]"}
+{"event": "at", "step": "编译", "launch": "6f5145c91c7f489a", "kernel": "_track_conv_indices_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "6f5145c91c7f489a", "kernel": "_track_conv_indices_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "6f5145c91c7f489a", "kernel": "_track_conv_indices_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/mamba/test_sconv_tracking.py", "test": "test_tracking_windows_and_padding[True-dtype1-7]", "outcome": "跑完", "why": null, "calls": 3, "new": 1, "launches": ["6f5145c91c7f489a"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/mamba/test_sconv_tracking.py", "test": "test_tracking_windows_and_padding[True-dtype1-32]"}
+{"event": "at", "step": "编译", "launch": "742dcd185f9b8974", "kernel": "_track_conv_indices_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "742dcd185f9b8974", "kernel": "_track_conv_indices_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "742dcd185f9b8974", "kernel": "_track_conv_indices_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/mamba/test_sconv_tracking.py", "test": "test_tracking_windows_and_padding[True-dtype1-32]", "outcome": "跑完", "why": null, "calls": 3, "new": 1, "launches": ["742dcd185f9b8974"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/mamba/test_sconv_tracking.py", "test": "test_tracking_windows_and_padding[True-dtype1-129]"}
+{"event": "at", "step": "编译", "launch": "0e0689b3cfc990cb", "kernel": "_track_conv_indices_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "0e0689b3cfc990cb", "kernel": "_track_conv_indices_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "0e0689b3cfc990cb", "kernel": "_track_conv_indices_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/mamba/test_sconv_tracking.py", "test": "test_tracking_windows_and_padding[True-dtype1-129]", "outcome": "跑完", "why": null, "calls": 3, "new": 1, "launches": ["0e0689b3cfc990cb"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/mamba/test_sconv_tracking.py", "test": "test_tracking_windows_and_padding[True-dtype1-1024]"}
+{"event": "at", "step": "编译", "launch": "875a28dca566e86e", "kernel": "_track_conv_indices_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "875a28dca566e86e", "kernel": "_track_conv_indices_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "875a28dca566e86e", "kernel": "_track_conv_indices_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/mamba/test_sconv_tracking.py", "test": "test_tracking_windows_and_padding[True-dtype1-1024]", "outcome": "跑完", "why": null, "calls": 3, "new": 1, "launches": ["875a28dca566e86e"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/mamba/test_sconv_tracking.py", "test": "test_negative_offsets_large_prefixes_and_clamping[1-0-96]"}
+{"event": "at", "step": "编译", "launch": "2a47c2f1dc015c13", "kernel": "_track_conv_indices_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "2a47c2f1dc015c13", "kernel": "_track_conv_indices_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "2a47c2f1dc015c13", "kernel": "_track_conv_indices_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/mamba/test_sconv_tracking.py", "test": "test_negative_offsets_large_prefixes_and_clamping[1-0-96]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["2a47c2f1dc015c13"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/mamba/test_sconv_tracking.py", "test": "test_negative_offsets_large_prefixes_and_clamping[1-0-128]"}
+{"event": "at", "step": "编译", "launch": "13c5ca6624dcd798", "kernel": "_track_conv_indices_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "13c5ca6624dcd798", "kernel": "_track_conv_indices_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "13c5ca6624dcd798", "kernel": "_track_conv_indices_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/mamba/test_sconv_tracking.py", "test": "test_negative_offsets_large_prefixes_and_clamping[1-0-128]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["13c5ca6624dcd798"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/mamba/test_sconv_tracking.py", "test": "test_negative_offsets_large_prefixes_and_clamping[1-1-96]"}
+{"event": "test", "file": "test/registered/kernels/ops/mamba/test_sconv_tracking.py", "test": "test_negative_offsets_large_prefixes_and_clamping[1-1-96]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["2a47c2f1dc015c13"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/mamba/test_sconv_tracking.py", "test": "test_negative_offsets_large_prefixes_and_clamping[1-1-128]"}
+{"event": "test", "file": "test/registered/kernels/ops/mamba/test_sconv_tracking.py", "test": "test_negative_offsets_large_prefixes_and_clamping[1-1-128]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["13c5ca6624dcd798"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/mamba/test_sconv_tracking.py", "test": "test_negative_offsets_large_prefixes_and_clamping[1-8192-96]"}
+{"event": "test", "file": "test/registered/kernels/ops/mamba/test_sconv_tracking.py", "test": "test_negative_offsets_large_prefixes_and_clamping[1-8192-96]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["2a47c2f1dc015c13"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/mamba/test_sconv_tracking.py", "test": "test_negative_offsets_large_prefixes_and_clamping[1-8192-128]"}
+{"event": "test", "file": "test/registered/kernels/ops/mamba/test_sconv_tracking.py", "test": "test_negative_offsets_large_prefixes_and_clamping[1-8192-128]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["13c5ca6624dcd798"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/mamba/test_sconv_tracking.py", "test": "test_negative_offsets_large_prefixes_and_clamping[3-0-96]"}
+{"event": "at", "step": "编译", "launch": "d06fa67b3c81de32", "kernel": "_track_conv_indices_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "d06fa67b3c81de32", "kernel": "_track_conv_indices_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "d06fa67b3c81de32", "kernel": "_track_conv_indices_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/mamba/test_sconv_tracking.py", "test": "test_negative_offsets_large_prefixes_and_clamping[3-0-96]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["d06fa67b3c81de32"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/mamba/test_sconv_tracking.py", "test": "test_negative_offsets_large_prefixes_and_clamping[3-0-128]"}
+{"event": "at", "step": "编译", "launch": "843b63d2a86dd300", "kernel": "_track_conv_indices_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "843b63d2a86dd300", "kernel": "_track_conv_indices_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "843b63d2a86dd300", "kernel": "_track_conv_indices_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/mamba/test_sconv_tracking.py", "test": "test_negative_offsets_large_prefixes_and_clamping[3-0-128]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["843b63d2a86dd300"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/mamba/test_sconv_tracking.py", "test": "test_negative_offsets_large_prefixes_and_clamping[3-1-96]"}
+{"event": "test", "file": "test/registered/kernels/ops/mamba/test_sconv_tracking.py", "test": "test_negative_offsets_large_prefixes_and_clamping[3-1-96]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["d06fa67b3c81de32"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/mamba/test_sconv_tracking.py", "test": "test_negative_offsets_large_prefixes_and_clamping[3-1-128]"}
+{"event": "test", "file": "test/registered/kernels/ops/mamba/test_sconv_tracking.py", "test": "test_negative_offsets_large_prefixes_and_clamping[3-1-128]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["843b63d2a86dd300"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/mamba/test_sconv_tracking.py", "test": "test_negative_offsets_large_prefixes_and_clamping[3-8192-96]"}
+{"event": "test", "file": "test/registered/kernels/ops/mamba/test_sconv_tracking.py", "test": "test_negative_offsets_large_prefixes_and_clamping[3-8192-96]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["d06fa67b3c81de32"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/mamba/test_sconv_tracking.py", "test": "test_negative_offsets_large_prefixes_and_clamping[3-8192-128]"}
+{"event": "test", "file": "test/registered/kernels/ops/mamba/test_sconv_tracking.py", "test": "test_negative_offsets_large_prefixes_and_clamping[3-8192-128]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["843b63d2a86dd300"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/mamba/test_sconv_tracking.py", "test": "test_negative_offsets_large_prefixes_and_clamping[7-0-96]"}
+{"event": "at", "step": "编译", "launch": "ca831e5602a6a68f", "kernel": "_track_conv_indices_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "ca831e5602a6a68f", "kernel": "_track_conv_indices_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "ca831e5602a6a68f", "kernel": "_track_conv_indices_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/mamba/test_sconv_tracking.py", "test": "test_negative_offsets_large_prefixes_and_clamping[7-0-96]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["ca831e5602a6a68f"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/mamba/test_sconv_tracking.py", "test": "test_negative_offsets_large_prefixes_and_clamping[7-0-128]"}
+{"event": "at", "step": "编译", "launch": "b714df07c9aaca29", "kernel": "_track_conv_indices_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "b714df07c9aaca29", "kernel": "_track_conv_indices_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "b714df07c9aaca29", "kernel": "_track_conv_indices_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/mamba/test_sconv_tracking.py", "test": "test_negative_offsets_large_prefixes_and_clamping[7-0-128]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["b714df07c9aaca29"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/mamba/test_sconv_tracking.py", "test": "test_negative_offsets_large_prefixes_and_clamping[7-1-96]"}
+{"event": "test", "file": "test/registered/kernels/ops/mamba/test_sconv_tracking.py", "test": "test_negative_offsets_large_prefixes_and_clamping[7-1-96]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["ca831e5602a6a68f"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/mamba/test_sconv_tracking.py", "test": "test_negative_offsets_large_prefixes_and_clamping[7-1-128]"}
+{"event": "test", "file": "test/registered/kernels/ops/mamba/test_sconv_tracking.py", "test": "test_negative_offsets_large_prefixes_and_clamping[7-1-128]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["b714df07c9aaca29"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/mamba/test_sconv_tracking.py", "test": "test_negative_offsets_large_prefixes_and_clamping[7-8192-96]"}
+{"event": "test", "file": "test/registered/kernels/ops/mamba/test_sconv_tracking.py", "test": "test_negative_offsets_large_prefixes_and_clamping[7-8192-96]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["ca831e5602a6a68f"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/mamba/test_sconv_tracking.py", "test": "test_negative_offsets_large_prefixes_and_clamping[7-8192-128]"}
+{"event": "test", "file": "test/registered/kernels/ops/mamba/test_sconv_tracking.py", "test": "test_negative_offsets_large_prefixes_and_clamping[7-8192-128]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["b714df07c9aaca29"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/mamba/test_sconv_tracking.py", "test": "test_exact_depth_rows_end_off_the_chunk_grid[False]"}
+{"event": "at", "step": "编译", "launch": "dc72f50024863b5d", "kernel": "_track_conv_indices_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "dc72f50024863b5d", "kernel": "_track_conv_indices_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "dc72f50024863b5d", "kernel": "_track_conv_indices_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/mamba/test_sconv_tracking.py", "test": "test_exact_depth_rows_end_off_the_chunk_grid[False]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["dc72f50024863b5d"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/mamba/test_sconv_tracking.py", "test": "test_exact_depth_rows_end_off_the_chunk_grid[True]"}
+{"event": "at", "step": "编译", "launch": "e309c05864ff3490", "kernel": "_track_conv_indices_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "e309c05864ff3490", "kernel": "_track_conv_indices_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "e309c05864ff3490", "kernel": "_track_conv_indices_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/mamba/test_sconv_tracking.py", "test": "test_exact_depth_rows_end_off_the_chunk_grid[True]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["e309c05864ff3490"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/mamba/test_sconv_tracking.py", "test": "test_graph_replay_refreshes_indices_and_zeroes_tail"}
+{"event": "at", "step": "编译", "launch": "bbd045643d5eb57c", "kernel": "_track_conv_indices_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "bbd045643d5eb57c", "kernel": "_track_conv_indices_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "bbd045643d5eb57c", "kernel": "_track_conv_indices_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/mamba/test_sconv_tracking.py", "test": "test_graph_replay_refreshes_indices_and_zeroes_tail", "outcome": "跑完", "why": null, "calls": 4, "new": 1, "launches": ["bbd045643d5eb57c"], "tried": [], "sec": 0.1}
+{"event": "file", "file": "test/registered/kernels/ops/mamba/test_sconv_tracking.py", "sec": 3.6, "rss_mb": 1175}

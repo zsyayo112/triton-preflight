@@ -1,0 +1,13 @@
+[
+ {"kernel": "_decode_score_kernel", "gpu": "gfx1151", "triton": "3.5.1+rocm7.2.4.gita272dfa8", "verdict": "起不来·编译", "commit": "576445ce042534992051691e10e42d5f41e78838", "launches": 21, "bad": 2, "note": "跑的是主干自己的测试，启动和 1.0.1 的不完全一样"},
+ {"kernel": "_decode_score_kernel", "gpu": "gfx1151", "triton": "3.6.0", "verdict": "起不来·编译", "commit": "576445ce042534992051691e10e42d5f41e78838", "launches": 21, "bad": 2, "note": "跑的是主干自己的测试，启动和 1.0.1 的不完全一样"},
+ {"kernel": "_pack_kda_inputs", "gpu": "gfx1151", "triton": "3.5.1+rocm7.2.4.gita272dfa8", "verdict": "起不来·编译", "commit": "576445ce042534992051691e10e42d5f41e78838", "launches": 3, "bad": 3, "note": "跑的是主干自己的测试，启动和 1.0.1 的不完全一样"},
+ {"kernel": "_pack_kda_inputs", "gpu": "gfx1151", "triton": "3.6.0", "verdict": "起不来·编译", "commit": "576445ce042534992051691e10e42d5f41e78838", "launches": 3, "bad": 3, "note": "跑的是主干自己的测试，启动和 1.0.1 的不完全一样"},
+ {"kernel": "_small_copy_kernel", "gpu": "gfx1151", "triton": "3.5.1+rocm7.2.4.gita272dfa8", "verdict": "起得来", "commit": "576445ce042534992051691e10e42d5f41e78838", "launches": 8, "bad": 0, "note": "跑的是主干自己的测试，启动和 1.0.1 的不完全一样"},
+ {"kernel": "_small_copy_kernel", "gpu": "gfx1151", "triton": "3.6.0", "verdict": "起得来", "commit": "576445ce042534992051691e10e42d5f41e78838", "launches": 8, "bad": 0, "note": "跑的是主干自己的测试，启动和 1.0.1 的不完全一样"},
+ {"kernel": "_verify_score_kernel", "gpu": "gfx1151", "triton": "3.5.1+rocm7.2.4.gita272dfa8", "verdict": "起不来·编译", "commit": "576445ce042534992051691e10e42d5f41e78838", "launches": 16, "bad": 2, "note": "跑的是主干自己的测试，启动和 1.0.1 的不完全一样"},
+ {"kernel": "_verify_score_kernel", "gpu": "gfx1151", "triton": "3.6.0", "verdict": "起不来·编译", "commit": "576445ce042534992051691e10e42d5f41e78838", "launches": 16, "bad": 2, "note": "跑的是主干自己的测试，启动和 1.0.1 的不完全一样"},
+ {"kernel": "bmm_kernel_persistent", "gpu": "gfx1151", "triton": "3.6.0", "verdict": "起不来·内存", "commit": "576445ce042534992051691e10e42d5f41e78838", "launches": 6, "bad": 6, "note": "跑的是主干自己的测试，启动和 1.0.1 的不完全一样"},
+ {"kernel": "set_mla_kv_buffer_fp8_quant_kernel", "gpu": "gfx1151", "triton": "3.5.1+rocm7.2.4.gita272dfa8", "verdict": "起不来·编译", "commit": "576445ce042534992051691e10e42d5f41e78838", "launches": 7, "bad": 6, "note": "跑的是主干自己的测试，启动和 1.0.1 的不完全一样"},
+ {"kernel": "set_mla_kv_buffer_fp8_quant_kernel", "gpu": "gfx1151", "triton": "3.6.0", "verdict": "起不来·编译", "commit": "576445ce042534992051691e10e42d5f41e78838", "launches": 7, "bad": 6, "note": "跑的是主干自己的测试，启动和 1.0.1 的不完全一样"}
+]

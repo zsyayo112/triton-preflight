@@ -1,0 +1,21 @@
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_logit_bias.py", "test": "test_add_logit_bias_matches_torch[dtype0]"}
+{"event": "at", "step": "编译", "launch": "91a50a9ede116716", "kernel": "_add_logit_bias_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "91a50a9ede116716", "kernel": "_add_logit_bias_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "91a50a9ede116716", "kernel": "_add_logit_bias_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_logit_bias.py", "test": "test_add_logit_bias_matches_torch[dtype0]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["91a50a9ede116716"], "tried": [], "sec": 0.9}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_logit_bias.py", "test": "test_add_logit_bias_matches_torch[dtype1]"}
+{"event": "at", "step": "编译", "launch": "cef0b18198dd5f53", "kernel": "_add_logit_bias_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "cef0b18198dd5f53", "kernel": "_add_logit_bias_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "cef0b18198dd5f53", "kernel": "_add_logit_bias_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_logit_bias.py", "test": "test_add_logit_bias_matches_torch[dtype1]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["cef0b18198dd5f53"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_logit_bias.py", "test": "test_add_logit_bias_matches_torch[dtype2]"}
+{"event": "at", "step": "编译", "launch": "f67e7954416aa057", "kernel": "_add_logit_bias_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "f67e7954416aa057", "kernel": "_add_logit_bias_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "f67e7954416aa057", "kernel": "_add_logit_bias_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_logit_bias.py", "test": "test_add_logit_bias_matches_torch[dtype2]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["f67e7954416aa057"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_logit_bias.py", "test": "test_gather_logit_bias_matches_torch"}
+{"event": "at", "step": "编译", "launch": "8e9105f78dac0097", "kernel": "_gather_logit_bias_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "8e9105f78dac0097", "kernel": "_gather_logit_bias_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "8e9105f78dac0097", "kernel": "_gather_logit_bias_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_logit_bias.py", "test": "test_gather_logit_bias_matches_torch", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["8e9105f78dac0097"], "tried": [], "sec": 0.3}
+{"event": "file", "file": "test/registered/kernels/ops/sampling/test_logit_bias.py", "sec": 2.2, "rss_mb": 972}

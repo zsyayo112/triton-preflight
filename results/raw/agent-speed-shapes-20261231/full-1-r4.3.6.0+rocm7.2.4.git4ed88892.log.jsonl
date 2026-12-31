@@ -1,0 +1,30 @@
+{"event": "begin", "file": "pre-24x4x256-4096-64.py", "test": ""}
+{"event": "test", "file": "pre-24x4x256-4096-64.py", "test": "", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["6cf347f8b6fb423e", "9f3579cd5d350aa3"], "sec": 85.2}
+{"event": "file", "file": "pre-24x4x256-4096-64.py", "sec": 123.6, "rss_mb": 616}
+{"event": "begin", "file": "pre-28x4x128-4096-64.py", "test": ""}
+{"event": "test", "file": "pre-28x4x128-4096-64.py", "test": "", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["f64c15d30cb2440a", "a6b2cff41bf1148f"], "sec": 42.9}
+{"event": "file", "file": "pre-28x4x128-4096-64.py", "sec": 50.1, "rss_mb": 617}
+{"event": "begin", "file": "pre-32x8x128-32768-16.py", "test": ""}
+{"event": "test", "file": "pre-32x8x128-32768-16.py", "test": "", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["04c29e59e79f3f99", "688395941d2ccf5e"], "sec": 25.7}
+{"event": "file", "file": "pre-32x8x128-32768-16.py", "sec": 34.2, "rss_mb": 614}
+{"event": "begin", "file": "pre-32x8x128-32768-256.py", "test": ""}
+{"event": "test", "file": "pre-32x8x128-32768-256.py", "test": "", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["b277c308410f66c5", "b09ce6d52e29986f"], "sec": 41.9}
+{"event": "file", "file": "pre-32x8x128-32768-256.py", "sec": 76.3, "rss_mb": 611}
+{"event": "begin", "file": "pre-32x8x128-32768-64.py", "test": ""}
+{"event": "test", "file": "pre-32x8x128-32768-64.py", "test": "", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["9eb972ec73dd93cb", "aa52d468ce41e747"], "sec": 51.3}
+{"event": "file", "file": "pre-32x8x128-32768-64.py", "sec": 58.7, "rss_mb": 612}
+{"event": "begin", "file": "pre-32x8x128-4096-64-4.py", "test": ""}
+{"event": "test", "file": "pre-32x8x128-4096-64-4.py", "test": "", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["ff10562aa682c185", "3de4f1a1e334a216"], "sec": 38.4}
+{"event": "file", "file": "pre-32x8x128-4096-64-4.py", "sec": 46.4, "rss_mb": 612}
+{"event": "begin", "file": "judge-0.py", "test": ""}
+{"event": "test", "file": "judge-0.py", "test": "", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["c8b1475b77b5a330", "b8f2f1c45df85b4a"], "sec": 158.3}
+{"event": "file", "file": "judge-0.py", "sec": 182.3, "rss_mb": 619}
+{"event": "begin", "file": "judge-1.py", "test": ""}
+{"event": "test", "file": "judge-1.py", "test": "", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["c8b1475b77b5a330", "b8f2f1c45df85b4a"], "sec": 121.6}
+{"event": "file", "file": "judge-1.py", "sec": 121.7, "rss_mb": 619}
+{"event": "begin", "file": "judge-2.py", "test": ""}
+{"event": "test", "file": "judge-2.py", "test": "", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["c8b1475b77b5a330", "b8f2f1c45df85b4a"], "sec": 105.5}
+{"event": "file", "file": "judge-2.py", "sec": 105.6, "rss_mb": 619}
+{"event": "begin", "file": "judge-3.py", "test": ""}
+{"event": "test", "file": "judge-3.py", "test": "", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["c8b1475b77b5a330", "b8f2f1c45df85b4a"], "sec": 143.5}
+{"event": "file", "file": "judge-3.py", "sec": 143.9, "rss_mb": 619}

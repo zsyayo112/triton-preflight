@@ -1,0 +1,62 @@
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_softmax.py", "test": "TestTemperatureSoftmax::test_dense_logits"}
+{"event": "at", "step": "编译", "launch": "25a314c8595b6b5c", "kernel": "_partial_max_sumexp_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "25a314c8595b6b5c", "kernel": "_partial_max_sumexp_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "25a314c8595b6b5c", "kernel": "_partial_max_sumexp_kernel"}
+{"event": "at", "step": "编译", "launch": "656101d4d5d45784", "kernel": "_normalize_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "656101d4d5d45784", "kernel": "_normalize_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "656101d4d5d45784", "kernel": "_normalize_kernel"}
+{"event": "at", "step": "编译", "launch": "5628575b91d96d75", "kernel": "_normalize_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "5628575b91d96d75", "kernel": "_normalize_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "5628575b91d96d75", "kernel": "_normalize_kernel"}
+{"event": "at", "step": "编译", "launch": "9d90cc7db3613136", "kernel": "_partial_max_sumexp_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "9d90cc7db3613136", "kernel": "_partial_max_sumexp_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "9d90cc7db3613136", "kernel": "_partial_max_sumexp_kernel"}
+{"event": "at", "step": "编译", "launch": "d147778239d6e200", "kernel": "_normalize_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "d147778239d6e200", "kernel": "_normalize_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "d147778239d6e200", "kernel": "_normalize_kernel"}
+{"event": "at", "step": "编译", "launch": "716cdcc45c32bdc9", "kernel": "_partial_max_sumexp_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "716cdcc45c32bdc9", "kernel": "_partial_max_sumexp_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "716cdcc45c32bdc9", "kernel": "_partial_max_sumexp_kernel"}
+{"event": "at", "step": "编译", "launch": "40ec2bc6a7582af0", "kernel": "_normalize_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "40ec2bc6a7582af0", "kernel": "_normalize_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "40ec2bc6a7582af0", "kernel": "_normalize_kernel"}
+{"event": "at", "step": "编译", "launch": "c84edea28b0b3f73", "kernel": "_normalize_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "c84edea28b0b3f73", "kernel": "_normalize_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "c84edea28b0b3f73", "kernel": "_normalize_kernel"}
+{"event": "at", "step": "编译", "launch": "379f83a3e80f41a0", "kernel": "_partial_max_sumexp_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "379f83a3e80f41a0", "kernel": "_partial_max_sumexp_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "379f83a3e80f41a0", "kernel": "_partial_max_sumexp_kernel"}
+{"event": "at", "step": "编译", "launch": "529242960c80d286", "kernel": "_normalize_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "529242960c80d286", "kernel": "_normalize_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "529242960c80d286", "kernel": "_normalize_kernel"}
+{"event": "at", "step": "编译", "launch": "c2ccd0fe216592b1", "kernel": "_partial_max_sumexp_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "c2ccd0fe216592b1", "kernel": "_partial_max_sumexp_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "c2ccd0fe216592b1", "kernel": "_partial_max_sumexp_kernel"}
+{"event": "at", "step": "编译", "launch": "0e0bf11875200d83", "kernel": "_normalize_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "0e0bf11875200d83", "kernel": "_normalize_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "0e0bf11875200d83", "kernel": "_normalize_kernel"}
+{"event": "at", "step": "编译", "launch": "97d79bb6793c452c", "kernel": "_normalize_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "97d79bb6793c452c", "kernel": "_normalize_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "97d79bb6793c452c", "kernel": "_normalize_kernel"}
+{"event": "at", "step": "编译", "launch": "efd8d99f8208b584", "kernel": "_partial_max_sumexp_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "efd8d99f8208b584", "kernel": "_partial_max_sumexp_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "efd8d99f8208b584", "kernel": "_partial_max_sumexp_kernel"}
+{"event": "at", "step": "编译", "launch": "828b04fc4a65dcbf", "kernel": "_normalize_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "828b04fc4a65dcbf", "kernel": "_normalize_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "828b04fc4a65dcbf", "kernel": "_normalize_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_softmax.py", "test": "TestTemperatureSoftmax::test_dense_logits", "outcome": "跑完", "why": null, "calls": 20, "new": 15, "launches": ["25a314c8595b6b5c", "656101d4d5d45784", "5628575b91d96d75", "9d90cc7db3613136", "d147778239d6e200", "716cdcc45c32bdc9", "40ec2bc6a7582af0", "c84edea28b0b3f73", "379f83a3e80f41a0", "529242960c80d286", "c2ccd0fe216592b1", "0e0bf11875200d83", "97d79bb6793c452c", "efd8d99f8208b584", "828b04fc4a65dcbf"], "tried": [], "sec": 1.9}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_softmax.py", "test": "TestTemperatureSoftmax::test_misaligned_view_falls_back"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_softmax.py", "test": "TestTemperatureSoftmax::test_misaligned_view_falls_back", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_softmax.py", "test": "TestTemperatureSoftmax::test_noncontiguous_logits_fall_back"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_softmax.py", "test": "TestTemperatureSoftmax::test_noncontiguous_logits_fall_back", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_softmax.py", "test": "TestTemperatureSoftmax::test_sanitized_nan_sentinels"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_softmax.py", "test": "TestTemperatureSoftmax::test_sanitized_nan_sentinels", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["25a314c8595b6b5c", "656101d4d5d45784"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_softmax.py", "test": "TestTemperatureSoftmax::test_sparse_grammar_mask_with_fully_masked_splits"}
+{"event": "at", "step": "编译", "launch": "3da85a4d02112f4d", "kernel": "_partial_max_sumexp_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "3da85a4d02112f4d", "kernel": "_partial_max_sumexp_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "3da85a4d02112f4d", "kernel": "_partial_max_sumexp_kernel"}
+{"event": "at", "step": "编译", "launch": "4e2e8734d20801a7", "kernel": "_normalize_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "4e2e8734d20801a7", "kernel": "_normalize_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "4e2e8734d20801a7", "kernel": "_normalize_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_softmax.py", "test": "TestTemperatureSoftmax::test_sparse_grammar_mask_with_fully_masked_splits", "outcome": "跑完", "why": null, "calls": 20, "new": 2, "launches": ["379f83a3e80f41a0", "529242960c80d286", "3da85a4d02112f4d", "4e2e8734d20801a7", "25a314c8595b6b5c", "5628575b91d96d75", "716cdcc45c32bdc9", "40ec2bc6a7582af0"], "tried": [], "sec": 0.3}
+{"event": "file", "file": "test/registered/kernels/ops/sampling/test_softmax.py", "sec": 8.4, "rss_mb": 1295}

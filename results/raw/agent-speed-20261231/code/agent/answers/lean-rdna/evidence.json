@@ -1,0 +1,58 @@
+{
+ "upstream": "PR [#55295](https://github.com/sgl-project/sglang/pull/55295)（已合进主干，提交 d865d66d74e8）：只在 gfx94x、gfx95x 上用 Lean，别的卡退回标准内核。没去改 Lean 的块大小，因为它是照 MI300X、MI350X 调的。",
+ "note": "像不像：like = 和哪份代码的启动参数一样（before 修之前，fix 上游修法），num_stages = 把它换成几档。候选某一格的内核、常量、启动选项和这里一字不差，才算有这条证据。PR 没写切成几份（num_kv_splits），这里按 SGLang 默认的 8；也没写传没传 uneven_batch，这里照上游单测不传；头数、头维、批、长度都和 PR 一样。",
+ "proof": [
+  {
+   "gpu": "gfx1100",
+   "triton": "3.9.0",
+   "cases": [
+    "fp16:28x4:int32",
+    "fp16:16x8:int32"
+   ],
+   "like": "fix",
+   "says": "起得来",
+   "who": "公开真卡结果：Radeon PRO W7900，上游已合的修法",
+   "url": "https://github.com/sgl-project/sglang/pull/55295",
+   "quote": "Radeon PRO W7900 (gfx1100) H_Q=28, H_KV=4 / H_Q=16, H_KV=8, fp16, D=128, B=16, S=8192: Head (PR, auto dispatch) median ... ms, finite"
+  },
+  {
+   "gpu": "gfx1201",
+   "triton": "3.9.0",
+   "cases": [
+    "fp16:28x4:int32",
+    "fp16:16x8:int32"
+   ],
+   "like": "fix",
+   "says": "起得来",
+   "who": "公开真卡结果：Radeon AI PRO R9700、RX 9070 XT，上游已合的修法",
+   "url": "https://github.com/sgl-project/sglang/pull/55295",
+   "quote": "Radeon AI PRO R9700、RX 9070 XT (gfx1201) H_Q=28, H_KV=4 / H_Q=16, H_KV=8, fp16, D=128, B=16, S=8192: Head (PR, auto dispatch) median ... ms, finite"
+  },
+  {
+   "gpu": "gfx1100",
+   "triton": "3.9.0",
+   "cases": [
+    "fp16:28x4:int32",
+    "fp16:16x8:int32"
+   ],
+   "like": "before",
+   "says": "起不来",
+   "who": "公开真卡结果：Radeon PRO W7900",
+   "url": "https://github.com/sgl-project/sglang/pull/55295",
+   "quote": "Base (main, auto dispatch): OutOfResources (66048 > 65536)"
+  },
+  {
+   "gpu": "gfx1201",
+   "triton": "3.9.0",
+   "cases": [
+    "fp16:28x4:int32",
+    "fp16:16x8:int32"
+   ],
+   "like": "before",
+   "says": "起不来",
+   "who": "公开真卡结果：Radeon AI PRO R9700、RX 9070 XT",
+   "url": "https://github.com/sgl-project/sglang/pull/55295",
+   "quote": "Base (main, auto dispatch): OutOfResources (66048 > 65536)"
+  }
+ ]
+}

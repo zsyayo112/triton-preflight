@@ -1,0 +1,32 @@
+{
+ "text": "修了编译错误（split 内核里因果段的 `start_n` 与主循环同名但类型不一致，改名即可），并把 split 内核的 `num_stages` 从 1 提到 2，让长历史循环有软件流水、掩盖 KV gather 的显存延迟。\n\n<<<<<<< SEARCH\n    # 因果段只让 split 0 算，量最多 BLOCK_M 个 token，可忽略\n    if split == 0:\n        cur_block_m_end = tl.minimum(cur_seq_len_extend, (cur_block_m + 1) * BLOCK_M)\n        for start_n in range(0, cur_block_m_end, BLOCK_N):\n            mask_n = (start_n + offs_n) < cur_block_m_end\n            final_mask = mask_m[:, None] & mask_n[None, :]\n            mask_causual = (cur_block_m * BLOCK_M + offs_m[:, None]) >= (start_n + offs_n[None, :])\n            final_mask &= mask_causual\n\n            offs_k = (\n                (cur_seq_extend_start_idx + start_n + offs_n[None, :]) * stride_kbs\n                + cur_kv_head * stride_kh\n                + offs_d[:, None]\n            )\n            k = tl.load(K_Extend + offs_k, mask=(mask_n[None, :]) & (mask_d[:, None]), other=0.0)\n            qk = tl.dot(q, k, out_dtype=tl.float32)\n            qk *= sm_scale\n            qk = tl.where(final_mask, qk, float(\"-inf\"))\n\n            row_max = tl.max(qk, 1)\n            row_max_fixed = tl.where(row_max == float(\"-inf\"), -1e20, row_max)\n            n_e_max = tl.maximum(row_max_fixed, e_max)\n            re_scale = tl.exp(e_max - n_e_max)\n            p = tl.exp(qk - n_e_max[:, None])\n            deno = deno * re_scale + tl.sum(p, 1)\n\n            offs_v = (\n                (cur_seq_extend_start_idx + start_n + offs_n[:, None]) * stride_vbs\n                + cur_kv_head * stride_vh\n                + offs_dv[None, :]\n            )\n            v = tl.load(V_Extend + offs_v, mask=mask_n[:, None] & mask_dv[None, :], other=0.0)\n            acc = acc * re_scale[:, None] + tl.dot(p.to(v.dtype), v)\n            e_max = n_e_max\n=======\n    # 因果段只让 split 0 算，量最多 BLOCK_M 个 token，可忽略\n    if split == 0:\n        cur_block_m_end = tl.minimum(cur_seq_len_extend, (cur_block_m + 1) * BLOCK_M)\n        for start_c in range(0, cur_block_m_end, BLOCK_N):\n            mask_c = (start_c + offs_n) < cur_block_m_end\n            final_mask = mask_m[:, None] & mask_c[None, :]\n            mask_causual = (cur_block_m * BLOCK_M + offs_m[:, None]) >= (start_c + offs_n[None, :])\n            final_mask &= mask_causual\n\n            offs_k = (\n                (cur_seq_extend_start_idx + start_c + offs_n[None, :]) * stride_kbs\n                + cur_kv_head * stride_kh\n                + offs_d[:, None]\n            )\n            k = tl.load(K_Extend + offs_k, mask=(mask_c[None, :]) & (mask_d[:, None]), other=0.0)\n            qk = tl.dot(q, k, out_dtype=tl.float32)\n            qk *= sm_scale\n            qk = tl.where(final_mask, qk, float(\"-inf\"))\n\n            row_max = tl.max(qk, 1)\n            row_max_fixed = tl.where(row_max == float(\"-inf\"), -1e20, row_max)\n            n_e_max = tl.maximum(row_max_fixed, e_max)\n            re_scale = tl.exp(e_max - n_e_max)\n            p = tl.exp(qk - n_e_max[:, None])\n            deno = deno * re_scale + tl.sum(p, 1)\n\n            offs_v = (\n                (cur_seq_extend_start_idx + start_c + offs_n[:, None]) * stride_vbs\n                + cur_kv_head * stride_vh\n                + offs_dv[None, :]\n            )\n            v = tl.load(V_Extend + offs_v, mask=mask_c[:, None] & mask_dv[None, :], other=0.0)\n            acc = acc * re_scale[:, None] + tl.dot(p.to(v.dtype), v)\n            e_max = n_e_max\n>>>>>>> REPLACE\n\n<<<<<<< SEARCH\n                BLOCK_M=split_block_m,\n                BLOCK_N=BLOCK_N,\n                num_warps=num_warps,\n                num_stages=1,\n                waves_per_eu=1,\n                matrix_instr_nonkdim=16,\n                kpack=2,\n            )\n=======\n                BLOCK_M=split_block_m,\n                BLOCK_N=BLOCK_N,\n                num_warps=num_warps,\n                num_stages=2,\n                waves_per_eu=1,\n                matrix_instr_nonkdim=16,\n                kpack=2,\n            )\n>>>>>>> REPLACE",
+ "usage": {
+  "completion_tokens": 7215,
+  "prompt_tokens": 8946,
+  "total_tokens": 16161,
+  "prompt_tokens_details": {
+   "cached_tokens": 46
+  }
+ },
+ "finish": "stop",
+ "model": "Qwen4-35B-A3B-UD-Q6_K",
+ "sec": 308.1,
+ "broken": 0,
+ "system": "你是写显卡算子的工程师，在改 SGLang 的 Triton 代码。只交改动，解释最多三句话。",
+ "seed": 18749032,
+ "max_tokens": 24000,
+ "think": 19587,
+ "capped": false,
+ "sent": 28818,
+ "bytes": 52838,
+ "ask": {
+  "model": "Qwen4-35B-A3B-UD-Q6_K",
+  "temperature": 1.0,
+  "top_p": 0.95,
+  "reasoning_effort": "high",
+  "top_k": 20,
+  "min_p": 0,
+  "reasoning_budget_tokens": 16000,
+  "reasoning_budget_message": "\n\nConsidering the limited time by the user, I have to give the solution based on the thinking directly now."
+ }
+}

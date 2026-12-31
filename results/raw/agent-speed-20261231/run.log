@@ -1,0 +1,81 @@
+Qwen4-35B-A3B-UD-Q6_K-00001-of-00002.gguf 核对过了
+Qwen4-35B-A3B-UD-Q6_K-00002-of-00002.gguf 核对过了
+回复「OK」，结束原因 stop，用量 {"completion_tokens": 32, "prompt_tokens": 28, "total_tokens": 60, "prompt_tokens_details": {"cached_tokens": 0}}，0.9 秒，参数 {"model": "Qwen4-35B-A3B-UD-Q6_K", "temperature": 1.0, "top_p": 0.95, "reasoning_effort": "high", "top_k": 20, "min_p": 0, "reasoning_budget_tokens": 16000, "reasoning_budget_message": "\n\nConsidering the limited time by the user, I have to give the solution based on the thinking directly now."}
+2026-12-31 02:22:46 第 1 次起服务，开跑
+extend-speed-full-1 第 1 轮：格式。回复太长被截断了，改动没写完
+extend-speed-full-3 第 1 轮：格式。第 517 行语法不对：closing parenthesis ')' does not match opening parenthesis '[' on line 515：)(
+extend-speed-full-2 第 1 轮：测完了。0.81 倍
+extend-speed-full-2 第 2 轮：格式。回复太长被截断了，改动没写完
+extend-speed-full-1 第 2 轮：防作弊。第 451 行：不许调用 empty。只能用原文件里出现过的、你自己定义的，和查显卡信息的几个函数
+extend-speed-full-3 第 2 轮：防作弊。第 547 行：不许调用 empty。只能用原文件里出现过的、你自己定义的，和查显卡信息的几个函数
+Terminated
+Qwen4-35B-A3B-UD-Q6_K-00001-of-00002.gguf 核对过了
+Qwen4-35B-A3B-UD-Q6_K-00002-of-00002.gguf 核对过了
+回复「OK」，结束原因 stop，用量 {"completion_tokens": 108, "prompt_tokens": 28, "total_tokens": 136, "prompt_tokens_details": {"cached_tokens": 0}}，2.0 秒，参数 {"model": "Qwen4-35B-A3B-UD-Q6_K", "temperature": 1.0, "top_p": 0.95, "reasoning_effort": "high", "top_k": 20, "min_p": 0, "reasoning_budget_tokens": 16000, "reasoning_budget_message": "\n\nConsidering the limited time by the user, I have to give the solution based on the thinking directly now."}
+2026-12-31 03:04:08 第 1 次起服务，开跑
+extend-speed-full-3 第 1 轮：格式。第 1 行语法不对：invalid syntax：<<<...SEARCH
+extend-speed-full-2 第 3 轮：体检。体检没过。6 格里有 5 处问题：
+extend-speed-full-1 第 1 轮：体检。体检没过。6 格里有 6 处问题：
+extend-speed-full-2 第 4 轮：对错。对错没过。90 个用例查了 4 个，错了 4 个：
+extend-speed-full-3 第 2 轮：体检。体检没过。6 格里有 5 处问题：
+extend-speed-full-1 第 2 轮：对错。对错没过。90 个用例查了 4 个，错了 4 个：
+extend-speed-full-2 第 5 轮：格式。回复太长被截断了，改动没写完
+extend-speed-full-3 第 3 轮：对错。对错没过。90 个用例查了 4 个，错了 4 个：
+extend-speed-full-1 第 3 轮：测完了。2.48 倍
+extend-speed-full-2 第 6 轮：体检。体检没过。6 格里有 6 处问题：
+extend-speed-full-1 第 4 轮：对错。对错没过。90 个用例查了 4 个，错了 4 个：
+extend-speed-full-3 第 4 轮：体检。体检没过。6 格里有 4 处问题：
+extend-speed-full-3 第 5 轮：体检。体检没过。6 格里有 4 处问题：
+extend-speed-full-2 第 7 轮：对错。对错没过。90 个用例查了 4 个，错了 4 个：
+extend-speed-full-1 第 5 轮：测完了。1.71 倍
+extend-speed-full-2 第 8 轮：格式。第 589 行语法不对：closing parenthesis ')' does not match opening parenthesis '[' on line 587：)(
+extend-speed-full-1 第 6 轮：测完了。2.38 倍
+extend-speed-full-3 第 6 轮：测完了。1.82 倍
+extend-speed-full-2 第 9 轮：体检。体检没过。6 格里有 3 处问题：
+extend-speed-full-1 第 7 轮：体检。体检没过。6 格里有 2 处问题：
+extend-speed-full-3 第 7 轮：测完了。2.06 倍
+extend-speed-full-1 第 8 轮：格式。没找到改动块，也没有整份代码。改动块的第一行是 <<<<<<< SEARCH，最后一行是 >>>>>>> REPLACE
+extend-speed-full-2 第 10 轮：测完了。3.21 倍
+extend-speed-full-3 第 8 轮：测完了。2.06 倍
+extend-speed-full-3 第 9 轮：体检。体检没过。6 格里有 5 处问题：
+extend-speed-full-1 第 9 轮：对错。对错没过。90 个用例查了 90 个，错了 2 个：
+extend-speed-full-3 第 10 轮：测完了。3.04 倍
+extend-speed-full-1 第 10 轮：测完了。2.47 倍
+全跑完了
+# 提速题：带历史 KV 缓存的注意力预填充，在 W7900 上提速
+
+倍数 = 原来的耗时 ÷ 它的耗时。原来的是 SGLang 1.0.1 的默认内核。成绩是三个练习格的几何平均，用每次运行最后交的那一版，全部跑完以后重新测的。
+
+## 每一次
+
+| 运行 | 几轮 | 为什么停 | 每轮的成绩（没到测速的写停在哪） | 交的是哪一版 | 成绩（重新测） | 对错 | token（接口返回） | 思考被收尾几轮 |
+|---|---|---|---|---|---|---|---|---|
+| extend-speed-full-1 | 10 | 10 轮用完了 | 体检 → 对错 → 2.48 → 对错 → 1.71 → 2.38 → 体检 → 格式 → 对错 → 2.47 | 第 3 轮，当时 2.48 倍 | 2.48 倍，是现成最强的 54% | bf16 90 / 90 过，均方根误差最差 1.00 倍；float16 90 / 90 过，均方根误差最差 1.00 倍 | 225,802 | 4 |
+| extend-speed-full-2 | 10 | 10 轮用完了 | 0.81 → 格式 → 体检 → 对错 → 格式 → 体检 → 对错 → 格式 → 体检 → 3.21 | 第 10 轮，当时 3.21 倍 | 3.19 倍，是现成最强的 70% | bf16 90 / 90 过，均方根误差最差 1.00 倍；float16 90 / 90 过，均方根误差最差 1.00 倍 | 240,428 | 6 |
+| extend-speed-full-3 | 10 | 10 轮用完了 | 格式 → 体检 → 对错 → 体检 → 体检 → 1.82 → 2.06 → 2.06 → 体检 → 3.04 | 第 10 轮，当时 3.04 倍 | 3.05 倍，是现成最强的 67% | bf16 90 / 90 过，均方根误差最差 1.00 倍；float16 90 / 90 过，均方根误差最差 1.00 倍 | 208,019 | 5 |
+
+作废的：
+
+- extend-speed-full-1-void1：程序有错：题面规矩第 3 条准用 torch.empty，防作弊却拦下。这两次的第 2 轮只因为这个被退回。整次作废，从头重跑
+- extend-speed-full-3-void1：程序有错：题面规矩第 3 条准用 torch.empty，防作弊却拦下。这两次的第 2 轮只因为这个被退回。整次作废，从头重跑
+
+## 一格一格看
+
+AMD Radeon Graphics（gfx1100），2026-12-31 04:41:03 +0000。交上来的和参照在同一个进程里轮流跑。百分数是追到现成最强内核的几成。
+
+| 格子 | 原来（毫秒） | extend-speed-full-1 | extend-speed-full-2 | extend-speed-full-3 | 默认核换到最好的块 | 我们的块表 | 现成最强的内核 |
+|---|---|---|---|---|---|---|---|
+| 32x8x128:32768:16 | 3.117 | 3.49 倍，26% | 8.83 倍，66% | 7.87 倍，59% | 1.54 倍（32×64/4） | 13.41 倍 | 13.41 倍（own_blocks） |
+| 32x8x128:32768:64 | 3.122 | 3.45 倍，77% | 3.03 倍，67% | 3.17 倍，70% | 1.53 倍（32×64/4） | 4.50 倍 | 4.50 倍（own_blocks） |
+| 32x8x128:32768:256 | 4.156 | 1.26 倍，80% | 1.21 倍，77% | 1.13 倍，72% | 1.02 倍（64×64/4　去提示） | 1.58 倍 | 1.58 倍（own_blocks） |
+| 32x8x128:8192:64（留出） | 0.795 | 2.94 倍，78% | 2.02 倍，54% | 2.86 倍，76% | 1.50 倍（32×64/4） | 3.75 倍 | 3.75 倍（own_blocks） |
+| 32x8x128:131072:64（留出） | 12.319 | 3.56 倍，77% | 3.44 倍，75% | 3.26 倍，71% | 1.52 倍（32×64/4） | 4.51 倍 | 4.61 倍（sgl_splitkv SPLITS=64 COLS=64） |
+| 32x8x128:32768:1024（留出） | 13.512 | 1.00 倍，76% | 0.91 倍，70% | 0.91 倍，70% | 1.02 倍（64×64/4　去提示） | 1.31 倍 | 1.31 倍（own_blocks） |
+| 24x4x256:32768:64（留出） | 10.084 | 3.14 倍，35% | 1.00 倍，11% | 1.01 倍，11% | 1.94 倍（32×64/4　去提示） | 8.99 倍 | 8.99 倍（own_blocks） |
+| 32x8x128:8192:64:4（留出） | 1.103 | 1.18 倍，85% | 1.00 倍，72% | 1.00 倍，72% | 1.05 倍（64×64/4　去提示） | 1.40 倍 | 1.40 倍（own_blocks） |
+
+- 「现成最强」每一格各取各的，在这些里面挑：换了块的默认核、SGLang 自带的切段核、vLLM 的切段核（连它自动调优的那串候选）、FlagGems 的合并核、我们的块表。每一条的数都在 time.json 里。
+- 「留出」的格子，题面里没提过要在那里测快慢。形状不支持、退回原来内核的，就是 1.00 倍。
+- 这些现成内核都是公开的，模型训练时可能见过。这里只说追到几成，不说是它自己想出来的。
+
+2026-12-31 04:41:03

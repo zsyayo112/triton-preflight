@@ -1,0 +1,273 @@
+[
+ {
+  "gpu": "gfx1100",
+  "triton": "3.6.0",
+  "case": "32x8x128:32768:16",
+  "launches": [
+   {
+    "kernel": "_fwd_split_kernel",
+    "consts": {
+     "GROUP": 4,
+     "BLOCK_M": 16,
+     "BLOCK_N": 64,
+     "SPLIT_COUNT": 12,
+     "Lq": 128,
+     "Lv": 128,
+     "BLOCK_DMODEL": 128,
+     "BLOCK_DV": 128
+    },
+    "opts": {
+     "num_warps": 4,
+     "num_stages": 1,
+     "waves_per_eu": 1,
+     "matrix_instr_nonkdim": 16,
+     "kpack": 2
+    },
+    "shared": null,
+    "margin": null,
+    "verdict": "起不来·编译",
+    "vgpr_spill": null,
+    "sgpr_spill": null,
+    "matmul": null,
+    "insts": null
+   }
+  ],
+  "shared": null,
+  "limit": 65536,
+  "margin": null,
+  "why": "CompilationError: at 111:18:\n        k = tl.load(\n            K_Buffer + offs_buf_k,\n            mask=(mask_n[None, :]) & (mask_d[:, None]),\n            other=0.0,\n        )\n        qk = tl.dot(q.to(k.dtype), k)\n        qk *= sm_scale * k_scale\n        qk = tl.where(final_mask, qk, float(\"-inf\"))\n\n        row_max = tl.max(qk, 1)\n        row_max_fixed = tl.where(row_max == float(\"-inf\"), -1e20, row_max)\n        n_e_max = tl.maximum(row_max_fixed, e_max)\n                  ^\nCannot make_shape_compatible: incompatible dimensions at index 0: 64 and 16\ncandidate.py:608 _fwd_split_kernel[grid_split](",
+  "tried": [
+   [
+    1,
+    null
+   ]
+  ],
+  "verdict": "起不来·编译"
+ },
+ {
+  "gpu": "gfx1100",
+  "triton": "3.6.0",
+  "case": "32x8x128:32768:64",
+  "launches": [
+   {
+    "kernel": "_fwd_split_kernel",
+    "consts": {
+     "GROUP": 4,
+     "BLOCK_M": 32,
+     "BLOCK_N": 64,
+     "SPLIT_COUNT": 6,
+     "Lq": 128,
+     "Lv": 128,
+     "BLOCK_DMODEL": 128,
+     "BLOCK_DV": 128
+    },
+    "opts": {
+     "num_warps": 8,
+     "num_stages": 1,
+     "waves_per_eu": 1,
+     "matrix_instr_nonkdim": 16,
+     "kpack": 2
+    },
+    "shared": null,
+    "margin": null,
+    "verdict": "起不来·编译",
+    "vgpr_spill": null,
+    "sgpr_spill": null,
+    "matmul": null,
+    "insts": null
+   }
+  ],
+  "shared": null,
+  "limit": 65536,
+  "margin": null,
+  "why": "CompilationError: at 111:18:\n        k = tl.load(\n            K_Buffer + offs_buf_k,\n            mask=(mask_n[None, :]) & (mask_d[:, None]),\n            other=0.0,\n        )\n        qk = tl.dot(q.to(k.dtype), k)\n        qk *= sm_scale * k_scale\n        qk = tl.where(final_mask, qk, float(\"-inf\"))\n\n        row_max = tl.max(qk, 1)\n        row_max_fixed = tl.where(row_max == float(\"-inf\"), -1e20, row_max)\n        n_e_max = tl.maximum(row_max_fixed, e_max)\n                  ^\nCannot make_shape_compatible: incompatible dimensions at index 0: 128 and 32\ncandidate.py:608 _fwd_split_kernel[grid_split](",
+  "tried": [
+   [
+    1,
+    null
+   ]
+  ],
+  "verdict": "起不来·编译"
+ },
+ {
+  "gpu": "gfx1100",
+  "triton": "3.6.0",
+  "case": "32x8x128:32768:256",
+  "launches": [
+   {
+    "kernel": "_fwd_split_kernel",
+    "consts": {
+     "GROUP": 4,
+     "BLOCK_M": 32,
+     "BLOCK_N": 64,
+     "SPLIT_COUNT": 3,
+     "Lq": 128,
+     "Lv": 128,
+     "BLOCK_DMODEL": 128,
+     "BLOCK_DV": 128
+    },
+    "opts": {
+     "num_warps": 8,
+     "num_stages": 1,
+     "waves_per_eu": 1,
+     "matrix_instr_nonkdim": 16,
+     "kpack": 2
+    },
+    "shared": null,
+    "margin": null,
+    "verdict": "起不来·编译",
+    "vgpr_spill": null,
+    "sgpr_spill": null,
+    "matmul": null,
+    "insts": null
+   }
+  ],
+  "shared": null,
+  "limit": 65536,
+  "margin": null,
+  "why": "CompilationError: at 111:18:\n        k = tl.load(\n            K_Buffer + offs_buf_k,\n            mask=(mask_n[None, :]) & (mask_d[:, None]),\n            other=0.0,\n        )\n        qk = tl.dot(q.to(k.dtype), k)\n        qk *= sm_scale * k_scale\n        qk = tl.where(final_mask, qk, float(\"-inf\"))\n\n        row_max = tl.max(qk, 1)\n        row_max_fixed = tl.where(row_max == float(\"-inf\"), -1e20, row_max)\n        n_e_max = tl.maximum(row_max_fixed, e_max)\n                  ^\nCannot make_shape_compatible: incompatible dimensions at index 0: 128 and 32\ncandidate.py:608 _fwd_split_kernel[grid_split](",
+  "tried": [
+   [
+    1,
+    null
+   ]
+  ],
+  "verdict": "起不来·编译"
+ },
+ {
+  "gpu": "gfx1100",
+  "triton": "3.6.0",
+  "case": "24x4x256:4096:64",
+  "launches": [
+   {
+    "kernel": "_fwd_split_kernel",
+    "consts": {
+     "GROUP": 6,
+     "BLOCK_M": 21,
+     "BLOCK_N": 64,
+     "SPLIT_COUNT": 4,
+     "Lq": 256,
+     "Lv": 256,
+     "BLOCK_DMODEL": 256,
+     "BLOCK_DV": 256
+    },
+    "opts": {
+     "num_warps": 4,
+     "num_stages": 1,
+     "waves_per_eu": 1,
+     "matrix_instr_nonkdim": 16,
+     "kpack": 2
+    },
+    "shared": null,
+    "margin": null,
+    "verdict": "起不来·编译",
+    "vgpr_spill": null,
+    "sgpr_spill": null,
+    "matmul": null,
+    "insts": null
+   }
+  ],
+  "shared": null,
+  "limit": 65536,
+  "margin": null,
+  "why": "CompilationError: at 54:13:\n    cur_seq = 0\n    cur_seq_extend_start_idx = tl.load(qo_indptr + cur_seq)\n    cur_seq_len_extend = tl.load(qo_indptr + cur_seq + 1) - cur_seq_extend_start_idx\n    cur_seq_kv_start_idx = tl.load(kv_indptr + cur_seq)\n    cur_seq_len_prefix = tl.load(kv_indptr + cur_seq + 1) - cur_seq_kv_start_idx\n\n    if cur_block_m * BLOCK_M >= cur_seq_len_extend:\n        return\n\n    offs_d = tl.arange(0, BLOCK_DMODEL)\n    offs_dv = tl.arange(0, BLOCK_DV)\n    offs_r = tl.arange(0, GROUP * BLOCK_M)\n             ^\narange's range must be a power of 2\ncandidate.py:608 _fwd_split_kernel[grid_split](",
+  "tried": [
+   [
+    1,
+    null
+   ]
+  ],
+  "verdict": "起不来·编译"
+ },
+ {
+  "gpu": "gfx1100",
+  "triton": "3.6.0",
+  "case": "28x4x128:4096:64",
+  "launches": [
+   {
+    "kernel": "_fwd_split_kernel",
+    "consts": {
+     "GROUP": 7,
+     "BLOCK_M": 18,
+     "BLOCK_N": 64,
+     "SPLIT_COUNT": 4,
+     "Lq": 128,
+     "Lv": 128,
+     "BLOCK_DMODEL": 128,
+     "BLOCK_DV": 128
+    },
+    "opts": {
+     "num_warps": 4,
+     "num_stages": 1,
+     "waves_per_eu": 1,
+     "matrix_instr_nonkdim": 16,
+     "kpack": 2
+    },
+    "shared": null,
+    "margin": null,
+    "verdict": "起不来·编译",
+    "vgpr_spill": null,
+    "sgpr_spill": null,
+    "matmul": null,
+    "insts": null
+   }
+  ],
+  "shared": null,
+  "limit": 65536,
+  "margin": null,
+  "why": "CompilationError: at 54:13:\n    cur_seq = 0\n    cur_seq_extend_start_idx = tl.load(qo_indptr + cur_seq)\n    cur_seq_len_extend = tl.load(qo_indptr + cur_seq + 1) - cur_seq_extend_start_idx\n    cur_seq_kv_start_idx = tl.load(kv_indptr + cur_seq)\n    cur_seq_len_prefix = tl.load(kv_indptr + cur_seq + 1) - cur_seq_kv_start_idx\n\n    if cur_block_m * BLOCK_M >= cur_seq_len_extend:\n        return\n\n    offs_d = tl.arange(0, BLOCK_DMODEL)\n    offs_dv = tl.arange(0, BLOCK_DV)\n    offs_r = tl.arange(0, GROUP * BLOCK_M)\n             ^\narange's range must be a power of 2\ncandidate.py:608 _fwd_split_kernel[grid_split](",
+  "tried": [
+   [
+    1,
+    null
+   ]
+  ],
+  "verdict": "起不来·编译"
+ },
+ {
+  "gpu": "gfx1100",
+  "triton": "3.6.0",
+  "case": "32x8x128:4096:64:4",
+  "launches": [
+   {
+    "kernel": "_fwd_kernel",
+    "consts": {
+     "Lq": 128,
+     "Lv": 128,
+     "BLOCK_DMODEL": 128,
+     "BLOCK_DV": 128,
+     "BLOCK_M": 64,
+     "BLOCK_N": 64,
+     "USE_COMPACT_TILE_GRID": false
+    },
+    "opts": {
+     "num_warps": 4,
+     "num_stages": 1,
+     "waves_per_eu": 1,
+     "matrix_instr_nonkdim": 16,
+     "kpack": 2
+    },
+    "shared": 16384,
+    "margin": 49152,
+    "verdict": "起得来",
+    "vgpr_spill": 106,
+    "sgpr_spill": 7,
+    "matmul": [
+     "v_wmma_f32_16x16x16_bf16"
+    ],
+    "insts": 6337
+   }
+  ],
+  "shared": 16384,
+  "limit": 65536,
+  "margin": 49152,
+  "why": null,
+  "tried": [
+   [
+    1,
+    16384
+   ]
+  ],
+  "verdict": "起得来"
+ }
+]

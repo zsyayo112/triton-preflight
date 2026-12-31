@@ -1,0 +1,50 @@
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_spec_topk1.py", "test": "TestSpecTopk1Triton::test_draft_topk1_masks_vocab_tail_and_nan"}
+{"event": "at", "step": "编译", "launch": "66dc08db42b00544", "kernel": "_draft_topk1_partial_argmax_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "66dc08db42b00544", "kernel": "_draft_topk1_partial_argmax_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "66dc08db42b00544", "kernel": "_draft_topk1_partial_argmax_kernel"}
+{"event": "at", "step": "编译", "launch": "47b3366f0c765537", "kernel": "_draft_topk1_finalize_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "47b3366f0c765537", "kernel": "_draft_topk1_finalize_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "47b3366f0c765537", "kernel": "_draft_topk1_finalize_kernel"}
+{"event": "at", "step": "编译", "launch": "731c3f6b11a61d49", "kernel": "_draft_topk1_partial_argmax_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "731c3f6b11a61d49", "kernel": "_draft_topk1_partial_argmax_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "731c3f6b11a61d49", "kernel": "_draft_topk1_partial_argmax_kernel"}
+{"event": "at", "step": "编译", "launch": "9fdf241911765ef4", "kernel": "_draft_topk1_finalize_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "9fdf241911765ef4", "kernel": "_draft_topk1_finalize_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "9fdf241911765ef4", "kernel": "_draft_topk1_finalize_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_spec_topk1.py", "test": "TestSpecTopk1Triton::test_draft_topk1_masks_vocab_tail_and_nan", "outcome": "跑完", "why": null, "calls": 16, "new": 4, "launches": ["66dc08db42b00544", "47b3366f0c765537", "731c3f6b11a61d49", "9fdf241911765ef4"], "tried": [], "sec": 1.4}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_spec_topk1.py", "test": "TestSpecTopk1Triton::test_draft_topk1_postprocess_can_write_draft_token_column"}
+{"event": "at", "step": "编译", "launch": "633c2fdacd319261", "kernel": "_draft_topk1_partial_argmax_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "633c2fdacd319261", "kernel": "_draft_topk1_partial_argmax_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "633c2fdacd319261", "kernel": "_draft_topk1_partial_argmax_kernel"}
+{"event": "at", "step": "编译", "launch": "1f2d676928e0bb6e", "kernel": "_draft_topk1_finalize_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "1f2d676928e0bb6e", "kernel": "_draft_topk1_finalize_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "1f2d676928e0bb6e", "kernel": "_draft_topk1_finalize_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_spec_topk1.py", "test": "TestSpecTopk1Triton::test_draft_topk1_postprocess_can_write_draft_token_column", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["633c2fdacd319261", "1f2d676928e0bb6e"], "tried": [], "sec": 0.3}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_spec_topk1.py", "test": "TestSpecTopk1Triton::test_draft_topk1_postprocess_matches_argmax_and_position_add"}
+{"event": "at", "step": "编译", "launch": "fbd3b7d9db7c6314", "kernel": "_draft_topk1_partial_argmax_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "fbd3b7d9db7c6314", "kernel": "_draft_topk1_partial_argmax_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "fbd3b7d9db7c6314", "kernel": "_draft_topk1_partial_argmax_kernel"}
+{"event": "at", "step": "编译", "launch": "a6eccf4adacdd311", "kernel": "_draft_topk1_finalize_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "a6eccf4adacdd311", "kernel": "_draft_topk1_finalize_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "a6eccf4adacdd311", "kernel": "_draft_topk1_finalize_kernel"}
+{"event": "at", "step": "编译", "launch": "ed56e9ade3728ae7", "kernel": "_draft_topk1_partial_argmax_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "ed56e9ade3728ae7", "kernel": "_draft_topk1_partial_argmax_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "ed56e9ade3728ae7", "kernel": "_draft_topk1_partial_argmax_kernel"}
+{"event": "at", "step": "编译", "launch": "207484a88da9fa33", "kernel": "_draft_topk1_partial_argmax_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "207484a88da9fa33", "kernel": "_draft_topk1_partial_argmax_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "207484a88da9fa33", "kernel": "_draft_topk1_partial_argmax_kernel"}
+{"event": "at", "step": "编译", "launch": "a18403b062081cdf", "kernel": "_draft_topk1_finalize_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "a18403b062081cdf", "kernel": "_draft_topk1_finalize_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "a18403b062081cdf", "kernel": "_draft_topk1_finalize_kernel"}
+{"event": "at", "step": "编译", "launch": "55fea1f9eb438a01", "kernel": "_draft_topk1_finalize_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "55fea1f9eb438a01", "kernel": "_draft_topk1_finalize_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "55fea1f9eb438a01", "kernel": "_draft_topk1_finalize_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_spec_topk1.py", "test": "TestSpecTopk1Triton::test_draft_topk1_postprocess_matches_argmax_and_position_add", "outcome": "跑完", "why": null, "calls": 8, "new": 6, "launches": ["fbd3b7d9db7c6314", "a6eccf4adacdd311", "ed56e9ade3728ae7", "207484a88da9fa33", "a18403b062081cdf", "633c2fdacd319261", "55fea1f9eb438a01"], "tried": [], "sec": 0.4}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_spec_topk1.py", "test": "TestSpecTopk1Triton::test_empty_batch"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_spec_topk1.py", "test": "TestSpecTopk1Triton::test_empty_batch", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_spec_topk1.py", "test": "TestSpecTopk1Triton::test_row_strided_logits_view_matches_argmax"}
+{"event": "at", "step": "编译", "launch": "dfe6e1c38ef2fc97", "kernel": "_draft_topk1_partial_argmax_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "dfe6e1c38ef2fc97", "kernel": "_draft_topk1_partial_argmax_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "dfe6e1c38ef2fc97", "kernel": "_draft_topk1_partial_argmax_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_spec_topk1.py", "test": "TestSpecTopk1Triton::test_row_strided_logits_view_matches_argmax", "outcome": "跑完", "why": null, "calls": 2, "new": 1, "launches": ["dfe6e1c38ef2fc97", "a18403b062081cdf"], "tried": [], "sec": 0.1}
+{"event": "file", "file": "test/registered/kernels/ops/speculative/test_spec_topk1.py", "sec": 8.6, "rss_mb": 1335}

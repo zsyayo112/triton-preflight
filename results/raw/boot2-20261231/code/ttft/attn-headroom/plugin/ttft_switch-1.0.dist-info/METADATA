@@ -1,0 +1,5 @@
+Metadata-Version: 2.1
+Name: ttft-switch
+Version: 1.0
+Summary: 在同一个 SGLang 服务进程里切换预填充注意力内核，测首字延迟用
+License: Apache-2.0

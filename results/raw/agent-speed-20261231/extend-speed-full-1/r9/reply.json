@@ -1,0 +1,32 @@
+{
+ "text": "GQA 拆分/归约内核的 `BLOCK_R = BLOCK_M * G` 在 G 不是 2 的幂时（如 G=3、6）不是 2 的幂，`tl.arange` 直接编译失败——这就是上一轮 6 格里挂 2 格的原因。现在把 `BLOCK_R` 改成启动代码传入的向上取整 2 的幂，内核里新增 `R_ACT` 掩掉补出来的行，并保证 `R_ACT ≥ 16`（`tl.dot` 的 M 下限）、`≤ 128`（防寄存器溢出），超出的形状退回原内核。下一轮请带体检（各配置的共享内存/寄存器溢出）和 90 用例结果。\n\n<<<<<<< SEARCH\n    BLOCK_M: tl.constexpr,\n    BLOCK_N: tl.constexpr,\n    G: tl.constexpr,\n    SPLITS1: tl.constexpr,\n):\n    \"\"\"GQA 合并版拆分内核：一行 = (新 token, 共享同一 KV 头的查询头)。\n\n    历史 KV 只被 m_tiles x kv_head_num 个程序各读一遍，而不是每个查询头一遍。\n    \"\"\"\n    BLOCK_R: tl.constexpr = BLOCK_M * G\n    cur_seq = tl.program_id(0)\n=======\n    BLOCK_M: tl.constexpr,\n    BLOCK_N: tl.constexpr,\n    BLOCK_R: tl.constexpr,\n    G: tl.constexpr,\n    SPLITS1: tl.constexpr,\n    R_ACT: tl.constexpr,\n):\n    \"\"\"GQA 合并版拆分内核：一行 = (新 token, 共享同一 KV 头的查询头)。\n\n    历史 KV 只被 m_tiles x kv_head_num 个程序各读一遍，而不是每个查询头一遍。\n    \"\"\"\n    cur_seq = tl.program_id(0)\n>>>>>>> REPLACE\n\n<<<<<<< SEARCH\n    cur_seq_kv_start_idx = tl.load(kv_indptr + cur_seq)\n    cur_seq_len_prefix = tl.load(kv_indptr + cur_seq + 1) - cur_seq_kv_start_idx\n\n    if cur_block_m * BLOCK_M >= cur_seq_len_extend:\n        return\n\n    offs_r = tl.arange(0, BLOCK_R)\n    m_idx = offs_r % BLOCK_M\n    g_idx = offs_r // BLOCK_M\n    tok = cur_block_m * BLOCK_M + m_idx\n    head = cur_kv_head * G + g_idx\n    mask_m = tok < cur_seq_len_extend\n=======\n    cur_seq_kv_start_idx = tl.load(kv_indptr + cur_seq)\n    cur_seq_len_prefix = tl.load(kv_indptr + cur_seq + 1) - cur_seq_kv_start_idx\n\n    if cur_block_m * BLOCK_M >= cur_seq_len_extend:\n        return\n\n    offs_r = tl.arange(0, BLOCK_R)\n    m_idx = offs_r % BLOCK_M\n    g_idx = offs_r // BLOCK_M\n    tok = cur_block_m * BLOCK_M + m_idx\n    head = cur_kv_head * G + g_idx\n    mask_m = (offs_r < R_ACT) & (tok < cur_seq_len_extend)\n>>>>>>> REPLACE\n\n<<<<<<< SEARCH\n    Lv: tl.constexpr,\n    BLOCK_DV: tl.constexpr,\n    BLOCK_M: tl.constexpr,\n    G: tl.constexpr,\n    SPLITS1: tl.constexpr,\n):\n    BLOCK_R: tl.constexpr = BLOCK_M * G\n    cur_seq = tl.program_id(0)\n=======\n    Lv: tl.constexpr,\n    BLOCK_DV: tl.constexpr,\n    BLOCK_M: tl.constexpr,\n    BLOCK_R: tl.constexpr,\n    G: tl.constexpr,\n    SPLITS1: tl.constexpr,\n    R_ACT: tl.constexpr,\n):\n    cur_seq = tl.program_id(0)\n>>>>>>> REPLACE\n\n<<<<<<< SEARCH\n    tok = cur_block_m * BLOCK_M + m_idx\n    head = cur_kv_head * G + g_idx\n    mask_m = tok < cur_seq_len_extend\n    offs_dv = tl.arange(0, BLOCK_DV)\n=======\n    tok = cur_block_m * BLOCK_M + m_idx\n    head = cur_kv_head * G + g_idx\n    mask_m = (offs_r < R_ACT) & (tok < cur_seq_len_extend)\n    offs_dv = tl.arange(0, BLOCK_DV)\n>>>>>>> REPLACE\n\n<<<<<<< SEARCH\n    G = head_num // kv_head_num\n    BLOCK_N = 64\n    BLOCK_M = min(64, triton.next_power_of_2(max_len_extend))\n    if BLOCK_M * G > 128:\n        BLOCK_M = max(16, 128 // G)\n        if BLOCK_M * G > 256:\n            return None\n=======\n    G = head_num // kv_head_num\n    BLOCK_N = 64\n    BLOCK_M = min(64, triton.next_power_of_2(max_len_extend))\n    if BLOCK_M * G > 128:\n        BLOCK_M = max(1, 128 // G)\n    r_act = BLOCK_M * G\n    if r_act < 16:\n        BLOCK_M = max(BLOCK_M, triton.next_power_of_2((16 + G - 1) // G))\n        r_act = BLOCK_M * G\n    if r_act > 128:\n        return None\n>>>>>>> REPLACE\n\n<<<<<<< SEARCH\n    return BLOCK_DMODEL, BLOCK_DV, BLOCK_M, BLOCK_N, splits, G\n=======\n    return BLOCK_DMODEL, BLOCK_DV, BLOCK_M, BLOCK_N, splits, G, triton.next_power_of_2(r_act)\n>>>>>>> REPLACE\n\n<<<<<<< SEARCH\n        BLOCK_DMODEL, BLOCK_DV, BLOCK_M, BLOCK_N, num_splits, G = split_cfg\n        SPLITS1 = num_splits + 1\n        BLOCK_R = BLOCK_M * G\n=======\n        BLOCK_DMODEL, BLOCK_DV, BLOCK_M, BLOCK_N, num_splits, G, BLOCK_R = split_cfg\n        SPLITS1 = num_splits + 1\n>>>>>>> REPLACE\n\n<<<<<<< SEARCH\n            BLOCK_M=BLOCK_M,\n            BLOCK_N=BLOCK_N,\n            G=G,\n            SPLITS1=SPLITS1,\n            num_warps=8 if BLOCK_R >= 128 else 4,\n=======\n            BLOCK_M=BLOCK_M,\n            BLOCK_N=BLOCK_N,\n            BLOCK_R=BLOCK_R,\n            G=G,\n            SPLITS1=SPLITS1,\n            R_ACT=BLOCK_M * G,\n            num_warps=8 if BLOCK_R >= 128 else 4,\n>>>>>>> REPLACE\n\n<<<<<<< SEARCH\n            BLOCK_M=BLOCK_M,\n            G=G,\n            SPLITS1=SPLITS1,\n            num_warps=4,\n=======\n            BLOCK_M=BLOCK_M,\n            BLOCK_R=BLOCK_R,\n            G=G,\n            SPLITS1=SPLITS1,\n            R_ACT=BLOCK_M * G,\n            num_warps=4,\n>>>>>>> REPLACE",
+ "usage": {
+  "completion_tokens": 10955,
+  "prompt_tokens": 12148,
+  "total_tokens": 23103,
+  "prompt_tokens_details": {
+   "cached_tokens": 46
+  }
+ },
+ "finish": "stop",
+ "model": "Qwen4-35B-A3B-UD-Q6_K",
+ "sec": 217.1,
+ "broken": 0,
+ "system": "你是写显卡算子的工程师，在改 SGLang 的 Triton 代码。只交改动，解释最多三句话。",
+ "seed": 130305680,
+ "max_tokens": 24000,
+ "think": 27623,
+ "capped": false,
+ "sent": 38690,
+ "bytes": 72114,
+ "ask": {
+  "model": "Qwen4-35B-A3B-UD-Q6_K",
+  "temperature": 1.0,
+  "top_p": 0.95,
+  "reasoning_effort": "high",
+  "top_k": 20,
+  "min_p": 0,
+  "reasoning_budget_tokens": 16000,
+  "reasoning_budget_message": "\n\nConsidering the limited time by the user, I have to give the solution based on the thinking directly now."
+ }
+}

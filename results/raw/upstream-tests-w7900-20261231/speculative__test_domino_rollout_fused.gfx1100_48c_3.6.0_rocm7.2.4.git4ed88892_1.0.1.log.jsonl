@@ -1,0 +1,3 @@
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_domino_rollout_fused.py", "test": "(导入)"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_domino_rollout_fused.py", "test": "(导入)", "outcome": "中断", "why": "E   ModuleNotFoundError: No module named 'aiter.ops.triton.gemm'", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "file", "file": "test/registered/kernels/ops/speculative/test_domino_rollout_fused.py", "sec": 7.2, "rss_mb": 1095}

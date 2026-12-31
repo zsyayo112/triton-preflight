@@ -1,0 +1,11 @@
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_dspark_fused_kv_write.py", "test": "TestFusedKvNormRopeWrite::test_full_rope_interleaved"}
+{"event": "at", "step": "编译", "launch": "2b60aa7cc467a0e9", "kernel": "_fused_kv_norm_rope_write_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "2b60aa7cc467a0e9", "kernel": "_fused_kv_norm_rope_write_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "2b60aa7cc467a0e9", "kernel": "_fused_kv_norm_rope_write_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_dspark_fused_kv_write.py", "test": "TestFusedKvNormRopeWrite::test_full_rope_interleaved", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["2b60aa7cc467a0e9"], "tried": [], "sec": 3.0}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_dspark_fused_kv_write.py", "test": "TestFusedKvNormRopeWrite::test_partial_rope_gemma_norm"}
+{"event": "at", "step": "编译", "launch": "198cec737feffb5e", "kernel": "_fused_kv_norm_rope_write_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "198cec737feffb5e", "kernel": "_fused_kv_norm_rope_write_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "198cec737feffb5e", "kernel": "_fused_kv_norm_rope_write_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_dspark_fused_kv_write.py", "test": "TestFusedKvNormRopeWrite::test_partial_rope_gemma_norm", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["198cec737feffb5e"], "tried": [], "sec": 0.6}
+{"event": "file", "file": "test/registered/kernels/ops/speculative/test_dspark_fused_kv_write.py", "sec": 9.7, "rss_mb": 1552}

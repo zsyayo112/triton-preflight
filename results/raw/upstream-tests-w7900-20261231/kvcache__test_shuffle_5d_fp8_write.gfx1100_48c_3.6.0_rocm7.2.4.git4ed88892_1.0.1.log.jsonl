@@ -1,0 +1,22 @@
+{"event": "begin", "file": "test/registered/kernels/ops/kvcache/test_shuffle_5d_fp8_write.py", "test": "TestShuffle5dFp8Write::test_a_cache_of_the_source_dtype_is_written_as_given"}
+{"event": "at", "step": "编译", "launch": "b78098bdac2b61fc", "kernel": "reshape_and_cache_shuffle_5d"}
+{"event": "at", "step": "装进驱动", "launch": "b78098bdac2b61fc", "kernel": "reshape_and_cache_shuffle_5d"}
+{"event": "at", "step": "跑完返回", "launch": "b78098bdac2b61fc", "kernel": "reshape_and_cache_shuffle_5d"}
+{"event": "at", "step": "编译", "launch": "9999ab5a94c63fa1", "kernel": "gather_shuffle_5d_to_linear"}
+{"event": "at", "step": "装进驱动", "launch": "9999ab5a94c63fa1", "kernel": "gather_shuffle_5d_to_linear"}
+{"event": "at", "step": "跑完返回", "launch": "9999ab5a94c63fa1", "kernel": "gather_shuffle_5d_to_linear"}
+{"event": "test", "file": "test/registered/kernels/ops/kvcache/test_shuffle_5d_fp8_write.py", "test": "TestShuffle5dFp8Write::test_a_cache_of_the_source_dtype_is_written_as_given", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["b78098bdac2b61fc", "9999ab5a94c63fa1"], "tried": [], "sec": 2.3}
+{"event": "begin", "file": "test/registered/kernels/ops/kvcache/test_shuffle_5d_fp8_write.py", "test": "TestShuffle5dFp8Write::test_each_way_of_giving_the_scales_writes_the_fp32_divided_values"}
+{"event": "at", "step": "编译", "launch": "3c607de16f25fcbc", "kernel": "reshape_and_cache_shuffle_5d"}
+{"event": "at", "step": "装进驱动", "launch": "3c607de16f25fcbc", "kernel": "reshape_and_cache_shuffle_5d"}
+{"event": "at", "step": "跑完返回", "launch": "3c607de16f25fcbc", "kernel": "reshape_and_cache_shuffle_5d"}
+{"event": "at", "step": "编译", "launch": "b533198407cafafc", "kernel": "gather_shuffle_5d_to_linear"}
+{"event": "at", "step": "装进驱动", "launch": "b533198407cafafc", "kernel": "gather_shuffle_5d_to_linear"}
+{"event": "at", "step": "跑完返回", "launch": "b533198407cafafc", "kernel": "gather_shuffle_5d_to_linear"}
+{"event": "at", "step": "编译", "launch": "90508a3c3253cfaa", "kernel": "reshape_and_cache_shuffle_5d"}
+{"event": "at", "step": "装进驱动", "launch": "90508a3c3253cfaa", "kernel": "reshape_and_cache_shuffle_5d"}
+{"event": "at", "step": "跑完返回", "launch": "90508a3c3253cfaa", "kernel": "reshape_and_cache_shuffle_5d"}
+{"event": "test", "file": "test/registered/kernels/ops/kvcache/test_shuffle_5d_fp8_write.py", "test": "TestShuffle5dFp8Write::test_each_way_of_giving_the_scales_writes_the_fp32_divided_values", "outcome": "跑完", "why": null, "calls": 6, "new": 3, "launches": ["3c607de16f25fcbc", "b533198407cafafc", "90508a3c3253cfaa"], "tried": [], "sec": 1.0}
+{"event": "begin", "file": "test/registered/kernels/ops/kvcache/test_shuffle_5d_fp8_write.py", "test": "TestShuffle5dFp8Write::test_values_past_the_fp8_range_saturate"}
+{"event": "test", "file": "test/registered/kernels/ops/kvcache/test_shuffle_5d_fp8_write.py", "test": "TestShuffle5dFp8Write::test_values_past_the_fp8_range_saturate", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["3c607de16f25fcbc", "b533198407cafafc"], "tried": [], "sec": 0.0}
+{"event": "file", "file": "test/registered/kernels/ops/kvcache/test_shuffle_5d_fp8_write.py", "sec": 4.3, "rss_mb": 1295}

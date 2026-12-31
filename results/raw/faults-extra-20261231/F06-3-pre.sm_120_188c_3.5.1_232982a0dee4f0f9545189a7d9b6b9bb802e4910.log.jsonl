@@ -1,0 +1,3 @@
+{"event": "begin", "file": "faults/cases/F06_3.py", "test": "test_qwen3_next"}
+{"event": "test", "file": "faults/cases/F06_3.py", "test": "test_qwen3_next", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["5d45b5980220c6e1", "9fc18465b36c61a8"], "tried": [], "sec": 0.1}
+{"event": "file", "file": "faults/cases/F06_3.py", "sec": 2.7, "rss_mb": 790}

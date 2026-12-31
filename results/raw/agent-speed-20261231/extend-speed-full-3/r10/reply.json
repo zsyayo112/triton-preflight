@@ -1,0 +1,32 @@
+{
+ "text": "分段内核里 `acc/deno/e_max` 还是按 `[BLOCK_M]` 开的，折叠后行数是 `GROUP*BLOCK_M`，所以广播报错；另外 `tl.arange(0, GROUP*BLOCK_M)` 要求 2 的幂，group 非 2 的幂（24 头/4 KV 头 → group 6）就炸。修了这两处：行数统一成 `GROUP*BLOCK_M`，配置函数里 group 不是 2 的幂就退回原内核。\n\n<<<<<<< SEARCH\n    if max_len_extend <= 0 or group <= 0 or kv_head_num <= 0:\n        return None\n    target_rows = 64 if max_len_extend <= 16 else 128\n    bm = max(16, min(64, target_rows // group))\n    bm = min(bm, triton.next_power_of_2(max_len_extend))\n    rows = bm * group\n    if rows > 128 or rows < 16:\n        return None\n=======\n    if max_len_extend <= 0 or group <= 0 or kv_head_num <= 0:\n        return None\n    # tl.arange(0, GROUP*BLOCK_M) 必须是 2 的幂，group 非 2 的幂就退回原内核\n    if group & (group - 1):\n        return None\n    target_rows = 64 if max_len_extend <= 16 else 128\n    bm = max(16, min(64, target_rows // group))\n    bm = min(bm, triton.next_power_of_2(max_len_extend))\n    rows = bm * group\n    if rows > 128 or rows < 16 or rows & (rows - 1):\n        return None\n>>>>>>> REPLACE\n\n<<<<<<< SEARCH\n    acc = tl.zeros([BLOCK_M, BLOCK_DV], dtype=tl.float32)\n    deno = tl.zeros([BLOCK_M], dtype=tl.float32)\n    e_max = tl.zeros([BLOCK_M], dtype=tl.float32) - float(\"inf\")\n\n    offs_n = tl.arange(0, BLOCK_N)\n=======\n    ROWS: tl.constexpr = GROUP * BLOCK_M\n    acc = tl.zeros([ROWS, BLOCK_DV], dtype=tl.float32)\n    deno = tl.zeros([ROWS], dtype=tl.float32)\n    e_max = tl.zeros([ROWS], dtype=tl.float32) - float(\"inf\")\n\n    offs_n = tl.arange(0, BLOCK_N)\n>>>>>>> REPLACE",
+ "usage": {
+  "completion_tokens": 7172,
+  "prompt_tokens": 10360,
+  "total_tokens": 17532,
+  "prompt_tokens_details": {
+   "cached_tokens": 46
+  }
+ },
+ "finish": "stop",
+ "model": "Qwen4-35B-A3B-UD-Q6_K",
+ "sec": 144.8,
+ "broken": 0,
+ "system": "你是写显卡算子的工程师，在改 SGLang 的 Triton 代码。只交改动，解释最多三句话。",
+ "seed": 229116233,
+ "max_tokens": 24000,
+ "think": 17928,
+ "capped": false,
+ "sent": 33115,
+ "bytes": 52950,
+ "ask": {
+  "model": "Qwen4-35B-A3B-UD-Q6_K",
+  "temperature": 1.0,
+  "top_p": 0.95,
+  "reasoning_effort": "high",
+  "top_k": 20,
+  "min_p": 0,
+  "reasoning_budget_tokens": 16000,
+  "reasoning_budget_message": "\n\nConsidering the limited time by the user, I have to give the solution based on the thinking directly now."
+ }
+}

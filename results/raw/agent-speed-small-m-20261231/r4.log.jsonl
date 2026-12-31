@@ -1,0 +1,9 @@
+{"event": "begin", "file": "results/raw/agent-speed-small-m-20261231/test_r4.py", "test": "test_r4[1-as-is]"}
+{"event": "test", "file": "results/raw/agent-speed-small-m-20261231/test_r4.py", "test": "test_r4[1-as-is]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["97078342d2b3c3c4", "17927f5c87e0466f"], "tried": [], "sec": 1.6}
+{"event": "begin", "file": "results/raw/agent-speed-small-m-20261231/test_r4.py", "test": "test_r4[1-no-hint]"}
+{"event": "test", "file": "results/raw/agent-speed-small-m-20261231/test_r4.py", "test": "test_r4[1-no-hint]", "outcome": "跑完", "why": null, "calls": 2, "new": 1, "launches": ["696c67054d7c7162", "17927f5c87e0466f"], "tried": [], "sec": 0.9}
+{"event": "begin", "file": "results/raw/agent-speed-small-m-20261231/test_r4.py", "test": "test_r4[2-as-is]"}
+{"event": "test", "file": "results/raw/agent-speed-small-m-20261231/test_r4.py", "test": "test_r4[2-as-is]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["90d31d6e9018519b", "5e3d9485b035cf43"], "tried": [], "sec": 5.0}
+{"event": "begin", "file": "results/raw/agent-speed-small-m-20261231/test_r4.py", "test": "test_r4[2-no-hint]"}
+{"event": "test", "file": "results/raw/agent-speed-small-m-20261231/test_r4.py", "test": "test_r4[2-no-hint]", "outcome": "跑完", "why": null, "calls": 2, "new": 1, "launches": ["58e3733dde35eca0", "5e3d9485b035cf43"], "tried": [], "sec": 0.9}
+{"event": "file", "file": "results/raw/agent-speed-small-m-20261231/test_r4.py", "sec": 16.2, "rss_mb": 786}

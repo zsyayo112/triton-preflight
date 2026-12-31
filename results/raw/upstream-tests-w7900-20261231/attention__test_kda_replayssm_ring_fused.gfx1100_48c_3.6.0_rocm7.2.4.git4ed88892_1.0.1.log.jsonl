@@ -1,0 +1,83 @@
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_kda_replayssm_ring_fused.py", "test": "test_ring_fold_parity[nopad-safe-square]"}
+{"event": "at", "step": "编译", "launch": "bfc74119efd71ea4", "kernel": "fused_sigmoid_gating_delta_rule_update_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "bfc74119efd71ea4", "kernel": "fused_sigmoid_gating_delta_rule_update_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "bfc74119efd71ea4", "kernel": "fused_sigmoid_gating_delta_rule_update_kernel"}
+{"event": "at", "step": "编译", "launch": "5aba70b047505101", "kernel": "kda_replayssm_exact_fold_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "5aba70b047505101", "kernel": "kda_replayssm_exact_fold_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "5aba70b047505101", "kernel": "kda_replayssm_exact_fold_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_kda_replayssm_ring_fused.py", "test": "test_ring_fold_parity[nopad-safe-square]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["bfc74119efd71ea4", "5aba70b047505101"], "tried": [], "sec": 1.6}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_kda_replayssm_ring_fused.py", "test": "test_ring_fold_parity[nopad-safe-k3-tp8]"}
+{"event": "at", "step": "编译", "launch": "2da7901edf2d7f21", "kernel": "fused_sigmoid_gating_delta_rule_update_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "2da7901edf2d7f21", "kernel": "fused_sigmoid_gating_delta_rule_update_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "2da7901edf2d7f21", "kernel": "fused_sigmoid_gating_delta_rule_update_kernel"}
+{"event": "at", "step": "编译", "launch": "1338783f7fee8a8e", "kernel": "kda_replayssm_exact_fold_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "1338783f7fee8a8e", "kernel": "kda_replayssm_exact_fold_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "1338783f7fee8a8e", "kernel": "kda_replayssm_exact_fold_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_kda_replayssm_ring_fused.py", "test": "test_ring_fold_parity[nopad-safe-k3-tp8]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["2da7901edf2d7f21", "1338783f7fee8a8e"], "tried": [], "sec": 0.6}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_kda_replayssm_ring_fused.py", "test": "test_ring_fold_parity[nopad-safe-gqa4]"}
+{"event": "at", "step": "编译", "launch": "b4fe4133ae260727", "kernel": "fused_sigmoid_gating_delta_rule_update_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "b4fe4133ae260727", "kernel": "fused_sigmoid_gating_delta_rule_update_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "b4fe4133ae260727", "kernel": "fused_sigmoid_gating_delta_rule_update_kernel"}
+{"event": "at", "step": "编译", "launch": "1e389fedf22464e8", "kernel": "kda_replayssm_exact_fold_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "1e389fedf22464e8", "kernel": "kda_replayssm_exact_fold_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "1e389fedf22464e8", "kernel": "kda_replayssm_exact_fold_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_kda_replayssm_ring_fused.py", "test": "test_ring_fold_parity[nopad-safe-gqa4]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["b4fe4133ae260727", "1e389fedf22464e8"], "tried": [], "sec": 0.6}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_kda_replayssm_ring_fused.py", "test": "test_ring_fold_parity[nopad-safe-nonpow2]"}
+{"event": "at", "step": "编译", "launch": "f680686d2fc872fb", "kernel": "fused_sigmoid_gating_delta_rule_update_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "f680686d2fc872fb", "kernel": "fused_sigmoid_gating_delta_rule_update_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "f680686d2fc872fb", "kernel": "fused_sigmoid_gating_delta_rule_update_kernel"}
+{"event": "at", "step": "编译", "launch": "59fec2a27f18a1ed", "kernel": "kda_replayssm_exact_fold_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "59fec2a27f18a1ed", "kernel": "kda_replayssm_exact_fold_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "59fec2a27f18a1ed", "kernel": "kda_replayssm_exact_fold_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_kda_replayssm_ring_fused.py", "test": "test_ring_fold_parity[nopad-safe-nonpow2]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["f680686d2fc872fb", "59fec2a27f18a1ed"], "tried": [], "sec": 0.6}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_kda_replayssm_ring_fused.py", "test": "test_ring_fold_parity[nopad-safe-single]"}
+{"event": "at", "step": "编译", "launch": "269786e132c9c0f2", "kernel": "fused_sigmoid_gating_delta_rule_update_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "269786e132c9c0f2", "kernel": "fused_sigmoid_gating_delta_rule_update_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "269786e132c9c0f2", "kernel": "fused_sigmoid_gating_delta_rule_update_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_kda_replayssm_ring_fused.py", "test": "test_ring_fold_parity[nopad-safe-single]", "outcome": "跑完", "why": null, "calls": 2, "new": 1, "launches": ["269786e132c9c0f2", "5aba70b047505101"], "tried": [], "sec": 0.5}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_kda_replayssm_ring_fused.py", "test": "test_ring_fold_parity[nopad-softplus-square]"}
+{"event": "at", "step": "编译", "launch": "2676ebdea667e236", "kernel": "fused_sigmoid_gating_delta_rule_update_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "2676ebdea667e236", "kernel": "fused_sigmoid_gating_delta_rule_update_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "2676ebdea667e236", "kernel": "fused_sigmoid_gating_delta_rule_update_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_kda_replayssm_ring_fused.py", "test": "test_ring_fold_parity[nopad-softplus-square]", "outcome": "跑完", "why": null, "calls": 2, "new": 1, "launches": ["2676ebdea667e236", "5aba70b047505101"], "tried": [], "sec": 0.3}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_kda_replayssm_ring_fused.py", "test": "test_ring_fold_parity[nopad-softplus-k3-tp8]"}
+{"event": "at", "step": "编译", "launch": "cc268518550d3ff6", "kernel": "fused_sigmoid_gating_delta_rule_update_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "cc268518550d3ff6", "kernel": "fused_sigmoid_gating_delta_rule_update_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "cc268518550d3ff6", "kernel": "fused_sigmoid_gating_delta_rule_update_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_kda_replayssm_ring_fused.py", "test": "test_ring_fold_parity[nopad-softplus-k3-tp8]", "outcome": "跑完", "why": null, "calls": 2, "new": 1, "launches": ["cc268518550d3ff6", "1338783f7fee8a8e"], "tried": [], "sec": 0.5}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_kda_replayssm_ring_fused.py", "test": "test_ring_fold_parity[nopad-softplus-gqa4]"}
+{"event": "at", "step": "编译", "launch": "1870c1d50591c061", "kernel": "fused_sigmoid_gating_delta_rule_update_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "1870c1d50591c061", "kernel": "fused_sigmoid_gating_delta_rule_update_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "1870c1d50591c061", "kernel": "fused_sigmoid_gating_delta_rule_update_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_kda_replayssm_ring_fused.py", "test": "test_ring_fold_parity[nopad-softplus-gqa4]", "outcome": "跑完", "why": null, "calls": 2, "new": 1, "launches": ["1870c1d50591c061", "1e389fedf22464e8"], "tried": [], "sec": 0.4}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_kda_replayssm_ring_fused.py", "test": "test_ring_fold_parity[nopad-softplus-nonpow2]"}
+{"event": "at", "step": "编译", "launch": "a2076f42f904b055", "kernel": "fused_sigmoid_gating_delta_rule_update_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "a2076f42f904b055", "kernel": "fused_sigmoid_gating_delta_rule_update_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "a2076f42f904b055", "kernel": "fused_sigmoid_gating_delta_rule_update_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_kda_replayssm_ring_fused.py", "test": "test_ring_fold_parity[nopad-softplus-nonpow2]", "outcome": "跑完", "why": null, "calls": 2, "new": 1, "launches": ["a2076f42f904b055", "59fec2a27f18a1ed"], "tried": [], "sec": 0.4}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_kda_replayssm_ring_fused.py", "test": "test_ring_fold_parity[nopad-softplus-single]"}
+{"event": "at", "step": "编译", "launch": "baaffa77c52ac0a9", "kernel": "fused_sigmoid_gating_delta_rule_update_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "baaffa77c52ac0a9", "kernel": "fused_sigmoid_gating_delta_rule_update_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "baaffa77c52ac0a9", "kernel": "fused_sigmoid_gating_delta_rule_update_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_kda_replayssm_ring_fused.py", "test": "test_ring_fold_parity[nopad-softplus-single]", "outcome": "跑完", "why": null, "calls": 2, "new": 1, "launches": ["baaffa77c52ac0a9", "5aba70b047505101"], "tried": [], "sec": 0.3}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_kda_replayssm_ring_fused.py", "test": "test_ring_fold_parity[pad-safe-square]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_kda_replayssm_ring_fused.py", "test": "test_ring_fold_parity[pad-safe-square]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["bfc74119efd71ea4", "5aba70b047505101"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_kda_replayssm_ring_fused.py", "test": "test_ring_fold_parity[pad-safe-k3-tp8]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_kda_replayssm_ring_fused.py", "test": "test_ring_fold_parity[pad-safe-k3-tp8]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["2da7901edf2d7f21", "1338783f7fee8a8e"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_kda_replayssm_ring_fused.py", "test": "test_ring_fold_parity[pad-safe-gqa4]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_kda_replayssm_ring_fused.py", "test": "test_ring_fold_parity[pad-safe-gqa4]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["b4fe4133ae260727", "1e389fedf22464e8"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_kda_replayssm_ring_fused.py", "test": "test_ring_fold_parity[pad-safe-nonpow2]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_kda_replayssm_ring_fused.py", "test": "test_ring_fold_parity[pad-safe-nonpow2]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["f680686d2fc872fb", "59fec2a27f18a1ed"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_kda_replayssm_ring_fused.py", "test": "test_ring_fold_parity[pad-safe-single]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_kda_replayssm_ring_fused.py", "test": "test_ring_fold_parity[pad-safe-single]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["269786e132c9c0f2", "5aba70b047505101"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_kda_replayssm_ring_fused.py", "test": "test_ring_fold_parity[pad-softplus-square]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_kda_replayssm_ring_fused.py", "test": "test_ring_fold_parity[pad-softplus-square]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["2676ebdea667e236", "5aba70b047505101"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_kda_replayssm_ring_fused.py", "test": "test_ring_fold_parity[pad-softplus-k3-tp8]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_kda_replayssm_ring_fused.py", "test": "test_ring_fold_parity[pad-softplus-k3-tp8]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["cc268518550d3ff6", "1338783f7fee8a8e"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_kda_replayssm_ring_fused.py", "test": "test_ring_fold_parity[pad-softplus-gqa4]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_kda_replayssm_ring_fused.py", "test": "test_ring_fold_parity[pad-softplus-gqa4]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["1870c1d50591c061", "1e389fedf22464e8"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_kda_replayssm_ring_fused.py", "test": "test_ring_fold_parity[pad-softplus-nonpow2]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_kda_replayssm_ring_fused.py", "test": "test_ring_fold_parity[pad-softplus-nonpow2]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["a2076f42f904b055", "59fec2a27f18a1ed"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_kda_replayssm_ring_fused.py", "test": "test_ring_fold_parity[pad-softplus-single]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_kda_replayssm_ring_fused.py", "test": "test_ring_fold_parity[pad-softplus-single]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["baaffa77c52ac0a9", "5aba70b047505101"], "tried": [], "sec": 0.0}
+{"event": "file", "file": "test/registered/kernels/ops/attention/test_kda_replayssm_ring_fused.py", "sec": 8.1, "rss_mb": 1096}

@@ -1,0 +1,940 @@
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_silu_and_mul_fp32_gate_rounds_only_the_final_product"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_silu_and_mul_fp32_gate_rounds_only_the_final_product", "outcome": "跳过", "why": "Skipped: CUDA activation kernel", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape0-dtype0-gelu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape0-dtype0-gelu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 6.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape0-dtype0-gelu_tanh]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape0-dtype0-gelu_tanh]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape0-dtype0-silu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape0-dtype0-silu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape0-dtype1-gelu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape0-dtype1-gelu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 5.8}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape0-dtype1-gelu_tanh]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape0-dtype1-gelu_tanh]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape0-dtype1-silu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape0-dtype1-silu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape0-dtype2-gelu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape0-dtype2-gelu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 5.7}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape0-dtype2-gelu_tanh]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape0-dtype2-gelu_tanh]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape0-dtype2-silu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape0-dtype2-silu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape1-dtype0-gelu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape1-dtype0-gelu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape1-dtype0-gelu_tanh]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape1-dtype0-gelu_tanh]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape1-dtype0-silu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape1-dtype0-silu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape1-dtype1-gelu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape1-dtype1-gelu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape1-dtype1-gelu_tanh]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape1-dtype1-gelu_tanh]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape1-dtype1-silu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape1-dtype1-silu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape1-dtype2-gelu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape1-dtype2-gelu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape1-dtype2-gelu_tanh]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape1-dtype2-gelu_tanh]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape1-dtype2-silu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape1-dtype2-silu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape2-dtype0-gelu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape2-dtype0-gelu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape2-dtype0-gelu_tanh]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape2-dtype0-gelu_tanh]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape2-dtype0-silu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape2-dtype0-silu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape2-dtype1-gelu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape2-dtype1-gelu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape2-dtype1-gelu_tanh]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape2-dtype1-gelu_tanh]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape2-dtype1-silu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape2-dtype1-silu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape2-dtype2-gelu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape2-dtype2-gelu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape2-dtype2-gelu_tanh]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape2-dtype2-gelu_tanh]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape2-dtype2-silu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape2-dtype2-silu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape3-dtype0-gelu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape3-dtype0-gelu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape3-dtype0-gelu_tanh]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape3-dtype0-gelu_tanh]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape3-dtype0-silu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape3-dtype0-silu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape3-dtype1-gelu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape3-dtype1-gelu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape3-dtype1-gelu_tanh]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape3-dtype1-gelu_tanh]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape3-dtype1-silu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape3-dtype1-silu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape3-dtype2-gelu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape3-dtype2-gelu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape3-dtype2-gelu_tanh]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape3-dtype2-gelu_tanh]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape3-dtype2-silu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape3-dtype2-silu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape4-dtype0-gelu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape4-dtype0-gelu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape4-dtype0-gelu_tanh]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape4-dtype0-gelu_tanh]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape4-dtype0-silu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape4-dtype0-silu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape4-dtype1-gelu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape4-dtype1-gelu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape4-dtype1-gelu_tanh]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape4-dtype1-gelu_tanh]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape4-dtype1-silu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape4-dtype1-silu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape4-dtype2-gelu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape4-dtype2-gelu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape4-dtype2-gelu_tanh]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape4-dtype2-gelu_tanh]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape4-dtype2-silu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape4-dtype2-silu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape5-dtype0-gelu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape5-dtype0-gelu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape5-dtype0-gelu_tanh]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape5-dtype0-gelu_tanh]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape5-dtype0-silu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape5-dtype0-silu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape5-dtype1-gelu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape5-dtype1-gelu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape5-dtype1-gelu_tanh]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape5-dtype1-gelu_tanh]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape5-dtype1-silu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape5-dtype1-silu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape5-dtype2-gelu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape5-dtype2-gelu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape5-dtype2-gelu_tanh]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape5-dtype2-gelu_tanh]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape5-dtype2-silu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape5-dtype2-silu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape6-dtype0-gelu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape6-dtype0-gelu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape6-dtype0-gelu_tanh]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape6-dtype0-gelu_tanh]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape6-dtype0-silu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape6-dtype0-silu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape6-dtype1-gelu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape6-dtype1-gelu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape6-dtype1-gelu_tanh]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape6-dtype1-gelu_tanh]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape6-dtype1-silu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape6-dtype1-silu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape6-dtype2-gelu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape6-dtype2-gelu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape6-dtype2-gelu_tanh]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape6-dtype2-gelu_tanh]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape6-dtype2-silu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape6-dtype2-silu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape7-dtype0-gelu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape7-dtype0-gelu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape7-dtype0-gelu_tanh]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape7-dtype0-gelu_tanh]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape7-dtype0-silu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape7-dtype0-silu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape7-dtype1-gelu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape7-dtype1-gelu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape7-dtype1-gelu_tanh]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape7-dtype1-gelu_tanh]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape7-dtype1-silu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape7-dtype1-silu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape7-dtype2-gelu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape7-dtype2-gelu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape7-dtype2-gelu_tanh]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape7-dtype2-gelu_tanh]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape7-dtype2-silu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape7-dtype2-silu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape8-dtype0-gelu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape8-dtype0-gelu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape8-dtype0-gelu_tanh]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape8-dtype0-gelu_tanh]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape8-dtype0-silu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape8-dtype0-silu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape8-dtype1-gelu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape8-dtype1-gelu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape8-dtype1-gelu_tanh]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape8-dtype1-gelu_tanh]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape8-dtype1-silu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape8-dtype1-silu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape8-dtype2-gelu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape8-dtype2-gelu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape8-dtype2-gelu_tanh]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape8-dtype2-gelu_tanh]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape8-dtype2-silu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape8-dtype2-silu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape9-dtype0-gelu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape9-dtype0-gelu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape9-dtype0-gelu_tanh]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape9-dtype0-gelu_tanh]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape9-dtype0-silu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape9-dtype0-silu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape9-dtype1-gelu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape9-dtype1-gelu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape9-dtype1-gelu_tanh]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape9-dtype1-gelu_tanh]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape9-dtype1-silu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape9-dtype1-silu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape9-dtype2-gelu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape9-dtype2-gelu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape9-dtype2-gelu_tanh]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape9-dtype2-gelu_tanh]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape9-dtype2-silu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape9-dtype2-silu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape10-dtype0-gelu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape10-dtype0-gelu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape10-dtype0-gelu_tanh]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape10-dtype0-gelu_tanh]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape10-dtype0-silu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape10-dtype0-silu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape10-dtype1-gelu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape10-dtype1-gelu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape10-dtype1-gelu_tanh]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape10-dtype1-gelu_tanh]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape10-dtype1-silu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape10-dtype1-silu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape10-dtype2-gelu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape10-dtype2-gelu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape10-dtype2-gelu_tanh]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape10-dtype2-gelu_tanh]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape10-dtype2-silu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape10-dtype2-silu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape11-dtype0-gelu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape11-dtype0-gelu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape11-dtype0-gelu_tanh]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape11-dtype0-gelu_tanh]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape11-dtype0-silu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape11-dtype0-silu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape11-dtype1-gelu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape11-dtype1-gelu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape11-dtype1-gelu_tanh]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape11-dtype1-gelu_tanh]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape11-dtype1-silu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape11-dtype1-silu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape11-dtype2-gelu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape11-dtype2-gelu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape11-dtype2-gelu_tanh]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape11-dtype2-gelu_tanh]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape11-dtype2-silu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape11-dtype2-silu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape12-dtype0-gelu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape12-dtype0-gelu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape12-dtype0-gelu_tanh]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape12-dtype0-gelu_tanh]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape12-dtype0-silu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape12-dtype0-silu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape12-dtype1-gelu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape12-dtype1-gelu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape12-dtype1-gelu_tanh]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape12-dtype1-gelu_tanh]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape12-dtype1-silu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape12-dtype1-silu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape12-dtype2-gelu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape12-dtype2-gelu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape12-dtype2-gelu_tanh]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape12-dtype2-gelu_tanh]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape12-dtype2-silu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape12-dtype2-silu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape13-dtype0-gelu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape13-dtype0-gelu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape13-dtype0-gelu_tanh]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape13-dtype0-gelu_tanh]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape13-dtype0-silu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape13-dtype0-silu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape13-dtype1-gelu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape13-dtype1-gelu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape13-dtype1-gelu_tanh]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape13-dtype1-gelu_tanh]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape13-dtype1-silu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape13-dtype1-silu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape13-dtype2-gelu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape13-dtype2-gelu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape13-dtype2-gelu_tanh]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape13-dtype2-gelu_tanh]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape13-dtype2-silu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape13-dtype2-silu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape14-dtype0-gelu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape14-dtype0-gelu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape14-dtype0-gelu_tanh]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape14-dtype0-gelu_tanh]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape14-dtype0-silu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape14-dtype0-silu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape14-dtype1-gelu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape14-dtype1-gelu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape14-dtype1-gelu_tanh]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape14-dtype1-gelu_tanh]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape14-dtype1-silu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape14-dtype1-silu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape14-dtype2-gelu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape14-dtype2-gelu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape14-dtype2-gelu_tanh]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape14-dtype2-gelu_tanh]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape14-dtype2-silu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape14-dtype2-silu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape15-dtype0-gelu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape15-dtype0-gelu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape15-dtype0-gelu_tanh]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape15-dtype0-gelu_tanh]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape15-dtype0-silu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape15-dtype0-silu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape15-dtype1-gelu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape15-dtype1-gelu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape15-dtype1-gelu_tanh]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape15-dtype1-gelu_tanh]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape15-dtype1-silu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape15-dtype1-silu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape15-dtype2-gelu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape15-dtype2-gelu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape15-dtype2-gelu_tanh]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape15-dtype2-gelu_tanh]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape15-dtype2-silu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape15-dtype2-silu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape16-dtype0-gelu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape16-dtype0-gelu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape16-dtype0-gelu_tanh]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape16-dtype0-gelu_tanh]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape16-dtype0-silu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape16-dtype0-silu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape16-dtype1-gelu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape16-dtype1-gelu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape16-dtype1-gelu_tanh]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape16-dtype1-gelu_tanh]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape16-dtype1-silu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape16-dtype1-silu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape16-dtype2-gelu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape16-dtype2-gelu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape16-dtype2-gelu_tanh]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape16-dtype2-gelu_tanh]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape16-dtype2-silu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_correctness[shape16-dtype2-silu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape0-dtype0-gelu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape0-dtype0-gelu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape0-dtype0-gelu_tanh]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape0-dtype0-gelu_tanh]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape0-dtype0-silu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape0-dtype0-silu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape0-dtype1-gelu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape0-dtype1-gelu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape0-dtype1-gelu_tanh]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape0-dtype1-gelu_tanh]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape0-dtype1-silu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape0-dtype1-silu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape0-dtype2-gelu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape0-dtype2-gelu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape0-dtype2-gelu_tanh]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape0-dtype2-gelu_tanh]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape0-dtype2-silu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape0-dtype2-silu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape1-dtype0-gelu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape1-dtype0-gelu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape1-dtype0-gelu_tanh]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape1-dtype0-gelu_tanh]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape1-dtype0-silu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape1-dtype0-silu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape1-dtype1-gelu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape1-dtype1-gelu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape1-dtype1-gelu_tanh]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape1-dtype1-gelu_tanh]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape1-dtype1-silu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape1-dtype1-silu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape1-dtype2-gelu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape1-dtype2-gelu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape1-dtype2-gelu_tanh]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape1-dtype2-gelu_tanh]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape1-dtype2-silu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape1-dtype2-silu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape2-dtype0-gelu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape2-dtype0-gelu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape2-dtype0-gelu_tanh]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape2-dtype0-gelu_tanh]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape2-dtype0-silu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape2-dtype0-silu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape2-dtype1-gelu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape2-dtype1-gelu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape2-dtype1-gelu_tanh]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape2-dtype1-gelu_tanh]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape2-dtype1-silu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape2-dtype1-silu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape2-dtype2-gelu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape2-dtype2-gelu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape2-dtype2-gelu_tanh]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape2-dtype2-gelu_tanh]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape2-dtype2-silu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape2-dtype2-silu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape3-dtype0-gelu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape3-dtype0-gelu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape3-dtype0-gelu_tanh]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape3-dtype0-gelu_tanh]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape3-dtype0-silu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape3-dtype0-silu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape3-dtype1-gelu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape3-dtype1-gelu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape3-dtype1-gelu_tanh]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape3-dtype1-gelu_tanh]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape3-dtype1-silu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape3-dtype1-silu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape3-dtype2-gelu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape3-dtype2-gelu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape3-dtype2-gelu_tanh]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape3-dtype2-gelu_tanh]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape3-dtype2-silu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape3-dtype2-silu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape4-dtype0-gelu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape4-dtype0-gelu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape4-dtype0-gelu_tanh]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape4-dtype0-gelu_tanh]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape4-dtype0-silu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape4-dtype0-silu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape4-dtype1-gelu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape4-dtype1-gelu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape4-dtype1-gelu_tanh]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape4-dtype1-gelu_tanh]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape4-dtype1-silu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape4-dtype1-silu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape4-dtype2-gelu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape4-dtype2-gelu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape4-dtype2-gelu_tanh]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape4-dtype2-gelu_tanh]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape4-dtype2-silu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape4-dtype2-silu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape5-dtype0-gelu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape5-dtype0-gelu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape5-dtype0-gelu_tanh]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape5-dtype0-gelu_tanh]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape5-dtype0-silu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape5-dtype0-silu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape5-dtype1-gelu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape5-dtype1-gelu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape5-dtype1-gelu_tanh]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape5-dtype1-gelu_tanh]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape5-dtype1-silu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape5-dtype1-silu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape5-dtype2-gelu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape5-dtype2-gelu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape5-dtype2-gelu_tanh]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape5-dtype2-gelu_tanh]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape5-dtype2-silu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape5-dtype2-silu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape6-dtype0-gelu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape6-dtype0-gelu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape6-dtype0-gelu_tanh]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape6-dtype0-gelu_tanh]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape6-dtype0-silu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape6-dtype0-silu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape6-dtype1-gelu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape6-dtype1-gelu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape6-dtype1-gelu_tanh]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape6-dtype1-gelu_tanh]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape6-dtype1-silu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape6-dtype1-silu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape6-dtype2-gelu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape6-dtype2-gelu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape6-dtype2-gelu_tanh]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape6-dtype2-gelu_tanh]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape6-dtype2-silu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape6-dtype2-silu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape7-dtype0-gelu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape7-dtype0-gelu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape7-dtype0-gelu_tanh]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape7-dtype0-gelu_tanh]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape7-dtype0-silu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape7-dtype0-silu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape7-dtype1-gelu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape7-dtype1-gelu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape7-dtype1-gelu_tanh]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape7-dtype1-gelu_tanh]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape7-dtype1-silu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape7-dtype1-silu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape7-dtype2-gelu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape7-dtype2-gelu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape7-dtype2-gelu_tanh]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape7-dtype2-gelu_tanh]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape7-dtype2-silu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape7-dtype2-silu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape8-dtype0-gelu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape8-dtype0-gelu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape8-dtype0-gelu_tanh]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape8-dtype0-gelu_tanh]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape8-dtype0-silu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape8-dtype0-silu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape8-dtype1-gelu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape8-dtype1-gelu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape8-dtype1-gelu_tanh]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape8-dtype1-gelu_tanh]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape8-dtype1-silu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape8-dtype1-silu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape8-dtype2-gelu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape8-dtype2-gelu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape8-dtype2-gelu_tanh]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape8-dtype2-gelu_tanh]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape8-dtype2-silu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape8-dtype2-silu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape9-dtype0-gelu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape9-dtype0-gelu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape9-dtype0-gelu_tanh]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape9-dtype0-gelu_tanh]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape9-dtype0-silu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape9-dtype0-silu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape9-dtype1-gelu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape9-dtype1-gelu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape9-dtype1-gelu_tanh]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape9-dtype1-gelu_tanh]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape9-dtype1-silu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape9-dtype1-silu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape9-dtype2-gelu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape9-dtype2-gelu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape9-dtype2-gelu_tanh]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape9-dtype2-gelu_tanh]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape9-dtype2-silu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape9-dtype2-silu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape10-dtype0-gelu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape10-dtype0-gelu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape10-dtype0-gelu_tanh]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape10-dtype0-gelu_tanh]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape10-dtype0-silu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape10-dtype0-silu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape10-dtype1-gelu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape10-dtype1-gelu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape10-dtype1-gelu_tanh]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape10-dtype1-gelu_tanh]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape10-dtype1-silu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape10-dtype1-silu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape10-dtype2-gelu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape10-dtype2-gelu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape10-dtype2-gelu_tanh]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape10-dtype2-gelu_tanh]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape10-dtype2-silu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape10-dtype2-silu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape11-dtype0-gelu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape11-dtype0-gelu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape11-dtype0-gelu_tanh]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape11-dtype0-gelu_tanh]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape11-dtype0-silu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape11-dtype0-silu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape11-dtype1-gelu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape11-dtype1-gelu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape11-dtype1-gelu_tanh]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape11-dtype1-gelu_tanh]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape11-dtype1-silu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape11-dtype1-silu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape11-dtype2-gelu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape11-dtype2-gelu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape11-dtype2-gelu_tanh]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape11-dtype2-gelu_tanh]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape11-dtype2-silu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape11-dtype2-silu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape12-dtype0-gelu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape12-dtype0-gelu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape12-dtype0-gelu_tanh]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape12-dtype0-gelu_tanh]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape12-dtype0-silu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape12-dtype0-silu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape12-dtype1-gelu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape12-dtype1-gelu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape12-dtype1-gelu_tanh]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape12-dtype1-gelu_tanh]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape12-dtype1-silu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape12-dtype1-silu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape12-dtype2-gelu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape12-dtype2-gelu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape12-dtype2-gelu_tanh]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape12-dtype2-gelu_tanh]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape12-dtype2-silu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape12-dtype2-silu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape13-dtype0-gelu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape13-dtype0-gelu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape13-dtype0-gelu_tanh]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape13-dtype0-gelu_tanh]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape13-dtype0-silu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape13-dtype0-silu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape13-dtype1-gelu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape13-dtype1-gelu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape13-dtype1-gelu_tanh]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape13-dtype1-gelu_tanh]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape13-dtype1-silu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape13-dtype1-silu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape13-dtype2-gelu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape13-dtype2-gelu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape13-dtype2-gelu_tanh]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape13-dtype2-gelu_tanh]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape13-dtype2-silu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape13-dtype2-silu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape14-dtype0-gelu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape14-dtype0-gelu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape14-dtype0-gelu_tanh]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape14-dtype0-gelu_tanh]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape14-dtype0-silu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape14-dtype0-silu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape14-dtype1-gelu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape14-dtype1-gelu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape14-dtype1-gelu_tanh]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape14-dtype1-gelu_tanh]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape14-dtype1-silu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape14-dtype1-silu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape14-dtype2-gelu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape14-dtype2-gelu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape14-dtype2-gelu_tanh]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape14-dtype2-gelu_tanh]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape14-dtype2-silu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape14-dtype2-silu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape15-dtype0-gelu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape15-dtype0-gelu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape15-dtype0-gelu_tanh]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape15-dtype0-gelu_tanh]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape15-dtype0-silu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape15-dtype0-silu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape15-dtype1-gelu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape15-dtype1-gelu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape15-dtype1-gelu_tanh]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape15-dtype1-gelu_tanh]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape15-dtype1-silu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape15-dtype1-silu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape15-dtype2-gelu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape15-dtype2-gelu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape15-dtype2-gelu_tanh]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape15-dtype2-gelu_tanh]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape15-dtype2-silu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape15-dtype2-silu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape16-dtype0-gelu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape16-dtype0-gelu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape16-dtype0-gelu_tanh]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape16-dtype0-gelu_tanh]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape16-dtype0-silu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape16-dtype0-silu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape16-dtype1-gelu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape16-dtype1-gelu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape16-dtype1-gelu_tanh]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape16-dtype1-gelu_tanh]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape16-dtype1-silu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape16-dtype1-silu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape16-dtype2-gelu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape16-dtype2-gelu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape16-dtype2-gelu_tanh]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape16-dtype2-gelu_tanh]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape16-dtype2-silu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_out_param[shape16-dtype2-silu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_filter_expert[1-shape0-dtype0-gelu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_filter_expert[1-shape0-dtype0-gelu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.7}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_filter_expert[1-shape0-dtype0-gelu_tanh]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_filter_expert[1-shape0-dtype0-gelu_tanh]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_filter_expert[1-shape0-dtype0-silu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_filter_expert[1-shape0-dtype0-silu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_filter_expert[1-shape0-dtype1-gelu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_filter_expert[1-shape0-dtype1-gelu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_filter_expert[1-shape0-dtype1-gelu_tanh]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_filter_expert[1-shape0-dtype1-gelu_tanh]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_filter_expert[1-shape0-dtype1-silu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_filter_expert[1-shape0-dtype1-silu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_filter_expert[1-shape0-dtype2-gelu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_filter_expert[1-shape0-dtype2-gelu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_filter_expert[1-shape0-dtype2-gelu_tanh]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_filter_expert[1-shape0-dtype2-gelu_tanh]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_filter_expert[1-shape0-dtype2-silu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_filter_expert[1-shape0-dtype2-silu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_filter_expert[1-shape1-dtype0-gelu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_filter_expert[1-shape1-dtype0-gelu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_filter_expert[1-shape1-dtype0-gelu_tanh]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_filter_expert[1-shape1-dtype0-gelu_tanh]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_filter_expert[1-shape1-dtype0-silu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_filter_expert[1-shape1-dtype0-silu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_filter_expert[1-shape1-dtype1-gelu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_filter_expert[1-shape1-dtype1-gelu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_filter_expert[1-shape1-dtype1-gelu_tanh]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_filter_expert[1-shape1-dtype1-gelu_tanh]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_filter_expert[1-shape1-dtype1-silu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_filter_expert[1-shape1-dtype1-silu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_filter_expert[1-shape1-dtype2-gelu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_filter_expert[1-shape1-dtype2-gelu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_filter_expert[1-shape1-dtype2-gelu_tanh]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_filter_expert[1-shape1-dtype2-gelu_tanh]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_filter_expert[1-shape1-dtype2-silu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_filter_expert[1-shape1-dtype2-silu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_filter_expert[1-shape2-dtype0-gelu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_filter_expert[1-shape2-dtype0-gelu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_filter_expert[1-shape2-dtype0-gelu_tanh]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_filter_expert[1-shape2-dtype0-gelu_tanh]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_filter_expert[1-shape2-dtype0-silu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_filter_expert[1-shape2-dtype0-silu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_filter_expert[1-shape2-dtype1-gelu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_filter_expert[1-shape2-dtype1-gelu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_filter_expert[1-shape2-dtype1-gelu_tanh]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_filter_expert[1-shape2-dtype1-gelu_tanh]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_filter_expert[1-shape2-dtype1-silu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_filter_expert[1-shape2-dtype1-silu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_filter_expert[1-shape2-dtype2-gelu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_filter_expert[1-shape2-dtype2-gelu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_filter_expert[1-shape2-dtype2-gelu_tanh]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_filter_expert[1-shape2-dtype2-gelu_tanh]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_filter_expert[1-shape2-dtype2-silu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_filter_expert[1-shape2-dtype2-silu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_filter_expert[16-shape0-dtype0-gelu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_filter_expert[16-shape0-dtype0-gelu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_filter_expert[16-shape0-dtype0-gelu_tanh]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_filter_expert[16-shape0-dtype0-gelu_tanh]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_filter_expert[16-shape0-dtype0-silu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_filter_expert[16-shape0-dtype0-silu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_filter_expert[16-shape0-dtype1-gelu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_filter_expert[16-shape0-dtype1-gelu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_filter_expert[16-shape0-dtype1-gelu_tanh]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_filter_expert[16-shape0-dtype1-gelu_tanh]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_filter_expert[16-shape0-dtype1-silu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_filter_expert[16-shape0-dtype1-silu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_filter_expert[16-shape0-dtype2-gelu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_filter_expert[16-shape0-dtype2-gelu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_filter_expert[16-shape0-dtype2-gelu_tanh]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_filter_expert[16-shape0-dtype2-gelu_tanh]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_filter_expert[16-shape0-dtype2-silu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_filter_expert[16-shape0-dtype2-silu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_filter_expert[16-shape1-dtype0-gelu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_filter_expert[16-shape1-dtype0-gelu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_filter_expert[16-shape1-dtype0-gelu_tanh]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_filter_expert[16-shape1-dtype0-gelu_tanh]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_filter_expert[16-shape1-dtype0-silu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_filter_expert[16-shape1-dtype0-silu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_filter_expert[16-shape1-dtype1-gelu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_filter_expert[16-shape1-dtype1-gelu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_filter_expert[16-shape1-dtype1-gelu_tanh]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_filter_expert[16-shape1-dtype1-gelu_tanh]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_filter_expert[16-shape1-dtype1-silu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_filter_expert[16-shape1-dtype1-silu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_filter_expert[16-shape1-dtype2-gelu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_filter_expert[16-shape1-dtype2-gelu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_filter_expert[16-shape1-dtype2-gelu_tanh]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_filter_expert[16-shape1-dtype2-gelu_tanh]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_filter_expert[16-shape1-dtype2-silu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_filter_expert[16-shape1-dtype2-silu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_filter_expert[16-shape2-dtype0-gelu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_filter_expert[16-shape2-dtype0-gelu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_filter_expert[16-shape2-dtype0-gelu_tanh]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_filter_expert[16-shape2-dtype0-gelu_tanh]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_filter_expert[16-shape2-dtype0-silu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_filter_expert[16-shape2-dtype0-silu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_filter_expert[16-shape2-dtype1-gelu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_filter_expert[16-shape2-dtype1-gelu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_filter_expert[16-shape2-dtype1-gelu_tanh]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_filter_expert[16-shape2-dtype1-gelu_tanh]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_filter_expert[16-shape2-dtype1-silu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_filter_expert[16-shape2-dtype1-silu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_filter_expert[16-shape2-dtype2-gelu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_filter_expert[16-shape2-dtype2-gelu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_filter_expert[16-shape2-dtype2-gelu_tanh]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_filter_expert[16-shape2-dtype2-gelu_tanh]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_filter_expert[16-shape2-dtype2-silu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_filter_expert[16-shape2-dtype2-silu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_filter_expert_all_skipped[gelu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_filter_expert_all_skipped[gelu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_filter_expert_all_skipped[gelu_tanh]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_filter_expert_all_skipped[gelu_tanh]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_filter_expert_all_skipped[silu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_filter_expert_all_skipped[silu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_filter_expert_none_skipped[gelu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_filter_expert_none_skipped[gelu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_filter_expert_none_skipped[gelu_tanh]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_filter_expert_none_skipped[gelu_tanh]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_filter_expert_none_skipped[silu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_filter_expert_none_skipped[silu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_sorted_rows[16-gelu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_sorted_rows[16-gelu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_sorted_rows[16-gelu_tanh]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_sorted_rows[16-gelu_tanh]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_sorted_rows[16-silu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_sorted_rows[16-silu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_sorted_rows[64-gelu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_sorted_rows[64-gelu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_sorted_rows[64-gelu_tanh]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_sorted_rows[64-gelu_tanh]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_sorted_rows[64-silu]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_sorted_rows[64-silu]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_filter_expert_int64_under_torch_compile"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_activation_filter_expert_int64_under_torch_compile", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 2.1}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_correctness[shape0-dtype0]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_correctness[shape0-dtype0]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_correctness[shape0-dtype1]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_correctness[shape0-dtype1]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_correctness[shape0-dtype2]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_correctness[shape0-dtype2]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_correctness[shape1-dtype0]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_correctness[shape1-dtype0]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_correctness[shape1-dtype1]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_correctness[shape1-dtype1]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_correctness[shape1-dtype2]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_correctness[shape1-dtype2]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_correctness[shape2-dtype0]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_correctness[shape2-dtype0]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_correctness[shape2-dtype1]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_correctness[shape2-dtype1]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_correctness[shape2-dtype2]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_correctness[shape2-dtype2]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_correctness[shape3-dtype0]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_correctness[shape3-dtype0]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_correctness[shape3-dtype1]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_correctness[shape3-dtype1]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_correctness[shape3-dtype2]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_correctness[shape3-dtype2]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_correctness[shape4-dtype0]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_correctness[shape4-dtype0]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_correctness[shape4-dtype1]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_correctness[shape4-dtype1]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_correctness[shape4-dtype2]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_correctness[shape4-dtype2]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_correctness[shape5-dtype0]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_correctness[shape5-dtype0]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_correctness[shape5-dtype1]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_correctness[shape5-dtype1]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_correctness[shape5-dtype2]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_correctness[shape5-dtype2]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_correctness[shape6-dtype0]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_correctness[shape6-dtype0]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_correctness[shape6-dtype1]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_correctness[shape6-dtype1]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_correctness[shape6-dtype2]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_correctness[shape6-dtype2]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_correctness[shape7-dtype0]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_correctness[shape7-dtype0]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_correctness[shape7-dtype1]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_correctness[shape7-dtype1]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_correctness[shape7-dtype2]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_correctness[shape7-dtype2]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_correctness[shape8-dtype0]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_correctness[shape8-dtype0]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_correctness[shape8-dtype1]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_correctness[shape8-dtype1]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_correctness[shape8-dtype2]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_correctness[shape8-dtype2]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_correctness[shape9-dtype0]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_correctness[shape9-dtype0]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_correctness[shape9-dtype1]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_correctness[shape9-dtype1]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_correctness[shape9-dtype2]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_correctness[shape9-dtype2]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_correctness[shape10-dtype0]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_correctness[shape10-dtype0]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_correctness[shape10-dtype1]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_correctness[shape10-dtype1]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_correctness[shape10-dtype2]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_correctness[shape10-dtype2]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_correctness[shape11-dtype0]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_correctness[shape11-dtype0]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_correctness[shape11-dtype1]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_correctness[shape11-dtype1]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_correctness[shape11-dtype2]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_correctness[shape11-dtype2]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_correctness[shape12-dtype0]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_correctness[shape12-dtype0]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_correctness[shape12-dtype1]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_correctness[shape12-dtype1]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_correctness[shape12-dtype2]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_correctness[shape12-dtype2]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_correctness[shape13-dtype0]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_correctness[shape13-dtype0]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_correctness[shape13-dtype1]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_correctness[shape13-dtype1]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_correctness[shape13-dtype2]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_correctness[shape13-dtype2]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_out_param[shape0-dtype0]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_out_param[shape0-dtype0]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_out_param[shape0-dtype1]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_out_param[shape0-dtype1]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_out_param[shape0-dtype2]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_out_param[shape0-dtype2]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_out_param[shape1-dtype0]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_out_param[shape1-dtype0]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_out_param[shape1-dtype1]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_out_param[shape1-dtype1]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_out_param[shape1-dtype2]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_out_param[shape1-dtype2]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_out_param[shape2-dtype0]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_out_param[shape2-dtype0]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_out_param[shape2-dtype1]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_out_param[shape2-dtype1]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_out_param[shape2-dtype2]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_out_param[shape2-dtype2]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_out_param[shape3-dtype0]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_out_param[shape3-dtype0]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_out_param[shape3-dtype1]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_out_param[shape3-dtype1]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_out_param[shape3-dtype2]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_out_param[shape3-dtype2]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_out_param[shape4-dtype0]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_out_param[shape4-dtype0]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_out_param[shape4-dtype1]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_out_param[shape4-dtype1]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_out_param[shape4-dtype2]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_out_param[shape4-dtype2]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_out_param[shape5-dtype0]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_out_param[shape5-dtype0]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_out_param[shape5-dtype1]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_out_param[shape5-dtype1]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_out_param[shape5-dtype2]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_out_param[shape5-dtype2]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_out_param[shape6-dtype0]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_out_param[shape6-dtype0]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_out_param[shape6-dtype1]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_out_param[shape6-dtype1]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_out_param[shape6-dtype2]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_out_param[shape6-dtype2]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_out_param[shape7-dtype0]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_out_param[shape7-dtype0]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_out_param[shape7-dtype1]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_out_param[shape7-dtype1]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_out_param[shape7-dtype2]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_out_param[shape7-dtype2]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_out_param[shape8-dtype0]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_out_param[shape8-dtype0]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_out_param[shape8-dtype1]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_out_param[shape8-dtype1]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_out_param[shape8-dtype2]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_out_param[shape8-dtype2]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_out_param[shape9-dtype0]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_out_param[shape9-dtype0]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_out_param[shape9-dtype1]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_out_param[shape9-dtype1]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_out_param[shape9-dtype2]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_out_param[shape9-dtype2]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_out_param[shape10-dtype0]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_out_param[shape10-dtype0]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_out_param[shape10-dtype1]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_out_param[shape10-dtype1]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_out_param[shape10-dtype2]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_out_param[shape10-dtype2]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_out_param[shape11-dtype0]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_out_param[shape11-dtype0]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_out_param[shape11-dtype1]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_out_param[shape11-dtype1]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_out_param[shape11-dtype2]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_out_param[shape11-dtype2]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_out_param[shape12-dtype0]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_out_param[shape12-dtype0]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_out_param[shape12-dtype1]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_out_param[shape12-dtype1]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_out_param[shape12-dtype2]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_out_param[shape12-dtype2]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_out_param[shape13-dtype0]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_out_param[shape13-dtype0]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_out_param[shape13-dtype1]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_out_param[shape13-dtype1]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_out_param[shape13-dtype2]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_out_param[shape13-dtype2]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_negative_inputs_zeroed"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_relu2_negative_inputs_zeroed", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_rounded_silu_clamp_graph[0.0-dtype0]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_rounded_silu_clamp_graph[0.0-dtype0]", "outcome": "跳过", "why": "Skipped: Hopper rounding contract", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_rounded_silu_clamp_graph[0.0-dtype1]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_rounded_silu_clamp_graph[0.0-dtype1]", "outcome": "跳过", "why": "Skipped: Hopper rounding contract", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_rounded_silu_clamp_graph[6.3-dtype0]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_rounded_silu_clamp_graph[6.3-dtype0]", "outcome": "跳过", "why": "Skipped: Hopper rounding contract", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_rounded_silu_clamp_graph[6.3-dtype1]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_rounded_silu_clamp_graph[6.3-dtype1]", "outcome": "跳过", "why": "Skipped: Hopper rounding contract", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_rounded_silu_clamp_graph[10.0-dtype0]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_rounded_silu_clamp_graph[10.0-dtype0]", "outcome": "跳过", "why": "Skipped: Hopper rounding contract", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_rounded_silu_clamp_graph[10.0-dtype1]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_rounded_silu_clamp_graph[10.0-dtype1]", "outcome": "跳过", "why": "Skipped: Hopper rounding contract", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_rounded_silu_table_matches_the_computed_kernel[dtype0]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_rounded_silu_table_matches_the_computed_kernel[dtype0]", "outcome": "跳过", "why": "Skipped: the SiLU table runs on sm_90 and sm_10x only", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_rounded_silu_table_matches_the_computed_kernel[dtype1]"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_rounded_silu_table_matches_the_computed_kernel[dtype1]", "outcome": "跳过", "why": "Skipped: the SiLU table runs on sm_90 and sm_10x only", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_swiglu_oai_split_is_the_marlin_gpt_oss_activation"}
+{"event": "at", "step": "编译", "launch": "b52205b1ccd040fd", "kernel": "_swiglu_oai_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "b52205b1ccd040fd", "kernel": "_swiglu_oai_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "b52205b1ccd040fd", "kernel": "_swiglu_oai_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/activation/test_activation.py", "test": "test_swiglu_oai_split_is_the_marlin_gpt_oss_activation", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["b52205b1ccd040fd"], "tried": [], "sec": 0.2}
+{"event": "file", "file": "test/registered/kernels/ops/activation/test_activation.py", "sec": 24.1, "rss_mb": 1450}

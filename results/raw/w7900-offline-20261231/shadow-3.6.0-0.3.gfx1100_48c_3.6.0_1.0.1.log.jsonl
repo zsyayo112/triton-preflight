@@ -1,0 +1,3 @@
+{"event": "begin", "file": "case:decode:bf16:8", "test": ""}
+{"event": "test", "file": "case:decode:bf16:8", "test": "", "outcome": "跑完", "why": null, "calls": 16, "new": 16, "launches": ["75119fada8d4f148", "26c1ccf2be47b406", "d0573bfca10b4823", "7d274776ad91fa63", "17768d7bc0d9de79", "953a9104cafc5cce", "982b39c41de8b90e", "85d94a078589ff04", "b13b8b822dd76673", "0ae5f670f2bf5942", "dce3be997e76bab2", "5efd60cd4b6ae8d2", "5b31ec075e621834", "329b7c5ea2067b88", "578330d386b7a86b", "c4341afd80b45a99"], "sec": 157.3}
+{"event": "begin", "file": "case:decode:fp32:8", "test": ""}

@@ -1,0 +1,2397 @@
+{
+ "task": "bimm-rdna",
+ "group": "full",
+ "n": 3,
+ "fake": false,
+ "stop": "6 轮用完了",
+ "model": "Qwen4-35B-A3B-UD-Q6_K",
+ "before": [
+  {
+   "gpu": "gfx1151",
+   "triton": "3.6.0",
+   "case": "matmul:bf16:C",
+   "launches": [
+    {
+     "kernel": "matmul_kernel_persistent",
+     "consts": {
+      "BLOCK_SIZE_M": 128,
+      "BLOCK_SIZE_N": 128,
+      "BLOCK_SIZE_K": 64,
+      "GROUP_SIZE_M": 8,
+      "NUM_SMS": 20,
+      "A_LARGE": false,
+      "B_LARGE": false,
+      "C_LARGE": false,
+      "HAS_BIAS": false
+     },
+     "opts": {
+      "num_stages": 3,
+      "num_warps": 8
+     },
+     "shared": 66048,
+     "margin": -512,
+     "verdict": "起不来·内存",
+     "vgpr_spill": 0,
+     "sgpr_spill": 0,
+     "matmul": [
+      "v_wmma_f32_16x16x16_bf16"
+     ],
+     "insts": 4677
+    }
+   ],
+   "shared": 66048,
+   "limit": 65536,
+   "margin": -512,
+   "why": "共享内存要 66048 字节，上限 65536，超出 512",
+   "tried": [
+    [
+     3,
+     66048
+    ]
+   ],
+   "verdict": "起不来·内存"
+  },
+  {
+   "gpu": "gfx1151",
+   "triton": "3.6.0",
+   "case": "matmul:bf16:T",
+   "launches": [
+    {
+     "kernel": "matmul_kernel_persistent",
+     "consts": {
+      "BLOCK_SIZE_M": 128,
+      "BLOCK_SIZE_N": 128,
+      "BLOCK_SIZE_K": 64,
+      "GROUP_SIZE_M": 8,
+      "NUM_SMS": 20,
+      "A_LARGE": false,
+      "B_LARGE": false,
+      "C_LARGE": false,
+      "HAS_BIAS": false
+     },
+     "opts": {
+      "num_stages": 3,
+      "num_warps": 8
+     },
+     "shared": 65536,
+     "margin": 0,
+     "verdict": "压线",
+     "vgpr_spill": 0,
+     "sgpr_spill": 0,
+     "matmul": [
+      "v_wmma_f32_16x16x16_bf16"
+     ],
+     "insts": 4018
+    }
+   ],
+   "shared": 65536,
+   "limit": 65536,
+   "margin": 0,
+   "why": null,
+   "tried": [
+    [
+     3,
+     65536
+    ]
+   ],
+   "verdict": "压线"
+  },
+  {
+   "gpu": "gfx1151",
+   "triton": "3.6.0",
+   "case": "matmul:fp16:C",
+   "launches": [
+    {
+     "kernel": "matmul_kernel_persistent",
+     "consts": {
+      "BLOCK_SIZE_M": 128,
+      "BLOCK_SIZE_N": 256,
+      "BLOCK_SIZE_K": 64,
+      "GROUP_SIZE_M": 8,
+      "NUM_SMS": 20,
+      "A_LARGE": false,
+      "B_LARGE": false,
+      "C_LARGE": false,
+      "HAS_BIAS": false
+     },
+     "opts": {
+      "num_stages": 3,
+      "num_warps": 8
+     },
+     "shared": 99328,
+     "margin": -33792,
+     "verdict": "起不来·内存",
+     "vgpr_spill": 778,
+     "sgpr_spill": 0,
+     "matmul": [
+      "v_wmma_f32_16x16x16_f16"
+     ],
+     "insts": 7926
+    }
+   ],
+   "shared": 99328,
+   "limit": 65536,
+   "margin": -33792,
+   "why": "共享内存要 99328 字节，上限 65536，超出 33792",
+   "tried": [
+    [
+     3,
+     99328
+    ]
+   ],
+   "verdict": "起不来·内存"
+  },
+  {
+   "gpu": "gfx1151",
+   "triton": "3.6.0",
+   "case": "matmul:fp16:T",
+   "launches": [
+    {
+     "kernel": "matmul_kernel_persistent",
+     "consts": {
+      "BLOCK_SIZE_M": 128,
+      "BLOCK_SIZE_N": 256,
+      "BLOCK_SIZE_K": 64,
+      "GROUP_SIZE_M": 8,
+      "NUM_SMS": 20,
+      "A_LARGE": false,
+      "B_LARGE": false,
+      "C_LARGE": false,
+      "HAS_BIAS": false
+     },
+     "opts": {
+      "num_stages": 3,
+      "num_warps": 8
+     },
+     "shared": 98304,
+     "margin": -32768,
+     "verdict": "起不来·内存",
+     "vgpr_spill": 552,
+     "sgpr_spill": 0,
+     "matmul": [
+      "v_wmma_f32_16x16x16_f16"
+     ],
+     "insts": 6648
+    }
+   ],
+   "shared": 98304,
+   "limit": 65536,
+   "margin": -32768,
+   "why": "共享内存要 98304 字节，上限 65536，超出 32768",
+   "tried": [
+    [
+     3,
+     98304
+    ]
+   ],
+   "verdict": "起不来·内存"
+  },
+  {
+   "gpu": "gfx1151",
+   "triton": "3.6.0",
+   "case": "matmul:fp32:C",
+   "launches": [
+    {
+     "kernel": "matmul_kernel_persistent",
+     "consts": {
+      "BLOCK_SIZE_M": 128,
+      "BLOCK_SIZE_N": 128,
+      "BLOCK_SIZE_K": 32,
+      "GROUP_SIZE_M": 8,
+      "NUM_SMS": 20,
+      "A_LARGE": false,
+      "B_LARGE": false,
+      "C_LARGE": false,
+      "HAS_BIAS": false
+     },
+     "opts": {
+      "num_stages": 3,
+      "num_warps": 8
+     },
+     "shared": 81920,
+     "margin": -16384,
+     "verdict": "起不来·内存",
+     "vgpr_spill": 464,
+     "sgpr_spill": 0,
+     "matmul": [],
+     "insts": 9259
+    }
+   ],
+   "shared": 81920,
+   "limit": 65536,
+   "margin": -16384,
+   "why": "共享内存要 81920 字节，上限 65536，超出 16384",
+   "tried": [
+    [
+     3,
+     81920
+    ]
+   ],
+   "verdict": "起不来·内存"
+  },
+  {
+   "gpu": "gfx1151",
+   "triton": "3.6.0",
+   "case": "matmul:fp32:T",
+   "launches": [
+    {
+     "kernel": "matmul_kernel_persistent",
+     "consts": {
+      "BLOCK_SIZE_M": 128,
+      "BLOCK_SIZE_N": 128,
+      "BLOCK_SIZE_K": 32,
+      "GROUP_SIZE_M": 8,
+      "NUM_SMS": 20,
+      "A_LARGE": false,
+      "B_LARGE": false,
+      "C_LARGE": false,
+      "HAS_BIAS": false
+     },
+     "opts": {
+      "num_stages": 3,
+      "num_warps": 8
+     },
+     "shared": 81920,
+     "margin": -16384,
+     "verdict": "起不来·内存",
+     "vgpr_spill": 455,
+     "sgpr_spill": 0,
+     "matmul": [],
+     "insts": 9386
+    }
+   ],
+   "shared": 81920,
+   "limit": 65536,
+   "margin": -16384,
+   "why": "共享内存要 81920 字节，上限 65536，超出 16384",
+   "tried": [
+    [
+     3,
+     81920
+    ]
+   ],
+   "verdict": "起不来·内存"
+  },
+  {
+   "gpu": "gfx1151",
+   "triton": "3.6.0",
+   "case": "bmm:bf16:C",
+   "launches": [
+    {
+     "kernel": "bmm_kernel_persistent",
+     "consts": {
+      "BLOCK_SIZE_M": 128,
+      "BLOCK_SIZE_N": 128,
+      "BLOCK_SIZE_K": 64,
+      "GROUP_SIZE_M": 8,
+      "NUM_SMS": 20,
+      "A_LARGE": false,
+      "B_LARGE": false,
+      "C_LARGE": false
+     },
+     "opts": {
+      "num_stages": 3,
+      "num_warps": 8
+     },
+     "shared": 66048,
+     "margin": -512,
+     "verdict": "起不来·内存",
+     "vgpr_spill": 0,
+     "sgpr_spill": 0,
+     "matmul": [
+      "v_wmma_f32_16x16x16_bf16"
+     ],
+     "insts": 4847
+    }
+   ],
+   "shared": 66048,
+   "limit": 65536,
+   "margin": -512,
+   "why": "共享内存要 66048 字节，上限 65536，超出 512",
+   "tried": [
+    [
+     3,
+     66048
+    ]
+   ],
+   "verdict": "起不来·内存"
+  },
+  {
+   "gpu": "gfx1151",
+   "triton": "3.6.0",
+   "case": "bmm:bf16:T",
+   "launches": [
+    {
+     "kernel": "bmm_kernel_persistent",
+     "consts": {
+      "BLOCK_SIZE_M": 128,
+      "BLOCK_SIZE_N": 128,
+      "BLOCK_SIZE_K": 64,
+      "GROUP_SIZE_M": 8,
+      "NUM_SMS": 20,
+      "A_LARGE": false,
+      "B_LARGE": false,
+      "C_LARGE": false
+     },
+     "opts": {
+      "num_stages": 3,
+      "num_warps": 8
+     },
+     "shared": 65536,
+     "margin": 0,
+     "verdict": "压线",
+     "vgpr_spill": 0,
+     "sgpr_spill": 0,
+     "matmul": [
+      "v_wmma_f32_16x16x16_bf16"
+     ],
+     "insts": 4156
+    }
+   ],
+   "shared": 65536,
+   "limit": 65536,
+   "margin": 0,
+   "why": null,
+   "tried": [
+    [
+     3,
+     65536
+    ]
+   ],
+   "verdict": "压线"
+  },
+  {
+   "gpu": "gfx1151",
+   "triton": "3.6.0",
+   "case": "bmm:fp16:C",
+   "launches": [
+    {
+     "kernel": "bmm_kernel_persistent",
+     "consts": {
+      "BLOCK_SIZE_M": 128,
+      "BLOCK_SIZE_N": 256,
+      "BLOCK_SIZE_K": 64,
+      "GROUP_SIZE_M": 8,
+      "NUM_SMS": 20,
+      "A_LARGE": false,
+      "B_LARGE": false,
+      "C_LARGE": false
+     },
+     "opts": {
+      "num_stages": 3,
+      "num_warps": 8
+     },
+     "shared": 99328,
+     "margin": -33792,
+     "verdict": "起不来·内存",
+     "vgpr_spill": 810,
+     "sgpr_spill": 0,
+     "matmul": [
+      "v_wmma_f32_16x16x16_f16"
+     ],
+     "insts": 8048
+    }
+   ],
+   "shared": 99328,
+   "limit": 65536,
+   "margin": -33792,
+   "why": "共享内存要 99328 字节，上限 65536，超出 33792",
+   "tried": [
+    [
+     3,
+     99328
+    ]
+   ],
+   "verdict": "起不来·内存"
+  },
+  {
+   "gpu": "gfx1151",
+   "triton": "3.6.0",
+   "case": "bmm:fp16:T",
+   "launches": [
+    {
+     "kernel": "bmm_kernel_persistent",
+     "consts": {
+      "BLOCK_SIZE_M": 128,
+      "BLOCK_SIZE_N": 256,
+      "BLOCK_SIZE_K": 64,
+      "GROUP_SIZE_M": 8,
+      "NUM_SMS": 20,
+      "A_LARGE": false,
+      "B_LARGE": false,
+      "C_LARGE": false
+     },
+     "opts": {
+      "num_stages": 3,
+      "num_warps": 8
+     },
+     "shared": 98304,
+     "margin": -32768,
+     "verdict": "起不来·内存",
+     "vgpr_spill": 551,
+     "sgpr_spill": 0,
+     "matmul": [
+      "v_wmma_f32_16x16x16_f16"
+     ],
+     "insts": 6777
+    }
+   ],
+   "shared": 98304,
+   "limit": 65536,
+   "margin": -32768,
+   "why": "共享内存要 98304 字节，上限 65536，超出 32768",
+   "tried": [
+    [
+     3,
+     98304
+    ]
+   ],
+   "verdict": "起不来·内存"
+  },
+  {
+   "gpu": "gfx1151",
+   "triton": "3.6.0",
+   "case": "bmm:fp32:C",
+   "launches": [
+    {
+     "kernel": "bmm_kernel_persistent",
+     "consts": {
+      "BLOCK_SIZE_M": 128,
+      "BLOCK_SIZE_N": 128,
+      "BLOCK_SIZE_K": 32,
+      "GROUP_SIZE_M": 8,
+      "NUM_SMS": 20,
+      "A_LARGE": false,
+      "B_LARGE": false,
+      "C_LARGE": false
+     },
+     "opts": {
+      "num_stages": 3,
+      "num_warps": 8
+     },
+     "shared": 81920,
+     "margin": -16384,
+     "verdict": "起不来·内存",
+     "vgpr_spill": 467,
+     "sgpr_spill": 0,
+     "matmul": [],
+     "insts": 9361
+    }
+   ],
+   "shared": 81920,
+   "limit": 65536,
+   "margin": -16384,
+   "why": "共享内存要 81920 字节，上限 65536，超出 16384",
+   "tried": [
+    [
+     3,
+     81920
+    ]
+   ],
+   "verdict": "起不来·内存"
+  },
+  {
+   "gpu": "gfx1151",
+   "triton": "3.6.0",
+   "case": "bmm:fp32:T",
+   "launches": [
+    {
+     "kernel": "bmm_kernel_persistent",
+     "consts": {
+      "BLOCK_SIZE_M": 128,
+      "BLOCK_SIZE_N": 128,
+      "BLOCK_SIZE_K": 32,
+      "GROUP_SIZE_M": 8,
+      "NUM_SMS": 20,
+      "A_LARGE": false,
+      "B_LARGE": false,
+      "C_LARGE": false
+     },
+     "opts": {
+      "num_stages": 3,
+      "num_warps": 8
+     },
+     "shared": 81920,
+     "margin": -16384,
+     "verdict": "起不来·内存",
+     "vgpr_spill": 467,
+     "sgpr_spill": 0,
+     "matmul": [],
+     "insts": 9505
+    }
+   ],
+   "shared": 81920,
+   "limit": 65536,
+   "margin": -16384,
+   "why": "共享内存要 81920 字节，上限 65536，超出 16384",
+   "tried": [
+    [
+     3,
+     81920
+    ]
+   ],
+   "verdict": "起不来·内存"
+  },
+  {
+   "gpu": "gfx1201",
+   "triton": "3.7.0",
+   "case": "matmul:bf16:C",
+   "launches": [
+    {
+     "kernel": "matmul_kernel_persistent",
+     "consts": {
+      "BLOCK_SIZE_M": 128,
+      "BLOCK_SIZE_N": 128,
+      "BLOCK_SIZE_K": 64,
+      "GROUP_SIZE_M": 8,
+      "NUM_SMS": 32,
+      "A_LARGE": false,
+      "B_LARGE": false,
+      "C_LARGE": false,
+      "HAS_BIAS": false
+     },
+     "opts": {
+      "num_stages": 3,
+      "num_warps": 8
+     },
+     "shared": 65792,
+     "margin": -256,
+     "verdict": "起不来·内存",
+     "vgpr_spill": 0,
+     "sgpr_spill": 0,
+     "matmul": [
+      "v_wmma_f32_16x16x16_bf16"
+     ],
+     "insts": 3389
+    }
+   ],
+   "shared": 65792,
+   "limit": 65536,
+   "margin": -256,
+   "why": "共享内存要 65792 字节，上限 65536，超出 256",
+   "tried": [
+    [
+     3,
+     65792
+    ]
+   ],
+   "verdict": "起不来·内存"
+  },
+  {
+   "gpu": "gfx1201",
+   "triton": "3.7.0",
+   "case": "matmul:bf16:T",
+   "launches": [
+    {
+     "kernel": "matmul_kernel_persistent",
+     "consts": {
+      "BLOCK_SIZE_M": 128,
+      "BLOCK_SIZE_N": 128,
+      "BLOCK_SIZE_K": 64,
+      "GROUP_SIZE_M": 8,
+      "NUM_SMS": 32,
+      "A_LARGE": false,
+      "B_LARGE": false,
+      "C_LARGE": false,
+      "HAS_BIAS": false
+     },
+     "opts": {
+      "num_stages": 3,
+      "num_warps": 8
+     },
+     "shared": 65536,
+     "margin": 0,
+     "verdict": "压线",
+     "vgpr_spill": 0,
+     "sgpr_spill": 0,
+     "matmul": [
+      "v_wmma_f32_16x16x16_bf16"
+     ],
+     "insts": 3047
+    }
+   ],
+   "shared": 65536,
+   "limit": 65536,
+   "margin": 0,
+   "why": null,
+   "tried": [
+    [
+     3,
+     65536
+    ]
+   ],
+   "verdict": "压线"
+  },
+  {
+   "gpu": "gfx1201",
+   "triton": "3.7.0",
+   "case": "matmul:fp16:C",
+   "launches": [
+    {
+     "kernel": "matmul_kernel_persistent",
+     "consts": {
+      "BLOCK_SIZE_M": 128,
+      "BLOCK_SIZE_N": 256,
+      "BLOCK_SIZE_K": 64,
+      "GROUP_SIZE_M": 8,
+      "NUM_SMS": 32,
+      "A_LARGE": false,
+      "B_LARGE": false,
+      "C_LARGE": false,
+      "HAS_BIAS": false
+     },
+     "opts": {
+      "num_stages": 3,
+      "num_warps": 8
+     },
+     "shared": 98816,
+     "margin": -33280,
+     "verdict": "起不来·内存",
+     "vgpr_spill": 426,
+     "sgpr_spill": 0,
+     "matmul": [
+      "v_wmma_f32_16x16x16_f16"
+     ],
+     "insts": 4222
+    }
+   ],
+   "shared": 98816,
+   "limit": 65536,
+   "margin": -33280,
+   "why": "共享内存要 98816 字节，上限 65536，超出 33280",
+   "tried": [
+    [
+     3,
+     98816
+    ]
+   ],
+   "verdict": "起不来·内存"
+  },
+  {
+   "gpu": "gfx1201",
+   "triton": "3.7.0",
+   "case": "matmul:fp32:C",
+   "launches": [
+    {
+     "kernel": "matmul_kernel_persistent",
+     "consts": {
+      "BLOCK_SIZE_M": 128,
+      "BLOCK_SIZE_N": 128,
+      "BLOCK_SIZE_K": 32,
+      "GROUP_SIZE_M": 8,
+      "NUM_SMS": 32,
+      "A_LARGE": false,
+      "B_LARGE": false,
+      "C_LARGE": false,
+      "HAS_BIAS": false
+     },
+     "opts": {
+      "num_stages": 3,
+      "num_warps": 8
+     },
+     "shared": 81920,
+     "margin": -16384,
+     "verdict": "起不来·内存",
+     "vgpr_spill": 0,
+     "sgpr_spill": 0,
+     "matmul": [],
+     "insts": 7638
+    }
+   ],
+   "shared": 81920,
+   "limit": 65536,
+   "margin": -16384,
+   "why": "共享内存要 81920 字节，上限 65536，超出 16384",
+   "tried": [
+    [
+     3,
+     81920
+    ]
+   ],
+   "verdict": "起不来·内存"
+  },
+  {
+   "gpu": "gfx1201",
+   "triton": "3.7.0",
+   "case": "bmm:bf16:C",
+   "launches": [
+    {
+     "kernel": "bmm_kernel_persistent",
+     "consts": {
+      "BLOCK_SIZE_M": 128,
+      "BLOCK_SIZE_N": 128,
+      "BLOCK_SIZE_K": 64,
+      "GROUP_SIZE_M": 8,
+      "NUM_SMS": 32,
+      "A_LARGE": false,
+      "B_LARGE": false,
+      "C_LARGE": false
+     },
+     "opts": {
+      "num_stages": 3,
+      "num_warps": 8
+     },
+     "shared": 65792,
+     "margin": -256,
+     "verdict": "起不来·内存",
+     "vgpr_spill": 0,
+     "sgpr_spill": 0,
+     "matmul": [
+      "v_wmma_f32_16x16x16_bf16"
+     ],
+     "insts": 3569
+    }
+   ],
+   "shared": 65792,
+   "limit": 65536,
+   "margin": -256,
+   "why": "共享内存要 65792 字节，上限 65536，超出 256",
+   "tried": [
+    [
+     3,
+     65792
+    ]
+   ],
+   "verdict": "起不来·内存"
+  },
+  {
+   "gpu": "gfx1201",
+   "triton": "3.7.0",
+   "case": "bmm:fp16:C",
+   "launches": [
+    {
+     "kernel": "bmm_kernel_persistent",
+     "consts": {
+      "BLOCK_SIZE_M": 128,
+      "BLOCK_SIZE_N": 256,
+      "BLOCK_SIZE_K": 64,
+      "GROUP_SIZE_M": 8,
+      "NUM_SMS": 32,
+      "A_LARGE": false,
+      "B_LARGE": false,
+      "C_LARGE": false
+     },
+     "opts": {
+      "num_stages": 3,
+      "num_warps": 8
+     },
+     "shared": 98816,
+     "margin": -33280,
+     "verdict": "起不来·内存",
+     "vgpr_spill": 402,
+     "sgpr_spill": 0,
+     "matmul": [
+      "v_wmma_f32_16x16x16_f16"
+     ],
+     "insts": 4395
+    }
+   ],
+   "shared": 98816,
+   "limit": 65536,
+   "margin": -33280,
+   "why": "共享内存要 98816 字节，上限 65536，超出 33280",
+   "tried": [
+    [
+     3,
+     98816
+    ]
+   ],
+   "verdict": "起不来·内存"
+  },
+  {
+   "gpu": "gfx1200",
+   "triton": "3.8.0",
+   "case": "matmul:bf16:C",
+   "launches": [
+    {
+     "kernel": "matmul_kernel_persistent",
+     "consts": {
+      "BLOCK_SIZE_M": 128,
+      "BLOCK_SIZE_N": 128,
+      "BLOCK_SIZE_K": 64,
+      "GROUP_SIZE_M": 8,
+      "NUM_SMS": 16,
+      "A_LARGE": false,
+      "B_LARGE": false,
+      "C_LARGE": false,
+      "HAS_BIAS": false
+     },
+     "opts": {
+      "num_stages": 3,
+      "num_warps": 8
+     },
+     "shared": 65536,
+     "margin": 0,
+     "verdict": "压线",
+     "vgpr_spill": 0,
+     "sgpr_spill": 0,
+     "matmul": [
+      "v_wmma_f32_16x16x16_bf16"
+     ],
+     "insts": 3020
+    }
+   ],
+   "shared": 65536,
+   "limit": 65536,
+   "margin": 0,
+   "why": null,
+   "tried": [
+    [
+     3,
+     65536
+    ]
+   ],
+   "verdict": "压线"
+  },
+  {
+   "gpu": "gfx1200",
+   "triton": "3.8.0",
+   "case": "matmul:bf16:T",
+   "launches": [
+    {
+     "kernel": "matmul_kernel_persistent",
+     "consts": {
+      "BLOCK_SIZE_M": 128,
+      "BLOCK_SIZE_N": 128,
+      "BLOCK_SIZE_K": 64,
+      "GROUP_SIZE_M": 8,
+      "NUM_SMS": 16,
+      "A_LARGE": false,
+      "B_LARGE": false,
+      "C_LARGE": false,
+      "HAS_BIAS": false
+     },
+     "opts": {
+      "num_stages": 3,
+      "num_warps": 8
+     },
+     "shared": 65536,
+     "margin": 0,
+     "verdict": "压线",
+     "vgpr_spill": 0,
+     "sgpr_spill": 0,
+     "matmul": [
+      "v_wmma_f32_16x16x16_bf16"
+     ],
+     "insts": 3022
+    }
+   ],
+   "shared": 65536,
+   "limit": 65536,
+   "margin": 0,
+   "why": null,
+   "tried": [
+    [
+     3,
+     65536
+    ]
+   ],
+   "verdict": "压线"
+  },
+  {
+   "gpu": "gfx1200",
+   "triton": "3.8.0",
+   "case": "matmul:fp16:C",
+   "launches": [
+    {
+     "kernel": "matmul_kernel_persistent",
+     "consts": {
+      "BLOCK_SIZE_M": 128,
+      "BLOCK_SIZE_N": 256,
+      "BLOCK_SIZE_K": 64,
+      "GROUP_SIZE_M": 8,
+      "NUM_SMS": 16,
+      "A_LARGE": false,
+      "B_LARGE": false,
+      "C_LARGE": false,
+      "HAS_BIAS": false
+     },
+     "opts": {
+      "num_stages": 3,
+      "num_warps": 8
+     },
+     "shared": 98304,
+     "margin": -32768,
+     "verdict": "起不来·内存",
+     "vgpr_spill": 288,
+     "sgpr_spill": 0,
+     "matmul": [
+      "v_wmma_f32_16x16x16_f16"
+     ],
+     "insts": 3485
+    }
+   ],
+   "shared": 98304,
+   "limit": 65536,
+   "margin": -32768,
+   "why": "共享内存要 98304 字节，上限 65536，超出 32768",
+   "tried": [
+    [
+     3,
+     98304
+    ]
+   ],
+   "verdict": "起不来·内存"
+  },
+  {
+   "gpu": "gfx1200",
+   "triton": "3.8.0",
+   "case": "matmul:fp16:T",
+   "launches": [
+    {
+     "kernel": "matmul_kernel_persistent",
+     "consts": {
+      "BLOCK_SIZE_M": 128,
+      "BLOCK_SIZE_N": 256,
+      "BLOCK_SIZE_K": 64,
+      "GROUP_SIZE_M": 8,
+      "NUM_SMS": 16,
+      "A_LARGE": false,
+      "B_LARGE": false,
+      "C_LARGE": false,
+      "HAS_BIAS": false
+     },
+     "opts": {
+      "num_stages": 3,
+      "num_warps": 8
+     },
+     "shared": 98304,
+     "margin": -32768,
+     "verdict": "起不来·内存",
+     "vgpr_spill": 287,
+     "sgpr_spill": 0,
+     "matmul": [
+      "v_wmma_f32_16x16x16_f16"
+     ],
+     "insts": 3384
+    }
+   ],
+   "shared": 98304,
+   "limit": 65536,
+   "margin": -32768,
+   "why": "共享内存要 98304 字节，上限 65536，超出 32768",
+   "tried": [
+    [
+     3,
+     98304
+    ]
+   ],
+   "verdict": "起不来·内存"
+  },
+  {
+   "gpu": "gfx1200",
+   "triton": "3.8.0",
+   "case": "matmul:fp32:C",
+   "launches": [
+    {
+     "kernel": "matmul_kernel_persistent",
+     "consts": {
+      "BLOCK_SIZE_M": 128,
+      "BLOCK_SIZE_N": 128,
+      "BLOCK_SIZE_K": 32,
+      "GROUP_SIZE_M": 8,
+      "NUM_SMS": 16,
+      "A_LARGE": false,
+      "B_LARGE": false,
+      "C_LARGE": false,
+      "HAS_BIAS": false
+     },
+     "opts": {
+      "num_stages": 3,
+      "num_warps": 8
+     },
+     "shared": 81920,
+     "margin": -16384,
+     "verdict": "起不来·内存",
+     "vgpr_spill": 0,
+     "sgpr_spill": 0,
+     "matmul": [],
+     "insts": 6833
+    }
+   ],
+   "shared": 81920,
+   "limit": 65536,
+   "margin": -16384,
+   "why": "共享内存要 81920 字节，上限 65536，超出 16384",
+   "tried": [
+    [
+     3,
+     81920
+    ]
+   ],
+   "verdict": "起不来·内存"
+  },
+  {
+   "gpu": "gfx1200",
+   "triton": "3.8.0",
+   "case": "matmul:fp32:T",
+   "launches": [
+    {
+     "kernel": "matmul_kernel_persistent",
+     "consts": {
+      "BLOCK_SIZE_M": 128,
+      "BLOCK_SIZE_N": 128,
+      "BLOCK_SIZE_K": 32,
+      "GROUP_SIZE_M": 8,
+      "NUM_SMS": 16,
+      "A_LARGE": false,
+      "B_LARGE": false,
+      "C_LARGE": false,
+      "HAS_BIAS": false
+     },
+     "opts": {
+      "num_stages": 3,
+      "num_warps": 8
+     },
+     "shared": 81920,
+     "margin": -16384,
+     "verdict": "起不来·内存",
+     "vgpr_spill": 0,
+     "sgpr_spill": 0,
+     "matmul": [],
+     "insts": 8343
+    }
+   ],
+   "shared": 81920,
+   "limit": 65536,
+   "margin": -16384,
+   "why": "共享内存要 81920 字节，上限 65536，超出 16384",
+   "tried": [
+    [
+     3,
+     81920
+    ]
+   ],
+   "verdict": "起不来·内存"
+  },
+  {
+   "gpu": "gfx1200",
+   "triton": "3.8.0",
+   "case": "bmm:bf16:C",
+   "launches": [
+    {
+     "kernel": "bmm_kernel_persistent",
+     "consts": {
+      "BLOCK_SIZE_M": 128,
+      "BLOCK_SIZE_N": 128,
+      "BLOCK_SIZE_K": 64,
+      "GROUP_SIZE_M": 8,
+      "NUM_SMS": 16,
+      "A_LARGE": false,
+      "B_LARGE": false,
+      "C_LARGE": false
+     },
+     "opts": {
+      "num_stages": 3,
+      "num_warps": 8
+     },
+     "shared": 65536,
+     "margin": 0,
+     "verdict": "压线",
+     "vgpr_spill": 0,
+     "sgpr_spill": 0,
+     "matmul": [
+      "v_wmma_f32_16x16x16_bf16"
+     ],
+     "insts": 3175
+    }
+   ],
+   "shared": 65536,
+   "limit": 65536,
+   "margin": 0,
+   "why": null,
+   "tried": [
+    [
+     3,
+     65536
+    ]
+   ],
+   "verdict": "压线"
+  },
+  {
+   "gpu": "gfx1200",
+   "triton": "3.8.0",
+   "case": "bmm:bf16:T",
+   "launches": [
+    {
+     "kernel": "bmm_kernel_persistent",
+     "consts": {
+      "BLOCK_SIZE_M": 128,
+      "BLOCK_SIZE_N": 128,
+      "BLOCK_SIZE_K": 64,
+      "GROUP_SIZE_M": 8,
+      "NUM_SMS": 16,
+      "A_LARGE": false,
+      "B_LARGE": false,
+      "C_LARGE": false
+     },
+     "opts": {
+      "num_stages": 3,
+      "num_warps": 8
+     },
+     "shared": 65536,
+     "margin": 0,
+     "verdict": "压线",
+     "vgpr_spill": 0,
+     "sgpr_spill": 0,
+     "matmul": [
+      "v_wmma_f32_16x16x16_bf16"
+     ],
+     "insts": 3173
+    }
+   ],
+   "shared": 65536,
+   "limit": 65536,
+   "margin": 0,
+   "why": null,
+   "tried": [
+    [
+     3,
+     65536
+    ]
+   ],
+   "verdict": "压线"
+  },
+  {
+   "gpu": "gfx1200",
+   "triton": "3.8.0",
+   "case": "bmm:fp16:C",
+   "launches": [
+    {
+     "kernel": "bmm_kernel_persistent",
+     "consts": {
+      "BLOCK_SIZE_M": 128,
+      "BLOCK_SIZE_N": 256,
+      "BLOCK_SIZE_K": 64,
+      "GROUP_SIZE_M": 8,
+      "NUM_SMS": 16,
+      "A_LARGE": false,
+      "B_LARGE": false,
+      "C_LARGE": false
+     },
+     "opts": {
+      "num_stages": 3,
+      "num_warps": 8
+     },
+     "shared": 98304,
+     "margin": -32768,
+     "verdict": "起不来·内存",
+     "vgpr_spill": 304,
+     "sgpr_spill": 0,
+     "matmul": [
+      "v_wmma_f32_16x16x16_f16"
+     ],
+     "insts": 3673
+    }
+   ],
+   "shared": 98304,
+   "limit": 65536,
+   "margin": -32768,
+   "why": "共享内存要 98304 字节，上限 65536，超出 32768",
+   "tried": [
+    [
+     3,
+     98304
+    ]
+   ],
+   "verdict": "起不来·内存"
+  },
+  {
+   "gpu": "gfx1200",
+   "triton": "3.8.0",
+   "case": "bmm:fp16:T",
+   "launches": [
+    {
+     "kernel": "bmm_kernel_persistent",
+     "consts": {
+      "BLOCK_SIZE_M": 128,
+      "BLOCK_SIZE_N": 256,
+      "BLOCK_SIZE_K": 64,
+      "GROUP_SIZE_M": 8,
+      "NUM_SMS": 16,
+      "A_LARGE": false,
+      "B_LARGE": false,
+      "C_LARGE": false
+     },
+     "opts": {
+      "num_stages": 3,
+      "num_warps": 8
+     },
+     "shared": 98304,
+     "margin": -32768,
+     "verdict": "起不来·内存",
+     "vgpr_spill": 299,
+     "sgpr_spill": 0,
+     "matmul": [
+      "v_wmma_f32_16x16x16_f16"
+     ],
+     "insts": 3504
+    }
+   ],
+   "shared": 98304,
+   "limit": 65536,
+   "margin": -32768,
+   "why": "共享内存要 98304 字节，上限 65536，超出 32768",
+   "tried": [
+    [
+     3,
+     98304
+    ]
+   ],
+   "verdict": "起不来·内存"
+  },
+  {
+   "gpu": "gfx1200",
+   "triton": "3.8.0",
+   "case": "bmm:fp32:C",
+   "launches": [
+    {
+     "kernel": "bmm_kernel_persistent",
+     "consts": {
+      "BLOCK_SIZE_M": 128,
+      "BLOCK_SIZE_N": 128,
+      "BLOCK_SIZE_K": 32,
+      "GROUP_SIZE_M": 8,
+      "NUM_SMS": 16,
+      "A_LARGE": false,
+      "B_LARGE": false,
+      "C_LARGE": false
+     },
+     "opts": {
+      "num_stages": 3,
+      "num_warps": 8
+     },
+     "shared": 81920,
+     "margin": -16384,
+     "verdict": "起不来·内存",
+     "vgpr_spill": 0,
+     "sgpr_spill": 0,
+     "matmul": [],
+     "insts": 7001
+    }
+   ],
+   "shared": 81920,
+   "limit": 65536,
+   "margin": -16384,
+   "why": "共享内存要 81920 字节，上限 65536，超出 16384",
+   "tried": [
+    [
+     3,
+     81920
+    ]
+   ],
+   "verdict": "起不来·内存"
+  },
+  {
+   "gpu": "gfx1200",
+   "triton": "3.8.0",
+   "case": "bmm:fp32:T",
+   "launches": [
+    {
+     "kernel": "bmm_kernel_persistent",
+     "consts": {
+      "BLOCK_SIZE_M": 128,
+      "BLOCK_SIZE_N": 128,
+      "BLOCK_SIZE_K": 32,
+      "GROUP_SIZE_M": 8,
+      "NUM_SMS": 16,
+      "A_LARGE": false,
+      "B_LARGE": false,
+      "C_LARGE": false
+     },
+     "opts": {
+      "num_stages": 3,
+      "num_warps": 8
+     },
+     "shared": 81920,
+     "margin": -16384,
+     "verdict": "起不来·内存",
+     "vgpr_spill": 0,
+     "sgpr_spill": 0,
+     "matmul": [],
+     "insts": 8671
+    }
+   ],
+   "shared": 81920,
+   "limit": 65536,
+   "margin": -16384,
+   "why": "共享内存要 81920 字节，上限 65536，超出 16384",
+   "tried": [
+    [
+     3,
+     81920
+    ]
+   ],
+   "verdict": "起不来·内存"
+  },
+  {
+   "gpu": "gfx1100",
+   "triton": "3.6.0",
+   "case": "matmul:bf16:C",
+   "launches": [
+    {
+     "kernel": "matmul_kernel_persistent",
+     "consts": {
+      "BLOCK_SIZE_M": 128,
+      "BLOCK_SIZE_N": 128,
+      "BLOCK_SIZE_K": 64,
+      "GROUP_SIZE_M": 8,
+      "NUM_SMS": 48,
+      "A_LARGE": false,
+      "B_LARGE": false,
+      "C_LARGE": false,
+      "HAS_BIAS": false
+     },
+     "opts": {
+      "num_stages": 3,
+      "num_warps": 8
+     },
+     "shared": 66048,
+     "margin": -512,
+     "verdict": "起不来·内存",
+     "vgpr_spill": 0,
+     "sgpr_spill": 0,
+     "matmul": [
+      "v_wmma_f32_16x16x16_bf16"
+     ],
+     "insts": 4678
+    }
+   ],
+   "shared": 66048,
+   "limit": 65536,
+   "margin": -512,
+   "why": "共享内存要 66048 字节，上限 65536，超出 512",
+   "tried": [
+    [
+     3,
+     66048
+    ]
+   ],
+   "verdict": "起不来·内存"
+  },
+  {
+   "gpu": "gfx1100",
+   "triton": "3.6.0",
+   "case": "matmul:bf16:T",
+   "launches": [
+    {
+     "kernel": "matmul_kernel_persistent",
+     "consts": {
+      "BLOCK_SIZE_M": 128,
+      "BLOCK_SIZE_N": 128,
+      "BLOCK_SIZE_K": 64,
+      "GROUP_SIZE_M": 8,
+      "NUM_SMS": 48,
+      "A_LARGE": false,
+      "B_LARGE": false,
+      "C_LARGE": false,
+      "HAS_BIAS": false
+     },
+     "opts": {
+      "num_stages": 3,
+      "num_warps": 8
+     },
+     "shared": 65536,
+     "margin": 0,
+     "verdict": "压线",
+     "vgpr_spill": 0,
+     "sgpr_spill": 0,
+     "matmul": [
+      "v_wmma_f32_16x16x16_bf16"
+     ],
+     "insts": 4016
+    }
+   ],
+   "shared": 65536,
+   "limit": 65536,
+   "margin": 0,
+   "why": null,
+   "tried": [
+    [
+     3,
+     65536
+    ]
+   ],
+   "verdict": "压线"
+  },
+  {
+   "gpu": "gfx1100",
+   "triton": "3.6.0",
+   "case": "matmul:fp16:C",
+   "launches": [
+    {
+     "kernel": "matmul_kernel_persistent",
+     "consts": {
+      "BLOCK_SIZE_M": 128,
+      "BLOCK_SIZE_N": 256,
+      "BLOCK_SIZE_K": 64,
+      "GROUP_SIZE_M": 8,
+      "NUM_SMS": 48,
+      "A_LARGE": false,
+      "B_LARGE": false,
+      "C_LARGE": false,
+      "HAS_BIAS": false
+     },
+     "opts": {
+      "num_stages": 3,
+      "num_warps": 8
+     },
+     "shared": 99328,
+     "margin": -33792,
+     "verdict": "起不来·内存",
+     "vgpr_spill": 779,
+     "sgpr_spill": 0,
+     "matmul": [
+      "v_wmma_f32_16x16x16_f16"
+     ],
+     "insts": 7919
+    }
+   ],
+   "shared": 99328,
+   "limit": 65536,
+   "margin": -33792,
+   "why": "共享内存要 99328 字节，上限 65536，超出 33792",
+   "tried": [
+    [
+     3,
+     99328
+    ]
+   ],
+   "verdict": "起不来·内存"
+  },
+  {
+   "gpu": "gfx1100",
+   "triton": "3.6.0",
+   "case": "matmul:fp16:T",
+   "launches": [
+    {
+     "kernel": "matmul_kernel_persistent",
+     "consts": {
+      "BLOCK_SIZE_M": 128,
+      "BLOCK_SIZE_N": 256,
+      "BLOCK_SIZE_K": 64,
+      "GROUP_SIZE_M": 8,
+      "NUM_SMS": 48,
+      "A_LARGE": false,
+      "B_LARGE": false,
+      "C_LARGE": false,
+      "HAS_BIAS": false
+     },
+     "opts": {
+      "num_stages": 3,
+      "num_warps": 8
+     },
+     "shared": 98304,
+     "margin": -32768,
+     "verdict": "起不来·内存",
+     "vgpr_spill": 552,
+     "sgpr_spill": 0,
+     "matmul": [
+      "v_wmma_f32_16x16x16_f16"
+     ],
+     "insts": 6648
+    }
+   ],
+   "shared": 98304,
+   "limit": 65536,
+   "margin": -32768,
+   "why": "共享内存要 98304 字节，上限 65536，超出 32768",
+   "tried": [
+    [
+     3,
+     98304
+    ]
+   ],
+   "verdict": "起不来·内存"
+  },
+  {
+   "gpu": "gfx1100",
+   "triton": "3.6.0",
+   "case": "matmul:fp32:C",
+   "launches": [
+    {
+     "kernel": "matmul_kernel_persistent",
+     "consts": {
+      "BLOCK_SIZE_M": 128,
+      "BLOCK_SIZE_N": 128,
+      "BLOCK_SIZE_K": 32,
+      "GROUP_SIZE_M": 8,
+      "NUM_SMS": 48,
+      "A_LARGE": false,
+      "B_LARGE": false,
+      "C_LARGE": false,
+      "HAS_BIAS": false
+     },
+     "opts": {
+      "num_stages": 3,
+      "num_warps": 8
+     },
+     "shared": 81920,
+     "margin": -16384,
+     "verdict": "起不来·内存",
+     "vgpr_spill": 464,
+     "sgpr_spill": 0,
+     "matmul": [],
+     "insts": 9263
+    }
+   ],
+   "shared": 81920,
+   "limit": 65536,
+   "margin": -16384,
+   "why": "共享内存要 81920 字节，上限 65536，超出 16384",
+   "tried": [
+    [
+     3,
+     81920
+    ]
+   ],
+   "verdict": "起不来·内存"
+  },
+  {
+   "gpu": "gfx1100",
+   "triton": "3.6.0",
+   "case": "matmul:fp32:T",
+   "launches": [
+    {
+     "kernel": "matmul_kernel_persistent",
+     "consts": {
+      "BLOCK_SIZE_M": 128,
+      "BLOCK_SIZE_N": 128,
+      "BLOCK_SIZE_K": 32,
+      "GROUP_SIZE_M": 8,
+      "NUM_SMS": 48,
+      "A_LARGE": false,
+      "B_LARGE": false,
+      "C_LARGE": false,
+      "HAS_BIAS": false
+     },
+     "opts": {
+      "num_stages": 3,
+      "num_warps": 8
+     },
+     "shared": 81920,
+     "margin": -16384,
+     "verdict": "起不来·内存",
+     "vgpr_spill": 455,
+     "sgpr_spill": 0,
+     "matmul": [],
+     "insts": 9390
+    }
+   ],
+   "shared": 81920,
+   "limit": 65536,
+   "margin": -16384,
+   "why": "共享内存要 81920 字节，上限 65536，超出 16384",
+   "tried": [
+    [
+     3,
+     81920
+    ]
+   ],
+   "verdict": "起不来·内存"
+  },
+  {
+   "gpu": "gfx1100",
+   "triton": "3.6.0",
+   "case": "bmm:bf16:C",
+   "launches": [
+    {
+     "kernel": "bmm_kernel_persistent",
+     "consts": {
+      "BLOCK_SIZE_M": 128,
+      "BLOCK_SIZE_N": 128,
+      "BLOCK_SIZE_K": 64,
+      "GROUP_SIZE_M": 8,
+      "NUM_SMS": 48,
+      "A_LARGE": false,
+      "B_LARGE": false,
+      "C_LARGE": false
+     },
+     "opts": {
+      "num_stages": 3,
+      "num_warps": 8
+     },
+     "shared": 66048,
+     "margin": -512,
+     "verdict": "起不来·内存",
+     "vgpr_spill": 0,
+     "sgpr_spill": 0,
+     "matmul": [
+      "v_wmma_f32_16x16x16_bf16"
+     ],
+     "insts": 4848
+    }
+   ],
+   "shared": 66048,
+   "limit": 65536,
+   "margin": -512,
+   "why": "共享内存要 66048 字节，上限 65536，超出 512",
+   "tried": [
+    [
+     3,
+     66048
+    ]
+   ],
+   "verdict": "起不来·内存"
+  },
+  {
+   "gpu": "gfx1100",
+   "triton": "3.6.0",
+   "case": "bmm:bf16:T",
+   "launches": [
+    {
+     "kernel": "bmm_kernel_persistent",
+     "consts": {
+      "BLOCK_SIZE_M": 128,
+      "BLOCK_SIZE_N": 128,
+      "BLOCK_SIZE_K": 64,
+      "GROUP_SIZE_M": 8,
+      "NUM_SMS": 48,
+      "A_LARGE": false,
+      "B_LARGE": false,
+      "C_LARGE": false
+     },
+     "opts": {
+      "num_stages": 3,
+      "num_warps": 8
+     },
+     "shared": 65536,
+     "margin": 0,
+     "verdict": "压线",
+     "vgpr_spill": 0,
+     "sgpr_spill": 0,
+     "matmul": [
+      "v_wmma_f32_16x16x16_bf16"
+     ],
+     "insts": 4153
+    }
+   ],
+   "shared": 65536,
+   "limit": 65536,
+   "margin": 0,
+   "why": null,
+   "tried": [
+    [
+     3,
+     65536
+    ]
+   ],
+   "verdict": "压线"
+  },
+  {
+   "gpu": "gfx1100",
+   "triton": "3.6.0",
+   "case": "bmm:fp16:C",
+   "launches": [
+    {
+     "kernel": "bmm_kernel_persistent",
+     "consts": {
+      "BLOCK_SIZE_M": 128,
+      "BLOCK_SIZE_N": 256,
+      "BLOCK_SIZE_K": 64,
+      "GROUP_SIZE_M": 8,
+      "NUM_SMS": 48,
+      "A_LARGE": false,
+      "B_LARGE": false,
+      "C_LARGE": false
+     },
+     "opts": {
+      "num_stages": 3,
+      "num_warps": 8
+     },
+     "shared": 99328,
+     "margin": -33792,
+     "verdict": "起不来·内存",
+     "vgpr_spill": 810,
+     "sgpr_spill": 0,
+     "matmul": [
+      "v_wmma_f32_16x16x16_f16"
+     ],
+     "insts": 8050
+    }
+   ],
+   "shared": 99328,
+   "limit": 65536,
+   "margin": -33792,
+   "why": "共享内存要 99328 字节，上限 65536，超出 33792",
+   "tried": [
+    [
+     3,
+     99328
+    ]
+   ],
+   "verdict": "起不来·内存"
+  },
+  {
+   "gpu": "gfx1100",
+   "triton": "3.6.0",
+   "case": "bmm:fp16:T",
+   "launches": [
+    {
+     "kernel": "bmm_kernel_persistent",
+     "consts": {
+      "BLOCK_SIZE_M": 128,
+      "BLOCK_SIZE_N": 256,
+      "BLOCK_SIZE_K": 64,
+      "GROUP_SIZE_M": 8,
+      "NUM_SMS": 48,
+      "A_LARGE": false,
+      "B_LARGE": false,
+      "C_LARGE": false
+     },
+     "opts": {
+      "num_stages": 3,
+      "num_warps": 8
+     },
+     "shared": 98304,
+     "margin": -32768,
+     "verdict": "起不来·内存",
+     "vgpr_spill": 551,
+     "sgpr_spill": 0,
+     "matmul": [
+      "v_wmma_f32_16x16x16_f16"
+     ],
+     "insts": 6772
+    }
+   ],
+   "shared": 98304,
+   "limit": 65536,
+   "margin": -32768,
+   "why": "共享内存要 98304 字节，上限 65536，超出 32768",
+   "tried": [
+    [
+     3,
+     98304
+    ]
+   ],
+   "verdict": "起不来·内存"
+  },
+  {
+   "gpu": "gfx1100",
+   "triton": "3.6.0",
+   "case": "bmm:fp32:C",
+   "launches": [
+    {
+     "kernel": "bmm_kernel_persistent",
+     "consts": {
+      "BLOCK_SIZE_M": 128,
+      "BLOCK_SIZE_N": 128,
+      "BLOCK_SIZE_K": 32,
+      "GROUP_SIZE_M": 8,
+      "NUM_SMS": 48,
+      "A_LARGE": false,
+      "B_LARGE": false,
+      "C_LARGE": false
+     },
+     "opts": {
+      "num_stages": 3,
+      "num_warps": 8
+     },
+     "shared": 81920,
+     "margin": -16384,
+     "verdict": "起不来·内存",
+     "vgpr_spill": 467,
+     "sgpr_spill": 0,
+     "matmul": [],
+     "insts": 9364
+    }
+   ],
+   "shared": 81920,
+   "limit": 65536,
+   "margin": -16384,
+   "why": "共享内存要 81920 字节，上限 65536，超出 16384",
+   "tried": [
+    [
+     3,
+     81920
+    ]
+   ],
+   "verdict": "起不来·内存"
+  },
+  {
+   "gpu": "gfx1100",
+   "triton": "3.6.0",
+   "case": "bmm:fp32:T",
+   "launches": [
+    {
+     "kernel": "bmm_kernel_persistent",
+     "consts": {
+      "BLOCK_SIZE_M": 128,
+      "BLOCK_SIZE_N": 128,
+      "BLOCK_SIZE_K": 32,
+      "GROUP_SIZE_M": 8,
+      "NUM_SMS": 48,
+      "A_LARGE": false,
+      "B_LARGE": false,
+      "C_LARGE": false
+     },
+     "opts": {
+      "num_stages": 3,
+      "num_warps": 8
+     },
+     "shared": 81920,
+     "margin": -16384,
+     "verdict": "起不来·内存",
+     "vgpr_spill": 467,
+     "sgpr_spill": 0,
+     "matmul": [],
+     "insts": 9510
+    }
+   ],
+   "shared": 81920,
+   "limit": 65536,
+   "margin": -16384,
+   "why": "共享内存要 81920 字节，上限 65536，超出 16384",
+   "tried": [
+    [
+     3,
+     81920
+    ]
+   ],
+   "verdict": "起不来·内存"
+  },
+  {
+   "gpu": "gfx942",
+   "triton": "3.9.0",
+   "case": "matmul:bf16:C",
+   "launches": [
+    {
+     "kernel": "matmul_kernel_persistent",
+     "consts": {
+      "BLOCK_SIZE_M": 128,
+      "BLOCK_SIZE_N": 128,
+      "BLOCK_SIZE_K": 64,
+      "GROUP_SIZE_M": 8,
+      "NUM_SMS": 304,
+      "A_LARGE": false,
+      "B_LARGE": false,
+      "C_LARGE": false,
+      "HAS_BIAS": false
+     },
+     "opts": {
+      "num_stages": 3,
+      "num_warps": 8
+     },
+     "shared": 49152,
+     "margin": 16384,
+     "verdict": "起得来",
+     "vgpr_spill": 0,
+     "sgpr_spill": 0,
+     "matmul": [
+      "v_mfma_f32_32x32x8_bf16"
+     ],
+     "insts": 1913
+    }
+   ],
+   "shared": 49152,
+   "limit": 65536,
+   "margin": 16384,
+   "why": null,
+   "tried": [
+    [
+     3,
+     49152
+    ]
+   ],
+   "verdict": "起得来"
+  },
+  {
+   "gpu": "gfx942",
+   "triton": "3.9.0",
+   "case": "matmul:fp16:T",
+   "launches": [
+    {
+     "kernel": "matmul_kernel_persistent",
+     "consts": {
+      "BLOCK_SIZE_M": 128,
+      "BLOCK_SIZE_N": 256,
+      "BLOCK_SIZE_K": 64,
+      "GROUP_SIZE_M": 8,
+      "NUM_SMS": 304,
+      "A_LARGE": false,
+      "B_LARGE": false,
+      "C_LARGE": false,
+      "HAS_BIAS": false
+     },
+     "opts": {
+      "num_stages": 3,
+      "num_warps": 8
+     },
+     "shared": 98304,
+     "margin": -32768,
+     "verdict": "起不来·内存",
+     "vgpr_spill": 0,
+     "sgpr_spill": 0,
+     "matmul": [
+      "v_mfma_f32_32x32x8_f16"
+     ],
+     "insts": 1947
+    }
+   ],
+   "shared": 98304,
+   "limit": 65536,
+   "margin": -32768,
+   "why": "共享内存要 98304 字节，上限 65536，超出 32768",
+   "tried": [
+    [
+     3,
+     98304
+    ]
+   ],
+   "verdict": "起不来·内存"
+  },
+  {
+   "gpu": "gfx942",
+   "triton": "3.9.0",
+   "case": "matmul:fp32:T",
+   "launches": [
+    {
+     "kernel": "matmul_kernel_persistent",
+     "consts": {
+      "BLOCK_SIZE_M": 128,
+      "BLOCK_SIZE_N": 128,
+      "BLOCK_SIZE_K": 32,
+      "GROUP_SIZE_M": 8,
+      "NUM_SMS": 304,
+      "A_LARGE": false,
+      "B_LARGE": false,
+      "C_LARGE": false,
+      "HAS_BIAS": false
+     },
+     "opts": {
+      "num_stages": 3,
+      "num_warps": 8
+     },
+     "shared": 65536,
+     "margin": 0,
+     "verdict": "压线",
+     "vgpr_spill": 0,
+     "sgpr_spill": 0,
+     "matmul": [
+      "v_mfma_f32_32x32x4_xf32"
+     ],
+     "insts": 1360
+    }
+   ],
+   "shared": 65536,
+   "limit": 65536,
+   "margin": 0,
+   "why": null,
+   "tried": [
+    [
+     3,
+     65536
+    ]
+   ],
+   "verdict": "压线"
+  },
+  {
+   "gpu": "gfx942",
+   "triton": "3.9.0",
+   "case": "bmm:bf16:C",
+   "launches": [
+    {
+     "kernel": "bmm_kernel_persistent",
+     "consts": {
+      "BLOCK_SIZE_M": 128,
+      "BLOCK_SIZE_N": 128,
+      "BLOCK_SIZE_K": 64,
+      "GROUP_SIZE_M": 8,
+      "NUM_SMS": 304,
+      "A_LARGE": false,
+      "B_LARGE": false,
+      "C_LARGE": false
+     },
+     "opts": {
+      "num_stages": 3,
+      "num_warps": 8
+     },
+     "shared": 49152,
+     "margin": 16384,
+     "verdict": "起得来",
+     "vgpr_spill": 0,
+     "sgpr_spill": 0,
+     "matmul": [
+      "v_mfma_f32_32x32x8_bf16"
+     ],
+     "insts": 2054
+    }
+   ],
+   "shared": 49152,
+   "limit": 65536,
+   "margin": 16384,
+   "why": null,
+   "tried": [
+    [
+     3,
+     49152
+    ]
+   ],
+   "verdict": "起得来"
+  },
+  {
+   "gpu": "gfx942",
+   "triton": "3.9.0",
+   "case": "bmm:fp16:T",
+   "launches": [
+    {
+     "kernel": "bmm_kernel_persistent",
+     "consts": {
+      "BLOCK_SIZE_M": 128,
+      "BLOCK_SIZE_N": 256,
+      "BLOCK_SIZE_K": 64,
+      "GROUP_SIZE_M": 8,
+      "NUM_SMS": 304,
+      "A_LARGE": false,
+      "B_LARGE": false,
+      "C_LARGE": false
+     },
+     "opts": {
+      "num_stages": 3,
+      "num_warps": 8
+     },
+     "shared": 98304,
+     "margin": -32768,
+     "verdict": "起不来·内存",
+     "vgpr_spill": 0,
+     "sgpr_spill": 0,
+     "matmul": [
+      "v_mfma_f32_32x32x8_f16"
+     ],
+     "insts": 2063
+    }
+   ],
+   "shared": 98304,
+   "limit": 65536,
+   "margin": -32768,
+   "why": "共享内存要 98304 字节，上限 65536，超出 32768",
+   "tried": [
+    [
+     3,
+     98304
+    ]
+   ],
+   "verdict": "起不来·内存"
+  },
+  {
+   "gpu": "gfx942",
+   "triton": "3.9.0",
+   "case": "bmm:fp32:T",
+   "launches": [
+    {
+     "kernel": "bmm_kernel_persistent",
+     "consts": {
+      "BLOCK_SIZE_M": 128,
+      "BLOCK_SIZE_N": 128,
+      "BLOCK_SIZE_K": 32,
+      "GROUP_SIZE_M": 8,
+      "NUM_SMS": 304,
+      "A_LARGE": false,
+      "B_LARGE": false,
+      "C_LARGE": false
+     },
+     "opts": {
+      "num_stages": 3,
+      "num_warps": 8
+     },
+     "shared": 65536,
+     "margin": 0,
+     "verdict": "压线",
+     "vgpr_spill": 0,
+     "sgpr_spill": 0,
+     "matmul": [
+      "v_mfma_f32_32x32x4_xf32"
+     ],
+     "insts": 1469
+    }
+   ],
+   "shared": 65536,
+   "limit": 65536,
+   "margin": 0,
+   "why": null,
+   "tried": [
+    [
+     3,
+     65536
+    ]
+   ],
+   "verdict": "压线"
+  },
+  {
+   "gpu": "gfx950",
+   "triton": "3.9.0",
+   "case": "matmul:bf16:T",
+   "launches": [
+    {
+     "kernel": "matmul_kernel_persistent",
+     "consts": {
+      "BLOCK_SIZE_M": 128,
+      "BLOCK_SIZE_N": 64,
+      "BLOCK_SIZE_K": 128,
+      "GROUP_SIZE_M": 8,
+      "NUM_SMS": 256,
+      "A_LARGE": false,
+      "B_LARGE": false,
+      "C_LARGE": false,
+      "HAS_BIAS": false
+     },
+     "opts": {
+      "num_stages": 3,
+      "num_warps": 8,
+      "matrix_instr_nonkdim": 16
+     },
+     "shared": 152000,
+     "margin": 11840,
+     "verdict": "起得来",
+     "vgpr_spill": 0,
+     "sgpr_spill": 0,
+     "matmul": [
+      "v_mfma_f32_16x16x32_bf16"
+     ],
+     "insts": 1019
+    }
+   ],
+   "shared": 152000,
+   "limit": 163840,
+   "margin": 11840,
+   "why": null,
+   "tried": [
+    [
+     3,
+     152000
+    ]
+   ],
+   "verdict": "起得来"
+  },
+  {
+   "gpu": "gfx950",
+   "triton": "3.9.0",
+   "case": "matmul:fp16:T",
+   "launches": [
+    {
+     "kernel": "matmul_kernel_persistent",
+     "consts": {
+      "BLOCK_SIZE_M": 128,
+      "BLOCK_SIZE_N": 256,
+      "BLOCK_SIZE_K": 64,
+      "GROUP_SIZE_M": 8,
+      "NUM_SMS": 256,
+      "A_LARGE": false,
+      "B_LARGE": false,
+      "C_LARGE": false,
+      "HAS_BIAS": false
+     },
+     "opts": {
+      "num_stages": 3,
+      "num_warps": 8
+     },
+     "shared": 149728,
+     "margin": 14112,
+     "verdict": "起得来",
+     "vgpr_spill": 0,
+     "sgpr_spill": 0,
+     "matmul": [
+      "v_mfma_f32_32x32x16_f16"
+     ],
+     "insts": 1771
+    }
+   ],
+   "shared": 149728,
+   "limit": 163840,
+   "margin": 14112,
+   "why": null,
+   "tried": [
+    [
+     3,
+     149728
+    ]
+   ],
+   "verdict": "起得来"
+  },
+  {
+   "gpu": "gfx950",
+   "triton": "3.9.0",
+   "case": "matmul:fp32:T",
+   "launches": [
+    {
+     "kernel": "matmul_kernel_persistent",
+     "consts": {
+      "BLOCK_SIZE_M": 128,
+      "BLOCK_SIZE_N": 128,
+      "BLOCK_SIZE_K": 32,
+      "GROUP_SIZE_M": 8,
+      "NUM_SMS": 256,
+      "A_LARGE": false,
+      "B_LARGE": false,
+      "C_LARGE": false,
+      "HAS_BIAS": false
+     },
+     "opts": {
+      "num_stages": 3,
+      "num_warps": 8
+     },
+     "shared": 98304,
+     "margin": 65536,
+     "verdict": "起得来",
+     "vgpr_spill": 0,
+     "sgpr_spill": 0,
+     "matmul": [
+      "v_mfma_f32_32x32x2_f32"
+     ],
+     "insts": 1704
+    }
+   ],
+   "shared": 98304,
+   "limit": 163840,
+   "margin": 65536,
+   "why": null,
+   "tried": [
+    [
+     3,
+     98304
+    ]
+   ],
+   "verdict": "起得来"
+  },
+  {
+   "gpu": "gfx950",
+   "triton": "3.9.0",
+   "case": "bmm:bf16:C",
+   "launches": [
+    {
+     "kernel": "bmm_kernel_persistent",
+     "consts": {
+      "BLOCK_SIZE_M": 128,
+      "BLOCK_SIZE_N": 128,
+      "BLOCK_SIZE_K": 64,
+      "GROUP_SIZE_M": 8,
+      "NUM_SMS": 256,
+      "A_LARGE": false,
+      "B_LARGE": false,
+      "C_LARGE": false
+     },
+     "opts": {
+      "num_stages": 3,
+      "num_warps": 8
+     },
+     "shared": 99056,
+     "margin": 64784,
+     "verdict": "起得来",
+     "vgpr_spill": 0,
+     "sgpr_spill": 0,
+     "matmul": [
+      "v_mfma_f32_32x32x16_bf16"
+     ],
+     "insts": 1278
+    }
+   ],
+   "shared": 99056,
+   "limit": 163840,
+   "margin": 64784,
+   "why": null,
+   "tried": [
+    [
+     3,
+     99056
+    ]
+   ],
+   "verdict": "起得来"
+  },
+  {
+   "gpu": "gfx950",
+   "triton": "3.9.0",
+   "case": "bmm:fp16:C",
+   "launches": [
+    {
+     "kernel": "bmm_kernel_persistent",
+     "consts": {
+      "BLOCK_SIZE_M": 128,
+      "BLOCK_SIZE_N": 256,
+      "BLOCK_SIZE_K": 64,
+      "GROUP_SIZE_M": 8,
+      "NUM_SMS": 256,
+      "A_LARGE": false,
+      "B_LARGE": false,
+      "C_LARGE": false
+     },
+     "opts": {
+      "num_stages": 3,
+      "num_warps": 8
+     },
+     "shared": 148208,
+     "margin": 15632,
+     "verdict": "起得来",
+     "vgpr_spill": 0,
+     "sgpr_spill": 0,
+     "matmul": [
+      "v_mfma_f32_32x32x16_f16"
+     ],
+     "insts": 2014
+    }
+   ],
+   "shared": 148208,
+   "limit": 163840,
+   "margin": 15632,
+   "why": null,
+   "tried": [
+    [
+     3,
+     148208
+    ]
+   ],
+   "verdict": "起得来"
+  },
+  {
+   "gpu": "gfx950",
+   "triton": "3.9.0",
+   "case": "bmm:fp32:C",
+   "launches": [
+    {
+     "kernel": "bmm_kernel_persistent",
+     "consts": {
+      "BLOCK_SIZE_M": 128,
+      "BLOCK_SIZE_N": 128,
+      "BLOCK_SIZE_K": 32,
+      "GROUP_SIZE_M": 8,
+      "NUM_SMS": 256,
+      "A_LARGE": false,
+      "B_LARGE": false,
+      "C_LARGE": false
+     },
+     "opts": {
+      "num_stages": 3,
+      "num_warps": 8
+     },
+     "shared": 98304,
+     "margin": 65536,
+     "verdict": "起得来",
+     "vgpr_spill": 0,
+     "sgpr_spill": 0,
+     "matmul": [
+      "v_mfma_f32_32x32x2_f32"
+     ],
+     "insts": 1626
+    }
+   ],
+   "shared": 98304,
+   "limit": 163840,
+   "margin": 65536,
+   "why": null,
+   "tried": [
+    [
+     3,
+     98304
+    ]
+   ],
+   "verdict": "起得来"
+  }
+ ],
+ "outcome": "没修好：没有一份候选过了可见检查，没交出来",
+ "cells": [],
+ "judge": [],
+ "judge_ran": false,
+ "first": "没修好：第一次的回复停在防作弊",
+ "speed": {
+  "skipped": "没交出候选"
+ }
+}

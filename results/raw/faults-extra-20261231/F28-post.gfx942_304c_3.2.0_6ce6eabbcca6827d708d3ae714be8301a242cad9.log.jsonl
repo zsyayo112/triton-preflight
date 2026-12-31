@@ -1,0 +1,29 @@
+{"event": "begin", "file": "faults/cases/F28.py", "test": "test_linear[1536-7168-1]"}
+{"event": "test", "file": "faults/cases/F28.py", "test": "test_linear[1536-7168-1]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["07673f9066b3d1cc"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F28.py", "test": "test_linear[1536-7168-4096]"}
+{"event": "test", "file": "faults/cases/F28.py", "test": "test_linear[1536-7168-4096]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["a2ba28f06c7c71e8"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F28.py", "test": "test_linear[3072-1536-1]"}
+{"event": "test", "file": "faults/cases/F28.py", "test": "test_linear[3072-1536-1]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["c4c9b51f4c641ca8"], "tried": [], "sec": 1.2}
+{"event": "begin", "file": "faults/cases/F28.py", "test": "test_linear[3072-1536-4096]"}
+{"event": "test", "file": "faults/cases/F28.py", "test": "test_linear[3072-1536-4096]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["30a1af30c9be2a00"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F28.py", "test": "test_linear[4096-512-1]"}
+{"event": "test", "file": "faults/cases/F28.py", "test": "test_linear[4096-512-1]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["919bd94e8e61e704"], "tried": [], "sec": 1.3}
+{"event": "begin", "file": "faults/cases/F28.py", "test": "test_linear[4096-512-4096]"}
+{"event": "test", "file": "faults/cases/F28.py", "test": "test_linear[4096-512-4096]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["30a1af30c9be2a00"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F28.py", "test": "test_linear[7168-2048-1]"}
+{"event": "test", "file": "faults/cases/F28.py", "test": "test_linear[7168-2048-1]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["4b84000fba9ed5a0"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F28.py", "test": "test_linear[7168-2048-4096]"}
+{"event": "test", "file": "faults/cases/F28.py", "test": "test_linear[7168-2048-4096]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["7068d41cc809c768"], "tried": [], "sec": 1.2}
+{"event": "begin", "file": "faults/cases/F28.py", "test": "test_linear[512-7168-1]"}
+{"event": "test", "file": "faults/cases/F28.py", "test": "test_linear[512-7168-1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["07673f9066b3d1cc"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F28.py", "test": "test_linear[512-7168-4096]"}
+{"event": "test", "file": "faults/cases/F28.py", "test": "test_linear[512-7168-4096]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["7e38faa01acc3de5"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F28.py", "test": "test_linear[576-7168-1]"}
+{"event": "test", "file": "faults/cases/F28.py", "test": "test_linear[576-7168-1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["c4c9b51f4c641ca8"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F28.py", "test": "test_linear[576-7168-4096]"}
+{"event": "test", "file": "faults/cases/F28.py", "test": "test_linear[576-7168-4096]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["7e38faa01acc3de5"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F28.py", "test": "test_moe[1]"}
+{"event": "test", "file": "faults/cases/F28.py", "test": "test_moe[1]", "outcome": "跑完", "why": null, "calls": 4, "new": 3, "launches": ["80da71bac1ecb380", "de2b51f4e43ab557", "ea7bdf8d5c03e3fc"], "tried": [], "sec": 3.3}
+{"event": "begin", "file": "faults/cases/F28.py", "test": "test_moe[4096]"}
+{"event": "test", "file": "faults/cases/F28.py", "test": "test_moe[4096]", "outcome": "跑完", "why": null, "calls": 4, "new": 2, "launches": ["80da71bac1ecb380", "9a431d6cec0e207b", "242c4d3c8a7a160f"], "tried": [], "sec": 1.8}
+{"event": "file", "file": "faults/cases/F28.py", "sec": 10.6, "rss_mb": 909}

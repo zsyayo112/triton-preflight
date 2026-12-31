@@ -1,0 +1,32 @@
+{
+ "text": "按规则 7：第 7、8、9 轮连续三轮没过，退回至今最快的一版（第 3 轮，2.48 倍）。当前文件就是那一版，代码逐字不动，只在文件头加一行说明，保证体检/对错/测速结果与 2.48 倍版完全相同。\n\n<<<<<<< SEARCH\n去掉的是自定义掩码、滑窗、FP8、分页缓存、LSE 输出等用不到的开关；谁打开了就报错。只要 torch 和 triton。\n=======\n去掉的是自定义掩码、滑窗、FP8、分页缓存、LSE 输出等用不到的开关；谁打开了就报错。只要 torch 和 triton。\n第 7–9 轮连续未过，按规则退回本版（2.48 倍）作为最终交付。\n>>>>>>> REPLACE\n\n下一轮（最终轮）请直接把这一版当作最终成绩提交；若想再提速，唯一安全的空间在 `_split_launch_config` 的 `target_wgs`（384→768 给 Lq=16/64 更多分片），但本轮按规矩不再动它。",
+ "usage": {
+  "completion_tokens": 7237,
+  "prompt_tokens": 9417,
+  "total_tokens": 16654,
+  "prompt_tokens_details": {
+   "cached_tokens": 46
+  }
+ },
+ "finish": "stop",
+ "model": "Qwen4-35B-A3B-UD-Q6_K",
+ "sec": 146.1,
+ "broken": 0,
+ "system": "你是写显卡算子的工程师，在改 SGLang 的 Triton 代码。只交改动，解释最多三句话。",
+ "seed": 113442767,
+ "max_tokens": 24000,
+ "think": 23159,
+ "capped": false,
+ "sent": 30075,
+ "bytes": 55622,
+ "ask": {
+  "model": "Qwen4-35B-A3B-UD-Q6_K",
+  "temperature": 1.0,
+  "top_p": 0.95,
+  "reasoning_effort": "high",
+  "top_k": 20,
+  "min_p": 0,
+  "reasoning_budget_tokens": 16000,
+  "reasoning_budget_message": "\n\nConsidering the limited time by the user, I have to give the solution based on the thinking directly now."
+ }
+}

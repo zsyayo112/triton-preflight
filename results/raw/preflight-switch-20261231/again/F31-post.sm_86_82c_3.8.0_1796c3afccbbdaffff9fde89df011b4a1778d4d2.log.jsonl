@@ -1,0 +1,5 @@
+{"event": "begin", "file": "F31.py", "test": "test_commit[noscale]"}
+{"event": "test", "file": "F31.py", "test": "test_commit[noscale]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["cf35e2531f18ce1f"], "tried": [], "sec": 0.3}
+{"event": "begin", "file": "F31.py", "test": "test_commit[scale]"}
+{"event": "test", "file": "F31.py", "test": "test_commit[scale]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["cf35e2531f18ce1f"], "tried": [], "sec": 0.2}
+{"event": "file", "file": "F31.py", "sec": 13.0, "rss_mb": 923}

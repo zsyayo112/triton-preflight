@@ -1,0 +1,49 @@
+{"event": "begin", "file": "test/registered/kernels/ops/lora/test_moe_lora_per_row_b.py", "test": "test_per_row_matches_grouped_on_identical_inputs[sparse-gate_up]"}
+{"event": "at", "step": "编译", "launch": "df941aeaf3d20cd5", "kernel": "_build_small_route_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "df941aeaf3d20cd5", "kernel": "_build_small_route_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "df941aeaf3d20cd5", "kernel": "_build_small_route_kernel"}
+{"event": "at", "step": "编译", "launch": "4a510967bc977bdf", "kernel": "_per_row_lora_b_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "4a510967bc977bdf", "kernel": "_per_row_lora_b_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "4a510967bc977bdf", "kernel": "_per_row_lora_b_kernel"}
+{"event": "at", "step": "编译", "launch": "9c58f73186d3fd16", "kernel": "_grouped_lora_b_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "9c58f73186d3fd16", "kernel": "_grouped_lora_b_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "9c58f73186d3fd16", "kernel": "_grouped_lora_b_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/lora/test_moe_lora_per_row_b.py", "test": "test_per_row_matches_grouped_on_identical_inputs[sparse-gate_up]", "outcome": "跑完", "why": null, "calls": 3, "new": 3, "launches": ["df941aeaf3d20cd5", "4a510967bc977bdf", "9c58f73186d3fd16"], "tried": [], "sec": 1.7}
+{"event": "begin", "file": "test/registered/kernels/ops/lora/test_moe_lora_per_row_b.py", "test": "test_per_row_matches_grouped_on_identical_inputs[sparse-down]"}
+{"event": "at", "step": "编译", "launch": "c409fe39cf63adee", "kernel": "_per_row_lora_b_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "c409fe39cf63adee", "kernel": "_per_row_lora_b_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "c409fe39cf63adee", "kernel": "_per_row_lora_b_kernel"}
+{"event": "at", "step": "编译", "launch": "715e6a1f684db251", "kernel": "_grouped_lora_b_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "715e6a1f684db251", "kernel": "_grouped_lora_b_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "715e6a1f684db251", "kernel": "_grouped_lora_b_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/lora/test_moe_lora_per_row_b.py", "test": "test_per_row_matches_grouped_on_identical_inputs[sparse-down]", "outcome": "跑完", "why": null, "calls": 3, "new": 2, "launches": ["df941aeaf3d20cd5", "c409fe39cf63adee", "715e6a1f684db251"], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "test/registered/kernels/ops/lora/test_moe_lora_per_row_b.py", "test": "test_per_row_matches_grouped_on_identical_inputs[partial-gate_up]"}
+{"event": "at", "step": "编译", "launch": "0c0f662c1bcdc35b", "kernel": "_build_small_route_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "0c0f662c1bcdc35b", "kernel": "_build_small_route_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "0c0f662c1bcdc35b", "kernel": "_build_small_route_kernel"}
+{"event": "at", "step": "编译", "launch": "51a578e550fc99c1", "kernel": "_per_row_lora_b_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "51a578e550fc99c1", "kernel": "_per_row_lora_b_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "51a578e550fc99c1", "kernel": "_per_row_lora_b_kernel"}
+{"event": "at", "step": "编译", "launch": "10e2a7a5e607069b", "kernel": "_grouped_lora_b_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "10e2a7a5e607069b", "kernel": "_grouped_lora_b_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "10e2a7a5e607069b", "kernel": "_grouped_lora_b_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/lora/test_moe_lora_per_row_b.py", "test": "test_per_row_matches_grouped_on_identical_inputs[partial-gate_up]", "outcome": "跑完", "why": null, "calls": 5, "new": 3, "launches": ["0c0f662c1bcdc35b", "51a578e550fc99c1", "10e2a7a5e607069b"], "tried": [], "sec": 0.3}
+{"event": "begin", "file": "test/registered/kernels/ops/lora/test_moe_lora_per_row_b.py", "test": "test_per_row_matches_grouped_on_identical_inputs[partial-down]"}
+{"event": "at", "step": "编译", "launch": "d48796863277afba", "kernel": "_per_row_lora_b_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "d48796863277afba", "kernel": "_per_row_lora_b_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "d48796863277afba", "kernel": "_per_row_lora_b_kernel"}
+{"event": "at", "step": "编译", "launch": "85ad48eecd5cc4f5", "kernel": "_grouped_lora_b_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "85ad48eecd5cc4f5", "kernel": "_grouped_lora_b_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "85ad48eecd5cc4f5", "kernel": "_grouped_lora_b_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/lora/test_moe_lora_per_row_b.py", "test": "test_per_row_matches_grouped_on_identical_inputs[partial-down]", "outcome": "跑完", "why": null, "calls": 3, "new": 2, "launches": ["0c0f662c1bcdc35b", "d48796863277afba", "85ad48eecd5cc4f5"], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "test/registered/kernels/ops/lora/test_moe_lora_per_row_b.py", "test": "test_per_row_on_slot_planes_matches_reference[6]"}
+{"event": "at", "step": "编译", "launch": "87eacd48f9d87b3d", "kernel": "_per_row_lora_b_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "87eacd48f9d87b3d", "kernel": "_per_row_lora_b_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "87eacd48f9d87b3d", "kernel": "_per_row_lora_b_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/lora/test_moe_lora_per_row_b.py", "test": "test_per_row_on_slot_planes_matches_reference[6]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["87eacd48f9d87b3d"], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "test/registered/kernels/ops/lora/test_moe_lora_per_row_b.py", "test": "test_per_row_on_slot_planes_matches_reference[1]"}
+{"event": "at", "step": "编译", "launch": "b48529640d045768", "kernel": "_per_row_lora_b_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "b48529640d045768", "kernel": "_per_row_lora_b_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "b48529640d045768", "kernel": "_per_row_lora_b_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/lora/test_moe_lora_per_row_b.py", "test": "test_per_row_on_slot_planes_matches_reference[1]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["b48529640d045768"], "tried": [], "sec": 0.1}
+{"event": "file", "file": "test/registered/kernels/ops/lora/test_moe_lora_per_row_b.py", "sec": 10.0, "rss_mb": 1377}

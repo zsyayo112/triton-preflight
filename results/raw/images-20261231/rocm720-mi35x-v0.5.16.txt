@@ -1,0 +1,9 @@
+== v0.5.16-rocm720-mi35x-20260727 1 [('v0.5.16-rocm720-mi35x-20260727', '2026-07-27T15:46:40')] … [('v0.5.16-rocm720-mi35x-20260727', '2026-07-27T15:46:40')]
+v0.5.16-rocm720-mi35x-20260727 sha256:14cf5e0af0421342a062856b2fc2b506fdf3625ef8d6f0c6e72418d8ef0e52b5 建于 2026-07-27T15:35:52.424654288Z 相关的层 [('64f9d3016988', 5), ('aadacc796d60', 2), ('37427e6d420a', 773), ('26f25ed9a7cc', 675), ('ffb349b9bbb3', 25), ('80898d221bed', 1349), ('5db2aa551ee2', 23), ('9c2ac93b6b68', 7), ('e7529eaa30dc', 569), ('e36c6bde8d5a', 220), ('2ec1db753d5c', 1593), ('0d8c09ee0801', 5116)]
+   0d8c09ee0801 opt/venv/lib/python3.10/site-packages/.wh.triton-3.5.1+rocm7.2.0.gita272dfa8.dist-info
+   0d8c09ee0801 opt/venv/lib/python3.10/site-packages/triton-3.6.0+git42270451.dist-info
+   0d8c09ee0801 opt/venv/lib/python3.10/site-packages/triton-3.6.0+git42270451.dist-info/METADATA
+       ['Version: 3.6.0+git42270451']
+   0d8c09ee0801 opt/venv/lib/python3.10/site-packages/triton_kernels-1.0.0.dist-info
+   0d8c09ee0801 opt/venv/lib/python3.10/site-packages/triton_kernels-1.0.0.dist-info/METADATA
+       ['Version: 1.0.0']

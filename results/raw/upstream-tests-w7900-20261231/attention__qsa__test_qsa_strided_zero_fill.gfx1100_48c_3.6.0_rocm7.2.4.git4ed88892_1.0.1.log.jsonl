@@ -1,0 +1,29 @@
+{"event": "begin", "file": "test/registered/kernels/ops/attention/qsa/test_qsa_strided_zero_fill.py", "test": "test_strided_gather_zero_fills_tail[dtype0-packed_dtype0]"}
+{"event": "at", "step": "编译", "launch": "63fbb93a763bd435", "kernel": "_compact_kv"}
+{"event": "at", "step": "装进驱动", "launch": "63fbb93a763bd435", "kernel": "_compact_kv"}
+{"event": "at", "step": "跑完返回", "launch": "63fbb93a763bd435", "kernel": "_compact_kv"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/qsa/test_qsa_strided_zero_fill.py", "test": "test_strided_gather_zero_fills_tail[dtype0-packed_dtype0]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["63fbb93a763bd435"], "tried": [], "sec": 2.1}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/qsa/test_qsa_strided_zero_fill.py", "test": "test_strided_gather_zero_fills_tail[dtype1-packed_dtype1]"}
+{"event": "at", "step": "编译", "launch": "99661bce3bb1ec44", "kernel": "_compact_kv"}
+{"event": "at", "step": "装进驱动", "launch": "99661bce3bb1ec44", "kernel": "_compact_kv"}
+{"event": "at", "step": "跑完返回", "launch": "99661bce3bb1ec44", "kernel": "_compact_kv"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/qsa/test_qsa_strided_zero_fill.py", "test": "test_strided_gather_zero_fills_tail[dtype1-packed_dtype1]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["99661bce3bb1ec44"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/qsa/test_qsa_strided_zero_fill.py", "test": "test_strided_gather_zero_fills_tail[dtype2-packed_dtype2]"}
+{"event": "at", "step": "编译", "launch": "e17035312f468095", "kernel": "_compact_kv"}
+{"event": "at", "step": "装进驱动", "launch": "e17035312f468095", "kernel": "_compact_kv"}
+{"event": "at", "step": "跑完返回", "launch": "e17035312f468095", "kernel": "_compact_kv"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/qsa/test_qsa_strided_zero_fill.py", "test": "test_strided_gather_zero_fills_tail[dtype2-packed_dtype2]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["e17035312f468095"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/qsa/test_qsa_strided_zero_fill.py", "test": "test_compact_gather_unchanged"}
+{"event": "at", "step": "编译", "launch": "7bbf8c46e4062db5", "kernel": "_topk_valid_counts"}
+{"event": "at", "step": "装进驱动", "launch": "7bbf8c46e4062db5", "kernel": "_topk_valid_counts"}
+{"event": "at", "step": "跑完返回", "launch": "7bbf8c46e4062db5", "kernel": "_topk_valid_counts"}
+{"event": "at", "step": "编译", "launch": "ce24a293c3bcce8c", "kernel": "_fa2_prefix_sum"}
+{"event": "at", "step": "装进驱动", "launch": "ce24a293c3bcce8c", "kernel": "_fa2_prefix_sum"}
+{"event": "at", "step": "跑完返回", "launch": "ce24a293c3bcce8c", "kernel": "_fa2_prefix_sum"}
+{"event": "at", "step": "编译", "launch": "25c3788008d35ec3", "kernel": "_compact_kv"}
+{"event": "at", "step": "装进驱动", "launch": "25c3788008d35ec3", "kernel": "_compact_kv"}
+{"event": "at", "step": "跑完返回", "launch": "25c3788008d35ec3", "kernel": "_compact_kv"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/qsa/test_qsa_strided_zero_fill.py", "test": "test_compact_gather_unchanged", "outcome": "跑完", "why": null, "calls": 3, "new": 3, "launches": ["7bbf8c46e4062db5", "ce24a293c3bcce8c", "25c3788008d35ec3"], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/qsa/test_qsa_strided_zero_fill.py", "test": "test_strided_gather_addresses_pool_beyond_int32_elements"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/qsa/test_qsa_strided_zero_fill.py", "test": "test_strided_gather_addresses_pool_beyond_int32_elements", "outcome": "中断", "why": "OutOfMemoryError: HIP out of memory. Tried to allocate 2.00 GiB. GPU 0 has a total capacity of 47.98 GiB of which 9.79 GiB is free. 2.44 GiB allowed; Of the allocated memory 2.00 GiB is allocated by PyTorch, and 0 bytes is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PY（test_qsa_strided_zero_fill.py:158）", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "file", "file": "test/registered/kernels/ops/attention/qsa/test_qsa_strided_zero_fill.py", "sec": 3.6, "rss_mb": 1176}

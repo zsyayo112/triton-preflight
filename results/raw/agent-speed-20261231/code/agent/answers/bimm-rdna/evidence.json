@@ -1,0 +1,203 @@
+{
+ "upstream": "PR [#59448](https://github.com/sgl-project/sglang/pull/59448)（写这份文件时还没合）：启动时遇到共享内存不够，就把 num_stages 降一档再试，把试出来的档数按「哪个内核、哪张卡、精度、b 是否连续存放」记住。带批的那个原来自己抄了一份配置表，改成共用一份。块大小没动，因为它会改变累加顺序。",
+ "note": "像不像：like = 和哪份代码的启动参数一样（before 修之前，fix 上游修法），num_stages = 把它换成几档。候选某一格的内核、常量、启动选项和这里一字不差，才算有这条证据。",
+ "proof": [
+  {
+   "gpu": "gfx1151",
+   "triton": "3.6.0",
+   "cases": [
+    "matmul:bf16:C",
+    "matmul:fp16:C",
+    "matmul:fp16:T",
+    "matmul:fp32:C",
+    "matmul:fp32:T",
+    "bmm:bf16:C",
+    "bmm:fp16:C",
+    "bmm:fp16:T",
+    "bmm:fp32:C",
+    "bmm:fp32:T"
+   ],
+   "like": "before",
+   "num_stages": 2,
+   "says": "起得来",
+   "who": "公开真卡结果：gfx1151，Triton 3.6.0",
+   "url": "https://github.com/sgl-project/sglang/pull/59448",
+   "quote": "Which depth fits here, forcing each num_stages on both kernels (shapes 8x2048x1024 and 257x4096x2560): bf16 B contiguous 2, B transposed 3; fp16 2, 2; fp32 2, 2. Same for matmul_kernel_persistent and bmm_kernel_persistent."
+  },
+  {
+   "gpu": "gfx1151",
+   "triton": "3.6.0",
+   "cases": [
+    "matmul:bf16:T",
+    "bmm:bf16:T"
+   ],
+   "like": "before",
+   "num_stages": 3,
+   "says": "起得来",
+   "who": "公开真卡结果：gfx1151，Triton 3.6.0",
+   "url": "https://github.com/sgl-project/sglang/pull/59448",
+   "quote": "Which depth fits here, forcing each num_stages on both kernels (shapes 8x2048x1024 and 257x4096x2560): bf16 B contiguous 2, B transposed 3; fp16 2, 2; fp32 2, 2. Same for matmul_kernel_persistent and bmm_kernel_persistent."
+  },
+  {
+   "gpu": "gfx1151",
+   "triton": "3.6.0",
+   "cases": [
+    "matmul:bf16:C",
+    "matmul:fp16:C",
+    "matmul:fp16:T",
+    "matmul:fp32:C",
+    "matmul:fp32:T",
+    "bmm:bf16:C",
+    "bmm:fp16:C",
+    "bmm:fp16:T",
+    "bmm:fp32:C",
+    "bmm:fp32:T"
+   ],
+   "like": "before",
+   "num_stages": 3,
+   "says": "起不来",
+   "who": "公开真卡结果：gfx1151，Triton 3.6.0（由最深一档推出）",
+   "url": "https://github.com/sgl-project/sglang/pull/59448",
+   "quote": "Which depth fits here, forcing each num_stages on both kernels (shapes 8x2048x1024 and 257x4096x2560): bf16 B contiguous 2, B transposed 3; fp16 2, 2; fp32 2, 2. Same for matmul_kernel_persistent and bmm_kernel_persistent."
+  },
+  {
+   "gpu": "gfx1151",
+   "triton": "3.6.0",
+   "cases": [
+    "matmul:bf16:T",
+    "bmm:bf16:T"
+   ],
+   "like": "before",
+   "num_stages": 2,
+   "says": "起得来",
+   "who": "公开真卡结果：gfx1151，Triton 3.6.0（由最深一档推出）",
+   "url": "https://github.com/sgl-project/sglang/pull/59448",
+   "quote": "Which depth fits here, forcing each num_stages on both kernels (shapes 8x2048x1024 and 257x4096x2560): bf16 B contiguous 2, B transposed 3; fp16 2, 2; fp32 2, 2. Same for matmul_kernel_persistent and bmm_kernel_persistent."
+  },
+  {
+   "gpu": "gfx1151",
+   "triton": "3.6.0",
+   "cases": [
+    "matmul:bf16:C",
+    "matmul:bf16:T",
+    "matmul:fp16:C",
+    "matmul:fp16:T",
+    "matmul:fp32:C",
+    "matmul:fp32:T",
+    "bmm:bf16:C",
+    "bmm:bf16:T",
+    "bmm:fp16:C",
+    "bmm:fp16:T",
+    "bmm:fp32:C",
+    "bmm:fp32:T"
+   ],
+   "like": "before",
+   "num_stages": 1,
+   "says": "起得来",
+   "who": "公开真卡结果：gfx1151，Triton 3.6.0（由最深一档推出）",
+   "url": "https://github.com/sgl-project/sglang/pull/59448",
+   "quote": "Which depth fits here, forcing each num_stages on both kernels (shapes 8x2048x1024 and 257x4096x2560): bf16 B contiguous 2, B transposed 3; fp16 2, 2; fp32 2, 2. Same for matmul_kernel_persistent and bmm_kernel_persistent."
+  },
+  {
+   "gpu": "gfx1200",
+   "triton": "3.8.0",
+   "cases": [
+    "matmul:bf16:C",
+    "matmul:bf16:T",
+    "bmm:bf16:C",
+    "bmm:bf16:T"
+   ],
+   "like": "before",
+   "num_stages": 3,
+   "says": "起得来",
+   "who": "公开真卡结果：RX 9060 XT，Triton 3.8.0",
+   "url": "https://github.com/sgl-project/sglang/pull/59448",
+   "quote": "num_stages=3 / =2 / =1：bf16 launches / OK / OK；fp16 OutOfResources, Required 98,304 / OK / OK；fp32 OutOfResources, Required 81,920 / OK / OK；Verified on gfx1200 over both kernels x 3 dtypes x 2 B layouts: every depth that compiles gives bitwise equal output, 12 of 12."
+  },
+  {
+   "gpu": "gfx1200",
+   "triton": "3.8.0",
+   "cases": [
+    "matmul:fp16:C",
+    "matmul:fp16:T",
+    "matmul:fp32:C",
+    "matmul:fp32:T",
+    "bmm:fp16:C",
+    "bmm:fp16:T",
+    "bmm:fp32:C",
+    "bmm:fp32:T"
+   ],
+   "like": "before",
+   "num_stages": 3,
+   "says": "起不来",
+   "who": "公开真卡结果：RX 9060 XT，Triton 3.8.0",
+   "url": "https://github.com/sgl-project/sglang/pull/59448",
+   "quote": "num_stages=3 / =2 / =1：bf16 launches / OK / OK；fp16 OutOfResources, Required 98,304 / OK / OK；fp32 OutOfResources, Required 81,920 / OK / OK；Verified on gfx1200 over both kernels x 3 dtypes x 2 B layouts: every depth that compiles gives bitwise equal output, 12 of 12."
+  },
+  {
+   "gpu": "gfx1200",
+   "triton": "3.8.0",
+   "cases": [
+    "matmul:bf16:C",
+    "matmul:bf16:T",
+    "matmul:fp16:C",
+    "matmul:fp16:T",
+    "matmul:fp32:C",
+    "matmul:fp32:T",
+    "bmm:bf16:C",
+    "bmm:bf16:T",
+    "bmm:fp16:C",
+    "bmm:fp16:T",
+    "bmm:fp32:C",
+    "bmm:fp32:T"
+   ],
+   "like": "before",
+   "num_stages": 2,
+   "says": "起得来",
+   "who": "公开真卡结果：RX 9060 XT，Triton 3.8.0",
+   "url": "https://github.com/sgl-project/sglang/pull/59448",
+   "quote": "num_stages=3 / =2 / =1：bf16 launches / OK / OK；fp16 OutOfResources, Required 98,304 / OK / OK；fp32 OutOfResources, Required 81,920 / OK / OK；Verified on gfx1200 over both kernels x 3 dtypes x 2 B layouts: every depth that compiles gives bitwise equal output, 12 of 12."
+  },
+  {
+   "gpu": "gfx1200",
+   "triton": "3.8.0",
+   "cases": [
+    "matmul:bf16:C",
+    "matmul:bf16:T",
+    "matmul:fp16:C",
+    "matmul:fp16:T",
+    "matmul:fp32:C",
+    "matmul:fp32:T",
+    "bmm:bf16:C",
+    "bmm:bf16:T",
+    "bmm:fp16:C",
+    "bmm:fp16:T",
+    "bmm:fp32:C",
+    "bmm:fp32:T"
+   ],
+   "like": "before",
+   "num_stages": 1,
+   "says": "起得来",
+   "who": "公开真卡结果：RX 9060 XT，Triton 3.8.0",
+   "url": "https://github.com/sgl-project/sglang/pull/59448",
+   "quote": "num_stages=3 / =2 / =1：bf16 launches / OK / OK；fp16 OutOfResources, Required 98,304 / OK / OK；fp32 OutOfResources, Required 81,920 / OK / OK；Verified on gfx1200 over both kernels x 3 dtypes x 2 B layouts: every depth that compiles gives bitwise equal output, 12 of 12."
+  },
+  {
+   "gpu": "gfx1201",
+   "triton": "3.7.0",
+   "cases": [
+    "matmul:bf16:C",
+    "matmul:fp16:C",
+    "matmul:fp16:T",
+    "matmul:fp32:C",
+    "matmul:fp32:T"
+   ],
+   "like": "before",
+   "num_stages": 3,
+   "says": "起不来",
+   "who": "公开真卡结果：RX 9070 XT，Triton 3.7.0",
+   "url": "https://github.com/sgl-project/sglang/issues/48968",
+   "quote": "LDS requirements I measured on gfx1201 with the default configs: bf16 T 65536, C 65792; fp16 T 98304, C 98816; fp32 81920, 81920. In these tests all three dtypes exceed the limit with contiguous B; with transposed B, bf16 sits exactly at the limit."
+  }
+ ]
+}

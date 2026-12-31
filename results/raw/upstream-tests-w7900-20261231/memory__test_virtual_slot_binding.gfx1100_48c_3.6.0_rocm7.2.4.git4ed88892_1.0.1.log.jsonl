@@ -1,0 +1,9 @@
+{"event": "begin", "file": "test/registered/kernels/ops/memory/test_virtual_slot_binding.py", "test": "TestVirtualSlotBinding::test_prefix_alignment_does_not_specialize_bind_kernels"}
+{"event": "at", "step": "编译", "launch": "2841f9d932603e01", "kernel": "alloc_bind_inplace_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "2841f9d932603e01", "kernel": "alloc_bind_inplace_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "2841f9d932603e01", "kernel": "alloc_bind_inplace_kernel"}
+{"event": "at", "step": "编译", "launch": "f729d175e6e5f6d8", "kernel": "bind_inplace_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "f729d175e6e5f6d8", "kernel": "bind_inplace_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "f729d175e6e5f6d8", "kernel": "bind_inplace_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/memory/test_virtual_slot_binding.py", "test": "TestVirtualSlotBinding::test_prefix_alignment_does_not_specialize_bind_kernels", "outcome": "跑完", "why": null, "calls": 8, "new": 2, "launches": ["2841f9d932603e01", "f729d175e6e5f6d8"], "tried": [], "sec": 1.0}
+{"event": "file", "file": "test/registered/kernels/ops/memory/test_virtual_slot_binding.py", "sec": 7.3, "rss_mb": 1193}

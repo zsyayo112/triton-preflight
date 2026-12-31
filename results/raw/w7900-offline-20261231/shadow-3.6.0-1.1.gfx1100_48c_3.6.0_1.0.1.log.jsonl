@@ -1,0 +1,24 @@
+{"event": "begin", "file": "case:matmul:bf16:T:512x4096x4096", "test": ""}
+{"event": "test", "file": "case:matmul:bf16:T:512x4096x4096", "test": "", "outcome": "跑完", "why": null, "calls": 4, "new": 4, "launches": ["bb48a1f0df9912c7", "1810781edbee2b38", "97369f229a32ef91", "d59250f2e223081e"], "sec": 12.2}
+{"event": "begin", "file": "case:matmul:fp16:T:512x4096x4096", "test": ""}
+{"event": "test", "file": "case:matmul:fp16:T:512x4096x4096", "test": "", "outcome": "跑完", "why": null, "calls": 4, "new": 4, "launches": ["2f600666df049ca9", "42d8bac1906795ae", "b67abb69488be05b", "8d1320ef6a8f4cda"], "sec": 14.2}
+{"event": "begin", "file": "case:matmul:fp32:T:512x4096x4096", "test": ""}
+{"event": "test", "file": "case:matmul:fp32:T:512x4096x4096", "test": "", "outcome": "跑完", "why": null, "calls": 4, "new": 4, "launches": ["5bc9a73b779ef443", "7739c3e83b833b83", "c0555fc0f6f3ee55", "8c9f55422ad5cc43"], "sec": 26.2}
+{"event": "begin", "file": "case:bmm:bf16:T:2x512x4096x4096", "test": ""}
+{"event": "test", "file": "case:bmm:bf16:T:2x512x4096x4096", "test": "", "outcome": "跑完", "why": null, "calls": 4, "new": 4, "launches": ["e9771009939da0f1", "1c6a29345b455668", "41faf8e078693928", "203268484a2a0569"], "sec": 18.0}
+{"event": "begin", "file": "case:bmm:fp16:T:2x512x4096x4096", "test": ""}
+{"event": "test", "file": "case:bmm:fp16:T:2x512x4096x4096", "test": "", "outcome": "跑完", "why": null, "calls": 4, "new": 4, "launches": ["05af6abfc5ce7a1f", "7d0dfefdd3304d06", "544d87eec41ef61c", "f1b35ef609e1c8f8"], "sec": 17.0}
+{"event": "begin", "file": "case:bmm:fp32:T:2x512x4096x4096", "test": ""}
+{"event": "test", "file": "case:bmm:fp32:T:2x512x4096x4096", "test": "", "outcome": "跑完", "why": null, "calls": 4, "new": 4, "launches": ["41240e8493845019", "0f63cf3710b3b57f", "92c3750fff1d7597", "9e48fae042226488"], "sec": 29.8}
+{"event": "begin", "file": "case:matmul:bf16:T:257x4095x2561", "test": ""}
+{"event": "test", "file": "case:matmul:bf16:T:257x4095x2561", "test": "", "outcome": "跑完", "why": null, "calls": 4, "new": 4, "launches": ["15462b7b9a1a4b6c", "db9e6d278fd6867c", "6510fd59e226eef6", "b87349467f075092"], "sec": 30.3}
+{"event": "begin", "file": "case:matmul:fp16:T:257x4095x2561", "test": ""}
+{"event": "test", "file": "case:matmul:fp16:T:257x4095x2561", "test": "", "outcome": "跑完", "why": null, "calls": 4, "new": 4, "launches": ["8df48cb0687f5cc1", "a8addd22dbafea5f", "be759aca9811cbde", "e9baaa6364614011"], "sec": 36.1}
+{"event": "begin", "file": "case:matmul:fp32:T:257x4095x2561", "test": ""}
+{"event": "test", "file": "case:matmul:fp32:T:257x4095x2561", "test": "", "outcome": "跑完", "why": null, "calls": 4, "new": 4, "launches": ["805e54e0a7432b81", "88e21e3ed3914d32", "085bb5c27259c931", "1b09ef09dfe1da9c"], "sec": 35.0}
+{"event": "begin", "file": "case:bmm:bf16:T:2x257x4095x2561", "test": ""}
+{"event": "test", "file": "case:bmm:bf16:T:2x257x4095x2561", "test": "", "outcome": "跑完", "why": null, "calls": 4, "new": 4, "launches": ["89ec187a90d063a7", "6810b0909d47eacd", "78af74aa52e5d605", "35a6df7fa35835c6"], "sec": 17.8}
+{"event": "begin", "file": "case:bmm:fp16:T:2x257x4095x2561", "test": ""}
+{"event": "test", "file": "case:bmm:fp16:T:2x257x4095x2561", "test": "", "outcome": "跑完", "why": null, "calls": 4, "new": 4, "launches": ["ce3a4c47f0763325", "e9506745bb762be3", "605a36c22f619084", "8448e7038869d22c"], "sec": 27.6}
+{"event": "begin", "file": "case:bmm:fp32:T:2x257x4095x2561", "test": ""}
+{"event": "test", "file": "case:bmm:fp32:T:2x257x4095x2561", "test": "", "outcome": "跑完", "why": null, "calls": 4, "new": 4, "launches": ["c39980186580e01b", "791bdcd3744e504b", "b6bdf1fa7cfc6fb4", "bafa20029d7a7119"], "sec": 47.7}

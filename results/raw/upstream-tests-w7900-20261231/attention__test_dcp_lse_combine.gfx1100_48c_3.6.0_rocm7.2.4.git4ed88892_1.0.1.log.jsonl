@@ -1,0 +1,117 @@
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_dcp_lse_combine.py", "test": "TestLSECombineTritonVsCPU::test_flashmla_natural_log_lse_correction"}
+{"event": "at", "step": "编译", "launch": "2e9341d2d9adfb62", "kernel": "_correct_attn_cp_out_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "2e9341d2d9adfb62", "kernel": "_correct_attn_cp_out_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "2e9341d2d9adfb62", "kernel": "_correct_attn_cp_out_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_dcp_lse_combine.py", "test": "TestLSECombineTritonVsCPU::test_flashmla_natural_log_lse_correction", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["2e9341d2d9adfb62"], "tried": [], "sec": 0.8}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_dcp_lse_combine.py", "test": "TestLSECombineTritonVsCPU::test_n2_base_2"}
+{"event": "at", "step": "编译", "launch": "1b7db3ec427fc776", "kernel": "_dcp_lse_combine_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "1b7db3ec427fc776", "kernel": "_dcp_lse_combine_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "1b7db3ec427fc776", "kernel": "_dcp_lse_combine_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_dcp_lse_combine.py", "test": "TestLSECombineTritonVsCPU::test_n2_base_2", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["1b7db3ec427fc776"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_dcp_lse_combine.py", "test": "TestLSECombineTritonVsCPU::test_n2_base_e"}
+{"event": "at", "step": "编译", "launch": "3259e3f73d8bc6e8", "kernel": "_dcp_lse_combine_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "3259e3f73d8bc6e8", "kernel": "_dcp_lse_combine_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "3259e3f73d8bc6e8", "kernel": "_dcp_lse_combine_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_dcp_lse_combine.py", "test": "TestLSECombineTritonVsCPU::test_n2_base_e", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["3259e3f73d8bc6e8"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_dcp_lse_combine.py", "test": "TestLSECombineTritonVsCPU::test_n2_large_batch"}
+{"event": "at", "step": "编译", "launch": "796503a59f91aaa5", "kernel": "_dcp_lse_combine_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "796503a59f91aaa5", "kernel": "_dcp_lse_combine_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "796503a59f91aaa5", "kernel": "_dcp_lse_combine_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_dcp_lse_combine.py", "test": "TestLSECombineTritonVsCPU::test_n2_large_batch", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["796503a59f91aaa5"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_dcp_lse_combine.py", "test": "TestLSECombineTritonVsCPU::test_n4_base_2"}
+{"event": "at", "step": "编译", "launch": "ca40e31120ab5203", "kernel": "_dcp_lse_combine_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "ca40e31120ab5203", "kernel": "_dcp_lse_combine_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "ca40e31120ab5203", "kernel": "_dcp_lse_combine_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_dcp_lse_combine.py", "test": "TestLSECombineTritonVsCPU::test_n4_base_2", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["ca40e31120ab5203"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_dcp_lse_combine.py", "test": "TestLSECombineTritonVsCPU::test_n4_base_e"}
+{"event": "at", "step": "编译", "launch": "4d5c8f792baf197b", "kernel": "_dcp_lse_combine_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "4d5c8f792baf197b", "kernel": "_dcp_lse_combine_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "4d5c8f792baf197b", "kernel": "_dcp_lse_combine_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_dcp_lse_combine.py", "test": "TestLSECombineTritonVsCPU::test_n4_base_e", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["4d5c8f792baf197b"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_dcp_lse_combine.py", "test": "TestLSECombineTritonVsCPU::test_n4_large_head_dim"}
+{"event": "at", "step": "编译", "launch": "e5eca4dadd8d2e8b", "kernel": "_dcp_lse_combine_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "e5eca4dadd8d2e8b", "kernel": "_dcp_lse_combine_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "e5eca4dadd8d2e8b", "kernel": "_dcp_lse_combine_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_dcp_lse_combine.py", "test": "TestLSECombineTritonVsCPU::test_n4_large_head_dim", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["e5eca4dadd8d2e8b"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_dcp_lse_combine.py", "test": "TestLSECombineTritonVsCPU::test_n8_base_2"}
+{"event": "at", "step": "编译", "launch": "ed251e2f515e5489", "kernel": "_dcp_lse_combine_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "ed251e2f515e5489", "kernel": "_dcp_lse_combine_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "ed251e2f515e5489", "kernel": "_dcp_lse_combine_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_dcp_lse_combine.py", "test": "TestLSECombineTritonVsCPU::test_n8_base_2", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["ed251e2f515e5489"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_dcp_lse_combine.py", "test": "TestLSECombineTritonVsCPU::test_n8_base_e"}
+{"event": "at", "step": "编译", "launch": "996a8184f2cbf92e", "kernel": "_dcp_lse_combine_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "996a8184f2cbf92e", "kernel": "_dcp_lse_combine_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "996a8184f2cbf92e", "kernel": "_dcp_lse_combine_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_dcp_lse_combine.py", "test": "TestLSECombineTritonVsCPU::test_n8_base_e", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["996a8184f2cbf92e"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_dcp_lse_combine.py", "test": "TestLSECombineTritonVsCPU::test_non_contiguous_recv_lse_return_lse"}
+{"event": "at", "step": "编译", "launch": "8f070180aaf28201", "kernel": "_dcp_lse_combine_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "8f070180aaf28201", "kernel": "_dcp_lse_combine_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "8f070180aaf28201", "kernel": "_dcp_lse_combine_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_dcp_lse_combine.py", "test": "TestLSECombineTritonVsCPU::test_non_contiguous_recv_lse_return_lse", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["8f070180aaf28201"], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_dcp_lse_combine.py", "test": "TestLSECombineSingleShard::test_single_shard"}
+{"event": "at", "step": "编译", "launch": "508e94ecf1c97b2a", "kernel": "_dcp_lse_combine_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "508e94ecf1c97b2a", "kernel": "_dcp_lse_combine_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "508e94ecf1c97b2a", "kernel": "_dcp_lse_combine_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_dcp_lse_combine.py", "test": "TestLSECombineSingleShard::test_single_shard", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["508e94ecf1c97b2a"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_dcp_lse_combine.py", "test": "TestLSECombineReturnLSE::test_return_lse"}
+{"event": "at", "step": "编译", "launch": "838204ad91420063", "kernel": "_dcp_lse_combine_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "838204ad91420063", "kernel": "_dcp_lse_combine_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "838204ad91420063", "kernel": "_dcp_lse_combine_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_dcp_lse_combine.py", "test": "TestLSECombineReturnLSE::test_return_lse", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["838204ad91420063"], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_dcp_lse_combine.py", "test": "TestLSECombineEdgeCases::test_all_empty_rows_stay_zero"}
+{"event": "at", "step": "编译", "launch": "469dcd1619bcb0db", "kernel": "_dcp_lse_combine_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "469dcd1619bcb0db", "kernel": "_dcp_lse_combine_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "469dcd1619bcb0db", "kernel": "_dcp_lse_combine_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_dcp_lse_combine.py", "test": "TestLSECombineEdgeCases::test_all_empty_rows_stay_zero", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["469dcd1619bcb0db"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_dcp_lse_combine.py", "test": "TestLSECombineEdgeCases::test_equal_lse"}
+{"event": "at", "step": "编译", "launch": "856edcc5fcde24d7", "kernel": "_dcp_lse_combine_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "856edcc5fcde24d7", "kernel": "_dcp_lse_combine_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "856edcc5fcde24d7", "kernel": "_dcp_lse_combine_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_dcp_lse_combine.py", "test": "TestLSECombineEdgeCases::test_equal_lse", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["856edcc5fcde24d7"], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_dcp_lse_combine.py", "test": "TestLSECombineEdgeCases::test_one_shard_dominant"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_dcp_lse_combine.py", "test": "TestLSECombineEdgeCases::test_one_shard_dominant", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["856edcc5fcde24d7"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_dcp_lse_combine.py", "test": "TestLSEBaseByBackend::test_natural_log_lse_backends"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_dcp_lse_combine.py", "test": "TestLSEBaseByBackend::test_natural_log_lse_backends", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_dcp_lse_combine.py", "test": "TestDCPA2AReduceWithCUDAGraphBuffers::test_buffers_have_fixed_data_ptrs"}
+{"event": "at", "step": "编译", "launch": "ef5de1c9dc2c132a", "kernel": "_dcp_pack_a2a_send_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "ef5de1c9dc2c132a", "kernel": "_dcp_pack_a2a_send_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "ef5de1c9dc2c132a", "kernel": "_dcp_pack_a2a_send_kernel"}
+{"event": "at", "step": "编译", "launch": "7410f48168209b63", "kernel": "_dcp_lse_combine_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "7410f48168209b63", "kernel": "_dcp_lse_combine_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "7410f48168209b63", "kernel": "_dcp_lse_combine_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_dcp_lse_combine.py", "test": "TestDCPA2AReduceWithCUDAGraphBuffers::test_buffers_have_fixed_data_ptrs", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["ef5de1c9dc2c132a", "7410f48168209b63"], "tried": [], "sec": 0.4}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_dcp_lse_combine.py", "test": "TestDCPA2AReduceWithCUDAGraphBuffers::test_cuda_graph_buffers_partial_batch"}
+{"event": "at", "step": "编译", "launch": "0642c6b27e99179a", "kernel": "_dcp_pack_a2a_send_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "0642c6b27e99179a", "kernel": "_dcp_pack_a2a_send_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "0642c6b27e99179a", "kernel": "_dcp_pack_a2a_send_kernel"}
+{"event": "at", "step": "编译", "launch": "bcff5021f9c07de2", "kernel": "_dcp_lse_combine_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "bcff5021f9c07de2", "kernel": "_dcp_lse_combine_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "bcff5021f9c07de2", "kernel": "_dcp_lse_combine_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_dcp_lse_combine.py", "test": "TestDCPA2AReduceWithCUDAGraphBuffers::test_cuda_graph_buffers_partial_batch", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["0642c6b27e99179a", "bcff5021f9c07de2"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_dcp_lse_combine.py", "test": "TestDCPA2AReduceWithCUDAGraphBuffers::test_cuda_graph_buffers_same_as_dynamic"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_dcp_lse_combine.py", "test": "TestDCPA2AReduceWithCUDAGraphBuffers::test_cuda_graph_buffers_same_as_dynamic", "outcome": "跑完", "why": null, "calls": 4, "new": 0, "launches": ["0642c6b27e99179a", "bcff5021f9c07de2"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_dcp_lse_combine.py", "test": "TestDCPA2AReduceWithCUDAGraphBuffers::test_pack_matches_the_copy_formulation_it_replaces"}
+{"event": "at", "step": "编译", "launch": "bca6a438dc059dee", "kernel": "_dcp_pack_a2a_send_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "bca6a438dc059dee", "kernel": "_dcp_pack_a2a_send_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "bca6a438dc059dee", "kernel": "_dcp_pack_a2a_send_kernel"}
+{"event": "at", "step": "编译", "launch": "265cc9db88a9f1c4", "kernel": "_dcp_pack_a2a_send_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "265cc9db88a9f1c4", "kernel": "_dcp_pack_a2a_send_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "265cc9db88a9f1c4", "kernel": "_dcp_pack_a2a_send_kernel"}
+{"event": "at", "step": "编译", "launch": "78155cc21fa2e738", "kernel": "_dcp_pack_a2a_send_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "78155cc21fa2e738", "kernel": "_dcp_pack_a2a_send_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "78155cc21fa2e738", "kernel": "_dcp_pack_a2a_send_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_dcp_lse_combine.py", "test": "TestDCPA2AReduceWithCUDAGraphBuffers::test_pack_matches_the_copy_formulation_it_replaces", "outcome": "跑完", "why": null, "calls": 3, "new": 3, "launches": ["bca6a438dc059dee", "265cc9db88a9f1c4", "78155cc21fa2e738"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_dcp_lse_combine.py", "test": "TestDCPA2AReduceWithCUDAGraphBuffers::test_pack_serves_the_split_peer_inside_layout"}
+{"event": "at", "step": "编译", "launch": "b816754455802672", "kernel": "_dcp_pack_a2a_send_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "b816754455802672", "kernel": "_dcp_pack_a2a_send_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "b816754455802672", "kernel": "_dcp_pack_a2a_send_kernel"}
+{"event": "at", "step": "编译", "launch": "f71af6b6d68d5348", "kernel": "_dcp_pack_a2a_send_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "f71af6b6d68d5348", "kernel": "_dcp_pack_a2a_send_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "f71af6b6d68d5348", "kernel": "_dcp_pack_a2a_send_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_dcp_lse_combine.py", "test": "TestDCPA2AReduceWithCUDAGraphBuffers::test_pack_serves_the_split_peer_inside_layout", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["b816754455802672", "f71af6b6d68d5348"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_dcp_lse_combine.py", "test": "TestDCPA2AReduceWithCUDAGraphBuffers::test_pack_strided_partials"}
+{"event": "at", "step": "编译", "launch": "4c4657e231942237", "kernel": "_dcp_pack_a2a_send_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "4c4657e231942237", "kernel": "_dcp_pack_a2a_send_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "4c4657e231942237", "kernel": "_dcp_pack_a2a_send_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_dcp_lse_combine.py", "test": "TestDCPA2AReduceWithCUDAGraphBuffers::test_pack_strided_partials", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["4c4657e231942237"], "tried": [], "sec": 0.2}
+{"event": "file", "file": "test/registered/kernels/ops/attention/test_dcp_lse_combine.py", "sec": 9.5, "rss_mb": 1288}

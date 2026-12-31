@@ -1,0 +1,512 @@
+[
+  {
+    "id": "F01",
+    "标题": "FP8 MoE 默认分块",
+    "Required": 147456,
+    "上限": 101376,
+    "原文摘句": "triton.runtime.errors.OutOfResources: shared memory, Required: 147456, Hardware limit: 101376",
+    "出处链接": [
+      "https://github.com/sgl-project/sglang/issues/28019",
+      "https://github.com/sgl-project/sglang/pull/28038",
+      "https://github.com/sgl-project/sglang/pull/25665"
+    ],
+    "把握": "高。#28038 在 RTX PRO 6000 真卡上复现同一数字；另一贡献者在 L20 上也是同一数字",
+    "变体答案": [
+      {
+        "编号": "F01-1",
+        "Required": 147456,
+        "上限": 101376,
+        "原文摘句": "OutOfResources: shared memory, Required: 147456, Hardware limit: 101376",
+        "出处链接": "https://github.com/sgl-project/sglang/issues/28019"
+      },
+      {
+        "编号": "F01-2",
+        "Required": 147456,
+        "上限": 101376,
+        "原文摘句": "out of resource: shared memory, Required: 147456, Hardware limit: 101376. Reducing block sizes or `num_stages` may help.",
+        "出处链接": "https://github.com/sgl-project/sglang/issues/21782"
+      },
+      {
+        "编号": "F01-3",
+        "Required": null,
+        "上限": null,
+        "原文摘句": "GLM 4.7 fails to run on RTX Pro 6000 because it uses the default Hopper kernels which allocates more SMEM than is available on sm120.",
+        "出处链接": "https://github.com/sgl-project/sglang/pull/17235",
+        "把握": "原文没给数字"
+      },
+      {
+        "编号": "F01-4",
+        "Required": 147456,
+        "上限": 101376,
+        "原文摘句": "96 failed, 1 passed — all FP8 subtests crash with OutOfResources",
+        "出处链接": "https://github.com/sgl-project/sglang/pull/24975"
+      },
+      {
+        "编号": "F01-5",
+        "Required": 147456,
+        "上限": 101376,
+        "原文摘句": "out of resource: shared memory, Required: 147456, Hardware limit: 101376",
+        "出处链接": "https://github.com/sgl-project/sglang/issues/8513"
+      },
+      {
+        "编号": "F01-6",
+        "Required": 147456,
+        "上限": 101376,
+        "原文摘句": "out of resource: shared memory, Required: 147456, Hardware limit: 101376",
+        "出处链接": "https://github.com/sgl-project/sglang/issues/9393"
+      },
+      {
+        "编号": "F01-7",
+        "Required": 163840,
+        "上限": 101376,
+        "原文摘句": "Sglang exit with error \"triton out of resource: shared memory, Required: 163840, Hardware limit: 101376\"",
+        "出处链接": "https://github.com/sgl-project/sglang/issues/5995"
+      }
+    ]
+  },
+  {
+    "id": "F02",
+    "标题": "分块 FP8 矩阵乘抬大 K 分块",
+    "Required": 148480,
+    "上限": 101376,
+    "原文摘句": "Required: 148480, Hardware limit: 101376",
+    "出处链接": [
+      "https://github.com/sgl-project/sglang/pull/27553"
+    ],
+    "把握": "数字确定；对应哪一档配置不确定"
+  },
+  {
+    "id": "F03",
+    "标题": "EP MoE 分组矩阵乘",
+    "Required": 131072,
+    "上限": 101376,
+    "原文摘句": "out of resource: shared memory, Required: 131072, Hardware limit: 101376. Reducing block sizes or `num_stages` may help.",
+    "出处链接": [
+      "https://github.com/sgl-project/sglang/issues/3370"
+    ],
+    "把握": "高"
+  },
+  {
+    "id": "F04",
+    "标题": "extend attention head_dim=128，sm_89",
+    "Required": 102400,
+    "上限": 101376,
+    "原文摘句": "out of resource: shared memory, Required: 102400, Hardware limit: 101376",
+    "出处链接": [
+      "https://github.com/sgl-project/sglang/pull/4418"
+    ],
+    "把握": "数字高；Triton 版本是按依赖推的"
+  },
+  {
+    "id": "F05",
+    "标题": "extend attention MLA 576/512，sm_86",
+    "Required": 106496,
+    "上限": 101376,
+    "原文摘句": "out of resource: shared memory, Required: 106496, Hardware limit: 101376. Reducing block sizes or `num_stages` may help.",
+    "出处链接": [
+      "https://github.com/sgl-project/sglang/pull/4797",
+      "https://github.com/sgl-project/sglang/issues/3451"
+    ],
+    "把握": "高",
+    "变体答案": [
+      {
+        "编号": "F05-1",
+        "Required": 106496,
+        "上限": 101376,
+        "原文摘句": "out of resource: shared memory, Required: 106496, Hardware limit: 101376",
+        "出处链接": "https://github.com/sgl-project/sglang/issues/3451"
+      },
+      {
+        "编号": "F05-2",
+        "Required": 106496,
+        "上限": 101376,
+        "原文摘句": "Our model is very small, seems no reason to trigger the memory issues on A10",
+        "出处链接": "https://github.com/sgl-project/sglang/issues/2847"
+      }
+    ]
+  },
+  {
+    "id": "F06",
+    "标题": "extend attention，sm_120",
+    "Required": [
+      106496,
+      114688
+    ],
+    "上限": 101376,
+    "原文摘句": "out of resource: shared memory, Required: 106496, Hardware limit: 101376. Reducing block sizes or `num_stages` may help.",
+    "出处链接": [
+      "https://github.com/sgl-project/sglang/pull/14311",
+      "https://github.com/sgl-project/sglang/issues/14322",
+      "https://github.com/sgl-project/sglang/issues/16816"
+    ],
+    "把握": "高。MLA 576/512 是 106496，head_dim 256 是 114688",
+    "变体答案": [
+      {
+        "编号": "F06-1",
+        "Required": 106496,
+        "上限": 101376,
+        "原文摘句": "Kimi K2 thinking crashes after the first request on 8x RTX Pro 6000",
+        "出处链接": "https://github.com/sgl-project/sglang/issues/14322"
+      },
+      {
+        "编号": "F06-2",
+        "Required": 106496,
+        "上限": 101376,
+        "原文摘句": "OutOfResources: out of resource: shared memory, Required: 106496, Hardware limit: 101376",
+        "出处链接": "https://github.com/sgl-project/sglang/issues/18080"
+      },
+      {
+        "编号": "F06-3",
+        "Required": 114688,
+        "上限": 101376,
+        "原文摘句": "using triton as the attention_backend fails because triton assumes server size shared mem",
+        "出处链接": "https://github.com/sgl-project/sglang/issues/16816"
+      },
+      {
+        "编号": "F06-4",
+        "Required": 114688,
+        "上限": 101376,
+        "原文摘句": "`--attention-backend triton` | Crash: `OutOfResources: shared memory Required: 114688, Hardware limit: 101376`",
+        "出处链接": "https://github.com/sgl-project/sglang/issues/18874",
+        "把握": "中。原文没贴栈；按代码推，没开投机解码时第一次预填走非吸收路径，qk_head_dim 和 v_head_dim 都是 256，和数字对得上"
+      }
+    ]
+  },
+  {
+    "id": "F07",
+    "标题": "extend attention float32",
+    "Required": 131072,
+    "上限": 101376,
+    "原文摘句": "out of resource: shared memory, Required: 131072, Hardware limit: 101376. Reducing block sizes or `num_stages` may help.",
+    "出处链接": [
+      "https://github.com/sgl-project/sglang/issues/61296",
+      "https://github.com/sgl-project/sglang/pull/62084"
+    ],
+    "把握": "高",
+    "变体答案": [
+      {
+        "编号": "F07-1",
+        "Required": 131072,
+        "上限": 101376,
+        "原文摘句": "crashes at kernels/ops/attention/extend_attention.py:748",
+        "出处链接": "https://github.com/sgl-project/sglang/issues/61296"
+      },
+      {
+        "编号": "F07-2",
+        "Required": 131072,
+        "上限": 101376,
+        "原文摘句": "见 PR 正文的真卡表",
+        "出处链接": "https://github.com/sgl-project/sglang/pull/62084"
+      },
+      {
+        "编号": "F07-3",
+        "Required": 131072,
+        "上限": 101376,
+        "原文摘句": "见 PR 正文的真卡表",
+        "出处链接": "https://github.com/sgl-project/sglang/pull/62084"
+      },
+      {
+        "编号": "F07-4",
+        "Required": 147456,
+        "上限": 101376,
+        "原文摘句": "见 PR 正文的真卡表",
+        "出处链接": "https://github.com/sgl-project/sglang/pull/62084"
+      },
+      {
+        "编号": "F07-5",
+        "Required": 135168,
+        "上限": 101376,
+        "原文摘句": "见 PR 正文的真卡表",
+        "出处链接": "https://github.com/sgl-project/sglang/pull/62084"
+      },
+      {
+        "编号": "F07-6",
+        "Required": 143360,
+        "上限": 101376,
+        "原文摘句": "见 PR 正文的真卡表",
+        "出处链接": "https://github.com/sgl-project/sglang/pull/62084"
+      }
+    ]
+  },
+  {
+    "id": "F08",
+    "标题": "context attention，sm_120",
+    "Required": 131072,
+    "上限": 101376,
+    "原文摘句": "out of resource: shared memory, Required: 131072, Hardware limit: 101376",
+    "出处链接": [
+      "https://github.com/sgl-project/sglang/pull/27962"
+    ],
+    "把握": "数字高；是哪个 head_dim 触发按测试顺序推"
+  },
+  {
+    "id": "F09",
+    "标题": "MiniMax 稀疏解码打分核，gfx942",
+    "Required": 131072,
+    "上限": 65536,
+    "原文摘句": "triton.runtime.errors.OutOfResources: out of resource: shared memory, Required: 131072, Hardware limit: 65536",
+    "出处链接": [
+      "https://github.com/sgl-project/sglang/pull/42772",
+      "https://github.com/sgl-project/sglang/pull/41354",
+      "https://github.com/sgl-project/sglang/pull/43259"
+    ],
+    "把握": "高。原文还写了用 Triton 3.8.0 离线编 gfx942 得到同一数字"
+  },
+  {
+    "id": "F10",
+    "标题": "Inkling2 split-K 部分和，gfx942",
+    "Required": 98304,
+    "上限": 65536,
+    "原文摘句": "On gfx942 (MI300X, 64 KiB LDS), router prefills over 64 tokens used to fail with `OutOfResources: 98304 > 65536`.",
+    "出处链接": [
+      "https://github.com/sgl-project/sglang/pull/54493"
+    ],
+    "把握": "高；Triton 版本是推的"
+  },
+  {
+    "id": "F11",
+    "标题": "Muse Spark bf16x3 路由，gfx942",
+    "Required": 81920,
+    "上限": 65536,
+    "原文摘句": "triton.runtime.errors.OutOfResources: out of resource: shared memory, Required: 81920, Hardware limit: 65536.",
+    "出处链接": [
+      "https://github.com/sgl-project/sglang/pull/62185"
+    ],
+    "把握": "高；Triton 版本是推的"
+  },
+  {
+    "id": "F12",
+    "标题": "Muse Spark 行主序稠密矩阵乘，gfx942",
+    "Required": 98304,
+    "上限": 65536,
+    "原文摘句": "Main `1d758d9548` fails during graph capture in `bf16_tiled_small_m_gemm.rowmajor_gemm_partials`: shared memory 98304 bytes exceeds the 65536-byte limit.",
+    "出处链接": [
+      "https://github.com/sgl-project/sglang/pull/54217"
+    ],
+    "把握": "数字高；对应表里哪一档没写"
+  },
+  {
+    "id": "F13",
+    "标题": "Triton 稀疏 MLA，sm_121",
+    "Required": 114688,
+    "上限": 101376,
+    "原文摘句": "currently fails to compile with `triton.runtime.errors.OutOfResources: out of resource: shared memory, Required: 114688, Hardware limit: 101376`",
+    "出处链接": [
+      "https://github.com/sgl-project/sglang/pull/60992"
+    ],
+    "把握": "中。数字明确，但没说对应哪个用例、哪个算子"
+  },
+  {
+    "id": "F14",
+    "标题": "Inkling 分组矩阵乘小批量档",
+    "Required": 110592,
+    "上限": 101376,
+    "原文摘句": "triton.runtime.errors.OutOfResources: out of resource: shared memory, Required: 110592, Hardware limit: 101376.",
+    "出处链接": [
+      "https://github.com/sgl-project/sglang/pull/45420",
+      "https://github.com/sgl-project/sglang/pull/37803"
+    ],
+    "把握": "sm_120 高；sm_121 那条原文没贴报错",
+    "变体答案": [
+      {
+        "编号": "F14-1",
+        "Required": 110592,
+        "上限": 101376,
+        "原文摘句": "The server dies while capturing decode CUDA graphs",
+        "出处链接": "https://github.com/sgl-project/sglang/pull/45420"
+      },
+      {
+        "编号": "F14-2",
+        "Required": 110592,
+        "上限": 101376,
+        "原文摘句": "That kernel requires 110,592 bytes of shared memory, exceeding the RTX 5090's 101,376-byte per-block limit, and fails before execution",
+        "出处链接": "https://github.com/sgl-project/sglang/pull/37803"
+      },
+      {
+        "编号": "F14-3",
+        "Required": null,
+        "上限": null,
+        "原文摘句": "sm_121 has less shared-memory headroom, so default configs can fail or underperform without platform-specific tuning.",
+        "出处链接": "https://github.com/sgl-project/sglang/pull/33108",
+        "把握": "低。原文没贴报错；#45420 说这是同一个故障在 GB10 上先修了"
+      }
+    ]
+  },
+  {
+    "id": "F15",
+    "标题": "FLA 分块 delta 规则 K=V=256，gfx942",
+    "Required": null,
+    "上限": null,
+    "原文摘句": "K=V=256 exceeds the FLA chunk triton kernel's LDS budget on ROCm → out-of-resource at launch",
+    "出处链接": [
+      "https://github.com/sgl-project/sglang/pull/31088"
+    ],
+    "把握": "中。原文明说真卡（MI325X）上启动时资源不够，但没贴数字、没点名哪个核"
+  },
+  {
+    "id": "F16",
+    "标题": "Mamba-2 四个核的候选档位，gfx1100",
+    "Required": null,
+    "上限": 65536,
+    "原文摘句": "10 OutOfResources failures across 10 shapes … (73,728 to 196,608 bytes vs 65,536 bytes)",
+    "出处链接": [
+      "https://github.com/sgl-project/sglang/pull/62335"
+    ],
+    "把握": "中。真卡（W7900）说明很明确，但只给了 Required 的范围（73728 到 196608），没说哪一档对应哪个数"
+  },
+  {
+    "id": "F17",
+    "标题": "store_cache_4d_kernel 编译，gfx942",
+    "Required": null,
+    "上限": null,
+    "编译报错原文": "Pipeline failed while executing [`TritonAMDGPUCanonicalizePointers` on 'tt.func' operation: @store_cache_4d_kernel] … RuntimeError: PassManager::run failed",
+    "原文摘句": "the store_cache_4d Triton kernel fails to compile in the Triton AMDGPU backend",
+    "出处链接": [
+      "https://github.com/sgl-project/sglang/issues/29864",
+      "https://github.com/sgl-project/sglang/pull/36753"
+    ],
+    "把握": "高（真卡 CI 报错，同卡换版本后 10 个用例全过）；Triton 具体版本是推的"
+  },
+  {
+    "id": "F18",
+    "标题": "FP8 KV 池的窄矩阵乘编译，gfx950，Triton 3.4.0",
+    "Required": null,
+    "上限": null,
+    "编译报错原文": "llvm/ADT/SmallVector.h:292: Assertion `idx < size()' failed … Pipeline failed while executing [`ConvertTritonAMDGPUToLLVM` …] … RuntimeError: PassManager::run failed",
+    "原文摘句": "ConvertTritonAMDGPUToLLVM … Assertion `idx < size()' failed",
+    "出处链接": [
+      "https://github.com/sgl-project/sglang/pull/35428",
+      "https://github.com/sgl-project/sglang/pull/36139"
+    ],
+    "把握": "高（真卡 CI 报错）；五个核里哪几个会挂，原文只对 verify 两个核给了测试"
+  },
+  {
+    "id": "F19",
+    "标题": "_fused_moe_lora_kernel 的 float32 编译，gfx950",
+    "Required": null,
+    "上限": null,
+    "编译报错原文": "error: failed to legalize operation 'ttg.async_copy_global_to_local' that was explicitly marked illegal … Pipeline failed while executing [`ConvertTritonAMDGPUToLLVM` on 'builtin.module' operation]",
+    "原文摘句": "fails to compile on gfx950 for every torch.float32 parametrization (36 of 108 cases). fp16/bf16 are unaffected",
+    "出处链接": [
+      "https://github.com/sgl-project/sglang/pull/36604",
+      "https://github.com/sgl-project/sglang/pull/34834",
+      "https://github.com/sgl-project/sglang/pull/25237"
+    ],
+    "把握": "高。三个 PR 报的是同一句错",
+    "变体答案": [
+      {
+        "编号": "F19-1",
+        "Required": null,
+        "上限": null,
+        "原文摘句": "error: failed to legalize operation 'ttg.async_copy_global_to_local' that was explicitly marked illegal",
+        "出处链接": [
+          "https://github.com/sgl-project/sglang/pull/34834"
+        ]
+      },
+      {
+        "编号": "F19-2",
+        "Required": null,
+        "上限": null,
+        "原文摘句": "This blocks 36/108 parametrizations on its own — every fp32 case fails while fp16 / bf16 pipeline fine.",
+        "出处链接": [
+          "https://github.com/sgl-project/sglang/pull/25237"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "F20",
+    "标题": "grouped_gemm_triton_kernel 的 FP8 编译，gfx942",
+    "Required": null,
+    "上限": null,
+    "编译报错原文": "Unsupported conversion from 'f8E4M3FN' to 'f16' … error: failed to legalize operation 'tt.fp_to_fp' that was explicitly marked illegal … RuntimeError: PassManager::run failed",
+    "原文摘句": "Unsupported conversion from 'f8E4M3FN' to 'f16' on AMD MI300X",
+    "出处链接": [
+      "https://github.com/sgl-project/sglang/issues/5705",
+      "https://github.com/sgl-project/sglang/issues/7055",
+      "https://github.com/sgl-project/sglang/pull/6500"
+    ],
+    "把握": "高。三处真卡报的是同一句错",
+    "变体答案": [
+      {
+        "编号": "F20-1",
+        "Required": null,
+        "上限": null,
+        "原文摘句": "kernels.py:606:42: error: failed to legalize operation 'tt.fp_to_fp' that was explicitly marked illegal",
+        "出处链接": [
+          "https://github.com/sgl-project/sglang/issues/5705"
+        ]
+      },
+      {
+        "编号": "F20-2",
+        "Required": null,
+        "上限": null,
+        "原文摘句": "Unsupported conversion from 'f8E4M3FN' to 'f16' … failed to legalize operation 'tt.fp_to_fp'（kernels.py:612）",
+        "出处链接": [
+          "https://github.com/sgl-project/sglang/issues/7055"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "F21",
+    "标题": "select01 两个融合核的编译，AMD",
+    "Required": null,
+    "上限": null,
+    "编译报错原文": "RuntimeError: PassManager::run failed（TritonAMDGPUCanonicalizePointers 在 ConvertArithSelectOp::matchAndRewrite_ 里断言失败）",
+    "原文摘句": "CI test test_diffusion_generation[qwen_image_edit_2511_ti2i] was failing with RuntimeError: PassManager::run failed due to the Triton compilation assertion",
+    "出处链接": [
+      "https://github.com/sgl-project/sglang/pull/21621"
+    ],
+    "把握": "中。报错和出错的核都写明了，但是哪张卡有矛盾（正文 gfx950，CI 车道 gfx942），Triton 版本没写"
+  },
+  {
+    "id": "F22",
+    "标题": "fused_moe_kernel 读 E=8 的 AMD 配置，Triton 3.2",
+    "Required": null,
+    "上限": null,
+    "编译报错原文": "assert options.num_stages != 0",
+    "原文摘句": "Fix assert options.num_stages != 0 error in the latest ROCm build image",
+    "出处链接": [
+      "https://github.com/sgl-project/sglang/pull/4049"
+    ],
+    "把握": "中。报错写在标题里，卡是从改动的配置文件名（MI300X / MI325X）看出来的，正文没贴完整日志"
+  },
+  {
+    "id": "F23",
+    "标题": "gfx950 的 Gluon 核，Triton 3.9",
+    "Required": null,
+    "上限": null,
+    "编译报错原文": "'shared_memory_descriptor' object has no attribute '_reinterpret'",
+    "原文摘句": "on 3.9 the gfx950 Gluon MoE kernels (--moe-runner-backend gluon) and the MiniMax NVFP4 sparse decode kernel fail to JIT-compile",
+    "出处链接": [
+      "https://github.com/sgl-project/sglang/pull/50950"
+    ],
+    "把握": "高（报错和卡都写明了，没贴完整日志）"
+  },
+  {
+    "id": "F24",
+    "标题": "GDN / KDA 预填 prepare 核的启动选项，gfx950，ROCm 7.2",
+    "Required": null,
+    "上限": null,
+    "编译报错原文": "原文没贴报错，只说 The ROCm 7.2 compiler rejects llvm_fn_attrs",
+    "原文摘句": "The MI35x GDN prefill job fails in Triton argument packing before the first prepare kernel launches. The ROCm 7.2 compiler rejects llvm_fn_attrs.",
+    "出处链接": [
+      "https://github.com/sgl-project/sglang/pull/62120"
+    ],
+    "把握": "中。真卡（MI35x）CI 说明很明确，但没贴原始报错；KDA 是同一写法、一起改的，原文没说它也报过错"
+  },
+  {
+    "id": "F25",
+    "标题": "fused_moe_kernel 分块 FP8，sm_90，Triton 3.9",
+    "Required": null,
+    "上限": null,
+    "编译报错原文": "CompilationError: at 257:51 … too many indices for tensor of rank 0",
+    "原文摘句": "causing DeepSeek-R1 FP8 startup to fail during prefill CUDA graph capture",
+    "出处链接": [
+      "https://github.com/sgl-project/sglang/issues/45887",
+      "https://github.com/sgl-project/sglang/pull/45889"
+    ],
+    "把握": "高。真卡（16 张 H100）前后对照都跑过"
+  }
+]

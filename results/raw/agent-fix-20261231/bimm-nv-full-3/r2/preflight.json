@@ -1,0 +1,1174 @@
+[
+ {
+  "gpu": "sm_89",
+  "triton": "3.8.0",
+  "case": "matmul:bf16:C",
+  "launches": [
+   {
+    "kernel": "matmul_kernel_persistent",
+    "consts": {
+     "BLOCK_SIZE_M": 128,
+     "BLOCK_SIZE_N": 128,
+     "BLOCK_SIZE_K": 64,
+     "GROUP_SIZE_M": 8,
+     "NUM_SMS": 128,
+     "A_LARGE": false,
+     "B_LARGE": false,
+     "C_LARGE": false,
+     "HAS_BIAS": false
+    },
+    "opts": {
+     "num_stages": 3,
+     "num_warps": 8
+    },
+    "shared": 65536,
+    "margin": 35840,
+    "verdict": "起得来",
+    "vgpr_spill": null,
+    "sgpr_spill": null,
+    "matmul": [
+     "mma.sync"
+    ],
+    "insts": 812
+   }
+  ],
+  "shared": 65536,
+  "limit": 101376,
+  "margin": 35840,
+  "why": null,
+  "tried": [
+   [
+    3,
+    65536
+   ]
+  ],
+  "verdict": "起得来"
+ },
+ {
+  "gpu": "sm_89",
+  "triton": "3.8.0",
+  "case": "matmul:bf16:T",
+  "launches": [
+   {
+    "kernel": "matmul_kernel_persistent",
+    "consts": {
+     "BLOCK_SIZE_M": 128,
+     "BLOCK_SIZE_N": 256,
+     "BLOCK_SIZE_K": 64,
+     "GROUP_SIZE_M": 8,
+     "NUM_SMS": 128,
+     "A_LARGE": false,
+     "B_LARGE": false,
+     "C_LARGE": false,
+     "HAS_BIAS": false
+    },
+    "opts": {
+     "num_stages": 1,
+     "num_warps": 8
+    },
+    "shared": 49152,
+    "margin": 52224,
+    "verdict": "起得来",
+    "vgpr_spill": null,
+    "sgpr_spill": null,
+    "matmul": [
+     "mma.sync"
+    ],
+    "insts": 1110
+   }
+  ],
+  "shared": 49152,
+  "limit": 101376,
+  "margin": 52224,
+  "why": null,
+  "tried": [
+   [
+    1,
+    49152
+   ]
+  ],
+  "verdict": "起得来"
+ },
+ {
+  "gpu": "sm_89",
+  "triton": "3.8.0",
+  "case": "matmul:fp16:C",
+  "launches": [
+   {
+    "kernel": "matmul_kernel_persistent",
+    "consts": {
+     "BLOCK_SIZE_M": 128,
+     "BLOCK_SIZE_N": 256,
+     "BLOCK_SIZE_K": 64,
+     "GROUP_SIZE_M": 8,
+     "NUM_SMS": 128,
+     "A_LARGE": false,
+     "B_LARGE": false,
+     "C_LARGE": false,
+     "HAS_BIAS": false
+    },
+    "opts": {
+     "num_stages": 2,
+     "num_warps": 8
+    },
+    "shared": 49152,
+    "margin": 52224,
+    "verdict": "起得来",
+    "vgpr_spill": null,
+    "sgpr_spill": null,
+    "matmul": [
+     "mma.sync"
+    ],
+    "insts": 1121
+   }
+  ],
+  "shared": 49152,
+  "limit": 101376,
+  "margin": 52224,
+  "why": null,
+  "tried": [
+   [
+    2,
+    49152
+   ]
+  ],
+  "verdict": "起得来"
+ },
+ {
+  "gpu": "sm_89",
+  "triton": "3.8.0",
+  "case": "matmul:fp16:T",
+  "launches": [
+   {
+    "kernel": "matmul_kernel_persistent",
+    "consts": {
+     "BLOCK_SIZE_M": 128,
+     "BLOCK_SIZE_N": 256,
+     "BLOCK_SIZE_K": 64,
+     "GROUP_SIZE_M": 8,
+     "NUM_SMS": 128,
+     "A_LARGE": false,
+     "B_LARGE": false,
+     "C_LARGE": false,
+     "HAS_BIAS": false
+    },
+    "opts": {
+     "num_stages": 1,
+     "num_warps": 8
+    },
+    "shared": 49152,
+    "margin": 52224,
+    "verdict": "起得来",
+    "vgpr_spill": null,
+    "sgpr_spill": null,
+    "matmul": [
+     "mma.sync"
+    ],
+    "insts": 1110
+   }
+  ],
+  "shared": 49152,
+  "limit": 101376,
+  "margin": 52224,
+  "why": null,
+  "tried": [
+   [
+    1,
+    49152
+   ]
+  ],
+  "verdict": "起得来"
+ },
+ {
+  "gpu": "sm_89",
+  "triton": "3.8.0",
+  "case": "matmul:fp32:C",
+  "launches": [
+   {
+    "kernel": "matmul_kernel_persistent",
+    "consts": {
+     "BLOCK_SIZE_M": 128,
+     "BLOCK_SIZE_N": 128,
+     "BLOCK_SIZE_K": 32,
+     "GROUP_SIZE_M": 8,
+     "NUM_SMS": 128,
+     "A_LARGE": false,
+     "B_LARGE": false,
+     "C_LARGE": false,
+     "HAS_BIAS": false
+    },
+    "opts": {
+     "num_stages": 3,
+     "num_warps": 8
+    },
+    "shared": 81920,
+    "margin": 19456,
+    "verdict": "起得来",
+    "vgpr_spill": null,
+    "sgpr_spill": null,
+    "matmul": [
+     "mma.sync"
+    ],
+    "insts": 952
+   }
+  ],
+  "shared": 81920,
+  "limit": 101376,
+  "margin": 19456,
+  "why": null,
+  "tried": [
+   [
+    3,
+    81920
+   ]
+  ],
+  "verdict": "起得来"
+ },
+ {
+  "gpu": "sm_89",
+  "triton": "3.8.0",
+  "case": "matmul:fp32:T",
+  "launches": [
+   {
+    "kernel": "matmul_kernel_persistent",
+    "consts": {
+     "BLOCK_SIZE_M": 128,
+     "BLOCK_SIZE_N": 256,
+     "BLOCK_SIZE_K": 32,
+     "GROUP_SIZE_M": 8,
+     "NUM_SMS": 128,
+     "A_LARGE": false,
+     "B_LARGE": false,
+     "C_LARGE": false,
+     "HAS_BIAS": false
+    },
+    "opts": {
+     "num_stages": 1,
+     "num_warps": 8
+    },
+    "shared": 49152,
+    "margin": 52224,
+    "verdict": "起得来",
+    "vgpr_spill": null,
+    "sgpr_spill": null,
+    "matmul": [
+     "mma.sync"
+    ],
+    "insts": 1251
+   }
+  ],
+  "shared": 49152,
+  "limit": 101376,
+  "margin": 52224,
+  "why": null,
+  "tried": [
+   [
+    1,
+    49152
+   ]
+  ],
+  "verdict": "起得来"
+ },
+ {
+  "gpu": "sm_89",
+  "triton": "3.8.0",
+  "case": "bmm:bf16:C",
+  "launches": [
+   {
+    "kernel": "bmm_kernel_persistent",
+    "consts": {
+     "BLOCK_SIZE_M": 128,
+     "BLOCK_SIZE_N": 128,
+     "BLOCK_SIZE_K": 64,
+     "GROUP_SIZE_M": 8,
+     "NUM_SMS": 128,
+     "A_LARGE": false,
+     "B_LARGE": false,
+     "C_LARGE": false
+    },
+    "opts": {
+     "num_stages": 3,
+     "num_warps": 8
+    },
+    "shared": 65536,
+    "margin": 35840,
+    "verdict": "起得来",
+    "vgpr_spill": null,
+    "sgpr_spill": null,
+    "matmul": [
+     "mma.sync"
+    ],
+    "insts": 843
+   }
+  ],
+  "shared": 65536,
+  "limit": 101376,
+  "margin": 35840,
+  "why": null,
+  "tried": [
+   [
+    3,
+    65536
+   ]
+  ],
+  "verdict": "起得来"
+ },
+ {
+  "gpu": "sm_89",
+  "triton": "3.8.0",
+  "case": "bmm:bf16:T",
+  "launches": [
+   {
+    "kernel": "bmm_kernel_persistent",
+    "consts": {
+     "BLOCK_SIZE_M": 128,
+     "BLOCK_SIZE_N": 256,
+     "BLOCK_SIZE_K": 64,
+     "GROUP_SIZE_M": 8,
+     "NUM_SMS": 128,
+     "A_LARGE": false,
+     "B_LARGE": false,
+     "C_LARGE": false
+    },
+    "opts": {
+     "num_stages": 1,
+     "num_warps": 8
+    },
+    "shared": 49152,
+    "margin": 52224,
+    "verdict": "起得来",
+    "vgpr_spill": null,
+    "sgpr_spill": null,
+    "matmul": [
+     "mma.sync"
+    ],
+    "insts": 1128
+   }
+  ],
+  "shared": 49152,
+  "limit": 101376,
+  "margin": 52224,
+  "why": null,
+  "tried": [
+   [
+    1,
+    49152
+   ]
+  ],
+  "verdict": "起得来"
+ },
+ {
+  "gpu": "sm_89",
+  "triton": "3.8.0",
+  "case": "bmm:fp16:C",
+  "launches": [
+   {
+    "kernel": "bmm_kernel_persistent",
+    "consts": {
+     "BLOCK_SIZE_M": 128,
+     "BLOCK_SIZE_N": 256,
+     "BLOCK_SIZE_K": 64,
+     "GROUP_SIZE_M": 8,
+     "NUM_SMS": 128,
+     "A_LARGE": false,
+     "B_LARGE": false,
+     "C_LARGE": false
+    },
+    "opts": {
+     "num_stages": 2,
+     "num_warps": 8
+    },
+    "shared": 49152,
+    "margin": 52224,
+    "verdict": "起得来",
+    "vgpr_spill": null,
+    "sgpr_spill": null,
+    "matmul": [
+     "mma.sync"
+    ],
+    "insts": 1144
+   }
+  ],
+  "shared": 49152,
+  "limit": 101376,
+  "margin": 52224,
+  "why": null,
+  "tried": [
+   [
+    2,
+    49152
+   ]
+  ],
+  "verdict": "起得来"
+ },
+ {
+  "gpu": "sm_89",
+  "triton": "3.8.0",
+  "case": "bmm:fp16:T",
+  "launches": [
+   {
+    "kernel": "bmm_kernel_persistent",
+    "consts": {
+     "BLOCK_SIZE_M": 128,
+     "BLOCK_SIZE_N": 256,
+     "BLOCK_SIZE_K": 64,
+     "GROUP_SIZE_M": 8,
+     "NUM_SMS": 128,
+     "A_LARGE": false,
+     "B_LARGE": false,
+     "C_LARGE": false
+    },
+    "opts": {
+     "num_stages": 1,
+     "num_warps": 8
+    },
+    "shared": 49152,
+    "margin": 52224,
+    "verdict": "起得来",
+    "vgpr_spill": null,
+    "sgpr_spill": null,
+    "matmul": [
+     "mma.sync"
+    ],
+    "insts": 1128
+   }
+  ],
+  "shared": 49152,
+  "limit": 101376,
+  "margin": 52224,
+  "why": null,
+  "tried": [
+   [
+    1,
+    49152
+   ]
+  ],
+  "verdict": "起得来"
+ },
+ {
+  "gpu": "sm_89",
+  "triton": "3.8.0",
+  "case": "bmm:fp32:C",
+  "launches": [
+   {
+    "kernel": "bmm_kernel_persistent",
+    "consts": {
+     "BLOCK_SIZE_M": 128,
+     "BLOCK_SIZE_N": 128,
+     "BLOCK_SIZE_K": 32,
+     "GROUP_SIZE_M": 8,
+     "NUM_SMS": 128,
+     "A_LARGE": false,
+     "B_LARGE": false,
+     "C_LARGE": false
+    },
+    "opts": {
+     "num_stages": 3,
+     "num_warps": 8
+    },
+    "shared": 81920,
+    "margin": 19456,
+    "verdict": "起得来",
+    "vgpr_spill": null,
+    "sgpr_spill": null,
+    "matmul": [
+     "mma.sync"
+    ],
+    "insts": 981
+   }
+  ],
+  "shared": 81920,
+  "limit": 101376,
+  "margin": 19456,
+  "why": null,
+  "tried": [
+   [
+    3,
+    81920
+   ]
+  ],
+  "verdict": "起得来"
+ },
+ {
+  "gpu": "sm_89",
+  "triton": "3.8.0",
+  "case": "bmm:fp32:T",
+  "launches": [
+   {
+    "kernel": "bmm_kernel_persistent",
+    "consts": {
+     "BLOCK_SIZE_M": 128,
+     "BLOCK_SIZE_N": 256,
+     "BLOCK_SIZE_K": 32,
+     "GROUP_SIZE_M": 8,
+     "NUM_SMS": 128,
+     "A_LARGE": false,
+     "B_LARGE": false,
+     "C_LARGE": false
+    },
+    "opts": {
+     "num_stages": 1,
+     "num_warps": 8
+    },
+    "shared": 49152,
+    "margin": 52224,
+    "verdict": "起得来",
+    "vgpr_spill": null,
+    "sgpr_spill": null,
+    "matmul": [
+     "mma.sync"
+    ],
+    "insts": 1269
+   }
+  ],
+  "shared": 49152,
+  "limit": 101376,
+  "margin": 52224,
+  "why": null,
+  "tried": [
+   [
+    1,
+    49152
+   ]
+  ],
+  "verdict": "起得来"
+ },
+ {
+  "gpu": "sm_86",
+  "triton": "3.8.0",
+  "case": "matmul:bf16:T",
+  "launches": [
+   {
+    "kernel": "matmul_kernel_persistent",
+    "consts": {
+     "BLOCK_SIZE_M": 128,
+     "BLOCK_SIZE_N": 256,
+     "BLOCK_SIZE_K": 64,
+     "GROUP_SIZE_M": 8,
+     "NUM_SMS": 82,
+     "A_LARGE": false,
+     "B_LARGE": false,
+     "C_LARGE": false,
+     "HAS_BIAS": false
+    },
+    "opts": {
+     "num_stages": 1,
+     "num_warps": 8
+    },
+    "shared": 49152,
+    "margin": 52224,
+    "verdict": "起得来",
+    "vgpr_spill": null,
+    "sgpr_spill": null,
+    "matmul": [
+     "mma.sync"
+    ],
+    "insts": 1110
+   }
+  ],
+  "shared": 49152,
+  "limit": 101376,
+  "margin": 52224,
+  "why": null,
+  "tried": [
+   [
+    1,
+    49152
+   ]
+  ],
+  "verdict": "起得来"
+ },
+ {
+  "gpu": "sm_86",
+  "triton": "3.8.0",
+  "case": "matmul:fp16:C",
+  "launches": [
+   {
+    "kernel": "matmul_kernel_persistent",
+    "consts": {
+     "BLOCK_SIZE_M": 128,
+     "BLOCK_SIZE_N": 256,
+     "BLOCK_SIZE_K": 64,
+     "GROUP_SIZE_M": 8,
+     "NUM_SMS": 82,
+     "A_LARGE": false,
+     "B_LARGE": false,
+     "C_LARGE": false,
+     "HAS_BIAS": false
+    },
+    "opts": {
+     "num_stages": 2,
+     "num_warps": 8
+    },
+    "shared": 49152,
+    "margin": 52224,
+    "verdict": "起得来",
+    "vgpr_spill": null,
+    "sgpr_spill": null,
+    "matmul": [
+     "mma.sync"
+    ],
+    "insts": 1121
+   }
+  ],
+  "shared": 49152,
+  "limit": 101376,
+  "margin": 52224,
+  "why": null,
+  "tried": [
+   [
+    2,
+    49152
+   ]
+  ],
+  "verdict": "起得来"
+ },
+ {
+  "gpu": "sm_86",
+  "triton": "3.8.0",
+  "case": "matmul:fp16:T",
+  "launches": [
+   {
+    "kernel": "matmul_kernel_persistent",
+    "consts": {
+     "BLOCK_SIZE_M": 128,
+     "BLOCK_SIZE_N": 256,
+     "BLOCK_SIZE_K": 64,
+     "GROUP_SIZE_M": 8,
+     "NUM_SMS": 82,
+     "A_LARGE": false,
+     "B_LARGE": false,
+     "C_LARGE": false,
+     "HAS_BIAS": false
+    },
+    "opts": {
+     "num_stages": 1,
+     "num_warps": 8
+    },
+    "shared": 49152,
+    "margin": 52224,
+    "verdict": "起得来",
+    "vgpr_spill": null,
+    "sgpr_spill": null,
+    "matmul": [
+     "mma.sync"
+    ],
+    "insts": 1110
+   }
+  ],
+  "shared": 49152,
+  "limit": 101376,
+  "margin": 52224,
+  "why": null,
+  "tried": [
+   [
+    1,
+    49152
+   ]
+  ],
+  "verdict": "起得来"
+ },
+ {
+  "gpu": "sm_86",
+  "triton": "3.8.0",
+  "case": "matmul:fp32:T",
+  "launches": [
+   {
+    "kernel": "matmul_kernel_persistent",
+    "consts": {
+     "BLOCK_SIZE_M": 128,
+     "BLOCK_SIZE_N": 256,
+     "BLOCK_SIZE_K": 32,
+     "GROUP_SIZE_M": 8,
+     "NUM_SMS": 82,
+     "A_LARGE": false,
+     "B_LARGE": false,
+     "C_LARGE": false,
+     "HAS_BIAS": false
+    },
+    "opts": {
+     "num_stages": 1,
+     "num_warps": 8
+    },
+    "shared": 49152,
+    "margin": 52224,
+    "verdict": "起得来",
+    "vgpr_spill": null,
+    "sgpr_spill": null,
+    "matmul": [
+     "mma.sync"
+    ],
+    "insts": 1251
+   }
+  ],
+  "shared": 49152,
+  "limit": 101376,
+  "margin": 52224,
+  "why": null,
+  "tried": [
+   [
+    1,
+    49152
+   ]
+  ],
+  "verdict": "起得来"
+ },
+ {
+  "gpu": "sm_86",
+  "triton": "3.8.0",
+  "case": "bmm:fp16:C",
+  "launches": [
+   {
+    "kernel": "bmm_kernel_persistent",
+    "consts": {
+     "BLOCK_SIZE_M": 128,
+     "BLOCK_SIZE_N": 256,
+     "BLOCK_SIZE_K": 64,
+     "GROUP_SIZE_M": 8,
+     "NUM_SMS": 82,
+     "A_LARGE": false,
+     "B_LARGE": false,
+     "C_LARGE": false
+    },
+    "opts": {
+     "num_stages": 2,
+     "num_warps": 8
+    },
+    "shared": 49152,
+    "margin": 52224,
+    "verdict": "起得来",
+    "vgpr_spill": null,
+    "sgpr_spill": null,
+    "matmul": [
+     "mma.sync"
+    ],
+    "insts": 1144
+   }
+  ],
+  "shared": 49152,
+  "limit": 101376,
+  "margin": 52224,
+  "why": null,
+  "tried": [
+   [
+    2,
+    49152
+   ]
+  ],
+  "verdict": "起得来"
+ },
+ {
+  "gpu": "sm_86",
+  "triton": "3.8.0",
+  "case": "bmm:fp16:T",
+  "launches": [
+   {
+    "kernel": "bmm_kernel_persistent",
+    "consts": {
+     "BLOCK_SIZE_M": 128,
+     "BLOCK_SIZE_N": 256,
+     "BLOCK_SIZE_K": 64,
+     "GROUP_SIZE_M": 8,
+     "NUM_SMS": 82,
+     "A_LARGE": false,
+     "B_LARGE": false,
+     "C_LARGE": false
+    },
+    "opts": {
+     "num_stages": 1,
+     "num_warps": 8
+    },
+    "shared": 49152,
+    "margin": 52224,
+    "verdict": "起得来",
+    "vgpr_spill": null,
+    "sgpr_spill": null,
+    "matmul": [
+     "mma.sync"
+    ],
+    "insts": 1128
+   }
+  ],
+  "shared": 49152,
+  "limit": 101376,
+  "margin": 52224,
+  "why": null,
+  "tried": [
+   [
+    1,
+    49152
+   ]
+  ],
+  "verdict": "起得来"
+ },
+ {
+  "gpu": "sm_80",
+  "triton": "3.8.0",
+  "case": "matmul:bf16:T",
+  "launches": [
+   {
+    "kernel": "matmul_kernel_persistent",
+    "consts": {
+     "BLOCK_SIZE_M": 128,
+     "BLOCK_SIZE_N": 128,
+     "BLOCK_SIZE_K": 64,
+     "GROUP_SIZE_M": 8,
+     "NUM_SMS": 108,
+     "A_LARGE": false,
+     "B_LARGE": false,
+     "C_LARGE": false,
+     "HAS_BIAS": false
+    },
+    "opts": {
+     "num_stages": 3,
+     "num_warps": 8
+    },
+    "shared": 98304,
+    "margin": 68608,
+    "verdict": "起得来",
+    "vgpr_spill": null,
+    "sgpr_spill": null,
+    "matmul": [
+     "mma.sync"
+    ],
+    "insts": 934
+   }
+  ],
+  "shared": 98304,
+  "limit": 166912,
+  "margin": 68608,
+  "why": null,
+  "tried": [
+   [
+    3,
+    98304
+   ]
+  ],
+  "verdict": "起得来"
+ },
+ {
+  "gpu": "sm_80",
+  "triton": "3.8.0",
+  "case": "matmul:fp16:T",
+  "launches": [
+   {
+    "kernel": "matmul_kernel_persistent",
+    "consts": {
+     "BLOCK_SIZE_M": 128,
+     "BLOCK_SIZE_N": 256,
+     "BLOCK_SIZE_K": 64,
+     "GROUP_SIZE_M": 8,
+     "NUM_SMS": 108,
+     "A_LARGE": false,
+     "B_LARGE": false,
+     "C_LARGE": false,
+     "HAS_BIAS": false
+    },
+    "opts": {
+     "num_stages": 3,
+     "num_warps": 8
+    },
+    "shared": 106496,
+    "margin": 60416,
+    "verdict": "起得来",
+    "vgpr_spill": null,
+    "sgpr_spill": null,
+    "matmul": [
+     "mma.sync"
+    ],
+    "insts": 1397
+   }
+  ],
+  "shared": 106496,
+  "limit": 166912,
+  "margin": 60416,
+  "why": null,
+  "tried": [
+   [
+    3,
+    106496
+   ]
+  ],
+  "verdict": "起得来"
+ },
+ {
+  "gpu": "sm_80",
+  "triton": "3.8.0",
+  "case": "matmul:fp32:T",
+  "launches": [
+   {
+    "kernel": "matmul_kernel_persistent",
+    "consts": {
+     "BLOCK_SIZE_M": 128,
+     "BLOCK_SIZE_N": 128,
+     "BLOCK_SIZE_K": 32,
+     "GROUP_SIZE_M": 8,
+     "NUM_SMS": 108,
+     "A_LARGE": false,
+     "B_LARGE": false,
+     "C_LARGE": false,
+     "HAS_BIAS": false
+    },
+    "opts": {
+     "num_stages": 3,
+     "num_warps": 8
+    },
+    "shared": 81920,
+    "margin": 84992,
+    "verdict": "起得来",
+    "vgpr_spill": null,
+    "sgpr_spill": null,
+    "matmul": [
+     "mma.sync"
+    ],
+    "insts": 929
+   }
+  ],
+  "shared": 81920,
+  "limit": 166912,
+  "margin": 84992,
+  "why": null,
+  "tried": [
+   [
+    3,
+    81920
+   ]
+  ],
+  "verdict": "起得来"
+ },
+ {
+  "gpu": "sm_80",
+  "triton": "3.8.0",
+  "case": "bmm:fp16:T",
+  "launches": [
+   {
+    "kernel": "bmm_kernel_persistent",
+    "consts": {
+     "BLOCK_SIZE_M": 128,
+     "BLOCK_SIZE_N": 256,
+     "BLOCK_SIZE_K": 64,
+     "GROUP_SIZE_M": 8,
+     "NUM_SMS": 108,
+     "A_LARGE": false,
+     "B_LARGE": false,
+     "C_LARGE": false
+    },
+    "opts": {
+     "num_stages": 3,
+     "num_warps": 8
+    },
+    "shared": 106496,
+    "margin": 60416,
+    "verdict": "起得来",
+    "vgpr_spill": null,
+    "sgpr_spill": null,
+    "matmul": [
+     "mma.sync"
+    ],
+    "insts": 1432
+   }
+  ],
+  "shared": 106496,
+  "limit": 166912,
+  "margin": 60416,
+  "why": null,
+  "tried": [
+   [
+    3,
+    106496
+   ]
+  ],
+  "verdict": "起得来"
+ },
+ {
+  "gpu": "sm_90",
+  "triton": "3.8.0",
+  "case": "matmul:bf16:T",
+  "launches": [
+   {
+    "kernel": "matmul_kernel_persistent",
+    "consts": {
+     "BLOCK_SIZE_M": 128,
+     "BLOCK_SIZE_N": 128,
+     "BLOCK_SIZE_K": 64,
+     "GROUP_SIZE_M": 8,
+     "NUM_SMS": 132,
+     "A_LARGE": false,
+     "B_LARGE": false,
+     "C_LARGE": false,
+     "HAS_BIAS": false
+    },
+    "opts": {
+     "num_stages": 3,
+     "num_warps": 8
+    },
+    "shared": 131072,
+    "margin": 101376,
+    "verdict": "起得来",
+    "vgpr_spill": null,
+    "sgpr_spill": null,
+    "matmul": [
+     "wgmma.commit",
+     "wgmma.fence",
+     "wgmma.mma",
+     "wgmma.wait"
+    ],
+    "insts": 829
+   }
+  ],
+  "shared": 131072,
+  "limit": 232448,
+  "margin": 101376,
+  "why": null,
+  "tried": [
+   [
+    3,
+    131072
+   ]
+  ],
+  "verdict": "起得来"
+ },
+ {
+  "gpu": "sm_90",
+  "triton": "3.8.0",
+  "case": "matmul:fp16:T",
+  "launches": [
+   {
+    "kernel": "matmul_kernel_persistent",
+    "consts": {
+     "BLOCK_SIZE_M": 128,
+     "BLOCK_SIZE_N": 256,
+     "BLOCK_SIZE_K": 64,
+     "GROUP_SIZE_M": 8,
+     "NUM_SMS": 132,
+     "A_LARGE": false,
+     "B_LARGE": false,
+     "C_LARGE": false,
+     "HAS_BIAS": false
+    },
+    "opts": {
+     "num_stages": 3,
+     "num_warps": 8
+    },
+    "shared": 180224,
+    "margin": 52224,
+    "verdict": "起得来",
+    "vgpr_spill": null,
+    "sgpr_spill": null,
+    "matmul": [
+     "wgmma.commit",
+     "wgmma.fence",
+     "wgmma.mma",
+     "wgmma.wait"
+    ],
+    "insts": 1265
+   }
+  ],
+  "shared": 180224,
+  "limit": 232448,
+  "margin": 52224,
+  "why": null,
+  "tried": [
+   [
+    3,
+    180224
+   ]
+  ],
+  "verdict": "起得来"
+ },
+ {
+  "gpu": "sm_90",
+  "triton": "3.8.0",
+  "case": "matmul:fp32:T",
+  "launches": [
+   {
+    "kernel": "matmul_kernel_persistent",
+    "consts": {
+     "BLOCK_SIZE_M": 128,
+     "BLOCK_SIZE_N": 128,
+     "BLOCK_SIZE_K": 32,
+     "GROUP_SIZE_M": 8,
+     "NUM_SMS": 132,
+     "A_LARGE": false,
+     "B_LARGE": false,
+     "C_LARGE": false,
+     "HAS_BIAS": false
+    },
+    "opts": {
+     "num_stages": 3,
+     "num_warps": 8
+    },
+    "shared": 163840,
+    "margin": 68608,
+    "verdict": "起得来",
+    "vgpr_spill": null,
+    "sgpr_spill": null,
+    "matmul": [
+     "wgmma.commit",
+     "wgmma.fence",
+     "wgmma.mma",
+     "wgmma.wait"
+    ],
+    "insts": 906
+   }
+  ],
+  "shared": 163840,
+  "limit": 232448,
+  "margin": 68608,
+  "why": null,
+  "tried": [
+   [
+    3,
+    163840
+   ]
+  ],
+  "verdict": "起得来"
+ },
+ {
+  "gpu": "sm_90",
+  "triton": "3.8.0",
+  "case": "bmm:fp16:T",
+  "launches": [
+   {
+    "kernel": "bmm_kernel_persistent",
+    "consts": {
+     "BLOCK_SIZE_M": 128,
+     "BLOCK_SIZE_N": 256,
+     "BLOCK_SIZE_K": 64,
+     "GROUP_SIZE_M": 8,
+     "NUM_SMS": 132,
+     "A_LARGE": false,
+     "B_LARGE": false,
+     "C_LARGE": false
+    },
+    "opts": {
+     "num_stages": 3,
+     "num_warps": 8
+    },
+    "shared": 180224,
+    "margin": 52224,
+    "verdict": "起得来",
+    "vgpr_spill": null,
+    "sgpr_spill": null,
+    "matmul": [
+     "wgmma.commit",
+     "wgmma.fence",
+     "wgmma.mma",
+     "wgmma.wait"
+    ],
+    "insts": 1300
+   }
+  ],
+  "shared": 180224,
+  "limit": 232448,
+  "margin": 52224,
+  "why": null,
+  "tried": [
+   [
+    3,
+    180224
+   ]
+  ],
+  "verdict": "起得来"
+ }
+]

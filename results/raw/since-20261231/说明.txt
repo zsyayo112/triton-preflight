@@ -1,0 +1,8 @@
+扫描里启动失败的内核，把那几次启动原样拿来，换别的 Triton 各编一遍，看从哪一版起能过。只编译，没上真卡。SGLang 1.0.1
+fp8-gfx1151、fp8-gfx1100   三个 FP8 内核（_decode_score_kernel、_verify_score_kernel、set_mla_kv_buffer_fp8_quant_kernel），9 次启动，每张卡各编 5 份 Triton：3.7.0、3.7.0+amd.rocm7.2.0.git89002410、3.7.1、3.8.0、3.9.0。
+                           3.6.0 和 3.5.1+rocm7.2.4.gita272dfa8 上的结果在 scan-20261231/ 里
+lean-gfx1151               Lean 解码内核，拿官方 Strix Halo 镜像里的那份 3.7.0+amd 编。一共 8 次启动，编了 3 次就停了，剩下的没编
+in/                        拿来编的启动，从 scan-20261231/ 里 3.6.0 那几次扫描挑的
+*.md                       照记录出的报告；*.jsonl 每次重编的记录，was 是扫描里的启动编号
+别的启动失败的内核，没有专门换版本重编；总表里写「没查」的就是没编过
+工具：lean 用的是换进仓库的定稿 ced21bcd；fp8 用的是它之前的开发版，编译那部分（single.py、core.py）和 2d8b40ad 一个字不差，和定稿只差 Gluon 内核那几处，这三个内核都不是 Gluon 写的

@@ -1,0 +1,436 @@
+[
+ {
+  "gpu": "gfx1100",
+  "triton": "3.6.0",
+  "case": "32x8x128:32768:16",
+  "launches": [
+   {
+    "kernel": "_extend_split_g_kernel",
+    "consts": {
+     "Lq": 128,
+     "Lv": 128,
+     "BLOCK_DMODEL": 128,
+     "BLOCK_DV": 128,
+     "BLOCK_M": 16,
+     "BLOCK_N": 64,
+     "G": 4,
+     "R": 64,
+     "SPLITS1": 49
+    },
+    "opts": {
+     "num_warps": 8,
+     "num_stages": 1,
+     "waves_per_eu": 1,
+     "matrix_instr_nonkdim": 16,
+     "kpack": 2
+    },
+    "shared": 16384,
+    "margin": 49152,
+    "verdict": "起得来",
+    "vgpr_spill": 156,
+    "sgpr_spill": 3,
+    "matmul": [
+     "v_wmma_f32_16x16x16_bf16"
+    ],
+    "insts": 4363
+   },
+   {
+    "kernel": "_extend_reduce_g_kernel",
+    "consts": {
+     "Lq": 128,
+     "Lv": 128,
+     "BLOCK_DV": 128,
+     "BLOCK_M": 16,
+     "G": 4,
+     "R": 64,
+     "SPLITS1": 49
+    },
+    "opts": {
+     "num_warps": 4
+    },
+    "shared": 256,
+    "margin": 65280,
+    "verdict": "起得来",
+    "vgpr_spill": 0,
+    "sgpr_spill": 0,
+    "matmul": [],
+    "insts": 1632
+   }
+  ],
+  "shared": 16384,
+  "limit": 65536,
+  "margin": 49152,
+  "why": null,
+  "tried": [
+   [
+    1,
+    16384
+   ],
+   [
+    null,
+    256
+   ]
+  ],
+  "verdict": "起得来"
+ },
+ {
+  "gpu": "gfx1100",
+  "triton": "3.6.0",
+  "case": "32x8x128:32768:64",
+  "launches": [
+   {
+    "kernel": "_extend_split_g_kernel",
+    "consts": {
+     "Lq": 128,
+     "Lv": 128,
+     "BLOCK_DMODEL": 128,
+     "BLOCK_DV": 128,
+     "BLOCK_M": 16,
+     "BLOCK_N": 64,
+     "G": 4,
+     "R": 64,
+     "SPLITS1": 13
+    },
+    "opts": {
+     "num_warps": 8,
+     "num_stages": 1,
+     "waves_per_eu": 1,
+     "matrix_instr_nonkdim": 16,
+     "kpack": 2
+    },
+    "shared": 16384,
+    "margin": 49152,
+    "verdict": "起得来",
+    "vgpr_spill": 156,
+    "sgpr_spill": 3,
+    "matmul": [
+     "v_wmma_f32_16x16x16_bf16"
+    ],
+    "insts": 4366
+   },
+   {
+    "kernel": "_extend_reduce_g_kernel",
+    "consts": {
+     "Lq": 128,
+     "Lv": 128,
+     "BLOCK_DV": 128,
+     "BLOCK_M": 16,
+     "G": 4,
+     "R": 64,
+     "SPLITS1": 13
+    },
+    "opts": {
+     "num_warps": 4
+    },
+    "shared": 256,
+    "margin": 65280,
+    "verdict": "起得来",
+    "vgpr_spill": 0,
+    "sgpr_spill": 0,
+    "matmul": [],
+    "insts": 1635
+   }
+  ],
+  "shared": 16384,
+  "limit": 65536,
+  "margin": 49152,
+  "why": null,
+  "tried": [
+   [
+    1,
+    16384
+   ],
+   [
+    null,
+    256
+   ]
+  ],
+  "verdict": "起得来"
+ },
+ {
+  "gpu": "gfx1100",
+  "triton": "3.6.0",
+  "case": "32x8x128:32768:256",
+  "launches": [
+   {
+    "kernel": "_extend_split_g_kernel",
+    "consts": {
+     "Lq": 128,
+     "Lv": 128,
+     "BLOCK_DMODEL": 128,
+     "BLOCK_DV": 128,
+     "BLOCK_M": 16,
+     "BLOCK_N": 64,
+     "G": 4,
+     "R": 64,
+     "SPLITS1": 4
+    },
+    "opts": {
+     "num_warps": 8,
+     "num_stages": 1,
+     "waves_per_eu": 1,
+     "matrix_instr_nonkdim": 16,
+     "kpack": 2
+    },
+    "shared": 16384,
+    "margin": 49152,
+    "verdict": "起得来",
+    "vgpr_spill": 156,
+    "sgpr_spill": 3,
+    "matmul": [
+     "v_wmma_f32_16x16x16_bf16"
+    ],
+    "insts": 4361
+   },
+   {
+    "kernel": "_extend_reduce_g_kernel",
+    "consts": {
+     "Lq": 128,
+     "Lv": 128,
+     "BLOCK_DV": 128,
+     "BLOCK_M": 16,
+     "G": 4,
+     "R": 64,
+     "SPLITS1": 4
+    },
+    "opts": {
+     "num_warps": 4
+    },
+    "shared": 256,
+    "margin": 65280,
+    "verdict": "起得来",
+    "vgpr_spill": 0,
+    "sgpr_spill": 0,
+    "matmul": [],
+    "insts": 1589
+   }
+  ],
+  "shared": 16384,
+  "limit": 65536,
+  "margin": 49152,
+  "why": null,
+  "tried": [
+   [
+    1,
+    16384
+   ],
+   [
+    null,
+    256
+   ]
+  ],
+  "verdict": "起得来"
+ },
+ {
+  "gpu": "gfx1100",
+  "triton": "3.6.0",
+  "case": "24x4x256:4096:64",
+  "launches": [
+   {
+    "kernel": "_extend_split_kernel",
+    "consts": {
+     "Lq": 256,
+     "Lv": 256,
+     "BLOCK_DMODEL": 256,
+     "BLOCK_DV": 256,
+     "BLOCK_M": 64,
+     "BLOCK_N": 64,
+     "SPLITS1": 17
+    },
+    "opts": {
+     "num_warps": 4,
+     "num_stages": 1,
+     "waves_per_eu": 1,
+     "matrix_instr_nonkdim": 16,
+     "kpack": 2
+    },
+    "shared": 32768,
+    "margin": 32768,
+    "verdict": "起得来",
+    "vgpr_spill": 618,
+    "sgpr_spill": 22,
+    "matmul": [
+     "v_wmma_f32_16x16x16_bf16"
+    ],
+    "insts": 9174
+   },
+   {
+    "kernel": "_extend_reduce_kernel",
+    "consts": {
+     "Lv": 256,
+     "BLOCK_DV": 256,
+     "BLOCK_M": 64,
+     "SPLITS1": 17
+    },
+    "opts": {
+     "num_warps": 4
+    },
+    "shared": 256,
+    "margin": 65280,
+    "verdict": "起得来",
+    "vgpr_spill": 38,
+    "sgpr_spill": 0,
+    "matmul": [],
+    "insts": 3279
+   }
+  ],
+  "shared": 32768,
+  "limit": 65536,
+  "margin": 32768,
+  "why": null,
+  "tried": [
+   [
+    1,
+    32768
+   ],
+   [
+    null,
+    256
+   ]
+  ],
+  "verdict": "起得来"
+ },
+ {
+  "gpu": "gfx1100",
+  "triton": "3.6.0",
+  "case": "28x4x128:4096:64",
+  "launches": [
+   {
+    "kernel": "_extend_split_kernel",
+    "consts": {
+     "Lq": 128,
+     "Lv": 128,
+     "BLOCK_DMODEL": 128,
+     "BLOCK_DV": 128,
+     "BLOCK_M": 64,
+     "BLOCK_N": 64,
+     "SPLITS1": 15
+    },
+    "opts": {
+     "num_warps": 4,
+     "num_stages": 1,
+     "waves_per_eu": 1,
+     "matrix_instr_nonkdim": 16,
+     "kpack": 2
+    },
+    "shared": 16384,
+    "margin": 49152,
+    "verdict": "起得来",
+    "vgpr_spill": 105,
+    "sgpr_spill": 25,
+    "matmul": [
+     "v_wmma_f32_16x16x16_bf16"
+    ],
+    "insts": 5276
+   },
+   {
+    "kernel": "_extend_reduce_kernel",
+    "consts": {
+     "Lv": 128,
+     "BLOCK_DV": 128,
+     "BLOCK_M": 64,
+     "SPLITS1": 15
+    },
+    "opts": {
+     "num_warps": 4
+    },
+    "shared": 256,
+    "margin": 65280,
+    "verdict": "起得来",
+    "vgpr_spill": 0,
+    "sgpr_spill": 0,
+    "matmul": [],
+    "insts": 1599
+   }
+  ],
+  "shared": 16384,
+  "limit": 65536,
+  "margin": 49152,
+  "why": null,
+  "tried": [
+   [
+    1,
+    16384
+   ],
+   [
+    null,
+    256
+   ]
+  ],
+  "verdict": "起得来"
+ },
+ {
+  "gpu": "gfx1100",
+  "triton": "3.6.0",
+  "case": "32x8x128:4096:64:4",
+  "launches": [
+   {
+    "kernel": "_extend_split_g_kernel",
+    "consts": {
+     "Lq": 128,
+     "Lv": 128,
+     "BLOCK_DMODEL": 128,
+     "BLOCK_DV": 128,
+     "BLOCK_M": 16,
+     "BLOCK_N": 64,
+     "G": 4,
+     "R": 64,
+     "SPLITS1": 4
+    },
+    "opts": {
+     "num_warps": 8,
+     "num_stages": 1,
+     "waves_per_eu": 1,
+     "matrix_instr_nonkdim": 16,
+     "kpack": 2
+    },
+    "shared": 16384,
+    "margin": 49152,
+    "verdict": "起得来",
+    "vgpr_spill": 156,
+    "sgpr_spill": 3,
+    "matmul": [
+     "v_wmma_f32_16x16x16_bf16"
+    ],
+    "insts": 4361
+   },
+   {
+    "kernel": "_extend_reduce_g_kernel",
+    "consts": {
+     "Lq": 128,
+     "Lv": 128,
+     "BLOCK_DV": 128,
+     "BLOCK_M": 16,
+     "G": 4,
+     "R": 64,
+     "SPLITS1": 4
+    },
+    "opts": {
+     "num_warps": 4
+    },
+    "shared": 256,
+    "margin": 65280,
+    "verdict": "起得来",
+    "vgpr_spill": 0,
+    "sgpr_spill": 0,
+    "matmul": [],
+    "insts": 1589
+   }
+  ],
+  "shared": 16384,
+  "limit": 65536,
+  "margin": 49152,
+  "why": null,
+  "tried": [
+   [
+    1,
+    16384
+   ],
+   [
+    null,
+    256
+   ]
+  ],
+  "verdict": "起得来"
+ }
+]

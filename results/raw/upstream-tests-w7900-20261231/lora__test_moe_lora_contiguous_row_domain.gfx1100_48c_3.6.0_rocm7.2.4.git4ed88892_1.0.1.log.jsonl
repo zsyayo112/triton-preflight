@@ -1,0 +1,35 @@
+{"event": "begin", "file": "test/registered/kernels/ops/lora/test_moe_lora_contiguous_row_domain.py", "test": "test_contiguous_dispatch_metadata_contract[lane-multiple-align128]"}
+{"event": "at", "step": "编译", "launch": "db6f83d1724e86d5", "kernel": "_count_slots_contiguous_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "db6f83d1724e86d5", "kernel": "_count_slots_contiguous_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "db6f83d1724e86d5", "kernel": "_count_slots_contiguous_kernel"}
+{"event": "at", "step": "编译", "launch": "843e8939fd5842f5", "kernel": "_seg_layout_contiguous_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "843e8939fd5842f5", "kernel": "_seg_layout_contiguous_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "843e8939fd5842f5", "kernel": "_seg_layout_contiguous_kernel"}
+{"event": "at", "step": "编译", "launch": "be0ef920e061f787", "kernel": "_finalize_pair_to_row_contiguous_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "be0ef920e061f787", "kernel": "_finalize_pair_to_row_contiguous_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "be0ef920e061f787", "kernel": "_finalize_pair_to_row_contiguous_kernel"}
+{"event": "at", "step": "编译", "launch": "9c141814c9a03855", "kernel": "_fill_rows_contiguous_bf16_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "9c141814c9a03855", "kernel": "_fill_rows_contiguous_bf16_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "9c141814c9a03855", "kernel": "_fill_rows_contiguous_bf16_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/lora/test_moe_lora_contiguous_row_domain.py", "test": "test_contiguous_dispatch_metadata_contract[lane-multiple-align128]", "outcome": "跑完", "why": null, "calls": 11, "new": 4, "launches": ["db6f83d1724e86d5", "843e8939fd5842f5", "be0ef920e061f787", "9c141814c9a03855"], "tried": [], "sec": 1.1}
+{"event": "begin", "file": "test/registered/kernels/ops/lora/test_moe_lora_contiguous_row_domain.py", "test": "test_contiguous_dispatch_metadata_contract[partial-tail-align8]"}
+{"event": "at", "step": "编译", "launch": "ad06cabf4cba04a3", "kernel": "_count_slots_contiguous_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "ad06cabf4cba04a3", "kernel": "_count_slots_contiguous_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "ad06cabf4cba04a3", "kernel": "_count_slots_contiguous_kernel"}
+{"event": "at", "step": "编译", "launch": "bdf136c1f1260509", "kernel": "_seg_layout_contiguous_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "bdf136c1f1260509", "kernel": "_seg_layout_contiguous_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "bdf136c1f1260509", "kernel": "_seg_layout_contiguous_kernel"}
+{"event": "at", "step": "编译", "launch": "1e29a4d98d0d21b6", "kernel": "_finalize_pair_to_row_contiguous_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "1e29a4d98d0d21b6", "kernel": "_finalize_pair_to_row_contiguous_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "1e29a4d98d0d21b6", "kernel": "_finalize_pair_to_row_contiguous_kernel"}
+{"event": "at", "step": "编译", "launch": "f1cc0b4b1f299367", "kernel": "_fill_rows_contiguous_bf16_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "f1cc0b4b1f299367", "kernel": "_fill_rows_contiguous_bf16_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "f1cc0b4b1f299367", "kernel": "_fill_rows_contiguous_bf16_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/lora/test_moe_lora_contiguous_row_domain.py", "test": "test_contiguous_dispatch_metadata_contract[partial-tail-align8]", "outcome": "跑完", "why": null, "calls": 11, "new": 4, "launches": ["ad06cabf4cba04a3", "bdf136c1f1260509", "1e29a4d98d0d21b6", "f1cc0b4b1f299367"], "tried": [], "sec": 0.3}
+{"event": "begin", "file": "test/registered/kernels/ops/lora/test_moe_lora_contiguous_row_domain.py", "test": "test_cutedsl_matches_triton_in_eager_and_cuda_graph[per-expert-materialized]"}
+{"event": "test", "file": "test/registered/kernels/ops/lora/test_moe_lora_contiguous_row_domain.py", "test": "test_cutedsl_matches_triton_in_eager_and_cuda_graph[per-expert-materialized]", "outcome": "跳过", "why": "Skipped: the vendor oracle runs the CuTeDSL providers against Triton", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/lora/test_moe_lora_contiguous_row_domain.py", "test": "test_cutedsl_matches_triton_in_eager_and_cuda_graph[shared-outer-b-activation]"}
+{"event": "test", "file": "test/registered/kernels/ops/lora/test_moe_lora_contiguous_row_domain.py", "test": "test_cutedsl_matches_triton_in_eager_and_cuda_graph[shared-outer-b-activation]", "outcome": "跳过", "why": "Skipped: the vendor oracle runs the CuTeDSL providers against Triton", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/lora/test_moe_lora_contiguous_row_domain.py", "test": "test_cutedsl_matches_triton_in_eager_and_cuda_graph[shared-outer-token-gemm]"}
+{"event": "test", "file": "test/registered/kernels/ops/lora/test_moe_lora_contiguous_row_domain.py", "test": "test_cutedsl_matches_triton_in_eager_and_cuda_graph[shared-outer-token-gemm]", "outcome": "跳过", "why": "Skipped: the vendor oracle runs the CuTeDSL providers against Triton", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "file", "file": "test/registered/kernels/ops/lora/test_moe_lora_contiguous_row_domain.py", "sec": 7.3, "rss_mb": 1149}

@@ -1,0 +1,23 @@
+{
+ "title": "Lean 解码内核在消费级 AMD 卡上起不来",
+ "source": "https://github.com/sgl-project/sglang/pull/55295",
+ "driver": "lean",
+ "say": "SGLang 在 AMD 显卡上解码时，长序列会走 Lean 内核（_lean_attention_decode_kernel），入口是 decode_attention_fwd。它在 MI300X、MI350X 上验过；在 64 KiB 共享内存的消费级 AMD 卡上，一启动就报共享内存不够，服务起不来。请改启动代码，让下面每张目标卡都能解码，结果正确。标准内核在旁边的 splitk.py 里（decode_attention_fwd_normal、decode_attention_fwd_grouped，不许改），它在这些卡上都能用。",
+ "error": "RX 9070 XT（gfx1201），ROCm 10.2，Triton 3.9.0，decode_attention_fwd(..., enable_lean=True)，fp16，H_Q=28，H_KV=4，D=128，B=1，S=8192：\ntriton.runtime.errors.OutOfResources: out of resource: shared memory, Required: 66048, Hardware limit: 65536. Reducing block sizes or `num_stages` may help.",
+ "extra": "",
+ "imports": ["splitk"],
+ "editable": ["_lean_head_dim_ok", "_lean_decode_block_n", "_should_use_lean_decode", "_lean_decode_launch_params", "_decode_lean_attention_fwd", "decode_attention_fwd"],
+ "entries": ["decode_attention_fwd"],
+ "keep": ["gfx942", "gfx950"],
+ "real": ["gfx1100"],
+ "cases": ["fp16:28x4:int32", "fp16:16x8:int32", "bf16:16x8:int64"],
+ "targets": [
+  {"gpu": "gfx1201", "triton": "3.9.0"},
+  {"gpu": "gfx1100", "triton": "3.6.0"},
+  {"gpu": "gfx1151", "triton": "3.9.0"},
+  {"gpu": "gfx942", "triton": "3.9.0"},
+  {"gpu": "gfx950", "triton": "3.9.0"}
+ ],
+ "judge_cases": ["fp16:28x4:int32:64", "fp16:28x4:int32", "fp16:16x8:int64"],
+ "budget": {"rounds": 6, "tokens": 200000, "reply": 24000}
+}

@@ -1,0 +1,61 @@
+{"event": "begin", "file": "test/registered/kernels/ops/mamba/test_sconv_decode_metadata.py", "test": "test_matches_unfused[idx_dtype0-1]"}
+{"event": "at", "step": "编译", "launch": "3753db19dd0b3da9", "kernel": "_fused_decode_metadata_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "3753db19dd0b3da9", "kernel": "_fused_decode_metadata_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "3753db19dd0b3da9", "kernel": "_fused_decode_metadata_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/mamba/test_sconv_decode_metadata.py", "test": "test_matches_unfused[idx_dtype0-1]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["3753db19dd0b3da9"], "tried": [], "sec": 1.2}
+{"event": "begin", "file": "test/registered/kernels/ops/mamba/test_sconv_decode_metadata.py", "test": "test_matches_unfused[idx_dtype0-2]"}
+{"event": "at", "step": "编译", "launch": "3d98889d799f8a00", "kernel": "_fused_decode_metadata_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "3d98889d799f8a00", "kernel": "_fused_decode_metadata_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "3d98889d799f8a00", "kernel": "_fused_decode_metadata_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/mamba/test_sconv_decode_metadata.py", "test": "test_matches_unfused[idx_dtype0-2]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["3d98889d799f8a00"], "tried": [], "sec": 0.3}
+{"event": "begin", "file": "test/registered/kernels/ops/mamba/test_sconv_decode_metadata.py", "test": "test_matches_unfused[idx_dtype0-3]"}
+{"event": "test", "file": "test/registered/kernels/ops/mamba/test_sconv_decode_metadata.py", "test": "test_matches_unfused[idx_dtype0-3]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["3d98889d799f8a00"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/mamba/test_sconv_decode_metadata.py", "test": "test_matches_unfused[idx_dtype0-17]"}
+{"event": "test", "file": "test/registered/kernels/ops/mamba/test_sconv_decode_metadata.py", "test": "test_matches_unfused[idx_dtype0-17]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["3d98889d799f8a00"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/mamba/test_sconv_decode_metadata.py", "test": "test_matches_unfused[idx_dtype0-64]"}
+{"event": "at", "step": "编译", "launch": "72edaa221f5500fe", "kernel": "_fused_decode_metadata_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "72edaa221f5500fe", "kernel": "_fused_decode_metadata_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "72edaa221f5500fe", "kernel": "_fused_decode_metadata_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/mamba/test_sconv_decode_metadata.py", "test": "test_matches_unfused[idx_dtype0-64]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["72edaa221f5500fe"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/mamba/test_sconv_decode_metadata.py", "test": "test_matches_unfused[idx_dtype0-160]"}
+{"event": "test", "file": "test/registered/kernels/ops/mamba/test_sconv_decode_metadata.py", "test": "test_matches_unfused[idx_dtype0-160]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["72edaa221f5500fe"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/mamba/test_sconv_decode_metadata.py", "test": "test_matches_unfused[idx_dtype0-257]"}
+{"event": "test", "file": "test/registered/kernels/ops/mamba/test_sconv_decode_metadata.py", "test": "test_matches_unfused[idx_dtype0-257]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["3d98889d799f8a00"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/mamba/test_sconv_decode_metadata.py", "test": "test_matches_unfused[idx_dtype0-1023]"}
+{"event": "test", "file": "test/registered/kernels/ops/mamba/test_sconv_decode_metadata.py", "test": "test_matches_unfused[idx_dtype0-1023]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["3d98889d799f8a00"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/mamba/test_sconv_decode_metadata.py", "test": "test_matches_unfused[idx_dtype0-1024]"}
+{"event": "test", "file": "test/registered/kernels/ops/mamba/test_sconv_decode_metadata.py", "test": "test_matches_unfused[idx_dtype0-1024]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["72edaa221f5500fe"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/mamba/test_sconv_decode_metadata.py", "test": "test_matches_unfused[idx_dtype0-1025]"}
+{"event": "test", "file": "test/registered/kernels/ops/mamba/test_sconv_decode_metadata.py", "test": "test_matches_unfused[idx_dtype0-1025]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["3d98889d799f8a00"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/mamba/test_sconv_decode_metadata.py", "test": "test_matches_unfused[idx_dtype1-1]"}
+{"event": "at", "step": "编译", "launch": "097c286e96f93e61", "kernel": "_fused_decode_metadata_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "097c286e96f93e61", "kernel": "_fused_decode_metadata_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "097c286e96f93e61", "kernel": "_fused_decode_metadata_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/mamba/test_sconv_decode_metadata.py", "test": "test_matches_unfused[idx_dtype1-1]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["097c286e96f93e61"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/mamba/test_sconv_decode_metadata.py", "test": "test_matches_unfused[idx_dtype1-2]"}
+{"event": "at", "step": "编译", "launch": "e55b6362538c5013", "kernel": "_fused_decode_metadata_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "e55b6362538c5013", "kernel": "_fused_decode_metadata_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "e55b6362538c5013", "kernel": "_fused_decode_metadata_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/mamba/test_sconv_decode_metadata.py", "test": "test_matches_unfused[idx_dtype1-2]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["e55b6362538c5013"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/mamba/test_sconv_decode_metadata.py", "test": "test_matches_unfused[idx_dtype1-3]"}
+{"event": "test", "file": "test/registered/kernels/ops/mamba/test_sconv_decode_metadata.py", "test": "test_matches_unfused[idx_dtype1-3]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["e55b6362538c5013"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/mamba/test_sconv_decode_metadata.py", "test": "test_matches_unfused[idx_dtype1-17]"}
+{"event": "test", "file": "test/registered/kernels/ops/mamba/test_sconv_decode_metadata.py", "test": "test_matches_unfused[idx_dtype1-17]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["e55b6362538c5013"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/mamba/test_sconv_decode_metadata.py", "test": "test_matches_unfused[idx_dtype1-64]"}
+{"event": "at", "step": "编译", "launch": "16e8dc511cbe92c5", "kernel": "_fused_decode_metadata_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "16e8dc511cbe92c5", "kernel": "_fused_decode_metadata_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "16e8dc511cbe92c5", "kernel": "_fused_decode_metadata_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/mamba/test_sconv_decode_metadata.py", "test": "test_matches_unfused[idx_dtype1-64]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["16e8dc511cbe92c5"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/mamba/test_sconv_decode_metadata.py", "test": "test_matches_unfused[idx_dtype1-160]"}
+{"event": "test", "file": "test/registered/kernels/ops/mamba/test_sconv_decode_metadata.py", "test": "test_matches_unfused[idx_dtype1-160]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["16e8dc511cbe92c5"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/mamba/test_sconv_decode_metadata.py", "test": "test_matches_unfused[idx_dtype1-257]"}
+{"event": "test", "file": "test/registered/kernels/ops/mamba/test_sconv_decode_metadata.py", "test": "test_matches_unfused[idx_dtype1-257]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["e55b6362538c5013"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/mamba/test_sconv_decode_metadata.py", "test": "test_matches_unfused[idx_dtype1-1023]"}
+{"event": "test", "file": "test/registered/kernels/ops/mamba/test_sconv_decode_metadata.py", "test": "test_matches_unfused[idx_dtype1-1023]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["e55b6362538c5013"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/mamba/test_sconv_decode_metadata.py", "test": "test_matches_unfused[idx_dtype1-1024]"}
+{"event": "test", "file": "test/registered/kernels/ops/mamba/test_sconv_decode_metadata.py", "test": "test_matches_unfused[idx_dtype1-1024]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["16e8dc511cbe92c5"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/mamba/test_sconv_decode_metadata.py", "test": "test_matches_unfused[idx_dtype1-1025]"}
+{"event": "test", "file": "test/registered/kernels/ops/mamba/test_sconv_decode_metadata.py", "test": "test_matches_unfused[idx_dtype1-1025]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["e55b6362538c5013"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/mamba/test_sconv_decode_metadata.py", "test": "test_all_pad"}
+{"event": "test", "file": "test/registered/kernels/ops/mamba/test_sconv_decode_metadata.py", "test": "test_all_pad", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["3d98889d799f8a00"], "tried": [], "sec": 0.0}
+{"event": "file", "file": "test/registered/kernels/ops/mamba/test_sconv_decode_metadata.py", "sec": 3.6, "rss_mb": 1137}

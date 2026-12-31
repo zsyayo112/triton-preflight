@@ -1,0 +1,38 @@
+[
+ {
+  "case": "32x8x128-新1-前缀4095-平",
+  "ok": false,
+  "why": "均方根误差是比较对象的 1434.39 倍；最大误差多了 429.55 个 ULP",
+  "rmse_x": 1434.3942,
+  "max_over_ulp": 429.5464,
+  "against": "默认核",
+  "card": "AMD Radeon Graphics"
+ },
+ {
+  "case": "32x8x128-新1-前缀4095-尖",
+  "ok": false,
+  "why": "均方根误差是比较对象的 859.67 倍；最大误差多了 207.42 个 ULP",
+  "rmse_x": 859.672,
+  "max_over_ulp": 207.4208,
+  "against": "默认核",
+  "card": "AMD Radeon Graphics"
+ },
+ {
+  "case": "32x8x128-新1-前缀4097-平",
+  "ok": false,
+  "why": "均方根误差是比较对象的 1476.47 倍；最大误差多了 489.76 个 ULP",
+  "rmse_x": 1476.4705,
+  "max_over_ulp": 489.7551,
+  "against": "默认核",
+  "card": "AMD Radeon Graphics"
+ },
+ {
+  "case": "32x8x128-新1-前缀4097-尖",
+  "ok": false,
+  "why": "均方根误差是比较对象的 876.82 倍；最大误差多了 204.57 个 ULP",
+  "rmse_x": 876.8193,
+  "max_over_ulp": 204.5736,
+  "against": "默认核",
+  "card": "AMD Radeon Graphics"
+ }
+]

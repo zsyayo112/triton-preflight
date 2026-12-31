@@ -1,0 +1,2 @@
+[sglang.srt.plugins]
+ttft_switch = ttft_switch:install

@@ -1,0 +1,8 @@
+{
+ "task": "bimm-nv",
+ "group": "full",
+ "n": 3,
+ "fake": false,
+ "stop": "都过了",
+ "model": "Qwen4-35B-A3B-UD-Q6_K"
+}

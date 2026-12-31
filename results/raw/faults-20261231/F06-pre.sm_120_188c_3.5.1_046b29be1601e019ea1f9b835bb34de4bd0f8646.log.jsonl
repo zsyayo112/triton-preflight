@@ -1,0 +1,5 @@
+{"event": "begin", "file": "faults/cases/F06.py", "test": "test_extend_attention[head256]"}
+{"event": "test", "file": "faults/cases/F06.py", "test": "test_extend_attention[head256]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["5d45b5980220c6e1", "9fc18465b36c61a8"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "faults/cases/F06.py", "test": "test_extend_attention[mla]"}
+{"event": "test", "file": "faults/cases/F06.py", "test": "test_extend_attention[mla]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["cf1745a410b1e7c4", "37d6dee8af1b1b40"], "tried": [], "sec": 2.0}
+{"event": "file", "file": "faults/cases/F06.py", "sec": 3.4, "rss_mb": 786}

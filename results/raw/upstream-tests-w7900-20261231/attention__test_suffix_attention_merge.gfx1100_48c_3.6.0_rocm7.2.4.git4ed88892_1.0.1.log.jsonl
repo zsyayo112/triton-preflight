@@ -1,0 +1,9 @@
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_suffix_attention_merge.py", "test": "TestSuffixAttentionMerge::test_representative_shapes"}
+{"event": "at", "step": "编译", "launch": "5d10b9ad0b63b599", "kernel": "_fused_suffix_attention_merge_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "5d10b9ad0b63b599", "kernel": "_fused_suffix_attention_merge_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "5d10b9ad0b63b599", "kernel": "_fused_suffix_attention_merge_kernel"}
+{"event": "at", "step": "编译", "launch": "fbdb78bd37f91a0b", "kernel": "_fused_suffix_attention_merge_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "fbdb78bd37f91a0b", "kernel": "_fused_suffix_attention_merge_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "fbdb78bd37f91a0b", "kernel": "_fused_suffix_attention_merge_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_suffix_attention_merge.py", "test": "TestSuffixAttentionMerge::test_representative_shapes", "outcome": "跑完", "why": null, "calls": 4, "new": 2, "launches": ["5d10b9ad0b63b599", "fbdb78bd37f91a0b"], "tried": [], "sec": 2.6}
+{"event": "file", "file": "test/registered/kernels/ops/attention/test_suffix_attention_merge.py", "sec": 8.8, "rss_mb": 1527}

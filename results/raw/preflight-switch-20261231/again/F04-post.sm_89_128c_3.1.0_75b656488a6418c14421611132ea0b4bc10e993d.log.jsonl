@@ -1,0 +1,9 @@
+{"event": "begin", "file": "F04.py", "test": "test_extend_attention[128]"}
+{"event": "test", "file": "F04.py", "test": "test_extend_attention[128]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["0267721eb71eb8ac", "be1143ad8ef026ab"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "F04.py", "test": "test_extend_attention[96]"}
+{"event": "test", "file": "F04.py", "test": "test_extend_attention[96]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["8e032b293eeeb57a", "e304f5d4b6e8c989"], "tried": [], "sec": 8.6}
+{"event": "begin", "file": "F04.py", "test": "test_extend_attention[80]"}
+{"event": "test", "file": "F04.py", "test": "test_extend_attention[80]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["a130f3aa72716a54", "29348953802880e6"], "tried": [], "sec": 10.4}
+{"event": "begin", "file": "F04.py", "test": "test_extend_attention[13]"}
+{"event": "test", "file": "F04.py", "test": "test_extend_attention[13]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["2b293a3bf557ce88", "c6def98489e08106"], "tried": [], "sec": 12.3}
+{"event": "file", "file": "F04.py", "sec": 49.1, "rss_mb": 722}

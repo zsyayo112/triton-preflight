@@ -1,0 +1,69 @@
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_dsa_metadata.py", "test": "TestDSAMetadataKernels::test_decode_matches_eager_reference"}
+{"event": "at", "step": "编译", "launch": "8f65129861bf2f60", "kernel": "_fused_dsa_decode_metadata_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "8f65129861bf2f60", "kernel": "_fused_dsa_decode_metadata_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "8f65129861bf2f60", "kernel": "_fused_dsa_decode_metadata_kernel"}
+{"event": "at", "step": "编译", "launch": "e9d3134037b0655a", "kernel": "_fused_dsa_decode_metadata_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "e9d3134037b0655a", "kernel": "_fused_dsa_decode_metadata_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "e9d3134037b0655a", "kernel": "_fused_dsa_decode_metadata_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_dsa_metadata.py", "test": "TestDSAMetadataKernels::test_decode_matches_eager_reference", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["8f65129861bf2f60", "e9d3134037b0655a"], "tried": [], "sec": 1.5}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_dsa_metadata.py", "test": "TestDSAMetadataKernels::test_draft_extend_partial_fill"}
+{"event": "at", "step": "编译", "launch": "eeea40a6657376f6", "kernel": "_fused_dsa_draft_extend_metadata_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "eeea40a6657376f6", "kernel": "_fused_dsa_draft_extend_metadata_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "eeea40a6657376f6", "kernel": "_fused_dsa_draft_extend_metadata_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_dsa_metadata.py", "test": "TestDSAMetadataKernels::test_draft_extend_partial_fill", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["eeea40a6657376f6"], "tried": [], "sec": 0.5}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_dsa_metadata.py", "test": "TestDSAMetadataKernels::test_draft_extend_static_width_matches_eager_reference"}
+{"event": "at", "step": "编译", "launch": "3d5f0f991db14973", "kernel": "_fused_dsa_draft_extend_metadata_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "3d5f0f991db14973", "kernel": "_fused_dsa_draft_extend_metadata_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "3d5f0f991db14973", "kernel": "_fused_dsa_draft_extend_metadata_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_dsa_metadata.py", "test": "TestDSAMetadataKernels::test_draft_extend_static_width_matches_eager_reference", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["3d5f0f991db14973"], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_dsa_metadata.py", "test": "TestDSAMetadataKernels::test_draft_extend_variable_width_defensive_path"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_dsa_metadata.py", "test": "TestDSAMetadataKernels::test_draft_extend_variable_width_defensive_path", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["eeea40a6657376f6"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_dsa_metadata.py", "test": "TestDSAMetadataKernels::test_empty_batch"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_dsa_metadata.py", "test": "TestDSAMetadataKernels::test_empty_batch", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_dsa_metadata.py", "test": "TestDSAMetadataKernels::test_large_batch_coverage"}
+{"event": "at", "step": "编译", "launch": "3008eb5a5abda257", "kernel": "_fused_dsa_decode_metadata_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "3008eb5a5abda257", "kernel": "_fused_dsa_decode_metadata_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "3008eb5a5abda257", "kernel": "_fused_dsa_decode_metadata_kernel"}
+{"event": "at", "step": "编译", "launch": "3f1193c124033f65", "kernel": "_fused_dsa_target_verify_metadata_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "3f1193c124033f65", "kernel": "_fused_dsa_target_verify_metadata_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "3f1193c124033f65", "kernel": "_fused_dsa_target_verify_metadata_kernel"}
+{"event": "at", "step": "编译", "launch": "722ab6b602b6b0a5", "kernel": "_fused_dsa_draft_extend_metadata_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "722ab6b602b6b0a5", "kernel": "_fused_dsa_draft_extend_metadata_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "722ab6b602b6b0a5", "kernel": "_fused_dsa_draft_extend_metadata_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_dsa_metadata.py", "test": "TestDSAMetadataKernels::test_large_batch_coverage", "outcome": "跑完", "why": null, "calls": 3, "new": 3, "launches": ["3008eb5a5abda257", "3f1193c124033f65", "722ab6b602b6b0a5"], "tried": [], "sec": 6.7}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_dsa_metadata.py", "test": "TestDSAMetadataKernels::test_large_shape_coverage"}
+{"event": "at", "step": "编译", "launch": "f7ae70165c1a0dc0", "kernel": "_fused_dsa_decode_metadata_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "f7ae70165c1a0dc0", "kernel": "_fused_dsa_decode_metadata_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "f7ae70165c1a0dc0", "kernel": "_fused_dsa_decode_metadata_kernel"}
+{"event": "at", "step": "编译", "launch": "35fc2a88b9ef2502", "kernel": "_fused_dsa_target_verify_metadata_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "35fc2a88b9ef2502", "kernel": "_fused_dsa_target_verify_metadata_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "35fc2a88b9ef2502", "kernel": "_fused_dsa_target_verify_metadata_kernel"}
+{"event": "at", "step": "编译", "launch": "0e32df03480fc1d3", "kernel": "_fused_dsa_draft_extend_metadata_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "0e32df03480fc1d3", "kernel": "_fused_dsa_draft_extend_metadata_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "0e32df03480fc1d3", "kernel": "_fused_dsa_draft_extend_metadata_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_dsa_metadata.py", "test": "TestDSAMetadataKernels::test_large_shape_coverage", "outcome": "跑完", "why": null, "calls": 3, "new": 3, "launches": ["f7ae70165c1a0dc0", "35fc2a88b9ef2502", "0e32df03480fc1d3"], "tried": [], "sec": 0.3}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_dsa_metadata.py", "test": "TestDSAMetadataKernels::test_target_verify_long_context_and_dcp_pages"}
+{"event": "at", "step": "编译", "launch": "89a585add2a19ebb", "kernel": "_fused_dsa_target_verify_metadata_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "89a585add2a19ebb", "kernel": "_fused_dsa_target_verify_metadata_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "89a585add2a19ebb", "kernel": "_fused_dsa_target_verify_metadata_kernel"}
+{"event": "at", "step": "编译", "launch": "8be1d822d43793f1", "kernel": "_fused_dsa_target_verify_metadata_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "8be1d822d43793f1", "kernel": "_fused_dsa_target_verify_metadata_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "8be1d822d43793f1", "kernel": "_fused_dsa_target_verify_metadata_kernel"}
+{"event": "at", "step": "编译", "launch": "1be074db6deb4f51", "kernel": "_fused_dsa_target_verify_metadata_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "1be074db6deb4f51", "kernel": "_fused_dsa_target_verify_metadata_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "1be074db6deb4f51", "kernel": "_fused_dsa_target_verify_metadata_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_dsa_metadata.py", "test": "TestDSAMetadataKernels::test_target_verify_long_context_and_dcp_pages", "outcome": "跑完", "why": null, "calls": 3, "new": 3, "launches": ["89a585add2a19ebb", "8be1d822d43793f1", "1be074db6deb4f51"], "tried": [], "sec": 0.3}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_dsa_metadata.py", "test": "TestDSAMetadataKernels::test_target_verify_matches_eager_reference"}
+{"event": "at", "step": "编译", "launch": "6ecfa226ea594a24", "kernel": "_fused_dsa_target_verify_metadata_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "6ecfa226ea594a24", "kernel": "_fused_dsa_target_verify_metadata_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "6ecfa226ea594a24", "kernel": "_fused_dsa_target_verify_metadata_kernel"}
+{"event": "at", "step": "编译", "launch": "d962fe26c1e8d30e", "kernel": "_fused_dsa_target_verify_metadata_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "d962fe26c1e8d30e", "kernel": "_fused_dsa_target_verify_metadata_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "d962fe26c1e8d30e", "kernel": "_fused_dsa_target_verify_metadata_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_dsa_metadata.py", "test": "TestDSAMetadataKernels::test_target_verify_matches_eager_reference", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["6ecfa226ea594a24", "d962fe26c1e8d30e"], "tried": [], "sec": 0.3}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_dsa_metadata.py", "test": "TestDSAMetadataKernels::test_target_verify_programs_stride_over_row_blocks"}
+{"event": "at", "step": "编译", "launch": "3152a9b840d05bc5", "kernel": "_fused_dsa_target_verify_metadata_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "3152a9b840d05bc5", "kernel": "_fused_dsa_target_verify_metadata_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "3152a9b840d05bc5", "kernel": "_fused_dsa_target_verify_metadata_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_dsa_metadata.py", "test": "TestDSAMetadataKernels::test_target_verify_programs_stride_over_row_blocks", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["3152a9b840d05bc5"], "tried": [], "sec": 0.1}
+{"event": "file", "file": "test/registered/kernels/ops/attention/test_dsa_metadata.py", "sec": 15.9, "rss_mb": 1523}

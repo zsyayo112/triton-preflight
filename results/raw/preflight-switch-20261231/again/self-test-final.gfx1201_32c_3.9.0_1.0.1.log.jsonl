@@ -1,0 +1,4 @@
+{"event": "begin", "file": "case:lean", "test": ""}
+{"event": "test", "file": "case:lean", "test": "", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["b85443db83dab94a"], "tried": [], "sec": 0.3}
+{"event": "begin", "file": "case:lean:int64", "test": ""}
+{"event": "test", "file": "case:lean:int64", "test": "", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["e2b560eaf1b3cb36"], "tried": [], "sec": 0.1}

@@ -1,0 +1,5 @@
+{"event": "begin", "file": "faults/cases/F18.py", "test": "TestVerifySharedKV::test_qwen3_5_fp8_kv_cache"}
+{"event": "test", "file": "faults/cases/F18.py", "test": "TestVerifySharedKV::test_qwen3_5_fp8_kv_cache", "outcome": "跑完", "why": null, "calls": 3, "new": 3, "launches": ["35f5fb53aa9e0715", "e270d2382476546a", "c55bd99140f61345"], "tried": [], "sec": 0.9}
+{"event": "begin", "file": "faults/cases/F18.py", "test": "TestVerifySharedKV::test_qwen3_5_tp_shapes"}
+{"event": "test", "file": "faults/cases/F18.py", "test": "TestVerifySharedKV::test_qwen3_5_tp_shapes", "outcome": "跑完", "why": null, "calls": 9, "new": 5, "launches": ["6b249dc97b6789e5", "2be72b5feda88f6e", "c55bd99140f61345", "33099a6ca4b14138", "2423c27f7652c536", "d1ce7e0004935ee2"], "tried": [], "sec": 1.1}
+{"event": "file", "file": "faults/cases/F18.py", "sec": 6.7, "rss_mb": 1095}

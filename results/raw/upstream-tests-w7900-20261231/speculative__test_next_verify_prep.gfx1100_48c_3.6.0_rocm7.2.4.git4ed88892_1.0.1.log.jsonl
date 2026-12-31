@@ -1,0 +1,626 @@
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_prepare_integer_outputs[dtype0-1-0]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_prepare_integer_outputs[dtype0-1-0]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_prepare_integer_outputs[dtype0-1-1]"}
+{"event": "at", "step": "编译", "launch": "8caa7f42dc3070a7", "kernel": "_verify_commit_outputs_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "8caa7f42dc3070a7", "kernel": "_verify_commit_outputs_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "8caa7f42dc3070a7", "kernel": "_verify_commit_outputs_kernel"}
+{"event": "at", "step": "编译", "launch": "74d666a6e3ad5def", "kernel": "_draft_extend_inputs_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "74d666a6e3ad5def", "kernel": "_draft_extend_inputs_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "74d666a6e3ad5def", "kernel": "_draft_extend_inputs_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_prepare_integer_outputs[dtype0-1-1]", "outcome": "跑完", "why": null, "calls": 4, "new": 2, "launches": ["8caa7f42dc3070a7", "74d666a6e3ad5def"], "tried": [], "sec": 1.1}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_prepare_integer_outputs[dtype0-1-3]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_prepare_integer_outputs[dtype0-1-3]", "outcome": "跑完", "why": null, "calls": 4, "new": 0, "launches": ["8caa7f42dc3070a7", "74d666a6e3ad5def"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_prepare_integer_outputs[dtype0-1-128]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_prepare_integer_outputs[dtype0-1-128]", "outcome": "跑完", "why": null, "calls": 4, "new": 0, "launches": ["8caa7f42dc3070a7", "74d666a6e3ad5def"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_prepare_integer_outputs[dtype0-1-256]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_prepare_integer_outputs[dtype0-1-256]", "outcome": "跑完", "why": null, "calls": 4, "new": 0, "launches": ["8caa7f42dc3070a7", "74d666a6e3ad5def"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_prepare_integer_outputs[dtype0-4-0]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_prepare_integer_outputs[dtype0-4-0]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_prepare_integer_outputs[dtype0-4-1]"}
+{"event": "at", "step": "编译", "launch": "fc966ed3c5c0594b", "kernel": "_verify_commit_outputs_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "fc966ed3c5c0594b", "kernel": "_verify_commit_outputs_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "fc966ed3c5c0594b", "kernel": "_verify_commit_outputs_kernel"}
+{"event": "at", "step": "编译", "launch": "c58953c02c28c856", "kernel": "_draft_extend_inputs_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "c58953c02c28c856", "kernel": "_draft_extend_inputs_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "c58953c02c28c856", "kernel": "_draft_extend_inputs_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_prepare_integer_outputs[dtype0-4-1]", "outcome": "跑完", "why": null, "calls": 4, "new": 2, "launches": ["fc966ed3c5c0594b", "c58953c02c28c856"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_prepare_integer_outputs[dtype0-4-3]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_prepare_integer_outputs[dtype0-4-3]", "outcome": "跑完", "why": null, "calls": 4, "new": 0, "launches": ["fc966ed3c5c0594b", "c58953c02c28c856"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_prepare_integer_outputs[dtype0-4-128]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_prepare_integer_outputs[dtype0-4-128]", "outcome": "跑完", "why": null, "calls": 4, "new": 0, "launches": ["fc966ed3c5c0594b", "c58953c02c28c856"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_prepare_integer_outputs[dtype0-4-256]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_prepare_integer_outputs[dtype0-4-256]", "outcome": "跑完", "why": null, "calls": 4, "new": 0, "launches": ["fc966ed3c5c0594b", "c58953c02c28c856"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_prepare_integer_outputs[dtype0-7-0]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_prepare_integer_outputs[dtype0-7-0]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_prepare_integer_outputs[dtype0-7-1]"}
+{"event": "at", "step": "编译", "launch": "a35e252cf6c809b6", "kernel": "_draft_extend_inputs_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "a35e252cf6c809b6", "kernel": "_draft_extend_inputs_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "a35e252cf6c809b6", "kernel": "_draft_extend_inputs_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_prepare_integer_outputs[dtype0-7-1]", "outcome": "跑完", "why": null, "calls": 4, "new": 1, "launches": ["fc966ed3c5c0594b", "a35e252cf6c809b6"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_prepare_integer_outputs[dtype0-7-3]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_prepare_integer_outputs[dtype0-7-3]", "outcome": "跑完", "why": null, "calls": 4, "new": 0, "launches": ["fc966ed3c5c0594b", "a35e252cf6c809b6"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_prepare_integer_outputs[dtype0-7-128]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_prepare_integer_outputs[dtype0-7-128]", "outcome": "跑完", "why": null, "calls": 4, "new": 0, "launches": ["fc966ed3c5c0594b", "a35e252cf6c809b6"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_prepare_integer_outputs[dtype0-7-256]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_prepare_integer_outputs[dtype0-7-256]", "outcome": "跑完", "why": null, "calls": 4, "new": 0, "launches": ["fc966ed3c5c0594b", "a35e252cf6c809b6"], "tried": [], "sec": 0.3}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_prepare_integer_outputs[dtype1-1-0]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_prepare_integer_outputs[dtype1-1-0]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_prepare_integer_outputs[dtype1-1-1]"}
+{"event": "at", "step": "编译", "launch": "6be0746e484f29b9", "kernel": "_verify_commit_outputs_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "6be0746e484f29b9", "kernel": "_verify_commit_outputs_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "6be0746e484f29b9", "kernel": "_verify_commit_outputs_kernel"}
+{"event": "at", "step": "编译", "launch": "dcad5a5d96da5c50", "kernel": "_draft_extend_inputs_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "dcad5a5d96da5c50", "kernel": "_draft_extend_inputs_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "dcad5a5d96da5c50", "kernel": "_draft_extend_inputs_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_prepare_integer_outputs[dtype1-1-1]", "outcome": "跑完", "why": null, "calls": 4, "new": 2, "launches": ["6be0746e484f29b9", "dcad5a5d96da5c50"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_prepare_integer_outputs[dtype1-1-3]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_prepare_integer_outputs[dtype1-1-3]", "outcome": "跑完", "why": null, "calls": 4, "new": 0, "launches": ["6be0746e484f29b9", "dcad5a5d96da5c50"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_prepare_integer_outputs[dtype1-1-128]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_prepare_integer_outputs[dtype1-1-128]", "outcome": "跑完", "why": null, "calls": 4, "new": 0, "launches": ["6be0746e484f29b9", "dcad5a5d96da5c50"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_prepare_integer_outputs[dtype1-1-256]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_prepare_integer_outputs[dtype1-1-256]", "outcome": "跑完", "why": null, "calls": 4, "new": 0, "launches": ["6be0746e484f29b9", "dcad5a5d96da5c50"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_prepare_integer_outputs[dtype1-4-0]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_prepare_integer_outputs[dtype1-4-0]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_prepare_integer_outputs[dtype1-4-1]"}
+{"event": "at", "step": "编译", "launch": "7718a1666201b14d", "kernel": "_verify_commit_outputs_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "7718a1666201b14d", "kernel": "_verify_commit_outputs_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "7718a1666201b14d", "kernel": "_verify_commit_outputs_kernel"}
+{"event": "at", "step": "编译", "launch": "d716d599b027b73b", "kernel": "_draft_extend_inputs_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "d716d599b027b73b", "kernel": "_draft_extend_inputs_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "d716d599b027b73b", "kernel": "_draft_extend_inputs_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_prepare_integer_outputs[dtype1-4-1]", "outcome": "跑完", "why": null, "calls": 4, "new": 2, "launches": ["7718a1666201b14d", "d716d599b027b73b"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_prepare_integer_outputs[dtype1-4-3]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_prepare_integer_outputs[dtype1-4-3]", "outcome": "跑完", "why": null, "calls": 4, "new": 0, "launches": ["7718a1666201b14d", "d716d599b027b73b"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_prepare_integer_outputs[dtype1-4-128]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_prepare_integer_outputs[dtype1-4-128]", "outcome": "跑完", "why": null, "calls": 4, "new": 0, "launches": ["7718a1666201b14d", "d716d599b027b73b"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_prepare_integer_outputs[dtype1-4-256]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_prepare_integer_outputs[dtype1-4-256]", "outcome": "跑完", "why": null, "calls": 4, "new": 0, "launches": ["7718a1666201b14d", "d716d599b027b73b"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_prepare_integer_outputs[dtype1-7-0]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_prepare_integer_outputs[dtype1-7-0]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_prepare_integer_outputs[dtype1-7-1]"}
+{"event": "at", "step": "编译", "launch": "6b740fe8146bff77", "kernel": "_draft_extend_inputs_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "6b740fe8146bff77", "kernel": "_draft_extend_inputs_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "6b740fe8146bff77", "kernel": "_draft_extend_inputs_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_prepare_integer_outputs[dtype1-7-1]", "outcome": "跑完", "why": null, "calls": 4, "new": 1, "launches": ["7718a1666201b14d", "6b740fe8146bff77"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_prepare_integer_outputs[dtype1-7-3]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_prepare_integer_outputs[dtype1-7-3]", "outcome": "跑完", "why": null, "calls": 4, "new": 0, "launches": ["7718a1666201b14d", "6b740fe8146bff77"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_prepare_integer_outputs[dtype1-7-128]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_prepare_integer_outputs[dtype1-7-128]", "outcome": "跑完", "why": null, "calls": 4, "new": 0, "launches": ["7718a1666201b14d", "6b740fe8146bff77"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_prepare_integer_outputs[dtype1-7-256]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_prepare_integer_outputs[dtype1-7-256]", "outcome": "跑完", "why": null, "calls": 4, "new": 0, "launches": ["7718a1666201b14d", "6b740fe8146bff77"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_draft_extend_lengths[dtype0-0-0]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_draft_extend_lengths[dtype0-0-0]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_draft_extend_lengths[dtype0-0-1]"}
+{"event": "at", "step": "编译", "launch": "1824ccc97774fe3b", "kernel": "_prepare_draft_extend_lengths_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "1824ccc97774fe3b", "kernel": "_prepare_draft_extend_lengths_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "1824ccc97774fe3b", "kernel": "_prepare_draft_extend_lengths_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_draft_extend_lengths[dtype0-0-1]", "outcome": "跑完", "why": null, "calls": 2, "new": 1, "launches": ["1824ccc97774fe3b"], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_draft_extend_lengths[dtype0-0-128]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_draft_extend_lengths[dtype0-0-128]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["1824ccc97774fe3b"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_draft_extend_lengths[dtype0-0-257]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_draft_extend_lengths[dtype0-0-257]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["1824ccc97774fe3b"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_draft_extend_lengths[dtype0-3-0]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_draft_extend_lengths[dtype0-3-0]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_draft_extend_lengths[dtype0-3-1]"}
+{"event": "at", "step": "编译", "launch": "94537c7910aca4bd", "kernel": "_prepare_draft_extend_lengths_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "94537c7910aca4bd", "kernel": "_prepare_draft_extend_lengths_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "94537c7910aca4bd", "kernel": "_prepare_draft_extend_lengths_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_draft_extend_lengths[dtype0-3-1]", "outcome": "跑完", "why": null, "calls": 2, "new": 1, "launches": ["94537c7910aca4bd"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_draft_extend_lengths[dtype0-3-128]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_draft_extend_lengths[dtype0-3-128]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["94537c7910aca4bd"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_draft_extend_lengths[dtype0-3-257]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_draft_extend_lengths[dtype0-3-257]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["94537c7910aca4bd"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_draft_extend_lengths[dtype1-0-0]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_draft_extend_lengths[dtype1-0-0]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_draft_extend_lengths[dtype1-0-1]"}
+{"event": "at", "step": "编译", "launch": "48159be418818e15", "kernel": "_prepare_draft_extend_lengths_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "48159be418818e15", "kernel": "_prepare_draft_extend_lengths_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "48159be418818e15", "kernel": "_prepare_draft_extend_lengths_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_draft_extend_lengths[dtype1-0-1]", "outcome": "跑完", "why": null, "calls": 2, "new": 1, "launches": ["48159be418818e15"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_draft_extend_lengths[dtype1-0-128]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_draft_extend_lengths[dtype1-0-128]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["48159be418818e15"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_draft_extend_lengths[dtype1-0-257]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_draft_extend_lengths[dtype1-0-257]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["48159be418818e15"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_draft_extend_lengths[dtype1-3-0]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_draft_extend_lengths[dtype1-3-0]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_draft_extend_lengths[dtype1-3-1]"}
+{"event": "at", "step": "编译", "launch": "f6e39a8df3396dad", "kernel": "_prepare_draft_extend_lengths_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "f6e39a8df3396dad", "kernel": "_prepare_draft_extend_lengths_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "f6e39a8df3396dad", "kernel": "_prepare_draft_extend_lengths_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_draft_extend_lengths[dtype1-3-1]", "outcome": "跑完", "why": null, "calls": 2, "new": 1, "launches": ["f6e39a8df3396dad"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_draft_extend_lengths[dtype1-3-128]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_draft_extend_lengths[dtype1-3-128]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["f6e39a8df3396dad"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_draft_extend_lengths[dtype1-3-257]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_draft_extend_lengths[dtype1-3-257]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["f6e39a8df3396dad"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_spec_mrope_positions_graph[False-dtype0]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_spec_mrope_positions_graph[False-dtype0]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 3.7}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_spec_mrope_positions_graph[False-dtype1]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_spec_mrope_positions_graph[False-dtype1]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_spec_mrope_positions_graph[True-dtype0]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_spec_mrope_positions_graph[True-dtype0]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_spec_mrope_positions_graph[True-dtype1]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_spec_mrope_positions_graph[True-dtype1]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_draft_extend_layout_graph[False-1-0]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_draft_extend_layout_graph[False-1-0]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_draft_extend_layout_graph[False-1-1]"}
+{"event": "at", "step": "编译", "launch": "398da13ac1b98d04", "kernel": "_prepare_draft_extend_lengths_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "398da13ac1b98d04", "kernel": "_prepare_draft_extend_lengths_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "398da13ac1b98d04", "kernel": "_prepare_draft_extend_lengths_kernel"}
+{"event": "at", "step": "编译", "launch": "647d4019ef3d52f1", "kernel": "compute_position_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "647d4019ef3d52f1", "kernel": "compute_position_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "647d4019ef3d52f1", "kernel": "compute_position_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_draft_extend_layout_graph[False-1-1]", "outcome": "跑完", "why": null, "calls": 5, "new": 2, "launches": ["398da13ac1b98d04", "647d4019ef3d52f1"], "tried": [], "sec": 0.4}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_draft_extend_layout_graph[False-1-3]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_draft_extend_layout_graph[False-1-3]", "outcome": "跑完", "why": null, "calls": 5, "new": 0, "launches": ["398da13ac1b98d04", "647d4019ef3d52f1"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_draft_extend_layout_graph[False-1-129]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_draft_extend_layout_graph[False-1-129]", "outcome": "跑完", "why": null, "calls": 5, "new": 0, "launches": ["398da13ac1b98d04", "647d4019ef3d52f1"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_draft_extend_layout_graph[False-4-0]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_draft_extend_layout_graph[False-4-0]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_draft_extend_layout_graph[False-4-1]"}
+{"event": "at", "step": "编译", "launch": "2d549388bd4f4a91", "kernel": "_prepare_draft_extend_lengths_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "2d549388bd4f4a91", "kernel": "_prepare_draft_extend_lengths_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "2d549388bd4f4a91", "kernel": "_prepare_draft_extend_lengths_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_draft_extend_layout_graph[False-4-1]", "outcome": "跑完", "why": null, "calls": 5, "new": 1, "launches": ["2d549388bd4f4a91", "647d4019ef3d52f1"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_draft_extend_layout_graph[False-4-3]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_draft_extend_layout_graph[False-4-3]", "outcome": "跑完", "why": null, "calls": 5, "new": 0, "launches": ["2d549388bd4f4a91", "647d4019ef3d52f1"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_draft_extend_layout_graph[False-4-129]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_draft_extend_layout_graph[False-4-129]", "outcome": "跑完", "why": null, "calls": 5, "new": 0, "launches": ["2d549388bd4f4a91", "647d4019ef3d52f1"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_draft_extend_layout_graph[False-7-0]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_draft_extend_layout_graph[False-7-0]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_draft_extend_layout_graph[False-7-1]"}
+{"event": "at", "step": "编译", "launch": "0d8c981775787d6f", "kernel": "_prepare_draft_extend_lengths_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "0d8c981775787d6f", "kernel": "_prepare_draft_extend_lengths_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "0d8c981775787d6f", "kernel": "_prepare_draft_extend_lengths_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_draft_extend_layout_graph[False-7-1]", "outcome": "跑完", "why": null, "calls": 5, "new": 1, "launches": ["0d8c981775787d6f", "647d4019ef3d52f1"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_draft_extend_layout_graph[False-7-3]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_draft_extend_layout_graph[False-7-3]", "outcome": "跑完", "why": null, "calls": 5, "new": 0, "launches": ["0d8c981775787d6f", "647d4019ef3d52f1"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_draft_extend_layout_graph[False-7-129]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_draft_extend_layout_graph[False-7-129]", "outcome": "跑完", "why": null, "calls": 5, "new": 0, "launches": ["0d8c981775787d6f", "647d4019ef3d52f1"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_draft_extend_layout_graph[True-1-0]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_draft_extend_layout_graph[True-1-0]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_draft_extend_layout_graph[True-1-1]"}
+{"event": "at", "step": "编译", "launch": "a04143bf2a46fb0d", "kernel": "_prepare_draft_extend_lengths_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "a04143bf2a46fb0d", "kernel": "_prepare_draft_extend_lengths_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "a04143bf2a46fb0d", "kernel": "_prepare_draft_extend_lengths_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_draft_extend_layout_graph[True-1-1]", "outcome": "跑完", "why": null, "calls": 5, "new": 1, "launches": ["a04143bf2a46fb0d", "647d4019ef3d52f1"], "tried": [], "sec": 0.4}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_draft_extend_layout_graph[True-1-3]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_draft_extend_layout_graph[True-1-3]", "outcome": "跑完", "why": null, "calls": 5, "new": 0, "launches": ["a04143bf2a46fb0d", "647d4019ef3d52f1"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_draft_extend_layout_graph[True-1-129]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_draft_extend_layout_graph[True-1-129]", "outcome": "跑完", "why": null, "calls": 5, "new": 0, "launches": ["a04143bf2a46fb0d", "647d4019ef3d52f1"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_draft_extend_layout_graph[True-4-0]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_draft_extend_layout_graph[True-4-0]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_draft_extend_layout_graph[True-4-1]"}
+{"event": "at", "step": "编译", "launch": "6d488dce7ea2f57b", "kernel": "_prepare_draft_extend_lengths_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "6d488dce7ea2f57b", "kernel": "_prepare_draft_extend_lengths_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "6d488dce7ea2f57b", "kernel": "_prepare_draft_extend_lengths_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_draft_extend_layout_graph[True-4-1]", "outcome": "跑完", "why": null, "calls": 5, "new": 1, "launches": ["6d488dce7ea2f57b", "647d4019ef3d52f1"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_draft_extend_layout_graph[True-4-3]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_draft_extend_layout_graph[True-4-3]", "outcome": "跑完", "why": null, "calls": 5, "new": 0, "launches": ["6d488dce7ea2f57b", "647d4019ef3d52f1"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_draft_extend_layout_graph[True-4-129]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_draft_extend_layout_graph[True-4-129]", "outcome": "跑完", "why": null, "calls": 5, "new": 0, "launches": ["6d488dce7ea2f57b", "647d4019ef3d52f1"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_draft_extend_layout_graph[True-7-0]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_draft_extend_layout_graph[True-7-0]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_draft_extend_layout_graph[True-7-1]"}
+{"event": "at", "step": "编译", "launch": "65c6180db55d258f", "kernel": "_prepare_draft_extend_lengths_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "65c6180db55d258f", "kernel": "_prepare_draft_extend_lengths_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "65c6180db55d258f", "kernel": "_prepare_draft_extend_lengths_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_draft_extend_layout_graph[True-7-1]", "outcome": "跑完", "why": null, "calls": 5, "new": 1, "launches": ["65c6180db55d258f", "647d4019ef3d52f1"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_draft_extend_layout_graph[True-7-3]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_draft_extend_layout_graph[True-7-3]", "outcome": "跑完", "why": null, "calls": 5, "new": 0, "launches": ["65c6180db55d258f", "647d4019ef3d52f1"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_draft_extend_layout_graph[True-7-129]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_draft_extend_layout_graph[True-7-129]", "outcome": "跑完", "why": null, "calls": 5, "new": 0, "launches": ["65c6180db55d258f", "647d4019ef3d52f1"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_chain_tree_graph[False-1-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_chain_tree_graph[False-1-1]", "outcome": "中断", "why": "ModuleNotFoundError: No module named 'aiter.ops.triton.gemm'（quark_w4a4_mxfp4.py:168）", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 4.9}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_chain_tree_graph[False-1-3]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_chain_tree_graph[False-1-3]", "outcome": "中断", "why": "ModuleNotFoundError: No module named 'aiter.ops.triton.gemm'（quark_w4a4_mxfp4.py:168）", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_chain_tree_graph[False-1-128]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_chain_tree_graph[False-1-128]", "outcome": "中断", "why": "ModuleNotFoundError: No module named 'aiter.ops.triton.gemm'（quark_w4a4_mxfp4.py:168）", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_chain_tree_graph[False-1-256]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_chain_tree_graph[False-1-256]", "outcome": "中断", "why": "ModuleNotFoundError: No module named 'aiter.ops.triton.gemm'（quark_w4a4_mxfp4.py:168）", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_chain_tree_graph[False-3-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_chain_tree_graph[False-3-1]", "outcome": "中断", "why": "ModuleNotFoundError: No module named 'aiter.ops.triton.gemm'（quark_w4a4_mxfp4.py:168）", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_chain_tree_graph[False-3-3]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_chain_tree_graph[False-3-3]", "outcome": "中断", "why": "ModuleNotFoundError: No module named 'aiter.ops.triton.gemm'（quark_w4a4_mxfp4.py:168）", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_chain_tree_graph[False-3-128]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_chain_tree_graph[False-3-128]", "outcome": "中断", "why": "ModuleNotFoundError: No module named 'aiter.ops.triton.gemm'（quark_w4a4_mxfp4.py:168）", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_chain_tree_graph[False-3-256]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_chain_tree_graph[False-3-256]", "outcome": "中断", "why": "ModuleNotFoundError: No module named 'aiter.ops.triton.gemm'（quark_w4a4_mxfp4.py:168）", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_chain_tree_graph[False-7-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_chain_tree_graph[False-7-1]", "outcome": "中断", "why": "ModuleNotFoundError: No module named 'aiter.ops.triton.gemm'（quark_w4a4_mxfp4.py:168）", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_chain_tree_graph[False-7-3]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_chain_tree_graph[False-7-3]", "outcome": "中断", "why": "ModuleNotFoundError: No module named 'aiter.ops.triton.gemm'（quark_w4a4_mxfp4.py:168）", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_chain_tree_graph[False-7-128]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_chain_tree_graph[False-7-128]", "outcome": "中断", "why": "ModuleNotFoundError: No module named 'aiter.ops.triton.gemm'（quark_w4a4_mxfp4.py:168）", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_chain_tree_graph[False-7-256]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_chain_tree_graph[False-7-256]", "outcome": "中断", "why": "ModuleNotFoundError: No module named 'aiter.ops.triton.gemm'（quark_w4a4_mxfp4.py:168）", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.7}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_chain_tree_graph[True-1-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_chain_tree_graph[True-1-1]", "outcome": "中断", "why": "ModuleNotFoundError: No module named 'aiter.ops.triton.gemm'（quark_w4a4_mxfp4.py:168）", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_chain_tree_graph[True-1-3]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_chain_tree_graph[True-1-3]", "outcome": "中断", "why": "ModuleNotFoundError: No module named 'aiter.ops.triton.gemm'（quark_w4a4_mxfp4.py:168）", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_chain_tree_graph[True-1-128]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_chain_tree_graph[True-1-128]", "outcome": "中断", "why": "ModuleNotFoundError: No module named 'aiter.ops.triton.gemm'（quark_w4a4_mxfp4.py:168）", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_chain_tree_graph[True-1-256]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_chain_tree_graph[True-1-256]", "outcome": "中断", "why": "ModuleNotFoundError: No module named 'aiter.ops.triton.gemm'（quark_w4a4_mxfp4.py:168）", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_chain_tree_graph[True-3-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_chain_tree_graph[True-3-1]", "outcome": "中断", "why": "ModuleNotFoundError: No module named 'aiter.ops.triton.gemm'（quark_w4a4_mxfp4.py:168）", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_chain_tree_graph[True-3-3]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_chain_tree_graph[True-3-3]", "outcome": "中断", "why": "ModuleNotFoundError: No module named 'aiter.ops.triton.gemm'（quark_w4a4_mxfp4.py:168）", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_chain_tree_graph[True-3-128]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_chain_tree_graph[True-3-128]", "outcome": "中断", "why": "ModuleNotFoundError: No module named 'aiter.ops.triton.gemm'（quark_w4a4_mxfp4.py:168）", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_chain_tree_graph[True-3-256]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_chain_tree_graph[True-3-256]", "outcome": "中断", "why": "ModuleNotFoundError: No module named 'aiter.ops.triton.gemm'（quark_w4a4_mxfp4.py:168）", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_chain_tree_graph[True-7-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_chain_tree_graph[True-7-1]", "outcome": "中断", "why": "ModuleNotFoundError: No module named 'aiter.ops.triton.gemm'（quark_w4a4_mxfp4.py:168）", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_chain_tree_graph[True-7-3]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_chain_tree_graph[True-7-3]", "outcome": "中断", "why": "ModuleNotFoundError: No module named 'aiter.ops.triton.gemm'（quark_w4a4_mxfp4.py:168）", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_chain_tree_graph[True-7-128]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_chain_tree_graph[True-7-128]", "outcome": "中断", "why": "ModuleNotFoundError: No module named 'aiter.ops.triton.gemm'（quark_w4a4_mxfp4.py:168）", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.7}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_chain_tree_graph[True-7-256]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_chain_tree_graph[True-7-256]", "outcome": "中断", "why": "ModuleNotFoundError: No module named 'aiter.ops.triton.gemm'（quark_w4a4_mxfp4.py:168）", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_chain_tree_prepared_outputs_graph[False-1-0]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_chain_tree_prepared_outputs_graph[False-1-0]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_chain_tree_prepared_outputs_graph[False-1-1]"}
+{"event": "at", "step": "编译", "launch": "554c6623e38ed162", "kernel": "_build_chain_tree_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "554c6623e38ed162", "kernel": "_build_chain_tree_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "554c6623e38ed162", "kernel": "_build_chain_tree_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_chain_tree_prepared_outputs_graph[False-1-1]", "outcome": "跑完", "why": null, "calls": 2, "new": 1, "launches": ["554c6623e38ed162"], "tried": [], "sec": 0.4}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_chain_tree_prepared_outputs_graph[False-1-3]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_chain_tree_prepared_outputs_graph[False-1-3]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["554c6623e38ed162"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_chain_tree_prepared_outputs_graph[False-1-128]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_chain_tree_prepared_outputs_graph[False-1-128]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["554c6623e38ed162"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_chain_tree_prepared_outputs_graph[False-3-0]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_chain_tree_prepared_outputs_graph[False-3-0]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_chain_tree_prepared_outputs_graph[False-3-1]"}
+{"event": "at", "step": "编译", "launch": "af3ff1f413cfad21", "kernel": "_build_chain_tree_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "af3ff1f413cfad21", "kernel": "_build_chain_tree_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "af3ff1f413cfad21", "kernel": "_build_chain_tree_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_chain_tree_prepared_outputs_graph[False-3-1]", "outcome": "跑完", "why": null, "calls": 2, "new": 1, "launches": ["af3ff1f413cfad21"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_chain_tree_prepared_outputs_graph[False-3-3]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_chain_tree_prepared_outputs_graph[False-3-3]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["af3ff1f413cfad21"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_chain_tree_prepared_outputs_graph[False-3-128]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_chain_tree_prepared_outputs_graph[False-3-128]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["af3ff1f413cfad21"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_chain_tree_prepared_outputs_graph[False-7-0]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_chain_tree_prepared_outputs_graph[False-7-0]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_chain_tree_prepared_outputs_graph[False-7-1]"}
+{"event": "at", "step": "编译", "launch": "62ca85a7c4e96709", "kernel": "_build_chain_tree_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "62ca85a7c4e96709", "kernel": "_build_chain_tree_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "62ca85a7c4e96709", "kernel": "_build_chain_tree_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_chain_tree_prepared_outputs_graph[False-7-1]", "outcome": "跑完", "why": null, "calls": 2, "new": 1, "launches": ["62ca85a7c4e96709"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_chain_tree_prepared_outputs_graph[False-7-3]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_chain_tree_prepared_outputs_graph[False-7-3]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["62ca85a7c4e96709"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_chain_tree_prepared_outputs_graph[False-7-128]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_chain_tree_prepared_outputs_graph[False-7-128]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["62ca85a7c4e96709"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_chain_tree_prepared_outputs_graph[True-1-0]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_chain_tree_prepared_outputs_graph[True-1-0]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_chain_tree_prepared_outputs_graph[True-1-1]"}
+{"event": "at", "step": "编译", "launch": "5e8e7225593b0092", "kernel": "_build_chain_tree_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "5e8e7225593b0092", "kernel": "_build_chain_tree_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "5e8e7225593b0092", "kernel": "_build_chain_tree_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_chain_tree_prepared_outputs_graph[True-1-1]", "outcome": "跑完", "why": null, "calls": 2, "new": 1, "launches": ["5e8e7225593b0092"], "tried": [], "sec": 0.3}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_chain_tree_prepared_outputs_graph[True-1-3]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_chain_tree_prepared_outputs_graph[True-1-3]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["5e8e7225593b0092"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_chain_tree_prepared_outputs_graph[True-1-128]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_chain_tree_prepared_outputs_graph[True-1-128]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["5e8e7225593b0092"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_chain_tree_prepared_outputs_graph[True-3-0]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_chain_tree_prepared_outputs_graph[True-3-0]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_chain_tree_prepared_outputs_graph[True-3-1]"}
+{"event": "at", "step": "编译", "launch": "c10a8c754918feea", "kernel": "_build_chain_tree_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "c10a8c754918feea", "kernel": "_build_chain_tree_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "c10a8c754918feea", "kernel": "_build_chain_tree_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_chain_tree_prepared_outputs_graph[True-3-1]", "outcome": "跑完", "why": null, "calls": 2, "new": 1, "launches": ["c10a8c754918feea"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_chain_tree_prepared_outputs_graph[True-3-3]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_chain_tree_prepared_outputs_graph[True-3-3]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["c10a8c754918feea"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_chain_tree_prepared_outputs_graph[True-3-128]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_chain_tree_prepared_outputs_graph[True-3-128]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["c10a8c754918feea"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_chain_tree_prepared_outputs_graph[True-7-0]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_chain_tree_prepared_outputs_graph[True-7-0]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_chain_tree_prepared_outputs_graph[True-7-1]"}
+{"event": "at", "step": "编译", "launch": "268c5052fc7dd073", "kernel": "_build_chain_tree_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "268c5052fc7dd073", "kernel": "_build_chain_tree_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "268c5052fc7dd073", "kernel": "_build_chain_tree_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_chain_tree_prepared_outputs_graph[True-7-1]", "outcome": "跑完", "why": null, "calls": 2, "new": 1, "launches": ["268c5052fc7dd073"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_chain_tree_prepared_outputs_graph[True-7-3]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_chain_tree_prepared_outputs_graph[True-7-3]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["268c5052fc7dd073"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_chain_tree_prepared_outputs_graph[True-7-128]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_chain_tree_prepared_outputs_graph[True-7-128]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["268c5052fc7dd073"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_draft_cache_positions_graph[False-1-1]"}
+{"event": "at", "step": "编译", "launch": "2ffc50fe279dcb3b", "kernel": "assign_draft_cache_locs_contiguous"}
+{"event": "at", "step": "装进驱动", "launch": "2ffc50fe279dcb3b", "kernel": "assign_draft_cache_locs_contiguous"}
+{"event": "at", "step": "跑完返回", "launch": "2ffc50fe279dcb3b", "kernel": "assign_draft_cache_locs_contiguous"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_draft_cache_positions_graph[False-1-1]", "outcome": "跑完", "why": null, "calls": 2, "new": 1, "launches": ["2ffc50fe279dcb3b"], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_draft_cache_positions_graph[False-1-128]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_draft_cache_positions_graph[False-1-128]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["2ffc50fe279dcb3b"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_draft_cache_positions_graph[False-7-1]"}
+{"event": "at", "step": "编译", "launch": "b0b2c75e986e9aef", "kernel": "assign_draft_cache_locs_contiguous"}
+{"event": "at", "step": "装进驱动", "launch": "b0b2c75e986e9aef", "kernel": "assign_draft_cache_locs_contiguous"}
+{"event": "at", "step": "跑完返回", "launch": "b0b2c75e986e9aef", "kernel": "assign_draft_cache_locs_contiguous"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_draft_cache_positions_graph[False-7-1]", "outcome": "跑完", "why": null, "calls": 2, "new": 1, "launches": ["b0b2c75e986e9aef"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_draft_cache_positions_graph[False-7-128]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_draft_cache_positions_graph[False-7-128]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["b0b2c75e986e9aef"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_draft_cache_positions_graph[True-1-1]"}
+{"event": "at", "step": "编译", "launch": "79dec4ea041b69bb", "kernel": "assign_draft_cache_locs_contiguous"}
+{"event": "at", "step": "装进驱动", "launch": "79dec4ea041b69bb", "kernel": "assign_draft_cache_locs_contiguous"}
+{"event": "at", "step": "跑完返回", "launch": "79dec4ea041b69bb", "kernel": "assign_draft_cache_locs_contiguous"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_draft_cache_positions_graph[True-1-1]", "outcome": "跑完", "why": null, "calls": 2, "new": 1, "launches": ["79dec4ea041b69bb"], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_draft_cache_positions_graph[True-1-128]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_draft_cache_positions_graph[True-1-128]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["79dec4ea041b69bb"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_draft_cache_positions_graph[True-7-1]"}
+{"event": "at", "step": "编译", "launch": "b0d06ffc9c32f85d", "kernel": "assign_draft_cache_locs_contiguous"}
+{"event": "at", "step": "装进驱动", "launch": "b0d06ffc9c32f85d", "kernel": "assign_draft_cache_locs_contiguous"}
+{"event": "at", "step": "跑完返回", "launch": "b0d06ffc9c32f85d", "kernel": "assign_draft_cache_locs_contiguous"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_draft_cache_positions_graph[True-7-1]", "outcome": "跑完", "why": null, "calls": 2, "new": 1, "launches": ["b0d06ffc9c32f85d"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_draft_cache_positions_graph[True-7-128]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_draft_cache_positions_graph[True-7-128]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["b0d06ffc9c32f85d"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_combined_verify_commit_metadata[0-1-0]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_combined_verify_commit_metadata[0-1-0]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_combined_verify_commit_metadata[0-1-1]"}
+{"event": "at", "step": "编译", "launch": "02aa5ab1a4d18952", "kernel": "_verify_commit_outputs_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "02aa5ab1a4d18952", "kernel": "_verify_commit_outputs_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "02aa5ab1a4d18952", "kernel": "_verify_commit_outputs_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_combined_verify_commit_metadata[0-1-1]", "outcome": "跑完", "why": null, "calls": 2, "new": 1, "launches": ["02aa5ab1a4d18952"], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_combined_verify_commit_metadata[0-1-7]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_combined_verify_commit_metadata[0-1-7]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["02aa5ab1a4d18952"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_combined_verify_commit_metadata[0-1-128]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_combined_verify_commit_metadata[0-1-128]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["02aa5ab1a4d18952"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_combined_verify_commit_metadata[0-1-257]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_combined_verify_commit_metadata[0-1-257]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["02aa5ab1a4d18952"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_combined_verify_commit_metadata[0-4-0]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_combined_verify_commit_metadata[0-4-0]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_combined_verify_commit_metadata[0-4-1]"}
+{"event": "at", "step": "编译", "launch": "59ec4a22aed9eefd", "kernel": "_verify_commit_outputs_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "59ec4a22aed9eefd", "kernel": "_verify_commit_outputs_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "59ec4a22aed9eefd", "kernel": "_verify_commit_outputs_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_combined_verify_commit_metadata[0-4-1]", "outcome": "跑完", "why": null, "calls": 2, "new": 1, "launches": ["59ec4a22aed9eefd"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_combined_verify_commit_metadata[0-4-7]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_combined_verify_commit_metadata[0-4-7]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["59ec4a22aed9eefd"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_combined_verify_commit_metadata[0-4-128]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_combined_verify_commit_metadata[0-4-128]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["59ec4a22aed9eefd"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_combined_verify_commit_metadata[0-4-257]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_combined_verify_commit_metadata[0-4-257]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["59ec4a22aed9eefd"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_combined_verify_commit_metadata[0-7-0]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_combined_verify_commit_metadata[0-7-0]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_combined_verify_commit_metadata[0-7-1]"}
+{"event": "at", "step": "编译", "launch": "a2222049cf2ea48c", "kernel": "_verify_commit_outputs_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "a2222049cf2ea48c", "kernel": "_verify_commit_outputs_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "a2222049cf2ea48c", "kernel": "_verify_commit_outputs_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_combined_verify_commit_metadata[0-7-1]", "outcome": "跑完", "why": null, "calls": 2, "new": 1, "launches": ["a2222049cf2ea48c"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_combined_verify_commit_metadata[0-7-7]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_combined_verify_commit_metadata[0-7-7]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["a2222049cf2ea48c"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_combined_verify_commit_metadata[0-7-128]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_combined_verify_commit_metadata[0-7-128]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["a2222049cf2ea48c"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_combined_verify_commit_metadata[0-7-257]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_combined_verify_commit_metadata[0-7-257]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["a2222049cf2ea48c"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_combined_verify_commit_metadata[16-1-0]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_combined_verify_commit_metadata[16-1-0]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_combined_verify_commit_metadata[16-1-1]"}
+{"event": "at", "step": "编译", "launch": "184498b81bf658d7", "kernel": "_verify_commit_outputs_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "184498b81bf658d7", "kernel": "_verify_commit_outputs_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "184498b81bf658d7", "kernel": "_verify_commit_outputs_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_combined_verify_commit_metadata[16-1-1]", "outcome": "跑完", "why": null, "calls": 2, "new": 1, "launches": ["184498b81bf658d7"], "tried": [], "sec": 0.4}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_combined_verify_commit_metadata[16-1-7]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_combined_verify_commit_metadata[16-1-7]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["184498b81bf658d7"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_combined_verify_commit_metadata[16-1-128]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_combined_verify_commit_metadata[16-1-128]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["184498b81bf658d7"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_combined_verify_commit_metadata[16-1-257]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_combined_verify_commit_metadata[16-1-257]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["184498b81bf658d7"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_combined_verify_commit_metadata[16-4-0]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_combined_verify_commit_metadata[16-4-0]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_combined_verify_commit_metadata[16-4-1]"}
+{"event": "at", "step": "编译", "launch": "93477c9c80c4c969", "kernel": "_verify_commit_outputs_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "93477c9c80c4c969", "kernel": "_verify_commit_outputs_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "93477c9c80c4c969", "kernel": "_verify_commit_outputs_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_combined_verify_commit_metadata[16-4-1]", "outcome": "跑完", "why": null, "calls": 2, "new": 1, "launches": ["93477c9c80c4c969"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_combined_verify_commit_metadata[16-4-7]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_combined_verify_commit_metadata[16-4-7]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["93477c9c80c4c969"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_combined_verify_commit_metadata[16-4-128]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_combined_verify_commit_metadata[16-4-128]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["93477c9c80c4c969"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_combined_verify_commit_metadata[16-4-257]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_combined_verify_commit_metadata[16-4-257]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["93477c9c80c4c969"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_combined_verify_commit_metadata[16-7-0]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_combined_verify_commit_metadata[16-7-0]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_combined_verify_commit_metadata[16-7-1]"}
+{"event": "at", "step": "编译", "launch": "f8603dfc19f2fb2e", "kernel": "_verify_commit_outputs_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "f8603dfc19f2fb2e", "kernel": "_verify_commit_outputs_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "f8603dfc19f2fb2e", "kernel": "_verify_commit_outputs_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_combined_verify_commit_metadata[16-7-1]", "outcome": "跑完", "why": null, "calls": 2, "new": 1, "launches": ["f8603dfc19f2fb2e"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_combined_verify_commit_metadata[16-7-7]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_combined_verify_commit_metadata[16-7-7]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["f8603dfc19f2fb2e"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_combined_verify_commit_metadata[16-7-128]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_combined_verify_commit_metadata[16-7-128]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["f8603dfc19f2fb2e"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_combined_verify_commit_metadata[16-7-257]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_combined_verify_commit_metadata[16-7-257]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["f8603dfc19f2fb2e"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_combined_verify_commit_metadata[512-1-0]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_combined_verify_commit_metadata[512-1-0]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_combined_verify_commit_metadata[512-1-1]"}
+{"event": "at", "step": "编译", "launch": "a666f01e7dd2e532", "kernel": "_verify_commit_outputs_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "a666f01e7dd2e532", "kernel": "_verify_commit_outputs_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "a666f01e7dd2e532", "kernel": "_verify_commit_outputs_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_combined_verify_commit_metadata[512-1-1]", "outcome": "跑完", "why": null, "calls": 2, "new": 1, "launches": ["a666f01e7dd2e532"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_combined_verify_commit_metadata[512-1-7]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_combined_verify_commit_metadata[512-1-7]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["a666f01e7dd2e532"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_combined_verify_commit_metadata[512-1-128]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_combined_verify_commit_metadata[512-1-128]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["a666f01e7dd2e532"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_combined_verify_commit_metadata[512-1-257]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_combined_verify_commit_metadata[512-1-257]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["a666f01e7dd2e532"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_combined_verify_commit_metadata[512-4-0]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_combined_verify_commit_metadata[512-4-0]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_combined_verify_commit_metadata[512-4-1]"}
+{"event": "at", "step": "编译", "launch": "f7f5bde2e71f3d0b", "kernel": "_verify_commit_outputs_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "f7f5bde2e71f3d0b", "kernel": "_verify_commit_outputs_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "f7f5bde2e71f3d0b", "kernel": "_verify_commit_outputs_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_combined_verify_commit_metadata[512-4-1]", "outcome": "跑完", "why": null, "calls": 2, "new": 1, "launches": ["f7f5bde2e71f3d0b"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_combined_verify_commit_metadata[512-4-7]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_combined_verify_commit_metadata[512-4-7]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["f7f5bde2e71f3d0b"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_combined_verify_commit_metadata[512-4-128]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_combined_verify_commit_metadata[512-4-128]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["f7f5bde2e71f3d0b"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_combined_verify_commit_metadata[512-4-257]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_combined_verify_commit_metadata[512-4-257]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["f7f5bde2e71f3d0b"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_combined_verify_commit_metadata[512-7-0]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_combined_verify_commit_metadata[512-7-0]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_combined_verify_commit_metadata[512-7-1]"}
+{"event": "at", "step": "编译", "launch": "43553623fb14120d", "kernel": "_verify_commit_outputs_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "43553623fb14120d", "kernel": "_verify_commit_outputs_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "43553623fb14120d", "kernel": "_verify_commit_outputs_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_combined_verify_commit_metadata[512-7-1]", "outcome": "跑完", "why": null, "calls": 2, "new": 1, "launches": ["43553623fb14120d"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_combined_verify_commit_metadata[512-7-7]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_combined_verify_commit_metadata[512-7-7]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["43553623fb14120d"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_combined_verify_commit_metadata[512-7-128]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_combined_verify_commit_metadata[512-7-128]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["43553623fb14120d"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_combined_verify_commit_metadata[512-7-257]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_combined_verify_commit_metadata[512-7-257]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["43553623fb14120d"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_dflash_commit_block_graph[greedy-1-2]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_dflash_commit_block_graph[greedy-1-2]", "outcome": "中断", "why": "ModuleNotFoundError: No module named 'aiter.ops.triton.gemm'（quark_w4a4_mxfp4.py:168）", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.3}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_dflash_commit_block_graph[greedy-1-3]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_dflash_commit_block_graph[greedy-1-3]", "outcome": "中断", "why": "ModuleNotFoundError: No module named 'aiter.ops.triton.gemm'（quark_w4a4_mxfp4.py:168）", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.3}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_dflash_commit_block_graph[greedy-1-5]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_dflash_commit_block_graph[greedy-1-5]", "outcome": "中断", "why": "ModuleNotFoundError: No module named 'aiter.ops.triton.gemm'（quark_w4a4_mxfp4.py:168）", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_dflash_commit_block_graph[greedy-1-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_dflash_commit_block_graph[greedy-1-8]", "outcome": "中断", "why": "ModuleNotFoundError: No module named 'aiter.ops.triton.gemm'（quark_w4a4_mxfp4.py:168）", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.3}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_dflash_commit_block_graph[greedy-1-16]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_dflash_commit_block_graph[greedy-1-16]", "outcome": "中断", "why": "ModuleNotFoundError: No module named 'aiter.ops.triton.gemm'（quark_w4a4_mxfp4.py:168）", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_dflash_commit_block_graph[greedy-7-2]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_dflash_commit_block_graph[greedy-7-2]", "outcome": "中断", "why": "ModuleNotFoundError: No module named 'aiter.ops.triton.gemm'（quark_w4a4_mxfp4.py:168）", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 1.0}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_dflash_commit_block_graph[greedy-7-3]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_dflash_commit_block_graph[greedy-7-3]", "outcome": "中断", "why": "ModuleNotFoundError: No module named 'aiter.ops.triton.gemm'（quark_w4a4_mxfp4.py:168）", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.3}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_dflash_commit_block_graph[greedy-7-5]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_dflash_commit_block_graph[greedy-7-5]", "outcome": "中断", "why": "ModuleNotFoundError: No module named 'aiter.ops.triton.gemm'（quark_w4a4_mxfp4.py:168）", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.3}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_dflash_commit_block_graph[greedy-7-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_dflash_commit_block_graph[greedy-7-8]", "outcome": "中断", "why": "ModuleNotFoundError: No module named 'aiter.ops.triton.gemm'（quark_w4a4_mxfp4.py:168）", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_dflash_commit_block_graph[greedy-7-16]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_dflash_commit_block_graph[greedy-7-16]", "outcome": "中断", "why": "ModuleNotFoundError: No module named 'aiter.ops.triton.gemm'（quark_w4a4_mxfp4.py:168）", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_dflash_commit_block_graph[greedy-64-2]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_dflash_commit_block_graph[greedy-64-2]", "outcome": "中断", "why": "ModuleNotFoundError: No module named 'aiter.ops.triton.gemm'（quark_w4a4_mxfp4.py:168）", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.3}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_dflash_commit_block_graph[greedy-64-3]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_dflash_commit_block_graph[greedy-64-3]", "outcome": "中断", "why": "ModuleNotFoundError: No module named 'aiter.ops.triton.gemm'（quark_w4a4_mxfp4.py:168）", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.3}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_dflash_commit_block_graph[greedy-64-5]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_dflash_commit_block_graph[greedy-64-5]", "outcome": "中断", "why": "ModuleNotFoundError: No module named 'aiter.ops.triton.gemm'（quark_w4a4_mxfp4.py:168）", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.3}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_dflash_commit_block_graph[greedy-64-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_dflash_commit_block_graph[greedy-64-8]", "outcome": "中断", "why": "ModuleNotFoundError: No module named 'aiter.ops.triton.gemm'（quark_w4a4_mxfp4.py:168）", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.8}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_dflash_commit_block_graph[greedy-64-16]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_dflash_commit_block_graph[greedy-64-16]", "outcome": "中断", "why": "ModuleNotFoundError: No module named 'aiter.ops.triton.gemm'（quark_w4a4_mxfp4.py:168）", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_dflash_commit_block_graph[sampled-1-2]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_dflash_commit_block_graph[sampled-1-2]", "outcome": "中断", "why": "ModuleNotFoundError: No module named 'aiter.ops.triton.gemm'（quark_w4a4_mxfp4.py:168）", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.3}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_dflash_commit_block_graph[sampled-1-3]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_dflash_commit_block_graph[sampled-1-3]", "outcome": "中断", "why": "ModuleNotFoundError: No module named 'aiter.ops.triton.gemm'（quark_w4a4_mxfp4.py:168）", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.3}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_dflash_commit_block_graph[sampled-1-5]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_dflash_commit_block_graph[sampled-1-5]", "outcome": "中断", "why": "ModuleNotFoundError: No module named 'aiter.ops.triton.gemm'（quark_w4a4_mxfp4.py:168）", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_dflash_commit_block_graph[sampled-1-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_dflash_commit_block_graph[sampled-1-8]", "outcome": "中断", "why": "ModuleNotFoundError: No module named 'aiter.ops.triton.gemm'（quark_w4a4_mxfp4.py:168）", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_dflash_commit_block_graph[sampled-1-16]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_dflash_commit_block_graph[sampled-1-16]", "outcome": "中断", "why": "ModuleNotFoundError: No module named 'aiter.ops.triton.gemm'（quark_w4a4_mxfp4.py:168）", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.3}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_dflash_commit_block_graph[sampled-7-2]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_dflash_commit_block_graph[sampled-7-2]", "outcome": "中断", "why": "ModuleNotFoundError: No module named 'aiter.ops.triton.gemm'（quark_w4a4_mxfp4.py:168）", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_dflash_commit_block_graph[sampled-7-3]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_dflash_commit_block_graph[sampled-7-3]", "outcome": "中断", "why": "ModuleNotFoundError: No module named 'aiter.ops.triton.gemm'（quark_w4a4_mxfp4.py:168）", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.8}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_dflash_commit_block_graph[sampled-7-5]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_dflash_commit_block_graph[sampled-7-5]", "outcome": "中断", "why": "ModuleNotFoundError: No module named 'aiter.ops.triton.gemm'（quark_w4a4_mxfp4.py:168）", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.3}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_dflash_commit_block_graph[sampled-7-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_dflash_commit_block_graph[sampled-7-8]", "outcome": "中断", "why": "ModuleNotFoundError: No module named 'aiter.ops.triton.gemm'（quark_w4a4_mxfp4.py:168）", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_dflash_commit_block_graph[sampled-7-16]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_dflash_commit_block_graph[sampled-7-16]", "outcome": "中断", "why": "ModuleNotFoundError: No module named 'aiter.ops.triton.gemm'（quark_w4a4_mxfp4.py:168）", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.3}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_dflash_commit_block_graph[sampled-64-2]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_dflash_commit_block_graph[sampled-64-2]", "outcome": "中断", "why": "ModuleNotFoundError: No module named 'aiter.ops.triton.gemm'（quark_w4a4_mxfp4.py:168）", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_dflash_commit_block_graph[sampled-64-3]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_dflash_commit_block_graph[sampled-64-3]", "outcome": "中断", "why": "ModuleNotFoundError: No module named 'aiter.ops.triton.gemm'（quark_w4a4_mxfp4.py:168）", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.3}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_dflash_commit_block_graph[sampled-64-5]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_dflash_commit_block_graph[sampled-64-5]", "outcome": "中断", "why": "ModuleNotFoundError: No module named 'aiter.ops.triton.gemm'（quark_w4a4_mxfp4.py:168）", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_dflash_commit_block_graph[sampled-64-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_dflash_commit_block_graph[sampled-64-8]", "outcome": "中断", "why": "ModuleNotFoundError: No module named 'aiter.ops.triton.gemm'（quark_w4a4_mxfp4.py:168）", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_dflash_commit_block_graph[sampled-64-16]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_dflash_commit_block_graph[sampled-64-16]", "outcome": "中断", "why": "ModuleNotFoundError: No module named 'aiter.ops.triton.gemm'（quark_w4a4_mxfp4.py:168）", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.8}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_dflash_commit_block_graph[reject_all-1-2]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_dflash_commit_block_graph[reject_all-1-2]", "outcome": "中断", "why": "ModuleNotFoundError: No module named 'aiter.ops.triton.gemm'（quark_w4a4_mxfp4.py:168）", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.3}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_dflash_commit_block_graph[reject_all-1-3]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_dflash_commit_block_graph[reject_all-1-3]", "outcome": "中断", "why": "ModuleNotFoundError: No module named 'aiter.ops.triton.gemm'（quark_w4a4_mxfp4.py:168）", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.3}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_dflash_commit_block_graph[reject_all-1-5]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_dflash_commit_block_graph[reject_all-1-5]", "outcome": "中断", "why": "ModuleNotFoundError: No module named 'aiter.ops.triton.gemm'（quark_w4a4_mxfp4.py:168）", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.3}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_dflash_commit_block_graph[reject_all-1-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_dflash_commit_block_graph[reject_all-1-8]", "outcome": "中断", "why": "ModuleNotFoundError: No module named 'aiter.ops.triton.gemm'（quark_w4a4_mxfp4.py:168）", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.3}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_dflash_commit_block_graph[reject_all-1-16]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_dflash_commit_block_graph[reject_all-1-16]", "outcome": "中断", "why": "ModuleNotFoundError: No module named 'aiter.ops.triton.gemm'（quark_w4a4_mxfp4.py:168）", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.3}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_dflash_commit_block_graph[reject_all-7-2]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_dflash_commit_block_graph[reject_all-7-2]", "outcome": "中断", "why": "ModuleNotFoundError: No module named 'aiter.ops.triton.gemm'（quark_w4a4_mxfp4.py:168）", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.3}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_dflash_commit_block_graph[reject_all-7-3]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_dflash_commit_block_graph[reject_all-7-3]", "outcome": "中断", "why": "ModuleNotFoundError: No module named 'aiter.ops.triton.gemm'（quark_w4a4_mxfp4.py:168）", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.3}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_dflash_commit_block_graph[reject_all-7-5]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_dflash_commit_block_graph[reject_all-7-5]", "outcome": "中断", "why": "ModuleNotFoundError: No module named 'aiter.ops.triton.gemm'（quark_w4a4_mxfp4.py:168）", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.9}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_dflash_commit_block_graph[reject_all-7-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_dflash_commit_block_graph[reject_all-7-8]", "outcome": "中断", "why": "ModuleNotFoundError: No module named 'aiter.ops.triton.gemm'（quark_w4a4_mxfp4.py:168）", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.3}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_dflash_commit_block_graph[reject_all-7-16]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_dflash_commit_block_graph[reject_all-7-16]", "outcome": "中断", "why": "ModuleNotFoundError: No module named 'aiter.ops.triton.gemm'（quark_w4a4_mxfp4.py:168）", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.3}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_dflash_commit_block_graph[reject_all-64-2]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_dflash_commit_block_graph[reject_all-64-2]", "outcome": "中断", "why": "ModuleNotFoundError: No module named 'aiter.ops.triton.gemm'（quark_w4a4_mxfp4.py:168）", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.3}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_dflash_commit_block_graph[reject_all-64-3]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_dflash_commit_block_graph[reject_all-64-3]", "outcome": "中断", "why": "ModuleNotFoundError: No module named 'aiter.ops.triton.gemm'（quark_w4a4_mxfp4.py:168）", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.3}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_dflash_commit_block_graph[reject_all-64-5]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_dflash_commit_block_graph[reject_all-64-5]", "outcome": "中断", "why": "ModuleNotFoundError: No module named 'aiter.ops.triton.gemm'（quark_w4a4_mxfp4.py:168）", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.3}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_dflash_commit_block_graph[reject_all-64-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_dflash_commit_block_graph[reject_all-64-8]", "outcome": "中断", "why": "ModuleNotFoundError: No module named 'aiter.ops.triton.gemm'（quark_w4a4_mxfp4.py:168）", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.3}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_dflash_commit_block_graph[reject_all-64-16]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_dflash_commit_block_graph[reject_all-64-16]", "outcome": "中断", "why": "ModuleNotFoundError: No module named 'aiter.ops.triton.gemm'（quark_w4a4_mxfp4.py:168）", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.3}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_dflash_commit_block_graph[accept_all-1-2]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_dflash_commit_block_graph[accept_all-1-2]", "outcome": "中断", "why": "ModuleNotFoundError: No module named 'aiter.ops.triton.gemm'（quark_w4a4_mxfp4.py:168）", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.9}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_dflash_commit_block_graph[accept_all-1-3]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_dflash_commit_block_graph[accept_all-1-3]", "outcome": "中断", "why": "ModuleNotFoundError: No module named 'aiter.ops.triton.gemm'（quark_w4a4_mxfp4.py:168）", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.3}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_dflash_commit_block_graph[accept_all-1-5]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_dflash_commit_block_graph[accept_all-1-5]", "outcome": "中断", "why": "ModuleNotFoundError: No module named 'aiter.ops.triton.gemm'（quark_w4a4_mxfp4.py:168）", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.3}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_dflash_commit_block_graph[accept_all-1-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_dflash_commit_block_graph[accept_all-1-8]", "outcome": "中断", "why": "ModuleNotFoundError: No module named 'aiter.ops.triton.gemm'（quark_w4a4_mxfp4.py:168）", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.3}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_dflash_commit_block_graph[accept_all-1-16]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_dflash_commit_block_graph[accept_all-1-16]", "outcome": "中断", "why": "ModuleNotFoundError: No module named 'aiter.ops.triton.gemm'（quark_w4a4_mxfp4.py:168）", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.3}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_dflash_commit_block_graph[accept_all-7-2]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_dflash_commit_block_graph[accept_all-7-2]", "outcome": "中断", "why": "ModuleNotFoundError: No module named 'aiter.ops.triton.gemm'（quark_w4a4_mxfp4.py:168）", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_dflash_commit_block_graph[accept_all-7-3]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_dflash_commit_block_graph[accept_all-7-3]", "outcome": "中断", "why": "ModuleNotFoundError: No module named 'aiter.ops.triton.gemm'（quark_w4a4_mxfp4.py:168）", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.3}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_dflash_commit_block_graph[accept_all-7-5]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_dflash_commit_block_graph[accept_all-7-5]", "outcome": "中断", "why": "ModuleNotFoundError: No module named 'aiter.ops.triton.gemm'（quark_w4a4_mxfp4.py:168）", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_dflash_commit_block_graph[accept_all-7-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_dflash_commit_block_graph[accept_all-7-8]", "outcome": "中断", "why": "ModuleNotFoundError: No module named 'aiter.ops.triton.gemm'（quark_w4a4_mxfp4.py:168）", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.8}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_dflash_commit_block_graph[accept_all-7-16]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_dflash_commit_block_graph[accept_all-7-16]", "outcome": "中断", "why": "ModuleNotFoundError: No module named 'aiter.ops.triton.gemm'（quark_w4a4_mxfp4.py:168）", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_dflash_commit_block_graph[accept_all-64-2]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_dflash_commit_block_graph[accept_all-64-2]", "outcome": "中断", "why": "ModuleNotFoundError: No module named 'aiter.ops.triton.gemm'（quark_w4a4_mxfp4.py:168）", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_dflash_commit_block_graph[accept_all-64-3]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_dflash_commit_block_graph[accept_all-64-3]", "outcome": "中断", "why": "ModuleNotFoundError: No module named 'aiter.ops.triton.gemm'（quark_w4a4_mxfp4.py:168）", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.3}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_dflash_commit_block_graph[accept_all-64-5]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_dflash_commit_block_graph[accept_all-64-5]", "outcome": "中断", "why": "ModuleNotFoundError: No module named 'aiter.ops.triton.gemm'（quark_w4a4_mxfp4.py:168）", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.3}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_dflash_commit_block_graph[accept_all-64-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_dflash_commit_block_graph[accept_all-64-8]", "outcome": "中断", "why": "ModuleNotFoundError: No module named 'aiter.ops.triton.gemm'（quark_w4a4_mxfp4.py:168）", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_dflash_commit_block_graph[accept_all-64-16]"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_dflash_commit_block_graph[accept_all-64-16]", "outcome": "中断", "why": "ModuleNotFoundError: No module named 'aiter.ops.triton.gemm'（quark_w4a4_mxfp4.py:168）", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.3}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_dynamic_batch_reuses_kernel[cache]"}
+{"event": "at", "step": "编译", "launch": "4f5d1491a1ab7ccf", "kernel": "assign_draft_cache_locs_contiguous"}
+{"event": "at", "step": "装进驱动", "launch": "4f5d1491a1ab7ccf", "kernel": "assign_draft_cache_locs_contiguous"}
+{"event": "at", "step": "跑完返回", "launch": "4f5d1491a1ab7ccf", "kernel": "assign_draft_cache_locs_contiguous"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_dynamic_batch_reuses_kernel[cache]", "outcome": "跑完", "why": null, "calls": 13, "new": 1, "launches": ["4f5d1491a1ab7ccf"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_dynamic_batch_reuses_kernel[commit]"}
+{"event": "at", "step": "编译", "launch": "58768e838e9daacb", "kernel": "_verify_commit_outputs_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "58768e838e9daacb", "kernel": "_verify_commit_outputs_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "58768e838e9daacb", "kernel": "_verify_commit_outputs_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_dynamic_batch_reuses_kernel[commit]", "outcome": "跑完", "why": null, "calls": 13, "new": 1, "launches": ["58768e838e9daacb"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_dynamic_batch_reuses_kernel[commit_basic]"}
+{"event": "at", "step": "编译", "launch": "c26f9c96ce4c7265", "kernel": "_verify_commit_outputs_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "c26f9c96ce4c7265", "kernel": "_verify_commit_outputs_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "c26f9c96ce4c7265", "kernel": "_verify_commit_outputs_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_dynamic_batch_reuses_kernel[commit_basic]", "outcome": "跑完", "why": null, "calls": 13, "new": 1, "launches": ["c26f9c96ce4c7265"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_dynamic_batch_reuses_kernel[inputs]"}
+{"event": "at", "step": "编译", "launch": "817ac28080e13e38", "kernel": "_draft_extend_inputs_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "817ac28080e13e38", "kernel": "_draft_extend_inputs_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "817ac28080e13e38", "kernel": "_draft_extend_inputs_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_dynamic_batch_reuses_kernel[inputs]", "outcome": "跑完", "why": null, "calls": 13, "new": 1, "launches": ["817ac28080e13e38"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_dynamic_batch_reuses_kernel[lengths]"}
+{"event": "at", "step": "编译", "launch": "77620c4bc7ade763", "kernel": "_prepare_draft_extend_lengths_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "77620c4bc7ade763", "kernel": "_prepare_draft_extend_lengths_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "77620c4bc7ade763", "kernel": "_prepare_draft_extend_lengths_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_dynamic_batch_reuses_kernel[lengths]", "outcome": "跑完", "why": null, "calls": 13, "new": 1, "launches": ["77620c4bc7ade763"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_dynamic_batch_reuses_kernel[layout]"}
+{"event": "at", "step": "编译", "launch": "37f379a5920347ee", "kernel": "_prepare_draft_extend_lengths_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "37f379a5920347ee", "kernel": "_prepare_draft_extend_lengths_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "37f379a5920347ee", "kernel": "_prepare_draft_extend_lengths_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_dynamic_batch_reuses_kernel[layout]", "outcome": "跑完", "why": null, "calls": 13, "new": 1, "launches": ["37f379a5920347ee"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_dynamic_batch_reuses_kernel[tree]"}
+{"event": "at", "step": "编译", "launch": "dde9ca993cc97f45", "kernel": "_build_chain_tree_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "dde9ca993cc97f45", "kernel": "_build_chain_tree_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "dde9ca993cc97f45", "kernel": "_build_chain_tree_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "test": "test_dynamic_batch_reuses_kernel[tree]", "outcome": "跑完", "why": null, "calls": 13, "new": 1, "launches": ["dde9ca993cc97f45"], "tried": [], "sec": 0.1}
+{"event": "file", "file": "test/registered/kernels/ops/speculative/test_next_verify_prep.py", "sec": 43.3, "rss_mb": 1680}

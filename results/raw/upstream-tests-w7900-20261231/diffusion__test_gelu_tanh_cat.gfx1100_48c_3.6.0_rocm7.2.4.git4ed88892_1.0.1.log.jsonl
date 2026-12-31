@@ -1,0 +1,5 @@
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_gelu_tanh_cat.py", "test": "test_all_finite_bf16_values"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_gelu_tanh_cat.py", "test": "test_all_finite_bf16_values", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 4.9}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_gelu_tanh_cat.py", "test": "test_changed_inputs_in_graph_replay"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_gelu_tanh_cat.py", "test": "test_changed_inputs_in_graph_replay", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.1}
+{"event": "file", "file": "test/registered/kernels/ops/diffusion/test_gelu_tanh_cat.py", "sec": 6.5, "rss_mb": 1134}

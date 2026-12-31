@@ -1,0 +1,60 @@
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_head_gate.py", "test": "test_head_gate_mul_matches_eager_bitwise[False-1-1536-32-128]"}
+{"event": "at", "step": "编译", "launch": "889ed70aa7ed667f", "kernel": "_head_gate_mul_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "889ed70aa7ed667f", "kernel": "_head_gate_mul_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "889ed70aa7ed667f", "kernel": "_head_gate_mul_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_head_gate.py", "test": "test_head_gate_mul_matches_eager_bitwise[False-1-1536-32-128]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["889ed70aa7ed667f"], "tried": [], "sec": 0.9}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_head_gate.py", "test": "test_head_gate_mul_matches_eager_bitwise[False-1-126-32-64]"}
+{"event": "at", "step": "编译", "launch": "cc436c04db630b46", "kernel": "_head_gate_mul_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "cc436c04db630b46", "kernel": "_head_gate_mul_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "cc436c04db630b46", "kernel": "_head_gate_mul_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_head_gate.py", "test": "test_head_gate_mul_matches_eager_bitwise[False-1-126-32-64]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["cc436c04db630b46"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_head_gate.py", "test": "test_head_gate_mul_matches_eager_bitwise[False-2-1536-32-128]"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_head_gate.py", "test": "test_head_gate_mul_matches_eager_bitwise[False-2-1536-32-128]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["889ed70aa7ed667f"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_head_gate.py", "test": "test_head_gate_mul_matches_eager_bitwise[False-2-126-32-64]"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_head_gate.py", "test": "test_head_gate_mul_matches_eager_bitwise[False-2-126-32-64]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["cc436c04db630b46"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_head_gate.py", "test": "test_head_gate_mul_matches_eager_bitwise[False-1-7-4-16]"}
+{"event": "at", "step": "编译", "launch": "05d06b17f2c91197", "kernel": "_head_gate_mul_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "05d06b17f2c91197", "kernel": "_head_gate_mul_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "05d06b17f2c91197", "kernel": "_head_gate_mul_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_head_gate.py", "test": "test_head_gate_mul_matches_eager_bitwise[False-1-7-4-16]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["05d06b17f2c91197"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_head_gate.py", "test": "test_head_gate_mul_matches_eager_bitwise[False-3-5-8-24]"}
+{"event": "at", "step": "编译", "launch": "d584f18aff92f0e3", "kernel": "_head_gate_mul_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "d584f18aff92f0e3", "kernel": "_head_gate_mul_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "d584f18aff92f0e3", "kernel": "_head_gate_mul_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_head_gate.py", "test": "test_head_gate_mul_matches_eager_bitwise[False-3-5-8-24]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["d584f18aff92f0e3"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_head_gate.py", "test": "test_head_gate_mul_matches_eager_bitwise[True-1-1536-32-128]"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_head_gate.py", "test": "test_head_gate_mul_matches_eager_bitwise[True-1-1536-32-128]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["889ed70aa7ed667f"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_head_gate.py", "test": "test_head_gate_mul_matches_eager_bitwise[True-1-126-32-64]"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_head_gate.py", "test": "test_head_gate_mul_matches_eager_bitwise[True-1-126-32-64]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["cc436c04db630b46"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_head_gate.py", "test": "test_head_gate_mul_matches_eager_bitwise[True-2-1536-32-128]"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_head_gate.py", "test": "test_head_gate_mul_matches_eager_bitwise[True-2-1536-32-128]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["889ed70aa7ed667f"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_head_gate.py", "test": "test_head_gate_mul_matches_eager_bitwise[True-2-126-32-64]"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_head_gate.py", "test": "test_head_gate_mul_matches_eager_bitwise[True-2-126-32-64]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["cc436c04db630b46"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_head_gate.py", "test": "test_head_gate_mul_matches_eager_bitwise[True-1-7-4-16]"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_head_gate.py", "test": "test_head_gate_mul_matches_eager_bitwise[True-1-7-4-16]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["05d06b17f2c91197"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_head_gate.py", "test": "test_head_gate_mul_matches_eager_bitwise[True-3-5-8-24]"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_head_gate.py", "test": "test_head_gate_mul_matches_eager_bitwise[True-3-5-8-24]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["d584f18aff92f0e3"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_head_gate.py", "test": "test_head_gate_mul_rejects_strided_or_mismatched_inputs"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_head_gate.py", "test": "test_head_gate_mul_rejects_strided_or_mismatched_inputs", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_head_gate.py", "test": "test_head_gate_mul_preserves_reference_paths[cpu-False-dtype0]"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_head_gate.py", "test": "test_head_gate_mul_preserves_reference_paths[cpu-False-dtype0]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_head_gate.py", "test": "test_head_gate_mul_preserves_reference_paths[cpu-False-dtype1]"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_head_gate.py", "test": "test_head_gate_mul_preserves_reference_paths[cpu-False-dtype1]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_head_gate.py", "test": "test_head_gate_mul_preserves_reference_paths[cpu-True-dtype0]"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_head_gate.py", "test": "test_head_gate_mul_preserves_reference_paths[cpu-True-dtype0]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_head_gate.py", "test": "test_head_gate_mul_preserves_reference_paths[cpu-True-dtype1]"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_head_gate.py", "test": "test_head_gate_mul_preserves_reference_paths[cpu-True-dtype1]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_head_gate.py", "test": "test_head_gate_mul_preserves_reference_paths[cuda-False-dtype0]"}
+{"event": "at", "step": "编译", "launch": "1bbfabfaddb1a27d", "kernel": "_head_gate_mul_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "1bbfabfaddb1a27d", "kernel": "_head_gate_mul_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "1bbfabfaddb1a27d", "kernel": "_head_gate_mul_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_head_gate.py", "test": "test_head_gate_mul_preserves_reference_paths[cuda-False-dtype0]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["1bbfabfaddb1a27d"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_head_gate.py", "test": "test_head_gate_mul_preserves_reference_paths[cuda-False-dtype1]"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_head_gate.py", "test": "test_head_gate_mul_preserves_reference_paths[cuda-False-dtype1]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_head_gate.py", "test": "test_head_gate_mul_preserves_reference_paths[cuda-True-dtype0]"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_head_gate.py", "test": "test_head_gate_mul_preserves_reference_paths[cuda-True-dtype0]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_head_gate.py", "test": "test_head_gate_mul_preserves_reference_paths[cuda-True-dtype1]"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_head_gate.py", "test": "test_head_gate_mul_preserves_reference_paths[cuda-True-dtype1]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_head_gate.py", "test": "test_head_gate_mul_preserves_broadcast_gates"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_head_gate.py", "test": "test_head_gate_mul_preserves_broadcast_gates", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "file", "file": "test/registered/kernels/ops/diffusion/test_head_gate.py", "sec": 1.8, "rss_mb": 991}

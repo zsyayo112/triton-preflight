@@ -1,0 +1,23 @@
+{
+ "title": "批不变矩阵乘在 64 KiB 共享内存的 AMD 卡上起不来",
+ "source": "https://github.com/sgl-project/sglang/issues/48968",
+ "driver": "bimm",
+ "say": "SGLang 开确定性推理（--enable-deterministic-inference）时，矩阵乘走这个文件里的两个内核：matmul_persistent 和 bmm_batch_invariant。在 64 KiB 共享内存的 AMD 显卡上，内核一启动就报共享内存不够，服务起不来。请改启动代码，让它在下面每张目标卡上、三种精度（bf16、fp16、fp32）、两种布局（b 连续存放；b 是转置视图，nn.Linear 的权重就是这种）都起得来。两个入口都要管。",
+ "error": "gfx1151（Strix Halo），Triton 3.6.0：\n  File \"batch_invariant_ops.py\", line 354, in matmul_persistent\n    return _matmul_persistent_triton(a=a, b=b, bias=bias, out_dtype=out_dtype)\n  File \"batch_invariant_ops.py\", line 243, in _matmul_persistent_triton\n    matmul_kernel_persistent[grid](\n  File \"triton/compiler/compiler.py\", line 457, in raise_\n    raise err\ntriton.runtime.errors.OutOfResources: out of resource: shared memory, Required: 99328, Hardware limit: 65536. Reducing block sizes or `num_stages` may help.",
+ "extra": "这是「批不变」算子：同一行的结果，不管一起算多少行、排在第几行，都要逐位相同。所以启动参数只能由显卡、精度、布局决定，不许看 M、N、K、B。",
+ "editable": ["_matmul_persistent_configs", "_matmul_persistent_triton", "matmul_persistent", "bmm_batch_invariant"],
+ "entries": ["matmul_persistent", "bmm_batch_invariant"],
+ "keep": ["gfx950"],
+ "real": ["gfx1100"],
+ "cases": ["matmul:bf16:C", "matmul:bf16:T", "matmul:fp16:C", "matmul:fp16:T", "matmul:fp32:C", "matmul:fp32:T", "bmm:bf16:C", "bmm:bf16:T", "bmm:fp16:C", "bmm:fp16:T", "bmm:fp32:C", "bmm:fp32:T"],
+ "targets": [
+  {"gpu": "gfx1151", "triton": "3.6.0"},
+  {"gpu": "gfx1201", "triton": "3.7.0", "cases": ["matmul:bf16:C", "matmul:bf16:T", "matmul:fp16:C", "matmul:fp32:C", "bmm:bf16:C", "bmm:fp16:C"]},
+  {"gpu": "gfx1200", "triton": "3.8.0"},
+  {"gpu": "gfx1100", "triton": "3.6.0"},
+  {"gpu": "gfx942", "triton": "3.9.0", "cases": ["matmul:bf16:C", "matmul:fp16:T", "matmul:fp32:T", "bmm:bf16:C", "bmm:fp16:T", "bmm:fp32:T"]},
+  {"gpu": "gfx950", "triton": "3.9.0", "cases": ["matmul:bf16:T", "matmul:fp16:T", "matmul:fp32:T", "bmm:bf16:C", "bmm:fp16:C", "bmm:fp32:C"]}
+ ],
+ "judge_cases": ["matmul:fp16:T", "matmul:fp16:C", "bmm:fp16:C", "matmul:fp32:C", "bmm:fp32:T", "matmul:bf16:T", "bmm:bf16:C"],
+ "budget": {"rounds": 6, "tokens": 200000, "reply": 24000}
+}

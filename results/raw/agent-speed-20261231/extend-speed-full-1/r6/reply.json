@@ -1,0 +1,32 @@
+{
+ "text": "从第 3 轮最快版出发：新 token≥128 时把 `BLOCK_M` 提到 128、`num_warps` 提到 8，让 M 分块数减半，历史 KV 的重复读取直接减半（这是 256 格只有 1.26 倍的主因——4 个 M 分块 × 4 个共享 KV 头的查询头 = 历史被读 16 遍）；归约内核同步用 8 个 warp 防寄存器溢出。\n\n```python\n<<<<<<< SEARCH\ndef _split_launch_config(batch_size, head_num, max_len_extend, Lq, Lv, total_prefix):\n    \"\"\"算 BLOCK_M/BLOCK_N/SPLITS；返回 None 就走原来的单内核。\"\"\"\n    if max_len_extend <= 0:\n        return None\n    BLOCK_DMODEL = triton.next_power_of_2(Lq)\n    BLOCK_DV = triton.next_power_of_2(Lv)\n    if BLOCK_DMODEL > 256 or BLOCK_DV > 256:\n        return None\n    BLOCK_N = 64\n    BLOCK_M = min(64, triton.next_power_of_2(Lq))\n    num_m_tiles = triton.cdiv(max_len_extend, BLOCK_M)\n    base_wgs = batch_size * num_m_tiles * head_num\n    prefix_per_req = max(1, int(total_prefix) // max(1, batch_size))\n    max_useful = max(1, prefix_per_req // BLOCK_N)\n    target_wgs = 384  # 4 x 96 CU\n    splits = min(max_useful, -(-target_wgs // max(1, base_wgs)))\n    if splits < 2:\n        return None\n    return BLOCK_DMODEL, BLOCK_DV, BLOCK_M, BLOCK_N, splits\n=======\ndef _split_launch_config(batch_size, head_num, max_len_extend, Lq, Lv, total_prefix):\n    \"\"\"算 BLOCK_M/BLOCK_N/SPLITS/num_warps；返回 None 就走原来的单内核。\"\"\"\n    if max_len_extend <= 0:\n        return None\n    BLOCK_DMODEL = triton.next_power_of_2(Lq)\n    BLOCK_DV = triton.next_power_of_2(Lv)\n    if BLOCK_DMODEL > 256 or BLOCK_DV > 256:\n        return None\n    BLOCK_N = 64\n    # M 分块越多，历史 KV 被重复读越多次（每个查询头都要重读一遍）。\n    # 新 token 多时用 128 行一块 + 8 个 warp，把分块数和寄存器压力都压下来。\n    if max_len_extend >= 128 and BLOCK_DMODEL <= 128 and BLOCK_DV <= 128:\n        BLOCK_M = 128\n        num_warps = 8\n    else:\n        BLOCK_M = min(64, triton.next_power_of_2(Lq))\n        num_warps = 4\n    num_m_tiles = triton.cdiv(max_len_extend, BLOCK_M)\n    base_wgs = batch_size * num_m_tiles * head_num\n    prefix_per_req = max(1, int(total_prefix) // max(1, batch_size))\n    max_useful = max(1, prefix_per_req // BLOCK_N)\n    target_wgs = 384  # 4 x 96 CU\n    splits = min(max_useful, -(-target_wgs // max(1, base_wgs)))\n    if splits < 2:\n        return None\n    return BLOCK_DMODEL, BLOCK_DV, BLOCK_M, BLOCK_N, splits, num_warps\n>>>>>>> REPLACE\n```\n\n```python\n<<<<<<< SEARCH\n    if split_cfg is not None:\n        BLOCK_DMODEL, BLOCK_DV, BLOCK_M, BLOCK_N, num_splits = split_cfg\n        SPLITS1 = num_splits + 1\n=======\n    if split_cfg is not None:\n        BLOCK_DMODEL, BLOCK_DV, BLOCK_M, BLOCK_N, num_splits, num_warps = split_cfg\n        SPLITS1 = num_splits + 1\n>>>>>>> REPLACE\n```\n\n```python\n<<<<<<< SEARCH\n            SPLITS1=SPLITS1,\n            num_warps=4,\n            num_stages=1,\n            waves_per_eu=1,\n            matrix_instr_nonkdim=16,\n            kpack=2,\n        )\n        _extend_reduce_kernel[(batch_size, num_m_tiles, head_num)](\n=======\n            SPLITS1=SPLITS1,\n            num_warps=num_warps,\n            num_stages=1,\n            waves_per_eu=1,\n            matrix_instr_nonkdim=16,\n            kpack=2,\n        )\n        _extend_reduce_kernel[(batch_size, num_m_tiles, head_num)](\n>>>>>>> REPLACE\n```\n\n```python\n<<<<<<< SEARCH\n            BLOCK_M=BLOCK_M,\n            SPLITS1=SPLITS1,\n            num_warps=4,\n        )\n        return\n=======\n            BLOCK_M=BLOCK_M,\n            SPLITS1=SPLITS1,\n            num_warps=8 if BLOCK_M >= 128 else 4,\n        )\n        return\n>>>>>>> REPLACE\n```\n\n改动说明：`_split_launch_config` 新增按形状选 `BLOCK_M`/`num_warps`（新 token≥128 且头维≤128 时用 128 行块 + 8 warp），拆分内核和归约内核的启动参数改为接收它。下一轮请带体检（重点看 128 块版本的 VGPR 溢出和共享内存）和 90 用例结果。",
+ "usage": {
+  "completion_tokens": 17306,
+  "prompt_tokens": 9156,
+  "total_tokens": 26462,
+  "prompt_tokens_details": {
+   "cached_tokens": 8336
+  }
+ },
+ "finish": "stop",
+ "model": "Qwen4-35B-A3B-UD-Q6_K",
+ "sec": 339.0,
+ "broken": 0,
+ "system": "你是写显卡算子的工程师，在改 SGLang 的 Triton 代码。只交改动，解释最多三句话。",
+ "seed": 38541913,
+ "max_tokens": 24000,
+ "think": 41914,
+ "capped": true,
+ "sent": 29343,
+ "bytes": 75838,
+ "ask": {
+  "model": "Qwen4-35B-A3B-UD-Q6_K",
+  "temperature": 1.0,
+  "top_p": 0.95,
+  "reasoning_effort": "high",
+  "top_k": 20,
+  "min_p": 0,
+  "reasoning_budget_tokens": 16000,
+  "reasoning_budget_message": "\n\nConsidering the limited time by the user, I have to give the solution based on the thinking directly now."
+ }
+}

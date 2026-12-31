@@ -1,0 +1,23 @@
+{
+ "gpu": "gfx1100",
+ "name": "AMD Radeon Graphics",
+ "cores": 48,
+ "limit": 65536,
+ "memory_mb": 49136,
+ "warp": 32,
+ "triton": "3.6.0+rocm7.2.4.git4ed88892",
+ "torch": "2.10.0+rocm7.2.4.git3d3aa833",
+ "rocm": "7.2.53211",
+ "cuda": null,
+ "driver": {
+  "max_shared_mem": 65536,
+  "max_num_regs": 196608,
+  "multiprocessor_count": 48,
+  "sm_clock_rate": 1760000,
+  "mem_clock_rate": 1124000,
+  "mem_bus_width": 384,
+  "arch": "gfx1100",
+  "warpSize": 32,
+  "max_threads_per_sm": 2048
+ }
+}

@@ -1,0 +1,518 @@
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[16-8-1-1]"}
+{"event": "at", "step": "编译", "launch": "5e708744b26ff5a6", "kernel": "_moe_align_small_numel_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "5e708744b26ff5a6", "kernel": "_moe_align_small_numel_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "5e708744b26ff5a6", "kernel": "_moe_align_small_numel_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[16-8-1-1]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["5e708744b26ff5a6"], "tried": [], "sec": 0.9}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[16-8-1-4]"}
+{"event": "at", "step": "编译", "launch": "a8bb9db95ac2a74d", "kernel": "_moe_align_small_numel_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "a8bb9db95ac2a74d", "kernel": "_moe_align_small_numel_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "a8bb9db95ac2a74d", "kernel": "_moe_align_small_numel_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[16-8-1-4]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["a8bb9db95ac2a74d"], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[16-8-1-8]"}
+{"event": "at", "step": "编译", "launch": "6acf5959a2f90600", "kernel": "_moe_align_small_numel_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "6acf5959a2f90600", "kernel": "_moe_align_small_numel_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "6acf5959a2f90600", "kernel": "_moe_align_small_numel_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[16-8-1-8]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["6acf5959a2f90600"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[16-8-2-1]"}
+{"event": "at", "step": "编译", "launch": "2edef05b2399080a", "kernel": "_moe_align_small_numel_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "2edef05b2399080a", "kernel": "_moe_align_small_numel_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "2edef05b2399080a", "kernel": "_moe_align_small_numel_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[16-8-2-1]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["2edef05b2399080a"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[16-8-2-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[16-8-2-4]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["6acf5959a2f90600"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[16-8-2-8]"}
+{"event": "at", "step": "编译", "launch": "d9422fc4811a11f9", "kernel": "_moe_align_small_numel_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "d9422fc4811a11f9", "kernel": "_moe_align_small_numel_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "d9422fc4811a11f9", "kernel": "_moe_align_small_numel_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[16-8-2-8]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["d9422fc4811a11f9"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[16-8-4-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[16-8-4-1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["a8bb9db95ac2a74d"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[16-8-4-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[16-8-4-4]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["d9422fc4811a11f9"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[16-8-4-8]"}
+{"event": "at", "step": "编译", "launch": "549cc2bee0453899", "kernel": "_moe_align_small_numel_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "549cc2bee0453899", "kernel": "_moe_align_small_numel_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "549cc2bee0453899", "kernel": "_moe_align_small_numel_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[16-8-4-8]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["549cc2bee0453899"], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[16-8-8-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[16-8-8-1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["6acf5959a2f90600"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[16-8-8-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[16-8-8-4]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["549cc2bee0453899"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[16-8-8-8]"}
+{"event": "at", "step": "编译", "launch": "2530c26f997489ad", "kernel": "_moe_align_small_numel_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "2530c26f997489ad", "kernel": "_moe_align_small_numel_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "2530c26f997489ad", "kernel": "_moe_align_small_numel_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[16-8-8-8]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["2530c26f997489ad"], "tried": [], "sec": 0.3}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[16-64-1-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[16-64-1-1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["5e708744b26ff5a6"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[16-64-1-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[16-64-1-4]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["a8bb9db95ac2a74d"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[16-64-1-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[16-64-1-8]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["6acf5959a2f90600"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[16-64-2-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[16-64-2-1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["2edef05b2399080a"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[16-64-2-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[16-64-2-4]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["6acf5959a2f90600"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[16-64-2-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[16-64-2-8]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["d9422fc4811a11f9"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[16-64-4-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[16-64-4-1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["a8bb9db95ac2a74d"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[16-64-4-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[16-64-4-4]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["d9422fc4811a11f9"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[16-64-4-8]"}
+{"event": "at", "step": "编译", "launch": "942191353ff8d299", "kernel": "_moe_align_small_numel_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "942191353ff8d299", "kernel": "_moe_align_small_numel_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "942191353ff8d299", "kernel": "_moe_align_small_numel_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[16-64-4-8]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["942191353ff8d299"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[16-64-8-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[16-64-8-1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["6acf5959a2f90600"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[16-64-8-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[16-64-8-4]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["942191353ff8d299"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[16-64-8-8]"}
+{"event": "at", "step": "编译", "launch": "3448a122aad30b7c", "kernel": "_moe_align_small_numel_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "3448a122aad30b7c", "kernel": "_moe_align_small_numel_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "3448a122aad30b7c", "kernel": "_moe_align_small_numel_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[16-64-8-8]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["3448a122aad30b7c"], "tried": [], "sec": 0.3}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[16-65-1-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[16-65-1-1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["5e708744b26ff5a6"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[16-65-1-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[16-65-1-4]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["a8bb9db95ac2a74d"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[16-65-1-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[16-65-1-8]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["6acf5959a2f90600"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[16-65-2-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[16-65-2-1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["2edef05b2399080a"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[16-65-2-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[16-65-2-4]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["6acf5959a2f90600"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[16-65-2-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[16-65-2-8]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["d9422fc4811a11f9"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[16-65-4-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[16-65-4-1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["a8bb9db95ac2a74d"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[16-65-4-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[16-65-4-4]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["d9422fc4811a11f9"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[16-65-4-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[16-65-4-8]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["942191353ff8d299"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[16-65-8-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[16-65-8-1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["6acf5959a2f90600"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[16-65-8-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[16-65-8-4]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["942191353ff8d299"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[16-65-8-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[16-65-8-8]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["3448a122aad30b7c"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[16-129-1-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[16-129-1-1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["5e708744b26ff5a6"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[16-129-1-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[16-129-1-4]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["a8bb9db95ac2a74d"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[16-129-1-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[16-129-1-8]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["6acf5959a2f90600"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[16-129-2-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[16-129-2-1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["2edef05b2399080a"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[16-129-2-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[16-129-2-4]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["6acf5959a2f90600"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[16-129-2-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[16-129-2-8]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["d9422fc4811a11f9"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[16-129-4-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[16-129-4-1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["a8bb9db95ac2a74d"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[16-129-4-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[16-129-4-4]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["d9422fc4811a11f9"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[16-129-4-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[16-129-4-8]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["942191353ff8d299"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[16-129-8-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[16-129-8-1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["6acf5959a2f90600"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[16-129-8-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[16-129-8-4]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["942191353ff8d299"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[16-129-8-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[16-129-8-8]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["3448a122aad30b7c"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[16-1024-1-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[16-1024-1-1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["5e708744b26ff5a6"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[16-1024-1-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[16-1024-1-4]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["a8bb9db95ac2a74d"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[16-1024-1-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[16-1024-1-8]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["6acf5959a2f90600"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[16-1024-2-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[16-1024-2-1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["2edef05b2399080a"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[16-1024-2-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[16-1024-2-4]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["6acf5959a2f90600"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[16-1024-2-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[16-1024-2-8]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["d9422fc4811a11f9"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[16-1024-4-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[16-1024-4-1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["a8bb9db95ac2a74d"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[16-1024-4-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[16-1024-4-4]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["d9422fc4811a11f9"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[16-1024-4-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[16-1024-4-8]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["942191353ff8d299"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[16-1024-8-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[16-1024-8-1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["6acf5959a2f90600"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[16-1024-8-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[16-1024-8-4]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["942191353ff8d299"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[16-1024-8-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[16-1024-8-8]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["3448a122aad30b7c"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[32-8-1-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[32-8-1-1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["5e708744b26ff5a6"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[32-8-1-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[32-8-1-4]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["a8bb9db95ac2a74d"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[32-8-1-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[32-8-1-8]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["6acf5959a2f90600"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[32-8-2-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[32-8-2-1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["2edef05b2399080a"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[32-8-2-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[32-8-2-4]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["6acf5959a2f90600"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[32-8-2-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[32-8-2-8]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["d9422fc4811a11f9"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[32-8-4-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[32-8-4-1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["a8bb9db95ac2a74d"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[32-8-4-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[32-8-4-4]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["d9422fc4811a11f9"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[32-8-4-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[32-8-4-8]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["549cc2bee0453899"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[32-8-8-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[32-8-8-1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["6acf5959a2f90600"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[32-8-8-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[32-8-8-4]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["549cc2bee0453899"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[32-8-8-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[32-8-8-8]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["2530c26f997489ad"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[32-64-1-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[32-64-1-1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["5e708744b26ff5a6"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[32-64-1-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[32-64-1-4]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["a8bb9db95ac2a74d"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[32-64-1-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[32-64-1-8]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["6acf5959a2f90600"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[32-64-2-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[32-64-2-1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["2edef05b2399080a"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[32-64-2-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[32-64-2-4]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["6acf5959a2f90600"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[32-64-2-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[32-64-2-8]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["d9422fc4811a11f9"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[32-64-4-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[32-64-4-1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["a8bb9db95ac2a74d"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[32-64-4-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[32-64-4-4]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["d9422fc4811a11f9"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[32-64-4-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[32-64-4-8]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["942191353ff8d299"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[32-64-8-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[32-64-8-1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["6acf5959a2f90600"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[32-64-8-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[32-64-8-4]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["942191353ff8d299"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[32-64-8-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[32-64-8-8]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["3448a122aad30b7c"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[32-65-1-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[32-65-1-1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["5e708744b26ff5a6"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[32-65-1-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[32-65-1-4]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["a8bb9db95ac2a74d"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[32-65-1-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[32-65-1-8]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["6acf5959a2f90600"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[32-65-2-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[32-65-2-1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["2edef05b2399080a"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[32-65-2-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[32-65-2-4]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["6acf5959a2f90600"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[32-65-2-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[32-65-2-8]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["d9422fc4811a11f9"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[32-65-4-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[32-65-4-1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["a8bb9db95ac2a74d"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[32-65-4-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[32-65-4-4]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["d9422fc4811a11f9"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[32-65-4-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[32-65-4-8]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["942191353ff8d299"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[32-65-8-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[32-65-8-1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["6acf5959a2f90600"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[32-65-8-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[32-65-8-4]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["942191353ff8d299"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[32-65-8-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[32-65-8-8]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["3448a122aad30b7c"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[32-129-1-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[32-129-1-1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["5e708744b26ff5a6"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[32-129-1-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[32-129-1-4]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["a8bb9db95ac2a74d"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[32-129-1-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[32-129-1-8]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["6acf5959a2f90600"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[32-129-2-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[32-129-2-1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["2edef05b2399080a"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[32-129-2-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[32-129-2-4]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["6acf5959a2f90600"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[32-129-2-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[32-129-2-8]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["d9422fc4811a11f9"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[32-129-4-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[32-129-4-1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["a8bb9db95ac2a74d"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[32-129-4-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[32-129-4-4]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["d9422fc4811a11f9"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[32-129-4-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[32-129-4-8]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["942191353ff8d299"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[32-129-8-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[32-129-8-1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["6acf5959a2f90600"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[32-129-8-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[32-129-8-4]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["942191353ff8d299"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[32-129-8-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[32-129-8-8]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["3448a122aad30b7c"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[32-1024-1-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[32-1024-1-1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["5e708744b26ff5a6"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[32-1024-1-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[32-1024-1-4]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["a8bb9db95ac2a74d"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[32-1024-1-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[32-1024-1-8]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["6acf5959a2f90600"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[32-1024-2-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[32-1024-2-1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["2edef05b2399080a"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[32-1024-2-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[32-1024-2-4]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["6acf5959a2f90600"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[32-1024-2-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[32-1024-2-8]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["d9422fc4811a11f9"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[32-1024-4-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[32-1024-4-1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["a8bb9db95ac2a74d"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[32-1024-4-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[32-1024-4-4]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["d9422fc4811a11f9"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[32-1024-4-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[32-1024-4-8]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["942191353ff8d299"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[32-1024-8-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[32-1024-8-1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["6acf5959a2f90600"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[32-1024-8-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[32-1024-8-4]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["942191353ff8d299"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[32-1024-8-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[32-1024-8-8]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["3448a122aad30b7c"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[64-8-1-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[64-8-1-1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["5e708744b26ff5a6"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[64-8-1-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[64-8-1-4]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["a8bb9db95ac2a74d"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[64-8-1-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[64-8-1-8]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["6acf5959a2f90600"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[64-8-2-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[64-8-2-1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["2edef05b2399080a"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[64-8-2-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[64-8-2-4]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["6acf5959a2f90600"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[64-8-2-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[64-8-2-8]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["d9422fc4811a11f9"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[64-8-4-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[64-8-4-1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["a8bb9db95ac2a74d"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[64-8-4-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[64-8-4-4]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["d9422fc4811a11f9"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[64-8-4-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[64-8-4-8]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["549cc2bee0453899"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[64-8-8-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[64-8-8-1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["6acf5959a2f90600"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[64-8-8-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[64-8-8-4]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["549cc2bee0453899"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[64-8-8-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[64-8-8-8]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["2530c26f997489ad"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[64-64-1-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[64-64-1-1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["5e708744b26ff5a6"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[64-64-1-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[64-64-1-4]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["a8bb9db95ac2a74d"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[64-64-1-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[64-64-1-8]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["6acf5959a2f90600"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[64-64-2-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[64-64-2-1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["2edef05b2399080a"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[64-64-2-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[64-64-2-4]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["6acf5959a2f90600"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[64-64-2-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[64-64-2-8]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["d9422fc4811a11f9"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[64-64-4-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[64-64-4-1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["a8bb9db95ac2a74d"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[64-64-4-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[64-64-4-4]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["d9422fc4811a11f9"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[64-64-4-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[64-64-4-8]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["942191353ff8d299"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[64-64-8-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[64-64-8-1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["6acf5959a2f90600"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[64-64-8-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[64-64-8-4]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["942191353ff8d299"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[64-64-8-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[64-64-8-8]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["3448a122aad30b7c"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[64-65-1-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[64-65-1-1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["5e708744b26ff5a6"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[64-65-1-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[64-65-1-4]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["a8bb9db95ac2a74d"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[64-65-1-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[64-65-1-8]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["6acf5959a2f90600"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[64-65-2-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[64-65-2-1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["2edef05b2399080a"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[64-65-2-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[64-65-2-4]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["6acf5959a2f90600"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[64-65-2-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[64-65-2-8]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["d9422fc4811a11f9"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[64-65-4-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[64-65-4-1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["a8bb9db95ac2a74d"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[64-65-4-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[64-65-4-4]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["d9422fc4811a11f9"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[64-65-4-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[64-65-4-8]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["942191353ff8d299"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[64-65-8-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[64-65-8-1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["6acf5959a2f90600"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[64-65-8-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[64-65-8-4]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["942191353ff8d299"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[64-65-8-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[64-65-8-8]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["3448a122aad30b7c"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[64-129-1-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[64-129-1-1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["5e708744b26ff5a6"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[64-129-1-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[64-129-1-4]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["a8bb9db95ac2a74d"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[64-129-1-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[64-129-1-8]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["6acf5959a2f90600"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[64-129-2-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[64-129-2-1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["2edef05b2399080a"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[64-129-2-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[64-129-2-4]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["6acf5959a2f90600"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[64-129-2-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[64-129-2-8]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["d9422fc4811a11f9"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[64-129-4-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[64-129-4-1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["a8bb9db95ac2a74d"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[64-129-4-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[64-129-4-4]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["d9422fc4811a11f9"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[64-129-4-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[64-129-4-8]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["942191353ff8d299"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[64-129-8-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[64-129-8-1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["6acf5959a2f90600"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[64-129-8-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[64-129-8-4]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["942191353ff8d299"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[64-129-8-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[64-129-8-8]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["3448a122aad30b7c"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[64-1024-1-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[64-1024-1-1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["5e708744b26ff5a6"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[64-1024-1-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[64-1024-1-4]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["a8bb9db95ac2a74d"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[64-1024-1-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[64-1024-1-8]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["6acf5959a2f90600"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[64-1024-2-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[64-1024-2-1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["2edef05b2399080a"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[64-1024-2-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[64-1024-2-4]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["6acf5959a2f90600"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[64-1024-2-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[64-1024-2-8]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["d9422fc4811a11f9"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[64-1024-4-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[64-1024-4-1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["a8bb9db95ac2a74d"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[64-1024-4-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[64-1024-4-4]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["d9422fc4811a11f9"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[64-1024-4-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[64-1024-4-8]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["942191353ff8d299"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[64-1024-8-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[64-1024-8-1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["6acf5959a2f90600"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[64-1024-8-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[64-1024-8-4]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["942191353ff8d299"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[64-1024-8-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[64-1024-8-8]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["3448a122aad30b7c"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[128-8-1-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[128-8-1-1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["5e708744b26ff5a6"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[128-8-1-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[128-8-1-4]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["a8bb9db95ac2a74d"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[128-8-1-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[128-8-1-8]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["6acf5959a2f90600"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[128-8-2-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[128-8-2-1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["2edef05b2399080a"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[128-8-2-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[128-8-2-4]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["6acf5959a2f90600"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[128-8-2-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[128-8-2-8]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["d9422fc4811a11f9"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[128-8-4-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[128-8-4-1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["a8bb9db95ac2a74d"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[128-8-4-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[128-8-4-4]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["d9422fc4811a11f9"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[128-8-4-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[128-8-4-8]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["549cc2bee0453899"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[128-8-8-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[128-8-8-1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["6acf5959a2f90600"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[128-8-8-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[128-8-8-4]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["549cc2bee0453899"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[128-8-8-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[128-8-8-8]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["2530c26f997489ad"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[128-64-1-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[128-64-1-1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["5e708744b26ff5a6"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[128-64-1-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[128-64-1-4]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["a8bb9db95ac2a74d"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[128-64-1-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[128-64-1-8]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["6acf5959a2f90600"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[128-64-2-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[128-64-2-1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["2edef05b2399080a"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[128-64-2-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[128-64-2-4]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["6acf5959a2f90600"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[128-64-2-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[128-64-2-8]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["d9422fc4811a11f9"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[128-64-4-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[128-64-4-1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["a8bb9db95ac2a74d"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[128-64-4-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[128-64-4-4]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["d9422fc4811a11f9"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[128-64-4-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[128-64-4-8]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["942191353ff8d299"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[128-64-8-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[128-64-8-1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["6acf5959a2f90600"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[128-64-8-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[128-64-8-4]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["942191353ff8d299"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[128-64-8-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[128-64-8-8]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["3448a122aad30b7c"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[128-65-1-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[128-65-1-1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["5e708744b26ff5a6"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[128-65-1-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[128-65-1-4]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["a8bb9db95ac2a74d"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[128-65-1-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[128-65-1-8]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["6acf5959a2f90600"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[128-65-2-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[128-65-2-1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["2edef05b2399080a"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[128-65-2-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[128-65-2-4]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["6acf5959a2f90600"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[128-65-2-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[128-65-2-8]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["d9422fc4811a11f9"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[128-65-4-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[128-65-4-1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["a8bb9db95ac2a74d"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[128-65-4-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[128-65-4-4]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["d9422fc4811a11f9"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[128-65-4-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[128-65-4-8]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["942191353ff8d299"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[128-65-8-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[128-65-8-1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["6acf5959a2f90600"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[128-65-8-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[128-65-8-4]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["942191353ff8d299"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[128-65-8-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[128-65-8-8]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["3448a122aad30b7c"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[128-129-1-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[128-129-1-1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["5e708744b26ff5a6"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[128-129-1-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[128-129-1-4]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["a8bb9db95ac2a74d"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[128-129-1-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[128-129-1-8]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["6acf5959a2f90600"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[128-129-2-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[128-129-2-1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["2edef05b2399080a"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[128-129-2-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[128-129-2-4]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["6acf5959a2f90600"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[128-129-2-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[128-129-2-8]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["d9422fc4811a11f9"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[128-129-4-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[128-129-4-1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["a8bb9db95ac2a74d"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[128-129-4-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[128-129-4-4]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["d9422fc4811a11f9"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[128-129-4-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[128-129-4-8]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["942191353ff8d299"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[128-129-8-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[128-129-8-1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["6acf5959a2f90600"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[128-129-8-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[128-129-8-4]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["942191353ff8d299"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[128-129-8-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[128-129-8-8]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["3448a122aad30b7c"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[128-1024-1-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[128-1024-1-1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["5e708744b26ff5a6"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[128-1024-1-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[128-1024-1-4]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["a8bb9db95ac2a74d"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[128-1024-1-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[128-1024-1-8]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["6acf5959a2f90600"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[128-1024-2-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[128-1024-2-1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["2edef05b2399080a"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[128-1024-2-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[128-1024-2-4]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["6acf5959a2f90600"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[128-1024-2-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[128-1024-2-8]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["d9422fc4811a11f9"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[128-1024-4-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[128-1024-4-1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["a8bb9db95ac2a74d"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[128-1024-4-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[128-1024-4-4]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["d9422fc4811a11f9"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[128-1024-4-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[128-1024-4-8]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["942191353ff8d299"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[128-1024-8-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[128-1024-8-1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["6acf5959a2f90600"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[128-1024-8-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[128-1024-8-4]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["942191353ff8d299"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[128-1024-8-8]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_matches_reference[128-1024-8-8]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["3448a122aad30b7c"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_ep_filtered_ids_map_to_expert_minus_one"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_ep_filtered_ids_map_to_expert_minus_one", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["942191353ff8d299"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_runner_dispatch_boundary[16]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_runner_dispatch_boundary[16]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_runner_dispatch_boundary[17]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_runner_dispatch_boundary[17]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_runner_omits_negative_routes[256-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_runner_omits_negative_routes[256-4]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_runner_omits_negative_routes[128-257]"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "test": "test_runner_omits_negative_routes[128-257]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "file", "file": "test/registered/kernels/ops/moe/test_moe_align_small_numel.py", "sec": 5.8, "rss_mb": 1159}

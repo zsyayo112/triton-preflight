@@ -1,0 +1,139 @@
+[aiter] merge tuned file under model_configs/ and configs/ /opt/venv/lib/python3.12/site-packages/aiter/configs/a8w8_bpreshuffle_tuned_gemm.csv:/opt/venv/lib/python3.12/site-packages/aiter/configs/model_configs/a8w8_bpreshuffle_tuned_gemm_dsv3.csv
+[aiter] merge tuned file under model_configs/ and configs/ /opt/venv/lib/python3.12/site-packages/aiter/configs/a8w8_blockscale_tuned_gemm.csv:/opt/venv/lib/python3.12/site-packages/aiter/configs/model_configs/a8w8_blockscale_tuned_gemm_ds_v3.csv
+[aiter] merge tuned file under model_configs/ and configs/ /opt/venv/lib/python3.12/site-packages/aiter/configs/a8w8_blockscale_bpreshuffle_tuned_gemm.csv:/opt/venv/lib/python3.12/site-packages/aiter/configs/model_configs/a8w8_blockscale_bpreshuffle_tuned_gemm_dsv3.csv
+[aiter] import [module_aiter_enum] under /opt/venv/lib/python3.12/site-packages/aiter/jit/module_aiter_enum.so
+/opt/venv/lib/python3.12/site-packages/apex/transformer/functional/fused_rope.py:54: UserWarning: Using the native apex kernel for RoPE.
+  warnings.warn("Using the native apex kernel for RoPE.", UserWarning)
+/opt/venv/lib/python3.12/site-packages/sglang/launch_server.py:61: UserWarning: 'python -m sglang.launch_server' is still supported, but 'sglang serve' is the recommended entrypoint.
+  Example: sglang serve --model-path <model> [options]
+  warnings.warn(
+/opt/venv/lib/python3.12/site-packages/apex/csrc/amp_C_frontend.cpp -> /opt/venv/lib/python3.12/site-packages/apex/csrc/amp_C_frontend.cpp [skipped, no changes]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/compat.h -> /opt/venv/lib/python3.12/site-packages/apex/csrc/compat.h [skipped, no changes]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/multi_tensor_apply.cuh -> /opt/venv/lib/python3.12/site-packages/apex/csrc/multi_tensor_apply_hip.cuh [skipped, already hipified]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/multi_tensor_sgd_kernel.cu -> /opt/venv/lib/python3.12/site-packages/apex/csrc/multi_tensor_sgd_kernel.hip [skipped, already hipified]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/type_shim.h -> /opt/venv/lib/python3.12/site-packages/apex/csrc/type_shim_hip.h [skipped, already hipified]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/multi_tensor_scale_kernel.cu -> /opt/venv/lib/python3.12/site-packages/apex/csrc/multi_tensor_scale_kernel.hip [skipped, already hipified]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/multi_tensor_axpby_kernel.cu -> /opt/venv/lib/python3.12/site-packages/apex/csrc/multi_tensor_axpby_kernel.hip [skipped, already hipified]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/multi_tensor_apply_base.cuh -> /opt/venv/lib/python3.12/site-packages/apex/csrc/multi_tensor_apply_base_hip.cuh [skipped, already hipified]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/multi_tensor_l2norm_kernel.cu -> /opt/venv/lib/python3.12/site-packages/apex/csrc/multi_tensor_l2norm_kernel.hip [skipped, already hipified]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/multi_tensor_l2norm_kernel_mp.cu -> /opt/venv/lib/python3.12/site-packages/apex/csrc/multi_tensor_l2norm_kernel_mp.hip [skipped, already hipified]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/multi_tensor_l2norm_scale_kernel.cu -> /opt/venv/lib/python3.12/site-packages/apex/csrc/multi_tensor_l2norm_scale_kernel.hip [skipped, already hipified]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/multi_tensor_lamb_stage_1.cu -> /opt/venv/lib/python3.12/site-packages/apex/csrc/multi_tensor_lamb_stage_1.hip [skipped, already hipified]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/multi_tensor_lamb_stage_2.cu -> /opt/venv/lib/python3.12/site-packages/apex/csrc/multi_tensor_lamb_stage_2.hip [skipped, already hipified]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/multi_tensor_adam.cu -> /opt/venv/lib/python3.12/site-packages/apex/csrc/multi_tensor_adam.hip [skipped, already hipified]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/multi_tensor_adagrad.cu -> /opt/venv/lib/python3.12/site-packages/apex/csrc/multi_tensor_adagrad.hip [skipped, already hipified]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/multi_tensor_novograd.cu -> /opt/venv/lib/python3.12/site-packages/apex/csrc/multi_tensor_novograd.hip [skipped, already hipified]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/multi_tensor_lars.cu -> /opt/venv/lib/python3.12/site-packages/apex/csrc/multi_tensor_lars.hip [skipped, already hipified]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/multi_tensor_lamb.cu -> /opt/venv/lib/python3.12/site-packages/apex/csrc/multi_tensor_lamb.hip [skipped, already hipified]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/multi_tensor_lamb_mp.cu -> /opt/venv/lib/python3.12/site-packages/apex/csrc/multi_tensor_lamb_mp.hip [skipped, already hipified]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/compat.h -> /opt/venv/lib/python3.12/site-packages/apex/csrc/compat.h [skipped, no changes]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/type_shim.h -> /opt/venv/lib/python3.12/site-packages/apex/csrc/type_shim_hip.h [skipped, already hipified]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/static_switch.h -> /opt/venv/lib/python3.12/site-packages/apex/csrc/static_switch.h [skipped, no changes]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/multi_tensor_apply.cuh -> /opt/venv/lib/python3.12/site-packages/apex/csrc/multi_tensor_apply_hip.cuh [skipped, already hipified]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/multi_tensor_apply_base.cuh -> /opt/venv/lib/python3.12/site-packages/apex/csrc/multi_tensor_apply_base_hip.cuh [skipped, already hipified]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/megatron/scaled_upper_triang_masked_softmax.h -> /opt/venv/lib/python3.12/site-packages/apex/csrc/megatron/scaled_upper_triang_masked_softmax_hip.h [skipped, already hipified]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/megatron/scaled_masked_softmax.h -> /opt/venv/lib/python3.12/site-packages/apex/csrc/megatron/scaled_masked_softmax_hip.h [skipped, already hipified]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/megatron/generic_scaled_masked_softmax.h -> /opt/venv/lib/python3.12/site-packages/apex/csrc/megatron/generic_scaled_masked_softmax_hip.h [skipped, already hipified]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/megatron/fused_rotary_positional_embedding.h -> /opt/venv/lib/python3.12/site-packages/apex/csrc/megatron/fused_rotary_positional_embedding_hip.h [skipped, already hipified]
+[92mSuccessfully preprocessed all matching files.[0m
+Total number of unsupported CUDA function calls: 0
+
+
+Total number of replaced kernel launches: 89
+[1/1] c++ multi_tensor_lamb_stage_2.cuda.o multi_tensor_l2norm_kernel.cuda.o multi_tensor_lars.cuda.o multi_tensor_lamb_mp.cuda.o amp_C_frontend.o multi_tensor_adagrad.cuda.o multi_tensor_l2norm_kernel_mp.cuda.o multi_tensor_adam.cuda.o multi_tensor_sgd_kernel.cuda.o multi_tensor_l2norm_scale_kernel.cuda.o multi_tensor_novograd.cuda.o multi_tensor_scale_kernel.cuda.o multi_tensor_lamb_stage_1.cuda.o multi_tensor_lamb.cuda.o multi_tensor_axpby_kernel.cuda.o -shared -L/opt/venv/lib/python3.12/site-packages/torch/lib -lc10 -lc10_hip -ltorch_cpu -ltorch_hip -ltorch -ltorch_python -L/opt/rocm-7.2.4/lib -lamdhip64 -o amp_C.so
+Time to load amp_C op: 0.903486967086792 seconds
+/opt/venv/lib/python3.12/site-packages/apex/csrc/syncbn.cpp -> /opt/venv/lib/python3.12/site-packages/apex/csrc/syncbn.cpp [skipped, no changes]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/welford.cu -> /opt/venv/lib/python3.12/site-packages/apex/csrc/welford.hip [skipped, already hipified]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/compat.h -> /opt/venv/lib/python3.12/site-packages/apex/csrc/compat.h [skipped, no changes]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/type_shim.h -> /opt/venv/lib/python3.12/site-packages/apex/csrc/type_shim_hip.h [skipped, already hipified]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/static_switch.h -> /opt/venv/lib/python3.12/site-packages/apex/csrc/static_switch.h [skipped, no changes]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/multi_tensor_apply.cuh -> /opt/venv/lib/python3.12/site-packages/apex/csrc/multi_tensor_apply_hip.cuh [skipped, already hipified]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/multi_tensor_apply_base.cuh -> /opt/venv/lib/python3.12/site-packages/apex/csrc/multi_tensor_apply_base_hip.cuh [skipped, already hipified]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/megatron/scaled_upper_triang_masked_softmax.h -> /opt/venv/lib/python3.12/site-packages/apex/csrc/megatron/scaled_upper_triang_masked_softmax_hip.h [skipped, already hipified]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/megatron/scaled_masked_softmax.h -> /opt/venv/lib/python3.12/site-packages/apex/csrc/megatron/scaled_masked_softmax_hip.h [skipped, already hipified]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/megatron/generic_scaled_masked_softmax.h -> /opt/venv/lib/python3.12/site-packages/apex/csrc/megatron/generic_scaled_masked_softmax_hip.h [skipped, already hipified]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/megatron/fused_rotary_positional_embedding.h -> /opt/venv/lib/python3.12/site-packages/apex/csrc/megatron/fused_rotary_positional_embedding_hip.h [skipped, already hipified]
+[92mSuccessfully preprocessed all matching files.[0m
+Total number of unsupported CUDA function calls: 0
+
+
+Total number of replaced kernel launches: 100
+[1/1] c++ welford.cuda.o syncbn.o -shared -L/opt/venv/lib/python3.12/site-packages/torch/lib -lc10 -lc10_hip -ltorch_cpu -ltorch_hip -ltorch -ltorch_python -L/opt/rocm-7.2.4/lib -lamdhip64 -o syncbn.so
+Time to load syncbn op: 0.4998362064361572 seconds
+/opt/venv/lib/python3.12/site-packages/apex/csrc/megatron/fused_rotary_positional_embedding.cpp -> /opt/venv/lib/python3.12/site-packages/apex/csrc/megatron/fused_rotary_positional_embedding.cpp [skipped, no changes]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/megatron/fused_rotary_positional_embedding_cuda.cu -> /opt/venv/lib/python3.12/site-packages/apex/csrc/megatron/fused_rotary_positional_embedding_hip.hip [skipped, already hipified]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/compat.h -> /opt/venv/lib/python3.12/site-packages/apex/csrc/compat.h [skipped, no changes]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/type_shim.h -> /opt/venv/lib/python3.12/site-packages/apex/csrc/type_shim_hip.h [skipped, already hipified]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/static_switch.h -> /opt/venv/lib/python3.12/site-packages/apex/csrc/static_switch.h [skipped, no changes]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/multi_tensor_apply.cuh -> /opt/venv/lib/python3.12/site-packages/apex/csrc/multi_tensor_apply_hip.cuh [skipped, already hipified]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/multi_tensor_apply_base.cuh -> /opt/venv/lib/python3.12/site-packages/apex/csrc/multi_tensor_apply_base_hip.cuh [skipped, already hipified]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/megatron/scaled_upper_triang_masked_softmax.h -> /opt/venv/lib/python3.12/site-packages/apex/csrc/megatron/scaled_upper_triang_masked_softmax_hip.h [skipped, already hipified]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/megatron/scaled_masked_softmax.h -> /opt/venv/lib/python3.12/site-packages/apex/csrc/megatron/scaled_masked_softmax_hip.h [skipped, already hipified]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/megatron/generic_scaled_masked_softmax.h -> /opt/venv/lib/python3.12/site-packages/apex/csrc/megatron/generic_scaled_masked_softmax_hip.h [skipped, already hipified]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/megatron/fused_rotary_positional_embedding.h -> /opt/venv/lib/python3.12/site-packages/apex/csrc/megatron/fused_rotary_positional_embedding_hip.h [skipped, already hipified]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/megatron/scaled_upper_triang_masked_softmax.h -> /opt/venv/lib/python3.12/site-packages/apex/csrc/megatron/scaled_upper_triang_masked_softmax_hip.h [skipped, already hipified]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/megatron/scaled_masked_softmax.h -> /opt/venv/lib/python3.12/site-packages/apex/csrc/megatron/scaled_masked_softmax_hip.h [skipped, already hipified]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/megatron/generic_scaled_masked_softmax.h -> /opt/venv/lib/python3.12/site-packages/apex/csrc/megatron/generic_scaled_masked_softmax_hip.h [skipped, already hipified]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/megatron/fused_rotary_positional_embedding.h -> /opt/venv/lib/python3.12/site-packages/apex/csrc/megatron/fused_rotary_positional_embedding_hip.h [skipped, already hipified]
+[92mSuccessfully preprocessed all matching files.[0m
+Total number of unsupported CUDA function calls: 0
+
+
+Total number of replaced kernel launches: 164
+ninja: no work to do.
+Time to load fused_rotary_positional_embedding op: 0.06490278244018555 seconds
+/opt/venv/lib/python3.12/site-packages/apex/csrc/megatron/fused_weight_gradient_dense.cpp -> /opt/venv/lib/python3.12/site-packages/apex/csrc/megatron/fused_weight_gradient_dense.cpp [skipped, no changes]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/megatron/fused_weight_gradient_dense_cuda.cu -> /opt/venv/lib/python3.12/site-packages/apex/csrc/megatron/fused_weight_gradient_dense_hip.hip [skipped, already hipified]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/megatron/fused_weight_gradient_dense_16bit_prec_cuda.cu -> /opt/venv/lib/python3.12/site-packages/apex/csrc/megatron/fused_weight_gradient_dense_16bit_prec_hip.hip [skipped, already hipified]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/compat.h -> /opt/venv/lib/python3.12/site-packages/apex/csrc/compat.h [skipped, no changes]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/type_shim.h -> /opt/venv/lib/python3.12/site-packages/apex/csrc/type_shim_hip.h [skipped, already hipified]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/static_switch.h -> /opt/venv/lib/python3.12/site-packages/apex/csrc/static_switch.h [skipped, no changes]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/multi_tensor_apply.cuh -> /opt/venv/lib/python3.12/site-packages/apex/csrc/multi_tensor_apply_hip.cuh [skipped, already hipified]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/multi_tensor_apply_base.cuh -> /opt/venv/lib/python3.12/site-packages/apex/csrc/multi_tensor_apply_base_hip.cuh [skipped, already hipified]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/megatron/scaled_upper_triang_masked_softmax.h -> /opt/venv/lib/python3.12/site-packages/apex/csrc/megatron/scaled_upper_triang_masked_softmax_hip.h [skipped, already hipified]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/megatron/scaled_masked_softmax.h -> /opt/venv/lib/python3.12/site-packages/apex/csrc/megatron/scaled_masked_softmax_hip.h [skipped, already hipified]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/megatron/generic_scaled_masked_softmax.h -> /opt/venv/lib/python3.12/site-packages/apex/csrc/megatron/generic_scaled_masked_softmax_hip.h [skipped, already hipified]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/megatron/fused_rotary_positional_embedding.h -> /opt/venv/lib/python3.12/site-packages/apex/csrc/megatron/fused_rotary_positional_embedding_hip.h [skipped, already hipified]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/megatron/scaled_upper_triang_masked_softmax.h -> /opt/venv/lib/python3.12/site-packages/apex/csrc/megatron/scaled_upper_triang_masked_softmax_hip.h [skipped, already hipified]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/megatron/scaled_masked_softmax.h -> /opt/venv/lib/python3.12/site-packages/apex/csrc/megatron/scaled_masked_softmax_hip.h [skipped, already hipified]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/megatron/generic_scaled_masked_softmax.h -> /opt/venv/lib/python3.12/site-packages/apex/csrc/megatron/generic_scaled_masked_softmax_hip.h [skipped, already hipified]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/megatron/fused_rotary_positional_embedding.h -> /opt/venv/lib/python3.12/site-packages/apex/csrc/megatron/fused_rotary_positional_embedding_hip.h [skipped, already hipified]
+[92mSuccessfully preprocessed all matching files.[0m
+Total number of unsupported CUDA function calls: 0
+
+
+Total number of replaced kernel launches: 164
+[1/1] c++ fused_weight_gradient_dense_16bit_prec_hip.cuda.o fused_weight_gradient_dense_hip.cuda.o fused_weight_gradient_dense.o -shared -L/opt/venv/lib/python3.12/site-packages/torch/lib -lc10 -lc10_hip -ltorch_cpu -ltorch_hip -ltorch -ltorch_python -L/opt/rocm-7.2.4/lib -lamdhip64 -o fused_weight_gradient_mlp_cuda.so
+Time to load fused_weight_gradient_mlp_cuda op: 0.4864165782928467 seconds
+[2026-12-31 10:22:04] kill_process_tree called: parent_pid=27309, include_parent=False, pid=27309
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/opt/venv/lib/python3.12/site-packages/sglang/launch_server.py", line 74, in <module>
+    run_server(server_args)
+  File "/opt/venv/lib/python3.12/site-packages/sglang/launch_server.py", line 20, in run_server
+    server_args.resolve_once()
+  File "/opt/venv/lib/python3.12/site-packages/sglang/srt/server_args.py", line 3689, in resolve_once
+    self._run_resolution_pipeline()
+  File "/opt/venv/lib/python3.12/site-packages/sglang/srt/server_args.py", line 3840, in _run_resolution_pipeline
+    self._apply_muse_glimmer_prefill_cuda_graph_max_bs_default()
+  File "/opt/venv/lib/python3.12/site-packages/sglang/srt/server_args.py", line 4744, in _apply_muse_glimmer_prefill_cuda_graph_max_bs_default
+    arch = self.get_model_config().hf_config.architectures[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/venv/lib/python3.12/site-packages/sglang/srt/server_args.py", line 9630, in get_model_config
+    from sglang.srt.configs.model_config import ModelConfig
+  File "/opt/venv/lib/python3.12/site-packages/sglang/srt/configs/model_config.py", line 31, in <module>
+    from sglang.srt.layers.quantization import QUANTIZATION_METHODS
+  File "/opt/venv/lib/python3.12/site-packages/sglang/srt/layers/quantization/__init__.py", line 31, in <module>
+    from sglang.srt.layers.quantization.compressed_tensors.compressed_tensors import (
+  File "/opt/venv/lib/python3.12/site-packages/sglang/srt/layers/quantization/compressed_tensors/compressed_tensors.py", line 40, in <module>
+    from sglang.srt.layers.quantization.compressed_tensors.schemes import (
+  File "/opt/venv/lib/python3.12/site-packages/sglang/srt/layers/quantization/compressed_tensors/schemes/__init__.py", line 8, in <module>
+    from .compressed_tensors_w4a4_nvfp4 import CompressedTensorsW4A4Fp4
+  File "/opt/venv/lib/python3.12/site-packages/sglang/srt/layers/quantization/compressed_tensors/schemes/compressed_tensors_w4a4_nvfp4.py", line 20, in <module>
+    from sglang.srt.layers.quantization.modelopt_quant import (
+  File "/opt/venv/lib/python3.12/site-packages/sglang/srt/layers/quantization/modelopt_quant.py", line 38, in <module>
+    from sglang.srt.layers.quantization.fp8 import Fp8Config, Fp8LinearMethod, Fp8MoEMethod
+  File "/opt/venv/lib/python3.12/site-packages/sglang/srt/layers/quantization/fp8.py", line 144, in <module>
+    from aiter.ops.shuffle import shuffle_scale, shuffle_weight
+ImportError: cannot import name 'shuffle_scale' from 'aiter.ops.shuffle' (/opt/venv/lib/python3.12/site-packages/aiter/ops/shuffle.py)

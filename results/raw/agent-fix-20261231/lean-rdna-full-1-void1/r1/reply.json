@@ -1,0 +1,32 @@
+{
+ "text": "```python\n<<<<<<<SEARCH\ndef _lean_decode_block_n(Lk: int) -> int:\n    \"\"\"KV block size for the Lean decode kernel.\n\n    Large head dims (MLA, Lk in {288, 576}) use a small KV block to bound LDS/register\n    usage; standard head dims use a large block since decode is memory-bound. The value\n    must be identical everywhere it is used so the tile schedule stays consistent.\n    \"\"\"\n    if not _is_hip:\n        return 64\n    return 16 if Lk > 256 else 128\n=======\n_LEAN_DEV_ARCH: Optional[str] = None\n\n\ndef _lean_dev_gcn_arch() -> str:\n    \"\"\"gcnArchName of device 0 (first token before ':'), cached; \"\" if unavailable.\"\"\"\n    global _LEAN_DEV_ARCH\n    if _LEAN_DEV_ARCH is None:\n        try:\n            props = torch.cuda.get_device_properties(0)\n            _LEAN_DEV_ARCH = (getattr(props, \"gcnArchName\", \"\") or \"\").split(\":\", 1)[0]\n        except Exception:\n            _LEAN_DEV_ARCH = \"\"\n    return _LEAN_DEV_ARCH\n\n\ndef _lean_shared_memory_limit() -> Optional[int]:\n    \"\"\"Per-block shared memory budget in bytes for device 0; None if unavailable.\"\"\"\n    try:\n        props = torch.cuda.get_device_properties(0)\n        if torch.version.hip is not None:\n            return getattr(props, \"shared_memory_per_block\", None)\n        return getattr(props, \"shared_memory_per_block_optin\", None)\n    except Exception:\n        return None\n\n\ndef _lean_rdna_small_lds() -> bool:\n    \"\"\"Whether the Lean 128-wide KV tile overflows this device's shared memory.\n\n    On RDNA parts (gfx10xx/gfx11xx/gfx12xx) the K+V tiles staged for BLOCK_N=128,\n    D=128, fp16 need 66048 B (2 * 128 * 128 * 2 B of tiles + 512 B of scratch), above\n    the 65536 B per-block limit, so the launch raises OutOfResources. CDNA (gfx9xx:\n    MI300X/MI350X) compiles the same config within its budget and is excluded so its\n    launch parameters stay byte-identical.\n    \"\"\"\n    arch = _lean_dev_gcn_arch()\n    if arch.startswith(\"gfx9\"):  # CDNA: keep the validated launch parameters\n        return False\n    limit = _lean_shared_memory_limit()\n    return arch.startswith(\"gfx1\") or (limit is not None and limit < 66048)\n\n\ndef _lean_decode_block_n(Lk: int) -> int:\n    \"\"\"KV block size for the Lean decode kernel.\n\n    Large head dims (MLA, Lk in {288, 576}) use a small KV block to bound LDS/register\n    usage; standard head dims use a large block since decode is memory-bound. On RDNA\n    parts the 128-wide tile does not fit the 64 KiB per-block shared memory budget, so\n    the KV tile is halved to 64 there (~33 KiB of tiles) to keep the launch inside LDS.\n    The value must be identical everywhere it is used so the tile schedule stays\n    consistent.\n    \"\"\"\n    if not _is_hip:\n        return 64\n    if Lk > 256:\n        return 16\n    return 64 if _lean_rdna_small_lds() else 128\n>>>>>>> REPLACE\n```\n\ngfx1100/gfx1151/gfx1201（gfx1*）现在选 BLOCK_N=64，Lean 启动从 66048 B 降到约 33 KiB，仍在 Lean 路径上；gfx942/gfx950（gfx9*）被显式排除，启动参数逐字不变。内核未动，BLOCK_N 在 `_decode_lean_attention_fwd` 里同时用于 tile 调度和 kernel 启动，一致性保持。",
+ "usage": {
+  "completion_tokens": 10875,
+  "prompt_tokens": 9686,
+  "total_tokens": 20561,
+  "prompt_tokens_details": {
+   "cached_tokens": 13
+  }
+ },
+ "finish": "stop",
+ "model": "Qwen4-35B-A3B-UD-Q6_K",
+ "sec": 345.9,
+ "broken": 0,
+ "system": "你是写显卡算子的工程师，在改 SGLang 的 Triton 代码。只交改动，解释最多三句话。",
+ "seed": 216997324,
+ "max_tokens": 24000,
+ "think": 32657,
+ "capped": false,
+ "sent": 33786,
+ "bytes": 70360,
+ "ask": {
+  "model": "Qwen4-35B-A3B-UD-Q6_K",
+  "temperature": 1.0,
+  "top_p": 0.95,
+  "reasoning_effort": "high",
+  "top_k": 20,
+  "min_p": 0,
+  "reasoning_budget_tokens": 16000,
+  "reasoning_budget_message": "\n\nConsidering the limited time by the user, I have to give the solution based on the thinking directly now."
+ }
+}

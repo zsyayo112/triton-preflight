@@ -1,0 +1,32 @@
+{
+ "text": "`_fwd_split_kernel` / `_merge_split_kernel` 里用了没定义的 `Lq_`/`Lv_`：给两条内核补上 `Lq`/`Lv` 两个 constexpr 形参并在启动处传值（这条路径本来就只在 `Lq == Lv` 且维长等于 2 的幂时才走）。\n\n<<<<<<< SEARCH\n    BLOCK_N: tl.constexpr,\n    BLOCK_DMODEL: tl.constexpr,\n    BLOCK_DV: tl.constexpr,\n):\n    cur_kv_head = tl.program_id(0)\n=======\n    BLOCK_N: tl.constexpr,\n    BLOCK_DMODEL: tl.constexpr,\n    BLOCK_DV: tl.constexpr,\n    Lq: tl.constexpr,\n    Lv: tl.constexpr,\n):\n    cur_kv_head = tl.program_id(0)\n>>>>>>> REPLACE\n\n<<<<<<< SEARCH\n    offs_d = tl.arange(0, BLOCK_DMODEL)\n    offs_dv = tl.arange(0, BLOCK_DV)\n    mask_d = offs_d < Lq_\n    mask_dv = offs_dv < Lv_\n=======\n    offs_d = tl.arange(0, BLOCK_DMODEL)\n    offs_dv = tl.arange(0, BLOCK_DV)\n    mask_d = offs_d < Lq\n    mask_dv = offs_dv < Lv\n>>>>>>> REPLACE\n\n<<<<<<< SEARCH\n    KV_GROUP: tl.constexpr,\n    BLOCK_DV: tl.constexpr,\n):\n    cur_kv_head = tl.program_id(0)\n=======\n    KV_GROUP: tl.constexpr,\n    BLOCK_DV: tl.constexpr,\n    Lv: tl.constexpr,\n):\n    cur_kv_head = tl.program_id(0)\n>>>>>>> REPLACE\n\n<<<<<<< SEARCH\n    mask_q = q_idx < seq_len_extend\n    mask_dv = offs_dv < Lv_\n=======\n    mask_q = q_idx < seq_len_extend\n    mask_dv = offs_dv < Lv\n>>>>>>> REPLACE\n\n<<<<<<< SEARCH\n            BLOCK_DMODEL=BLOCK_DMODEL,\n            BLOCK_DV=BLOCK_DV,\n            num_warps=split_warps,\n=======\n            BLOCK_DMODEL=BLOCK_DMODEL,\n            BLOCK_DV=BLOCK_DV,\n            Lq=Lq,\n            Lv=Lv,\n            num_warps=split_warps,\n>>>>>>> REPLACE\n\n<<<<<<< SEARCH\n            KV_GROUP=kv_group_num,\n            BLOCK_DV=BLOCK_DV,\n            num_warps=4,\n=======\n            KV_GROUP=kv_group_num,\n            BLOCK_DV=BLOCK_DV,\n            Lv=Lv,\n            num_warps=4,\n>>>>>>> REPLACE\n\n下一轮请把体检的共享内存/寄存器数据带回来；若 rows=128 那格顶到 64 KB，我打算把 BLOCK_N 降到 32 或把 num_stages 保持 1。",
+ "usage": {
+  "completion_tokens": 1891,
+  "prompt_tokens": 9570,
+  "total_tokens": 11461,
+  "prompt_tokens_details": {
+   "cached_tokens": 46
+  }
+ },
+ "finish": "stop",
+ "model": "Qwen4-35B-A3B-UD-Q6_K",
+ "sec": 92.8,
+ "broken": 0,
+ "system": "你是写显卡算子的工程师，在改 SGLang 的 Triton 代码。只交改动，解释最多三句话。",
+ "seed": 10243916,
+ "max_tokens": 24000,
+ "think": 4095,
+ "capped": false,
+ "sent": 29749,
+ "bytes": 35833,
+ "ask": {
+  "model": "Qwen4-35B-A3B-UD-Q6_K",
+  "temperature": 1.0,
+  "top_p": 0.95,
+  "reasoning_effort": "high",
+  "top_k": 20,
+  "min_p": 0,
+  "reasoning_budget_tokens": 16000,
+  "reasoning_budget_message": "\n\nConsidering the limited time by the user, I have to give the solution based on the thinking directly now."
+ }
+}

@@ -1,0 +1,11 @@
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_eplb_map_record.py", "test": "TestEplbMapRecord::test_map_and_record_filters_padding"}
+{"event": "at", "step": "编译", "launch": "d677eab31c5ab95b", "kernel": "_eplb_map_record_hist_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "d677eab31c5ab95b", "kernel": "_eplb_map_record_hist_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "d677eab31c5ab95b", "kernel": "_eplb_map_record_hist_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_eplb_map_record.py", "test": "TestEplbMapRecord::test_map_and_record_filters_padding", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["d677eab31c5ab95b"], "tried": [], "sec": 0.8}
+{"event": "begin", "file": "test/registered/kernels/ops/moe/test_eplb_map_record.py", "test": "TestEplbMapRecord::test_record_physical_counts_skips_invalid_ids"}
+{"event": "at", "step": "编译", "launch": "e1cbb867f368ee28", "kernel": "_eplb_map_record_hist_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "e1cbb867f368ee28", "kernel": "_eplb_map_record_hist_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "e1cbb867f368ee28", "kernel": "_eplb_map_record_hist_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/moe/test_eplb_map_record.py", "test": "TestEplbMapRecord::test_record_physical_counts_skips_invalid_ids", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["e1cbb867f368ee28"], "tried": [], "sec": 0.1}
+{"event": "file", "file": "test/registered/kernels/ops/moe/test_eplb_map_record.py", "sec": 7.5, "rss_mb": 1178}

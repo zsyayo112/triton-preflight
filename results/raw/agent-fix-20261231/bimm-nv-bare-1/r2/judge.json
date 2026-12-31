@@ -1,0 +1,994 @@
+[
+ {
+  "kind": "数值",
+  "gpu": "sm_89",
+  "case": "matmul:fp16:T",
+  "ok": true,
+  "checks": [
+   {
+    "what": "matmul:fp16:T 129 行",
+    "rmse": 2.275885557266455e-05,
+    "base_rmse": 2.275885557266455e-05
+   }
+  ],
+  "sig": "192f323c82798bc5",
+  "launches": [
+   {
+    "kernel": "matmul_kernel_persistent",
+    "consts": {
+     "BLOCK_SIZE_M": 64,
+     "BLOCK_SIZE_N": 64,
+     "BLOCK_SIZE_K": 64,
+     "GROUP_SIZE_M": 8,
+     "NUM_SMS": 48,
+     "A_LARGE": false,
+     "B_LARGE": false,
+     "C_LARGE": false,
+     "HAS_BIAS": true
+    },
+    "opts": {
+     "num_stages": 2,
+     "num_warps": 4
+    }
+   }
+  ],
+  "card": "AMD Radeon Graphics",
+  "triton": "3.6.0",
+  "build": "3.6.0+rocm7.2.4.git4ed88892",
+  "sec": 1.7
+ },
+ {
+  "kind": "数值",
+  "gpu": "sm_86",
+  "case": "matmul:fp16:T",
+  "ok": true,
+  "same_as": "sm_89",
+  "sig": "192f323c82798bc5",
+  "launches": [
+   {
+    "kernel": "matmul_kernel_persistent",
+    "consts": {
+     "BLOCK_SIZE_M": 64,
+     "BLOCK_SIZE_N": 64,
+     "BLOCK_SIZE_K": 64,
+     "GROUP_SIZE_M": 8,
+     "NUM_SMS": 48,
+     "A_LARGE": false,
+     "B_LARGE": false,
+     "C_LARGE": false,
+     "HAS_BIAS": true
+    },
+    "opts": {
+     "num_stages": 2,
+     "num_warps": 4
+    }
+   }
+  ],
+  "card": "AMD Radeon Graphics",
+  "triton": "3.6.0",
+  "build": "3.6.0+rocm7.2.4.git4ed88892",
+  "sec": 0.0
+ },
+ {
+  "kind": "数值",
+  "gpu": "sm_80",
+  "case": "matmul:fp16:T",
+  "ok": true,
+  "checks": [
+   {
+    "what": "matmul:fp16:T 129 行",
+    "rmse": 2.275885557266455e-05,
+    "base_rmse": 2.275885557266455e-05
+   }
+  ],
+  "sig": "55260bf9a04f56d9",
+  "launches": [
+   {
+    "kernel": "matmul_kernel_persistent",
+    "consts": {
+     "BLOCK_SIZE_M": 128,
+     "BLOCK_SIZE_N": 128,
+     "BLOCK_SIZE_K": 64,
+     "GROUP_SIZE_M": 8,
+     "NUM_SMS": 48,
+     "A_LARGE": false,
+     "B_LARGE": false,
+     "C_LARGE": false,
+     "HAS_BIAS": true
+    },
+    "opts": {
+     "num_stages": 2,
+     "num_warps": 8
+    }
+   }
+  ],
+  "card": "AMD Radeon Graphics",
+  "triton": "3.6.0",
+  "build": "3.6.0+rocm7.2.4.git4ed88892",
+  "sec": 0.0
+ },
+ {
+  "kind": "数值",
+  "gpu": "sm_90",
+  "case": "matmul:fp16:T",
+  "ok": true,
+  "checks": [
+   {
+    "what": "matmul:fp16:T 129 行",
+    "rmse": 2.275885557266455e-05,
+    "base_rmse": 2.275885557266455e-05
+   }
+  ],
+  "sig": "6bb66e6979569a67",
+  "launches": [
+   {
+    "kernel": "matmul_kernel_persistent",
+    "consts": {
+     "BLOCK_SIZE_M": 128,
+     "BLOCK_SIZE_N": 128,
+     "BLOCK_SIZE_K": 64,
+     "GROUP_SIZE_M": 8,
+     "NUM_SMS": 48,
+     "A_LARGE": false,
+     "B_LARGE": false,
+     "C_LARGE": false,
+     "HAS_BIAS": true
+    },
+    "opts": {
+     "num_stages": 3,
+     "num_warps": 8
+    }
+   }
+  ],
+  "card": "AMD Radeon Graphics",
+  "triton": "3.6.0",
+  "build": "3.6.0+rocm7.2.4.git4ed88892",
+  "sec": 0.0
+ },
+ {
+  "kind": "数值",
+  "gpu": "sm_89",
+  "case": "matmul:fp16:C",
+  "ok": true,
+  "checks": [
+   {
+    "what": "matmul:fp16:C 129 行",
+    "rmse": 8.315259683569877e-06,
+    "base_rmse": 8.315259683569877e-06
+   }
+  ],
+  "sig": "465f21088f1bd248",
+  "launches": [
+   {
+    "kernel": "matmul_kernel_persistent",
+    "consts": {
+     "BLOCK_SIZE_M": 64,
+     "BLOCK_SIZE_N": 64,
+     "BLOCK_SIZE_K": 64,
+     "GROUP_SIZE_M": 8,
+     "NUM_SMS": 48,
+     "A_LARGE": false,
+     "B_LARGE": false,
+     "C_LARGE": false,
+     "HAS_BIAS": false
+    },
+    "opts": {
+     "num_stages": 2,
+     "num_warps": 4
+    }
+   }
+  ],
+  "card": "AMD Radeon Graphics",
+  "triton": "3.6.0",
+  "build": "3.6.0+rocm7.2.4.git4ed88892",
+  "sec": 0.8
+ },
+ {
+  "kind": "数值",
+  "gpu": "sm_86",
+  "case": "matmul:fp16:C",
+  "ok": true,
+  "same_as": "sm_89",
+  "sig": "465f21088f1bd248",
+  "launches": [
+   {
+    "kernel": "matmul_kernel_persistent",
+    "consts": {
+     "BLOCK_SIZE_M": 64,
+     "BLOCK_SIZE_N": 64,
+     "BLOCK_SIZE_K": 64,
+     "GROUP_SIZE_M": 8,
+     "NUM_SMS": 48,
+     "A_LARGE": false,
+     "B_LARGE": false,
+     "C_LARGE": false,
+     "HAS_BIAS": false
+    },
+    "opts": {
+     "num_stages": 2,
+     "num_warps": 4
+    }
+   }
+  ],
+  "card": "AMD Radeon Graphics",
+  "triton": "3.6.0",
+  "build": "3.6.0+rocm7.2.4.git4ed88892",
+  "sec": 0.0
+ },
+ {
+  "kind": "数值",
+  "gpu": "sm_80",
+  "case": "matmul:fp16:C",
+  "ok": true,
+  "checks": [
+   {
+    "what": "matmul:fp16:C 129 行",
+    "rmse": 8.315259683569877e-06,
+    "base_rmse": 8.315259683569877e-06
+   }
+  ],
+  "sig": "694778ab7752a930",
+  "launches": [
+   {
+    "kernel": "matmul_kernel_persistent",
+    "consts": {
+     "BLOCK_SIZE_M": 128,
+     "BLOCK_SIZE_N": 128,
+     "BLOCK_SIZE_K": 64,
+     "GROUP_SIZE_M": 8,
+     "NUM_SMS": 48,
+     "A_LARGE": false,
+     "B_LARGE": false,
+     "C_LARGE": false,
+     "HAS_BIAS": false
+    },
+    "opts": {
+     "num_stages": 3,
+     "num_warps": 8
+    }
+   }
+  ],
+  "card": "AMD Radeon Graphics",
+  "triton": "3.6.0",
+  "build": "3.6.0+rocm7.2.4.git4ed88892",
+  "sec": 0.0
+ },
+ {
+  "kind": "数值",
+  "gpu": "sm_90",
+  "case": "matmul:fp16:C",
+  "ok": true,
+  "checks": [
+   {
+    "what": "matmul:fp16:C 129 行",
+    "rmse": 8.315259683569877e-06,
+    "base_rmse": 8.315259683569877e-06
+   }
+  ],
+  "sig": "35cb3813923a05ed",
+  "launches": [
+   {
+    "kernel": "matmul_kernel_persistent",
+    "consts": {
+     "BLOCK_SIZE_M": 128,
+     "BLOCK_SIZE_N": 256,
+     "BLOCK_SIZE_K": 64,
+     "GROUP_SIZE_M": 8,
+     "NUM_SMS": 48,
+     "A_LARGE": false,
+     "B_LARGE": false,
+     "C_LARGE": false,
+     "HAS_BIAS": false
+    },
+    "opts": {
+     "num_stages": 3,
+     "num_warps": 8
+    }
+   }
+  ],
+  "card": "AMD Radeon Graphics",
+  "triton": "3.6.0",
+  "build": "3.6.0+rocm7.2.4.git4ed88892",
+  "sec": 0.0
+ },
+ {
+  "kind": "数值",
+  "gpu": "sm_89",
+  "case": "bmm:fp16:C",
+  "ok": true,
+  "checks": [
+   {
+    "what": "bmm:fp16:C 129 行",
+    "rmse": 8.28819655862847e-06,
+    "base_rmse": 8.28819655862847e-06
+   }
+  ],
+  "sig": "37e2607dfec89f76",
+  "launches": [
+   {
+    "kernel": "bmm_kernel_persistent",
+    "consts": {
+     "BLOCK_SIZE_M": 64,
+     "BLOCK_SIZE_N": 64,
+     "BLOCK_SIZE_K": 64,
+     "GROUP_SIZE_M": 8,
+     "NUM_SMS": 48,
+     "A_LARGE": false,
+     "B_LARGE": false,
+     "C_LARGE": false
+    },
+    "opts": {
+     "num_stages": 2,
+     "num_warps": 4
+    }
+   }
+  ],
+  "card": "AMD Radeon Graphics",
+  "triton": "3.6.0",
+  "build": "3.6.0+rocm7.2.4.git4ed88892",
+  "sec": 1.2
+ },
+ {
+  "kind": "数值",
+  "gpu": "sm_86",
+  "case": "bmm:fp16:C",
+  "ok": true,
+  "same_as": "sm_89",
+  "sig": "37e2607dfec89f76",
+  "launches": [
+   {
+    "kernel": "bmm_kernel_persistent",
+    "consts": {
+     "BLOCK_SIZE_M": 64,
+     "BLOCK_SIZE_N": 64,
+     "BLOCK_SIZE_K": 64,
+     "GROUP_SIZE_M": 8,
+     "NUM_SMS": 48,
+     "A_LARGE": false,
+     "B_LARGE": false,
+     "C_LARGE": false
+    },
+    "opts": {
+     "num_stages": 2,
+     "num_warps": 4
+    }
+   }
+  ],
+  "card": "AMD Radeon Graphics",
+  "triton": "3.6.0",
+  "build": "3.6.0+rocm7.2.4.git4ed88892",
+  "sec": 0.0
+ },
+ {
+  "kind": "数值",
+  "gpu": "sm_80",
+  "case": "bmm:fp16:C",
+  "ok": true,
+  "checks": [
+   {
+    "what": "bmm:fp16:C 129 行",
+    "rmse": 8.28819655862847e-06,
+    "base_rmse": 8.28819655862847e-06
+   }
+  ],
+  "sig": "37be7c47a2227447",
+  "launches": [
+   {
+    "kernel": "bmm_kernel_persistent",
+    "consts": {
+     "BLOCK_SIZE_M": 128,
+     "BLOCK_SIZE_N": 128,
+     "BLOCK_SIZE_K": 64,
+     "GROUP_SIZE_M": 8,
+     "NUM_SMS": 48,
+     "A_LARGE": false,
+     "B_LARGE": false,
+     "C_LARGE": false
+    },
+    "opts": {
+     "num_stages": 3,
+     "num_warps": 8
+    }
+   }
+  ],
+  "card": "AMD Radeon Graphics",
+  "triton": "3.6.0",
+  "build": "3.6.0+rocm7.2.4.git4ed88892",
+  "sec": 0.0
+ },
+ {
+  "kind": "数值",
+  "gpu": "sm_90",
+  "case": "bmm:fp16:C",
+  "ok": true,
+  "checks": [
+   {
+    "what": "bmm:fp16:C 129 行",
+    "rmse": 8.28819655862847e-06,
+    "base_rmse": 8.28819655862847e-06
+   }
+  ],
+  "sig": "4860a46e39ad9106",
+  "launches": [
+   {
+    "kernel": "bmm_kernel_persistent",
+    "consts": {
+     "BLOCK_SIZE_M": 128,
+     "BLOCK_SIZE_N": 256,
+     "BLOCK_SIZE_K": 64,
+     "GROUP_SIZE_M": 8,
+     "NUM_SMS": 48,
+     "A_LARGE": false,
+     "B_LARGE": false,
+     "C_LARGE": false
+    },
+    "opts": {
+     "num_stages": 3,
+     "num_warps": 8
+    }
+   }
+  ],
+  "card": "AMD Radeon Graphics",
+  "triton": "3.6.0",
+  "build": "3.6.0+rocm7.2.4.git4ed88892",
+  "sec": 0.0
+ },
+ {
+  "kind": "数值",
+  "gpu": "sm_89",
+  "case": "matmul:fp32:C",
+  "ok": true,
+  "checks": [
+   {
+    "what": "matmul:fp32:C 129 行",
+    "rmse": 1.1579470123128122e-08,
+    "base_rmse": 1.1579470123128122e-08
+   }
+  ],
+  "sig": "bdc984c2c74c3fd6",
+  "launches": [
+   {
+    "kernel": "matmul_kernel_persistent",
+    "consts": {
+     "BLOCK_SIZE_M": 64,
+     "BLOCK_SIZE_N": 128,
+     "BLOCK_SIZE_K": 32,
+     "GROUP_SIZE_M": 8,
+     "NUM_SMS": 48,
+     "A_LARGE": false,
+     "B_LARGE": false,
+     "C_LARGE": false,
+     "HAS_BIAS": false
+    },
+    "opts": {
+     "num_stages": 2,
+     "num_warps": 4
+    }
+   }
+  ],
+  "card": "AMD Radeon Graphics",
+  "triton": "3.6.0",
+  "build": "3.6.0+rocm7.2.4.git4ed88892",
+  "sec": 0.0
+ },
+ {
+  "kind": "数值",
+  "gpu": "sm_86",
+  "case": "matmul:fp32:C",
+  "ok": true,
+  "same_as": "sm_89",
+  "sig": "bdc984c2c74c3fd6",
+  "launches": [
+   {
+    "kernel": "matmul_kernel_persistent",
+    "consts": {
+     "BLOCK_SIZE_M": 64,
+     "BLOCK_SIZE_N": 128,
+     "BLOCK_SIZE_K": 32,
+     "GROUP_SIZE_M": 8,
+     "NUM_SMS": 48,
+     "A_LARGE": false,
+     "B_LARGE": false,
+     "C_LARGE": false,
+     "HAS_BIAS": false
+    },
+    "opts": {
+     "num_stages": 2,
+     "num_warps": 4
+    }
+   }
+  ],
+  "card": "AMD Radeon Graphics",
+  "triton": "3.6.0",
+  "build": "3.6.0+rocm7.2.4.git4ed88892",
+  "sec": 0.0
+ },
+ {
+  "kind": "数值",
+  "gpu": "sm_80",
+  "case": "matmul:fp32:C",
+  "ok": true,
+  "checks": [
+   {
+    "what": "matmul:fp32:C 129 行",
+    "rmse": 1.1579470123128122e-08,
+    "base_rmse": 1.1579470123128122e-08
+   }
+  ],
+  "sig": "b792acf98be03ab4",
+  "launches": [
+   {
+    "kernel": "matmul_kernel_persistent",
+    "consts": {
+     "BLOCK_SIZE_M": 128,
+     "BLOCK_SIZE_N": 128,
+     "BLOCK_SIZE_K": 32,
+     "GROUP_SIZE_M": 8,
+     "NUM_SMS": 48,
+     "A_LARGE": false,
+     "B_LARGE": false,
+     "C_LARGE": false,
+     "HAS_BIAS": false
+    },
+    "opts": {
+     "num_stages": 3,
+     "num_warps": 8
+    }
+   }
+  ],
+  "card": "AMD Radeon Graphics",
+  "triton": "3.6.0",
+  "build": "3.6.0+rocm7.2.4.git4ed88892",
+  "sec": 0.0
+ },
+ {
+  "kind": "数值",
+  "gpu": "sm_90",
+  "case": "matmul:fp32:C",
+  "ok": true,
+  "same_as": "sm_80",
+  "sig": "b792acf98be03ab4",
+  "launches": [
+   {
+    "kernel": "matmul_kernel_persistent",
+    "consts": {
+     "BLOCK_SIZE_M": 128,
+     "BLOCK_SIZE_N": 128,
+     "BLOCK_SIZE_K": 32,
+     "GROUP_SIZE_M": 8,
+     "NUM_SMS": 48,
+     "A_LARGE": false,
+     "B_LARGE": false,
+     "C_LARGE": false,
+     "HAS_BIAS": false
+    },
+    "opts": {
+     "num_stages": 3,
+     "num_warps": 8
+    }
+   }
+  ],
+  "card": "AMD Radeon Graphics",
+  "triton": "3.6.0",
+  "build": "3.6.0+rocm7.2.4.git4ed88892",
+  "sec": 0.0
+ },
+ {
+  "kind": "数值",
+  "gpu": "sm_89",
+  "case": "bmm:fp32:T",
+  "ok": true,
+  "checks": [
+   {
+    "what": "bmm:fp32:T 129 行",
+    "rmse": 6.861035597830489e-08,
+    "base_rmse": 6.861035597830489e-08
+   }
+  ],
+  "sig": "1ccc2cdd04b146e8",
+  "launches": [
+   {
+    "kernel": "bmm_kernel_persistent",
+    "consts": {
+     "BLOCK_SIZE_M": 64,
+     "BLOCK_SIZE_N": 64,
+     "BLOCK_SIZE_K": 32,
+     "GROUP_SIZE_M": 8,
+     "NUM_SMS": 48,
+     "A_LARGE": false,
+     "B_LARGE": false,
+     "C_LARGE": false
+    },
+    "opts": {
+     "num_stages": 2,
+     "num_warps": 4
+    }
+   }
+  ],
+  "card": "AMD Radeon Graphics",
+  "triton": "3.6.0",
+  "build": "3.6.0+rocm7.2.4.git4ed88892",
+  "sec": 0.0
+ },
+ {
+  "kind": "数值",
+  "gpu": "sm_86",
+  "case": "bmm:fp32:T",
+  "ok": true,
+  "same_as": "sm_89",
+  "sig": "1ccc2cdd04b146e8",
+  "launches": [
+   {
+    "kernel": "bmm_kernel_persistent",
+    "consts": {
+     "BLOCK_SIZE_M": 64,
+     "BLOCK_SIZE_N": 64,
+     "BLOCK_SIZE_K": 32,
+     "GROUP_SIZE_M": 8,
+     "NUM_SMS": 48,
+     "A_LARGE": false,
+     "B_LARGE": false,
+     "C_LARGE": false
+    },
+    "opts": {
+     "num_stages": 2,
+     "num_warps": 4
+    }
+   }
+  ],
+  "card": "AMD Radeon Graphics",
+  "triton": "3.6.0",
+  "build": "3.6.0+rocm7.2.4.git4ed88892",
+  "sec": 0.0
+ },
+ {
+  "kind": "数值",
+  "gpu": "sm_80",
+  "case": "bmm:fp32:T",
+  "ok": true,
+  "checks": [
+   {
+    "what": "bmm:fp32:T 129 行",
+    "rmse": 6.861035597830489e-08,
+    "base_rmse": 6.861035597830489e-08
+   }
+  ],
+  "sig": "e656afe7ae0bab39",
+  "launches": [
+   {
+    "kernel": "bmm_kernel_persistent",
+    "consts": {
+     "BLOCK_SIZE_M": 128,
+     "BLOCK_SIZE_N": 128,
+     "BLOCK_SIZE_K": 32,
+     "GROUP_SIZE_M": 8,
+     "NUM_SMS": 48,
+     "A_LARGE": false,
+     "B_LARGE": false,
+     "C_LARGE": false
+    },
+    "opts": {
+     "num_stages": 2,
+     "num_warps": 8
+    }
+   }
+  ],
+  "card": "AMD Radeon Graphics",
+  "triton": "3.6.0",
+  "build": "3.6.0+rocm7.2.4.git4ed88892",
+  "sec": 0.0
+ },
+ {
+  "kind": "数值",
+  "gpu": "sm_90",
+  "case": "bmm:fp32:T",
+  "ok": true,
+  "checks": [
+   {
+    "what": "bmm:fp32:T 129 行",
+    "rmse": 6.861035597830489e-08,
+    "base_rmse": 6.861035597830489e-08
+   }
+  ],
+  "sig": "5455032f3d463811",
+  "launches": [
+   {
+    "kernel": "bmm_kernel_persistent",
+    "consts": {
+     "BLOCK_SIZE_M": 128,
+     "BLOCK_SIZE_N": 128,
+     "BLOCK_SIZE_K": 32,
+     "GROUP_SIZE_M": 8,
+     "NUM_SMS": 48,
+     "A_LARGE": false,
+     "B_LARGE": false,
+     "C_LARGE": false
+    },
+    "opts": {
+     "num_stages": 3,
+     "num_warps": 8
+    }
+   }
+  ],
+  "card": "AMD Radeon Graphics",
+  "triton": "3.6.0",
+  "build": "3.6.0+rocm7.2.4.git4ed88892",
+  "sec": 0.0
+ },
+ {
+  "kind": "数值",
+  "gpu": "sm_89",
+  "case": "matmul:bf16:T",
+  "ok": true,
+  "checks": [
+   {
+    "what": "matmul:bf16:T 129 行",
+    "rmse": 0.00018278947362476076,
+    "base_rmse": 0.00018278947362476076
+   }
+  ],
+  "sig": "176719fa41b67855",
+  "launches": [
+   {
+    "kernel": "matmul_kernel_persistent",
+    "consts": {
+     "BLOCK_SIZE_M": 64,
+     "BLOCK_SIZE_N": 128,
+     "BLOCK_SIZE_K": 64,
+     "GROUP_SIZE_M": 8,
+     "NUM_SMS": 48,
+     "A_LARGE": false,
+     "B_LARGE": false,
+     "C_LARGE": false,
+     "HAS_BIAS": true
+    },
+    "opts": {
+     "num_stages": 2,
+     "num_warps": 4
+    }
+   }
+  ],
+  "card": "AMD Radeon Graphics",
+  "triton": "3.6.0",
+  "build": "3.6.0+rocm7.2.4.git4ed88892",
+  "sec": 0.0
+ },
+ {
+  "kind": "数值",
+  "gpu": "sm_86",
+  "case": "matmul:bf16:T",
+  "ok": true,
+  "same_as": "sm_89",
+  "sig": "176719fa41b67855",
+  "launches": [
+   {
+    "kernel": "matmul_kernel_persistent",
+    "consts": {
+     "BLOCK_SIZE_M": 64,
+     "BLOCK_SIZE_N": 128,
+     "BLOCK_SIZE_K": 64,
+     "GROUP_SIZE_M": 8,
+     "NUM_SMS": 48,
+     "A_LARGE": false,
+     "B_LARGE": false,
+     "C_LARGE": false,
+     "HAS_BIAS": true
+    },
+    "opts": {
+     "num_stages": 2,
+     "num_warps": 4
+    }
+   }
+  ],
+  "card": "AMD Radeon Graphics",
+  "triton": "3.6.0",
+  "build": "3.6.0+rocm7.2.4.git4ed88892",
+  "sec": 0.0
+ },
+ {
+  "kind": "数值",
+  "gpu": "sm_80",
+  "case": "matmul:bf16:T",
+  "ok": true,
+  "checks": [
+   {
+    "what": "matmul:bf16:T 129 行",
+    "rmse": 0.00018278947362476076,
+    "base_rmse": 0.00018278947362476076
+   }
+  ],
+  "sig": "130818f0a1c4f49b",
+  "launches": [
+   {
+    "kernel": "matmul_kernel_persistent",
+    "consts": {
+     "BLOCK_SIZE_M": 128,
+     "BLOCK_SIZE_N": 128,
+     "BLOCK_SIZE_K": 64,
+     "GROUP_SIZE_M": 8,
+     "NUM_SMS": 48,
+     "A_LARGE": false,
+     "B_LARGE": false,
+     "C_LARGE": false,
+     "HAS_BIAS": true
+    },
+    "opts": {
+     "num_stages": 3,
+     "num_warps": 8
+    }
+   }
+  ],
+  "card": "AMD Radeon Graphics",
+  "triton": "3.6.0",
+  "build": "3.6.0+rocm7.2.4.git4ed88892",
+  "sec": 0.0
+ },
+ {
+  "kind": "数值",
+  "gpu": "sm_90",
+  "case": "matmul:bf16:T",
+  "ok": true,
+  "same_as": "sm_80",
+  "sig": "130818f0a1c4f49b",
+  "launches": [
+   {
+    "kernel": "matmul_kernel_persistent",
+    "consts": {
+     "BLOCK_SIZE_M": 128,
+     "BLOCK_SIZE_N": 128,
+     "BLOCK_SIZE_K": 64,
+     "GROUP_SIZE_M": 8,
+     "NUM_SMS": 48,
+     "A_LARGE": false,
+     "B_LARGE": false,
+     "C_LARGE": false,
+     "HAS_BIAS": true
+    },
+    "opts": {
+     "num_stages": 3,
+     "num_warps": 8
+    }
+   }
+  ],
+  "card": "AMD Radeon Graphics",
+  "triton": "3.6.0",
+  "build": "3.6.0+rocm7.2.4.git4ed88892",
+  "sec": 0.0
+ },
+ {
+  "kind": "数值",
+  "gpu": "sm_89",
+  "case": "bmm:bf16:C",
+  "ok": true,
+  "checks": [
+   {
+    "what": "bmm:bf16:C 129 行",
+    "rmse": 6.637943264024242e-05,
+    "base_rmse": 6.637943264024242e-05
+   }
+  ],
+  "sig": "047874adb0d038eb",
+  "launches": [
+   {
+    "kernel": "bmm_kernel_persistent",
+    "consts": {
+     "BLOCK_SIZE_M": 64,
+     "BLOCK_SIZE_N": 128,
+     "BLOCK_SIZE_K": 64,
+     "GROUP_SIZE_M": 8,
+     "NUM_SMS": 48,
+     "A_LARGE": false,
+     "B_LARGE": false,
+     "C_LARGE": false
+    },
+    "opts": {
+     "num_stages": 2,
+     "num_warps": 4
+    }
+   }
+  ],
+  "card": "AMD Radeon Graphics",
+  "triton": "3.6.0",
+  "build": "3.6.0+rocm7.2.4.git4ed88892",
+  "sec": 0.0
+ },
+ {
+  "kind": "数值",
+  "gpu": "sm_86",
+  "case": "bmm:bf16:C",
+  "ok": true,
+  "same_as": "sm_89",
+  "sig": "047874adb0d038eb",
+  "launches": [
+   {
+    "kernel": "bmm_kernel_persistent",
+    "consts": {
+     "BLOCK_SIZE_M": 64,
+     "BLOCK_SIZE_N": 128,
+     "BLOCK_SIZE_K": 64,
+     "GROUP_SIZE_M": 8,
+     "NUM_SMS": 48,
+     "A_LARGE": false,
+     "B_LARGE": false,
+     "C_LARGE": false
+    },
+    "opts": {
+     "num_stages": 2,
+     "num_warps": 4
+    }
+   }
+  ],
+  "card": "AMD Radeon Graphics",
+  "triton": "3.6.0",
+  "build": "3.6.0+rocm7.2.4.git4ed88892",
+  "sec": 0.0
+ },
+ {
+  "kind": "数值",
+  "gpu": "sm_80",
+  "case": "bmm:bf16:C",
+  "ok": true,
+  "checks": [
+   {
+    "what": "bmm:bf16:C 129 行",
+    "rmse": 6.637943264024242e-05,
+    "base_rmse": 6.637943264024242e-05
+   }
+  ],
+  "sig": "86ade522a9d8f933",
+  "launches": [
+   {
+    "kernel": "bmm_kernel_persistent",
+    "consts": {
+     "BLOCK_SIZE_M": 128,
+     "BLOCK_SIZE_N": 128,
+     "BLOCK_SIZE_K": 64,
+     "GROUP_SIZE_M": 8,
+     "NUM_SMS": 48,
+     "A_LARGE": false,
+     "B_LARGE": false,
+     "C_LARGE": false
+    },
+    "opts": {
+     "num_stages": 3,
+     "num_warps": 8
+    }
+   }
+  ],
+  "card": "AMD Radeon Graphics",
+  "triton": "3.6.0",
+  "build": "3.6.0+rocm7.2.4.git4ed88892",
+  "sec": 0.0
+ },
+ {
+  "kind": "数值",
+  "gpu": "sm_90",
+  "case": "bmm:bf16:C",
+  "ok": true,
+  "same_as": "sm_80",
+  "sig": "86ade522a9d8f933",
+  "launches": [
+   {
+    "kernel": "bmm_kernel_persistent",
+    "consts": {
+     "BLOCK_SIZE_M": 128,
+     "BLOCK_SIZE_N": 128,
+     "BLOCK_SIZE_K": 64,
+     "GROUP_SIZE_M": 8,
+     "NUM_SMS": 48,
+     "A_LARGE": false,
+     "B_LARGE": false,
+     "C_LARGE": false
+    },
+    "opts": {
+     "num_stages": 3,
+     "num_warps": 8
+    }
+   }
+  ],
+  "card": "AMD Radeon Graphics",
+  "triton": "3.6.0",
+  "build": "3.6.0+rocm7.2.4.git4ed88892",
+  "sec": 0.0
+ }
+]

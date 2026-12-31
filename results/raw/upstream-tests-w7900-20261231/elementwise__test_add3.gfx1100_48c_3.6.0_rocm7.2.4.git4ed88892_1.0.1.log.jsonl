@@ -1,0 +1,3 @@
+{"event": "begin", "file": "test/registered/kernels/ops/elementwise/test_add3.py", "test": "TestAdd3::test_add3_bit_exact"}
+{"event": "test", "file": "test/registered/kernels/ops/elementwise/test_add3.py", "test": "TestAdd3::test_add3_bit_exact", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 4.4}
+{"event": "file", "file": "test/registered/kernels/ops/elementwise/test_add3.py", "sec": 10.5, "rss_mb": 1172}

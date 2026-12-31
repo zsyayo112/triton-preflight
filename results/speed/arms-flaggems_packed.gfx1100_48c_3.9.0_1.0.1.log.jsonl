@@ -1,0 +1,5 @@
+{"event": "begin", "file": "kernels/launch_all.py", "test": ""}
+{"event": "test", "file": "kernels/launch_all.py", "test": "", "outcome": "跑完", "why": null, "calls": 30, "new": 9, "launches": ["93869a722aabdd6d", "d17f8bcf46317b76", "ddabe3ecef0dddd8", "ef191b13112b5d90", "ffce7ae973d30de0", "f6cb556c31b692f9", "b4490d52e16571b8", "0025f765426ba65e", "8a78f1d5f37d350c"], "sec": 55.5}
+{"event": "begin", "file": "kernels/launch_all.py", "test": ""}
+{"event": "test", "file": "kernels/launch_all.py", "test": "", "outcome": "跑完", "why": null, "calls": 30, "new": 1, "launches": ["93869a722aabdd6d", "d17f8bcf46317b76", "ddabe3ecef0dddd8", "ef191b13112b5d90", "ffce7ae973d30de0", "f6cb556c31b692f9", "b4490d52e16571b8", "0025f765426ba65e", "8a78f1d5f37d350c"], "sec": 0.2}
+{"event": "file", "file": "kernels/launch_all.py", "sec": 38.1, "rss_mb": 633}

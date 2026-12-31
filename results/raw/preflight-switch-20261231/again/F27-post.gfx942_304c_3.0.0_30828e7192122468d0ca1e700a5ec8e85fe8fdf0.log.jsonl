@@ -1,0 +1,5 @@
+{"event": "begin", "file": "F27.py", "test": "test_block_fp8[1]"}
+{"event": "test", "file": "F27.py", "test": "test_block_fp8[1]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["80da71bac1ecb380", "118f9df0f3d72bde"], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "F27.py", "test": "test_block_fp8[512]"}
+{"event": "test", "file": "F27.py", "test": "test_block_fp8[512]", "outcome": "跑完", "why": null, "calls": 2, "new": 1, "launches": ["80da71bac1ecb380", "f9ba02d5782a4446"], "tried": [], "sec": 4.6}
+{"event": "file", "file": "F27.py", "sec": 9.3, "rss_mb": 716}

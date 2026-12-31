@@ -1,0 +1,328 @@
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_minimax_sparse_gqa.py", "test": "test_sparse_gqa_vs_reference[bs1_gqa8:1_hd128_blk64_topk16_nosink_aligned_paged]"}
+{"event": "at", "step": "编译", "launch": "dd8a2b26a7dd311c", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "装进驱动", "launch": "dd8a2b26a7dd311c", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "跑完返回", "launch": "dd8a2b26a7dd311c", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "编译", "launch": "b5f1c71ba9f64450", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "装进驱动", "launch": "b5f1c71ba9f64450", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "跑完返回", "launch": "b5f1c71ba9f64450", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "编译", "launch": "48f9a260df0d1622", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "装进驱动", "launch": "48f9a260df0d1622", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "跑完返回", "launch": "48f9a260df0d1622", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "编译", "launch": "54b8587b7edb7cb8", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "装进驱动", "launch": "54b8587b7edb7cb8", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "编译", "launch": "6bb0d856719a8ebf", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "装进驱动", "launch": "6bb0d856719a8ebf", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "跑完返回", "launch": "6bb0d856719a8ebf", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "编译", "launch": "dbfba5937e76bba7", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "装进驱动", "launch": "dbfba5937e76bba7", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "跑完返回", "launch": "dbfba5937e76bba7", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "编译", "launch": "7bc77919b2d24c55", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "装进驱动", "launch": "7bc77919b2d24c55", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "跑完返回", "launch": "7bc77919b2d24c55", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "编译", "launch": "a396f22e73cab89b", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "装进驱动", "launch": "a396f22e73cab89b", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "编译", "launch": "f539771d85efe32a", "kernel": "_merge_topk_attn_out_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "f539771d85efe32a", "kernel": "_merge_topk_attn_out_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "f539771d85efe32a", "kernel": "_merge_topk_attn_out_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_minimax_sparse_gqa.py", "test": "test_sparse_gqa_vs_reference[bs1_gqa8:1_hd128_blk64_topk16_nosink_aligned_paged]", "outcome": "跑完", "why": null, "calls": 10, "new": 9, "launches": ["dd8a2b26a7dd311c", "b5f1c71ba9f64450", "48f9a260df0d1622", "54b8587b7edb7cb8", "6bb0d856719a8ebf", "dbfba5937e76bba7", "7bc77919b2d24c55", "a396f22e73cab89b", "f539771d85efe32a"], "tried": ["b5f1c71ba9f64450", "48f9a260df0d1622", "54b8587b7edb7cb8", "6bb0d856719a8ebf", "dbfba5937e76bba7", "7bc77919b2d24c55", "a396f22e73cab89b"], "sec": 11.1}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_minimax_sparse_gqa.py", "test": "test_sparse_gqa_vs_reference[bs2_gqa8:1_hd128_blk64_topk16_nosink_aligned_paged]"}
+{"event": "at", "step": "编译", "launch": "6daf70f56ceb97f8", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "装进驱动", "launch": "6daf70f56ceb97f8", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "跑完返回", "launch": "6daf70f56ceb97f8", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "编译", "launch": "8d87c87193706c6e", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "装进驱动", "launch": "8d87c87193706c6e", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "跑完返回", "launch": "8d87c87193706c6e", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "编译", "launch": "408ad0fd1304b9d2", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "装进驱动", "launch": "408ad0fd1304b9d2", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "跑完返回", "launch": "408ad0fd1304b9d2", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "编译", "launch": "a3c541ae4c2c73bd", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "装进驱动", "launch": "a3c541ae4c2c73bd", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "编译", "launch": "20183ec72158cb8d", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "装进驱动", "launch": "20183ec72158cb8d", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "跑完返回", "launch": "20183ec72158cb8d", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "编译", "launch": "7a91d3eea7a9bf1e", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "装进驱动", "launch": "7a91d3eea7a9bf1e", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "跑完返回", "launch": "7a91d3eea7a9bf1e", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "编译", "launch": "57d6c754ab9a0bf0", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "装进驱动", "launch": "57d6c754ab9a0bf0", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "跑完返回", "launch": "57d6c754ab9a0bf0", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "编译", "launch": "db12d9394220ed7d", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "装进驱动", "launch": "db12d9394220ed7d", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "编译", "launch": "371b48ce9d023ce2", "kernel": "_merge_topk_attn_out_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "371b48ce9d023ce2", "kernel": "_merge_topk_attn_out_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "371b48ce9d023ce2", "kernel": "_merge_topk_attn_out_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_minimax_sparse_gqa.py", "test": "test_sparse_gqa_vs_reference[bs2_gqa8:1_hd128_blk64_topk16_nosink_aligned_paged]", "outcome": "跑完", "why": null, "calls": 10, "new": 9, "launches": ["6daf70f56ceb97f8", "8d87c87193706c6e", "408ad0fd1304b9d2", "a3c541ae4c2c73bd", "20183ec72158cb8d", "7a91d3eea7a9bf1e", "57d6c754ab9a0bf0", "db12d9394220ed7d", "371b48ce9d023ce2"], "tried": ["8d87c87193706c6e", "408ad0fd1304b9d2", "a3c541ae4c2c73bd", "20183ec72158cb8d", "7a91d3eea7a9bf1e", "57d6c754ab9a0bf0", "db12d9394220ed7d"], "sec": 9.7}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_minimax_sparse_gqa.py", "test": "test_sparse_gqa_vs_reference[bs4_gqa8:1_hd128_blk64_topk32_nosink_aligned_paged]"}
+{"event": "at", "step": "编译", "launch": "f1fc4dd8cab8ea26", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "装进驱动", "launch": "f1fc4dd8cab8ea26", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "跑完返回", "launch": "f1fc4dd8cab8ea26", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "编译", "launch": "e41a41c7fa7812ff", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "装进驱动", "launch": "e41a41c7fa7812ff", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "跑完返回", "launch": "e41a41c7fa7812ff", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "编译", "launch": "69d225c44c611632", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "装进驱动", "launch": "69d225c44c611632", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "跑完返回", "launch": "69d225c44c611632", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "编译", "launch": "d54ff454bbd9f9df", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "装进驱动", "launch": "d54ff454bbd9f9df", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "编译", "launch": "0bfe7c1794da2714", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "装进驱动", "launch": "0bfe7c1794da2714", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "跑完返回", "launch": "0bfe7c1794da2714", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "编译", "launch": "61a48a20aacc84ef", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "装进驱动", "launch": "61a48a20aacc84ef", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "跑完返回", "launch": "61a48a20aacc84ef", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "编译", "launch": "cfc15d4d8f3f4abb", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "装进驱动", "launch": "cfc15d4d8f3f4abb", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "跑完返回", "launch": "cfc15d4d8f3f4abb", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "编译", "launch": "7edd048e9d02df37", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "装进驱动", "launch": "7edd048e9d02df37", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "编译", "launch": "1c8bc4caf514bd1a", "kernel": "_merge_topk_attn_out_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "1c8bc4caf514bd1a", "kernel": "_merge_topk_attn_out_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "1c8bc4caf514bd1a", "kernel": "_merge_topk_attn_out_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_minimax_sparse_gqa.py", "test": "test_sparse_gqa_vs_reference[bs4_gqa8:1_hd128_blk64_topk32_nosink_aligned_paged]", "outcome": "跑完", "why": null, "calls": 10, "new": 9, "launches": ["f1fc4dd8cab8ea26", "e41a41c7fa7812ff", "69d225c44c611632", "d54ff454bbd9f9df", "0bfe7c1794da2714", "61a48a20aacc84ef", "cfc15d4d8f3f4abb", "7edd048e9d02df37", "1c8bc4caf514bd1a"], "tried": ["e41a41c7fa7812ff", "69d225c44c611632", "d54ff454bbd9f9df", "0bfe7c1794da2714", "61a48a20aacc84ef", "cfc15d4d8f3f4abb", "7edd048e9d02df37"], "sec": 9.8}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_minimax_sparse_gqa.py", "test": "test_sparse_gqa_vs_reference[bs4_gqa8:1_hd128_blk64_topk16_nosink_unaligned_paged]"}
+{"event": "at", "step": "编译", "launch": "71dc716b12b2a843", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "装进驱动", "launch": "71dc716b12b2a843", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "跑完返回", "launch": "71dc716b12b2a843", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_minimax_sparse_gqa.py", "test": "test_sparse_gqa_vs_reference[bs4_gqa8:1_hd128_blk64_topk16_nosink_unaligned_paged]", "outcome": "跑完", "why": null, "calls": 2, "new": 1, "launches": ["71dc716b12b2a843", "371b48ce9d023ce2"], "tried": [], "sec": 0.9}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_minimax_sparse_gqa.py", "test": "test_sparse_gqa_vs_reference[bs2_gqa8:1_hd128_blk64_topk16_nosink_short_paged]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_minimax_sparse_gqa.py", "test": "test_sparse_gqa_vs_reference[bs2_gqa8:1_hd128_blk64_topk16_nosink_short_paged]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["6daf70f56ceb97f8", "371b48ce9d023ce2"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_minimax_sparse_gqa.py", "test": "test_sparse_gqa_vs_reference[bs2_gqa8:1_hd128_blk64_topk1_nosink_aligned_paged]"}
+{"event": "at", "step": "编译", "launch": "fa54fc9feea20045", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "装进驱动", "launch": "fa54fc9feea20045", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "跑完返回", "launch": "fa54fc9feea20045", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "编译", "launch": "98dec129ba7eb7db", "kernel": "_merge_topk_attn_out_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "98dec129ba7eb7db", "kernel": "_merge_topk_attn_out_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "98dec129ba7eb7db", "kernel": "_merge_topk_attn_out_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_minimax_sparse_gqa.py", "test": "test_sparse_gqa_vs_reference[bs2_gqa8:1_hd128_blk64_topk1_nosink_aligned_paged]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["fa54fc9feea20045", "98dec129ba7eb7db"], "tried": [], "sec": 1.1}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_minimax_sparse_gqa.py", "test": "test_sparse_gqa_vs_reference[bs2_gqa8:1_hd128_blk64_topk32_nosink_aligned_paged]"}
+{"event": "at", "step": "编译", "launch": "3d24d5572a246a87", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "装进驱动", "launch": "3d24d5572a246a87", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "跑完返回", "launch": "3d24d5572a246a87", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_minimax_sparse_gqa.py", "test": "test_sparse_gqa_vs_reference[bs2_gqa8:1_hd128_blk64_topk32_nosink_aligned_paged]", "outcome": "跑完", "why": null, "calls": 2, "new": 1, "launches": ["3d24d5572a246a87", "1c8bc4caf514bd1a"], "tried": [], "sec": 0.9}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_minimax_sparse_gqa.py", "test": "test_sparse_gqa_vs_reference[bs2_gqa8:1_hd128_blk64_topk16_sink_aligned_paged]"}
+{"event": "at", "step": "编译", "launch": "b5f8d35b8c7abb8c", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "装进驱动", "launch": "b5f8d35b8c7abb8c", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "跑完返回", "launch": "b5f8d35b8c7abb8c", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "编译", "launch": "c68075cc8c281541", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "装进驱动", "launch": "c68075cc8c281541", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "跑完返回", "launch": "c68075cc8c281541", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "编译", "launch": "f66c50d14da965d6", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "装进驱动", "launch": "f66c50d14da965d6", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "跑完返回", "launch": "f66c50d14da965d6", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "编译", "launch": "4d227bac6bee2d78", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "装进驱动", "launch": "4d227bac6bee2d78", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "编译", "launch": "83535ac112918b1a", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "装进驱动", "launch": "83535ac112918b1a", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "跑完返回", "launch": "83535ac112918b1a", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "编译", "launch": "ee70e5c369c32a1d", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "装进驱动", "launch": "ee70e5c369c32a1d", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "跑完返回", "launch": "ee70e5c369c32a1d", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "编译", "launch": "3ade93b2545c3d42", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "装进驱动", "launch": "3ade93b2545c3d42", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "跑完返回", "launch": "3ade93b2545c3d42", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "编译", "launch": "8432ff68ac39d12b", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "装进驱动", "launch": "8432ff68ac39d12b", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_minimax_sparse_gqa.py", "test": "test_sparse_gqa_vs_reference[bs2_gqa8:1_hd128_blk64_topk16_sink_aligned_paged]", "outcome": "跑完", "why": null, "calls": 10, "new": 8, "launches": ["b5f8d35b8c7abb8c", "c68075cc8c281541", "f66c50d14da965d6", "4d227bac6bee2d78", "83535ac112918b1a", "ee70e5c369c32a1d", "3ade93b2545c3d42", "8432ff68ac39d12b", "371b48ce9d023ce2"], "tried": ["c68075cc8c281541", "f66c50d14da965d6", "4d227bac6bee2d78", "83535ac112918b1a", "ee70e5c369c32a1d", "3ade93b2545c3d42", "8432ff68ac39d12b"], "sec": 9.9}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_minimax_sparse_gqa.py", "test": "test_sparse_gqa_vs_reference[bs4_gqa8:1_hd128_blk64_topk16_sink_unaligned_paged]"}
+{"event": "at", "step": "编译", "launch": "081bb5d92a1b4ebc", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "装进驱动", "launch": "081bb5d92a1b4ebc", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "跑完返回", "launch": "081bb5d92a1b4ebc", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "编译", "launch": "2a6a75496d54e626", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "装进驱动", "launch": "2a6a75496d54e626", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "跑完返回", "launch": "2a6a75496d54e626", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "编译", "launch": "d804f1c6a2197780", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "装进驱动", "launch": "d804f1c6a2197780", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "跑完返回", "launch": "d804f1c6a2197780", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "编译", "launch": "0ea7df978e7c34ef", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "装进驱动", "launch": "0ea7df978e7c34ef", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "编译", "launch": "298709aa8fff4254", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "装进驱动", "launch": "298709aa8fff4254", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "跑完返回", "launch": "298709aa8fff4254", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "编译", "launch": "027637b2031d9bd6", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "装进驱动", "launch": "027637b2031d9bd6", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "跑完返回", "launch": "027637b2031d9bd6", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "编译", "launch": "ab522a340f9e1f64", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "装进驱动", "launch": "ab522a340f9e1f64", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "跑完返回", "launch": "ab522a340f9e1f64", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "编译", "launch": "71fe41daded443a3", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "装进驱动", "launch": "71fe41daded443a3", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_minimax_sparse_gqa.py", "test": "test_sparse_gqa_vs_reference[bs4_gqa8:1_hd128_blk64_topk16_sink_unaligned_paged]", "outcome": "跑完", "why": null, "calls": 10, "new": 8, "launches": ["081bb5d92a1b4ebc", "2a6a75496d54e626", "d804f1c6a2197780", "0ea7df978e7c34ef", "298709aa8fff4254", "027637b2031d9bd6", "ab522a340f9e1f64", "71fe41daded443a3", "371b48ce9d023ce2"], "tried": ["2a6a75496d54e626", "d804f1c6a2197780", "0ea7df978e7c34ef", "298709aa8fff4254", "027637b2031d9bd6", "ab522a340f9e1f64", "71fe41daded443a3"], "sec": 10.3}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_minimax_sparse_gqa.py", "test": "test_sparse_gqa_vs_reference[bs2_gqa32:8_hd128_blk64_topk16_nosink_aligned_paged]"}
+{"event": "at", "step": "编译", "launch": "67ef701d57fc0a27", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "装进驱动", "launch": "67ef701d57fc0a27", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "跑完返回", "launch": "67ef701d57fc0a27", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "编译", "launch": "09df612237c40d10", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "装进驱动", "launch": "09df612237c40d10", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "跑完返回", "launch": "09df612237c40d10", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "编译", "launch": "ace869b5bdf07957", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "装进驱动", "launch": "ace869b5bdf07957", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "跑完返回", "launch": "ace869b5bdf07957", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "编译", "launch": "ba7cde4fe2854c17", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "装进驱动", "launch": "ba7cde4fe2854c17", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "编译", "launch": "c2e2a8007a332761", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "装进驱动", "launch": "c2e2a8007a332761", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "跑完返回", "launch": "c2e2a8007a332761", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "编译", "launch": "4c4ca88e6581d820", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "装进驱动", "launch": "4c4ca88e6581d820", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "跑完返回", "launch": "4c4ca88e6581d820", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "编译", "launch": "165143263cdf727d", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "装进驱动", "launch": "165143263cdf727d", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "跑完返回", "launch": "165143263cdf727d", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "编译", "launch": "22f09f6012382221", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "装进驱动", "launch": "22f09f6012382221", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "编译", "launch": "2fee6c3267ad6a15", "kernel": "_merge_topk_attn_out_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "2fee6c3267ad6a15", "kernel": "_merge_topk_attn_out_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "2fee6c3267ad6a15", "kernel": "_merge_topk_attn_out_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_minimax_sparse_gqa.py", "test": "test_sparse_gqa_vs_reference[bs2_gqa32:8_hd128_blk64_topk16_nosink_aligned_paged]", "outcome": "跑完", "why": null, "calls": 10, "new": 9, "launches": ["67ef701d57fc0a27", "09df612237c40d10", "ace869b5bdf07957", "ba7cde4fe2854c17", "c2e2a8007a332761", "4c4ca88e6581d820", "165143263cdf727d", "22f09f6012382221", "2fee6c3267ad6a15"], "tried": ["09df612237c40d10", "ace869b5bdf07957", "ba7cde4fe2854c17", "c2e2a8007a332761", "4c4ca88e6581d820", "165143263cdf727d", "22f09f6012382221"], "sec": 9.7}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_minimax_sparse_gqa.py", "test": "test_sparse_gqa_vs_reference[bs2_gqa16:1_hd128_blk64_topk32_nosink_aligned_paged]"}
+{"event": "at", "step": "编译", "launch": "42d187cfcc8deb63", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "装进驱动", "launch": "42d187cfcc8deb63", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "跑完返回", "launch": "42d187cfcc8deb63", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "编译", "launch": "127b570951b6c62c", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "装进驱动", "launch": "127b570951b6c62c", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "跑完返回", "launch": "127b570951b6c62c", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "编译", "launch": "6a8f504cbe9315ab", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "装进驱动", "launch": "6a8f504cbe9315ab", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "跑完返回", "launch": "6a8f504cbe9315ab", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "编译", "launch": "f9fda4594403978a", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "装进驱动", "launch": "f9fda4594403978a", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "编译", "launch": "f78cba9d4915a816", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "装进驱动", "launch": "f78cba9d4915a816", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "跑完返回", "launch": "f78cba9d4915a816", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "编译", "launch": "715af5e19e22e8a6", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "装进驱动", "launch": "715af5e19e22e8a6", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "跑完返回", "launch": "715af5e19e22e8a6", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "编译", "launch": "a5962cfd301d9df6", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "装进驱动", "launch": "a5962cfd301d9df6", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "跑完返回", "launch": "a5962cfd301d9df6", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "编译", "launch": "fe5a61d2c6c7abcd", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "装进驱动", "launch": "fe5a61d2c6c7abcd", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "编译", "launch": "15bd7560a01f43fa", "kernel": "_merge_topk_attn_out_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "15bd7560a01f43fa", "kernel": "_merge_topk_attn_out_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "15bd7560a01f43fa", "kernel": "_merge_topk_attn_out_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_minimax_sparse_gqa.py", "test": "test_sparse_gqa_vs_reference[bs2_gqa16:1_hd128_blk64_topk32_nosink_aligned_paged]", "outcome": "跑完", "why": null, "calls": 10, "new": 9, "launches": ["42d187cfcc8deb63", "127b570951b6c62c", "6a8f504cbe9315ab", "f9fda4594403978a", "f78cba9d4915a816", "715af5e19e22e8a6", "a5962cfd301d9df6", "fe5a61d2c6c7abcd", "15bd7560a01f43fa"], "tried": ["127b570951b6c62c", "6a8f504cbe9315ab", "f9fda4594403978a", "f78cba9d4915a816", "715af5e19e22e8a6", "a5962cfd301d9df6", "fe5a61d2c6c7abcd"], "sec": 9.5}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_minimax_sparse_gqa.py", "test": "test_sparse_gqa_vs_reference[bs2_gqa8:4_hd64_blk64_topk16_nosink_aligned_paged]"}
+{"event": "at", "step": "编译", "launch": "849035c12c019251", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "装进驱动", "launch": "849035c12c019251", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "跑完返回", "launch": "849035c12c019251", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "编译", "launch": "530d4a15b29b2545", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "装进驱动", "launch": "530d4a15b29b2545", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "跑完返回", "launch": "530d4a15b29b2545", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "编译", "launch": "b150638d3d7f5eec", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "装进驱动", "launch": "b150638d3d7f5eec", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "跑完返回", "launch": "b150638d3d7f5eec", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "编译", "launch": "2e0a9d2219e01f99", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "装进驱动", "launch": "2e0a9d2219e01f99", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "跑完返回", "launch": "2e0a9d2219e01f99", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "编译", "launch": "5714dba26f1edeb1", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "装进驱动", "launch": "5714dba26f1edeb1", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "跑完返回", "launch": "5714dba26f1edeb1", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "编译", "launch": "a8e98541d0ed28c4", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "装进驱动", "launch": "a8e98541d0ed28c4", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "跑完返回", "launch": "a8e98541d0ed28c4", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "编译", "launch": "cb6fc94cd658562e", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "装进驱动", "launch": "cb6fc94cd658562e", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "跑完返回", "launch": "cb6fc94cd658562e", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "编译", "launch": "52046e5edd408544", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "装进驱动", "launch": "52046e5edd408544", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "跑完返回", "launch": "52046e5edd408544", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "编译", "launch": "bed49cf715087970", "kernel": "_merge_topk_attn_out_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "bed49cf715087970", "kernel": "_merge_topk_attn_out_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "bed49cf715087970", "kernel": "_merge_topk_attn_out_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_minimax_sparse_gqa.py", "test": "test_sparse_gqa_vs_reference[bs2_gqa8:4_hd64_blk64_topk16_nosink_aligned_paged]", "outcome": "跑完", "why": null, "calls": 10, "new": 9, "launches": ["849035c12c019251", "530d4a15b29b2545", "b150638d3d7f5eec", "2e0a9d2219e01f99", "5714dba26f1edeb1", "a8e98541d0ed28c4", "cb6fc94cd658562e", "52046e5edd408544", "bed49cf715087970"], "tried": ["530d4a15b29b2545", "b150638d3d7f5eec", "2e0a9d2219e01f99", "5714dba26f1edeb1", "a8e98541d0ed28c4", "cb6fc94cd658562e", "52046e5edd408544"], "sec": 6.8}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_minimax_sparse_gqa.py", "test": "test_sparse_gqa_vs_reference[bs2_gqa8:1_hd128_blk32_topk16_nosink_aligned_paged]"}
+{"event": "at", "step": "编译", "launch": "cb43e7cf3b930c8d", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "装进驱动", "launch": "cb43e7cf3b930c8d", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "跑完返回", "launch": "cb43e7cf3b930c8d", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "编译", "launch": "798d3b2bb0f97bed", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "装进驱动", "launch": "798d3b2bb0f97bed", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "跑完返回", "launch": "798d3b2bb0f97bed", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "编译", "launch": "5db61af340f3e3ab", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "装进驱动", "launch": "5db61af340f3e3ab", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "跑完返回", "launch": "5db61af340f3e3ab", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "编译", "launch": "abc1ca5622e448cc", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "装进驱动", "launch": "abc1ca5622e448cc", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "跑完返回", "launch": "abc1ca5622e448cc", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "编译", "launch": "c39b5470f64c4157", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "装进驱动", "launch": "c39b5470f64c4157", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "跑完返回", "launch": "c39b5470f64c4157", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "编译", "launch": "ab11333eeac7bda9", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "装进驱动", "launch": "ab11333eeac7bda9", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "跑完返回", "launch": "ab11333eeac7bda9", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "编译", "launch": "e53785861d619ad0", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "装进驱动", "launch": "e53785861d619ad0", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "跑完返回", "launch": "e53785861d619ad0", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "编译", "launch": "3c2bb718b6336282", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "装进驱动", "launch": "3c2bb718b6336282", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "跑完返回", "launch": "3c2bb718b6336282", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_minimax_sparse_gqa.py", "test": "test_sparse_gqa_vs_reference[bs2_gqa8:1_hd128_blk32_topk16_nosink_aligned_paged]", "outcome": "跑完", "why": null, "calls": 10, "new": 8, "launches": ["cb43e7cf3b930c8d", "798d3b2bb0f97bed", "5db61af340f3e3ab", "abc1ca5622e448cc", "c39b5470f64c4157", "ab11333eeac7bda9", "e53785861d619ad0", "3c2bb718b6336282", "371b48ce9d023ce2"], "tried": ["798d3b2bb0f97bed", "5db61af340f3e3ab", "abc1ca5622e448cc", "c39b5470f64c4157", "ab11333eeac7bda9", "e53785861d619ad0", "3c2bb718b6336282"], "sec": 5.7}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_minimax_sparse_gqa.py", "test": "test_sparse_gqa_vs_reference[bs32_gqa8:1_hd128_blk64_topk16_nosink_aligned_paged]"}
+{"event": "at", "step": "编译", "launch": "21c42f066d848856", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "装进驱动", "launch": "21c42f066d848856", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "跑完返回", "launch": "21c42f066d848856", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "编译", "launch": "870fb32056de9cd5", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "装进驱动", "launch": "870fb32056de9cd5", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "跑完返回", "launch": "870fb32056de9cd5", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "编译", "launch": "b320099361bd8ca3", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "装进驱动", "launch": "b320099361bd8ca3", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "跑完返回", "launch": "b320099361bd8ca3", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "编译", "launch": "cd0907a9d8009647", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "装进驱动", "launch": "cd0907a9d8009647", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "编译", "launch": "ee9a71a1caea8843", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "装进驱动", "launch": "ee9a71a1caea8843", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "跑完返回", "launch": "ee9a71a1caea8843", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "编译", "launch": "15b0af39a122dd61", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "装进驱动", "launch": "15b0af39a122dd61", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "跑完返回", "launch": "15b0af39a122dd61", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "编译", "launch": "e667b87efdd63f05", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "装进驱动", "launch": "e667b87efdd63f05", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "跑完返回", "launch": "e667b87efdd63f05", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "编译", "launch": "535b022531a26f82", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "装进驱动", "launch": "535b022531a26f82", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "编译", "launch": "08b2115513b73f04", "kernel": "_merge_topk_attn_out_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "08b2115513b73f04", "kernel": "_merge_topk_attn_out_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "08b2115513b73f04", "kernel": "_merge_topk_attn_out_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_minimax_sparse_gqa.py", "test": "test_sparse_gqa_vs_reference[bs32_gqa8:1_hd128_blk64_topk16_nosink_aligned_paged]", "outcome": "跑完", "why": null, "calls": 10, "new": 9, "launches": ["21c42f066d848856", "870fb32056de9cd5", "b320099361bd8ca3", "cd0907a9d8009647", "ee9a71a1caea8843", "15b0af39a122dd61", "e667b87efdd63f05", "535b022531a26f82", "08b2115513b73f04"], "tried": ["870fb32056de9cd5", "b320099361bd8ca3", "cd0907a9d8009647", "ee9a71a1caea8843", "15b0af39a122dd61", "e667b87efdd63f05", "535b022531a26f82"], "sec": 10.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_minimax_sparse_gqa.py", "test": "test_sparse_gqa_vs_reference[bs128_gqa8:1_hd128_blk64_topk32_nosink_short_paged]"}
+{"event": "at", "step": "编译", "launch": "f0d107d69f931791", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "装进驱动", "launch": "f0d107d69f931791", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "跑完返回", "launch": "f0d107d69f931791", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "编译", "launch": "9442fc35fd0f6046", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "装进驱动", "launch": "9442fc35fd0f6046", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "跑完返回", "launch": "9442fc35fd0f6046", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "编译", "launch": "b60203cb132dee7b", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "装进驱动", "launch": "b60203cb132dee7b", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "跑完返回", "launch": "b60203cb132dee7b", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "编译", "launch": "5b3375f900559ada", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "装进驱动", "launch": "5b3375f900559ada", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "编译", "launch": "8c0ee9ab8d8ee15e", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "装进驱动", "launch": "8c0ee9ab8d8ee15e", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "跑完返回", "launch": "8c0ee9ab8d8ee15e", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "编译", "launch": "5dd7dd8999a14f94", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "装进驱动", "launch": "5dd7dd8999a14f94", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "跑完返回", "launch": "5dd7dd8999a14f94", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "编译", "launch": "dec514c990a04efa", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "装进驱动", "launch": "dec514c990a04efa", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "跑完返回", "launch": "dec514c990a04efa", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "编译", "launch": "95dd2ab00af59396", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "装进驱动", "launch": "95dd2ab00af59396", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "编译", "launch": "926841e36e2b8365", "kernel": "_merge_topk_attn_out_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "926841e36e2b8365", "kernel": "_merge_topk_attn_out_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "926841e36e2b8365", "kernel": "_merge_topk_attn_out_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_minimax_sparse_gqa.py", "test": "test_sparse_gqa_vs_reference[bs128_gqa8:1_hd128_blk64_topk32_nosink_short_paged]", "outcome": "跑完", "why": null, "calls": 10, "new": 9, "launches": ["f0d107d69f931791", "9442fc35fd0f6046", "b60203cb132dee7b", "5b3375f900559ada", "8c0ee9ab8d8ee15e", "5dd7dd8999a14f94", "dec514c990a04efa", "95dd2ab00af59396", "926841e36e2b8365"], "tried": ["9442fc35fd0f6046", "b60203cb132dee7b", "5b3375f900559ada", "8c0ee9ab8d8ee15e", "5dd7dd8999a14f94", "dec514c990a04efa", "95dd2ab00af59396"], "sec": 10.6}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_minimax_sparse_gqa.py", "test": "test_sparse_gqa_vs_reference[bs2_gqa8:1_hd128_blk64_topk16_nosink_aligned_contig]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_minimax_sparse_gqa.py", "test": "test_sparse_gqa_vs_reference[bs2_gqa8:1_hd128_blk64_topk16_nosink_aligned_contig]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["6daf70f56ceb97f8", "371b48ce9d023ce2"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_minimax_sparse_gqa.py", "test": "test_sparse_gqa_vs_reference[bs4_gqa8:1_hd128_blk64_topk8_nosink_mixed_paged]"}
+{"event": "at", "step": "编译", "launch": "8d899a29da2f28e2", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "装进驱动", "launch": "8d899a29da2f28e2", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "跑完返回", "launch": "8d899a29da2f28e2", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_minimax_sparse_gqa.py", "test": "test_sparse_gqa_vs_reference[bs4_gqa8:1_hd128_blk64_topk8_nosink_mixed_paged]", "outcome": "跑完", "why": null, "calls": 2, "new": 1, "launches": ["8d899a29da2f28e2", "08b2115513b73f04"], "tried": [], "sec": 0.9}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_minimax_sparse_gqa.py", "test": "test_sparse_gqa_vs_reference[bs1_gqa8:1_hd128_blk64_topk32_nosink_long_paged]"}
+{"event": "at", "step": "编译", "launch": "ab7130baf2bb33b4", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "装进驱动", "launch": "ab7130baf2bb33b4", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "跑完返回", "launch": "ab7130baf2bb33b4", "kernel": "_gqa_share_sparse_decode_kernel_impl"}
+{"event": "at", "step": "编译", "launch": "3acd843feace1bdf", "kernel": "_merge_topk_attn_out_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "3acd843feace1bdf", "kernel": "_merge_topk_attn_out_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "3acd843feace1bdf", "kernel": "_merge_topk_attn_out_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_minimax_sparse_gqa.py", "test": "test_sparse_gqa_vs_reference[bs1_gqa8:1_hd128_blk64_topk32_nosink_long_paged]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["ab7130baf2bb33b4", "3acd843feace1bdf"], "tried": [], "sec": 1.4}
+{"event": "file", "file": "test/registered/kernels/ops/attention/test_minimax_sparse_gqa.py", "sec": 109.7, "rss_mb": 1759}

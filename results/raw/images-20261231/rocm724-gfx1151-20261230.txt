@@ -1,0 +1,23 @@
+[4s 0MB] 走到 opt
+[4s 0MB] 走到 opt/venv
+[77MB] opt/venv/lib/python3.12/site-packages/triton 0
+[391MB] opt/venv/lib/python3.12/site-packages/triton/__init__.py 1715
+     ["__version__ = '3.7.0'"]
+[500MB] opt/venv/lib/python3.12/site-packages/.wh.triton-3.5.1+rocm7.2.4.gita272dfa8.dist-info 0
+[500MB] opt/venv/lib/python3.12/site-packages/triton-3.7.0+amd.rocm7.2.0.git89002410.dist-info 0
+[500MB] opt/venv/lib/python3.12/site-packages/triton-3.7.0+amd.rocm7.2.0.git89002410.dist-info/INSTALLER 4
+[500MB] opt/venv/lib/python3.12/site-packages/triton-3.7.0+amd.rocm7.2.0.git89002410.dist-info/METADATA 1004
+     Metadata-Version: 2.4 | Name: triton | Version: 3.7.0+amd.rocm7.2.0.git89002410 | Summary: A language and compiler for custom Deep Learning operations | Home-page: https://github.com/triton-lang/triton/ | Author: Philippe Tillet
+[500MB] opt/venv/lib/python3.12/site-packages/triton-3.7.0+amd.rocm7.2.0.git89002410.dist-info/WHEEL 104
+     Wheel-Version: 1.0 | Generator: setuptools (83.0.0) | Root-Is-Purelib: false | Tag: cp312-cp312-linux_x86_64 | 
+[500MB] opt/venv/lib/python3.12/site-packages/triton_kernels 0
+[500MB] opt/venv/lib/python3.12/site-packages/triton_kernels/__init__.py 0
+     []
+[500MB] opt/venv/lib/python3.12/site-packages/triton_kernels-1.0.0+amd.rocm7.2.0.git89002410.dist-info 0
+[500MB] opt/venv/lib/python3.12/site-packages/triton_kernels-1.0.0+amd.rocm7.2.0.git89002410.dist-info/INSTALLER 4
+[500MB] opt/venv/lib/python3.12/site-packages/triton_kernels-1.0.0+amd.rocm7.2.0.git89002410.dist-info/METADATA 279
+     Metadata-Version: 2.4 | Name: triton_kernels | Version: 1.0.0+amd.rocm7.2.0.git89002410 | Requires-Dist: numpy | Requires-Dist: pytest | Provides-Extra: tests
+[500MB] opt/venv/lib/python3.12/site-packages/triton_kernels-1.0.0+amd.rocm7.2.0.git89002410.dist-info/WHEEL 91
+     Wheel-Version: 1.0 | Generator: setuptools (83.0.0) | Root-Is-Purelib: true | Tag: py3-none-any | 
+[84s 500MB] 走到 root
+[84s 500MB] 走到 root/.cache

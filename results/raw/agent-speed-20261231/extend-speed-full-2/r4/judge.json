@@ -1,0 +1,26 @@
+[
+ {
+  "case": "32x8x128-新1-前缀4095-平",
+  "ok": false,
+  "why": "跑不了，RuntimeError: PassManager::run failed",
+  "card": "AMD Radeon Graphics"
+ },
+ {
+  "case": "32x8x128-新1-前缀4095-尖",
+  "ok": false,
+  "why": "跑不了，RuntimeError: PassManager::run failed",
+  "card": "AMD Radeon Graphics"
+ },
+ {
+  "case": "32x8x128-新1-前缀4097-平",
+  "ok": false,
+  "why": "跑不了，RuntimeError: PassManager::run failed",
+  "card": "AMD Radeon Graphics"
+ },
+ {
+  "case": "32x8x128-新1-前缀4097-尖",
+  "ok": false,
+  "why": "跑不了，RuntimeError: PassManager::run failed",
+  "card": "AMD Radeon Graphics"
+ }
+]

@@ -1,0 +1,7 @@
+{"event": "begin", "file": "test/registered/kernels/ops/embeddings/test_ngram_embedding.py", "test": "test_update_table_and_compute_n_gram_ids_match_reference[1]"}
+{"event": "test", "file": "test/registered/kernels/ops/embeddings/test_ngram_embedding.py", "test": "test_update_table_and_compute_n_gram_ids_match_reference[1]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 4.8}
+{"event": "begin", "file": "test/registered/kernels/ops/embeddings/test_ngram_embedding.py", "test": "test_update_table_and_compute_n_gram_ids_match_reference[17]"}
+{"event": "test", "file": "test/registered/kernels/ops/embeddings/test_ngram_embedding.py", "test": "test_update_table_and_compute_n_gram_ids_match_reference[17]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/embeddings/test_ngram_embedding.py", "test": "test_update_table_and_compute_n_gram_ids_match_reference[128]"}
+{"event": "test", "file": "test/registered/kernels/ops/embeddings/test_ngram_embedding.py", "test": "test_update_table_and_compute_n_gram_ids_match_reference[128]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.1}
+{"event": "file", "file": "test/registered/kernels/ops/embeddings/test_ngram_embedding.py", "sec": 6.7, "rss_mb": 957}

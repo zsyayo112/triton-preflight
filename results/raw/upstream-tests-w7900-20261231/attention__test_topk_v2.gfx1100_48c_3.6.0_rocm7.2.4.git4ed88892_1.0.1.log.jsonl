@@ -1,0 +1,855 @@
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[8-256-512-identity]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[8-256-512-identity]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[8-256-512-perm]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[8-256-512-perm]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.3}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[8-256-1024-identity]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[8-256-1024-identity]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[8-256-1024-perm]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[8-256-1024-perm]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[8-256-2048-identity]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[8-256-2048-identity]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[8-256-2048-perm]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[8-256-2048-perm]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[16-1024-512-identity]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[16-1024-512-identity]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[16-1024-512-perm]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[16-1024-512-perm]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[16-1024-1024-identity]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[16-1024-1024-identity]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[16-1024-1024-perm]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[16-1024-1024-perm]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[16-1024-2048-identity]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[16-1024-2048-identity]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[16-1024-2048-perm]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[16-1024-2048-perm]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[8-4096-512-identity]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[8-4096-512-identity]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[8-4096-512-perm]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[8-4096-512-perm]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[8-4096-1024-identity]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[8-4096-1024-identity]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[8-4096-1024-perm]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[8-4096-1024-perm]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[8-4096-2048-identity]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[8-4096-2048-identity]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[8-4096-2048-perm]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[8-4096-2048-perm]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[8-8192-512-identity]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[8-8192-512-identity]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[8-8192-512-perm]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[8-8192-512-perm]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[8-8192-1024-identity]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[8-8192-1024-identity]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[8-8192-1024-perm]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[8-8192-1024-perm]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[8-8192-2048-identity]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[8-8192-2048-identity]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[8-8192-2048-perm]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[8-8192-2048-perm]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[128-8192-512-identity]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[128-8192-512-identity]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[128-8192-512-perm]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[128-8192-512-perm]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[128-8192-1024-identity]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[128-8192-1024-identity]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[128-8192-1024-perm]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[128-8192-1024-perm]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[128-8192-2048-identity]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[128-8192-2048-identity]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.3}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[128-8192-2048-perm]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[128-8192-2048-perm]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.3}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[300-8192-512-identity]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[300-8192-512-identity]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[300-8192-512-perm]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[300-8192-512-perm]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[300-8192-1024-identity]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[300-8192-1024-identity]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.3}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[300-8192-1024-perm]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[300-8192-1024-perm]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.3}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[300-8192-2048-identity]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[300-8192-2048-identity]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.7}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[300-8192-2048-perm]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[300-8192-2048-perm]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.7}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[8-8193-512-identity]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[8-8193-512-identity]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[8-8193-512-perm]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[8-8193-512-perm]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[8-8193-1024-identity]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[8-8193-1024-identity]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[8-8193-1024-perm]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[8-8193-1024-perm]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[8-8193-2048-identity]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[8-8193-2048-identity]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[8-8193-2048-perm]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[8-8193-2048-perm]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[64-16384-512-identity]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[64-16384-512-identity]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.4}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[64-16384-512-perm]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[64-16384-512-perm]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[64-16384-1024-identity]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[64-16384-1024-identity]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[64-16384-1024-perm]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[64-16384-1024-perm]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[64-16384-2048-identity]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[64-16384-2048-identity]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[64-16384-2048-perm]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[64-16384-2048-perm]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[256-16384-512-identity]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[256-16384-512-identity]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[256-16384-512-perm]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[256-16384-512-perm]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[256-16384-1024-identity]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[256-16384-1024-identity]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.3}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[256-16384-1024-perm]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[256-16384-1024-perm]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.3}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[256-16384-2048-identity]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[256-16384-2048-identity]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.6}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[256-16384-2048-perm]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[256-16384-2048-perm]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.6}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[8-16385-512-identity]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[8-16385-512-identity]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.4}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[8-16385-512-perm]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[8-16385-512-perm]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[8-16385-1024-identity]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[8-16385-1024-identity]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[8-16385-1024-perm]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[8-16385-1024-perm]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[8-16385-2048-identity]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[8-16385-2048-identity]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[8-16385-2048-perm]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[8-16385-2048-perm]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[4-32768-512-identity]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[4-32768-512-identity]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[4-32768-512-perm]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[4-32768-512-perm]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[4-32768-1024-identity]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[4-32768-1024-identity]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[4-32768-1024-perm]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[4-32768-1024-perm]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[4-32768-2048-identity]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[4-32768-2048-identity]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[4-32768-2048-perm]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[4-32768-2048-perm]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[16-65535-512-identity]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[16-65535-512-identity]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[16-65535-512-perm]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[16-65535-512-perm]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[16-65535-1024-identity]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[16-65535-1024-identity]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[16-65535-1024-perm]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[16-65535-1024-perm]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[16-65535-2048-identity]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[16-65535-2048-identity]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[16-65535-2048-perm]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[16-65535-2048-perm]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[4-65536-512-identity]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[4-65536-512-identity]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[4-65536-512-perm]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[4-65536-512-perm]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[4-65536-1024-identity]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[4-65536-1024-identity]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[4-65536-1024-perm]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[4-65536-1024-perm]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[4-65536-2048-identity]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[4-65536-2048-identity]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[4-65536-2048-perm]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[4-65536-2048-perm]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[100-65536-512-identity]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[100-65536-512-identity]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[100-65536-512-perm]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[100-65536-512-perm]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[100-65536-1024-identity]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[100-65536-1024-identity]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[100-65536-1024-perm]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[100-65536-1024-perm]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[100-65536-2048-identity]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[100-65536-2048-identity]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.3}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[100-65536-2048-perm]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[100-65536-2048-perm]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.3}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[1-65537-512-identity]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[1-65537-512-identity]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[1-65537-512-perm]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[1-65537-512-perm]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[1-65537-1024-identity]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[1-65537-1024-identity]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[1-65537-1024-perm]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[1-65537-1024-perm]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[1-65537-2048-identity]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[1-65537-2048-identity]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[1-65537-2048-perm]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[1-65537-2048-perm]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[2-131072-512-identity]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[2-131072-512-identity]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[2-131072-512-perm]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[2-131072-512-perm]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[2-131072-1024-identity]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[2-131072-1024-identity]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[2-131072-1024-perm]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[2-131072-1024-perm]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[2-131072-2048-identity]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[2-131072-2048-identity]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[2-131072-2048-perm]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[2-131072-2048-perm]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[8-98304-512-identity]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[8-98304-512-identity]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[8-98304-512-perm]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[8-98304-512-perm]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[8-98304-1024-identity]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[8-98304-1024-identity]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[8-98304-1024-perm]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[8-98304-1024-perm]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[8-98304-2048-identity]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[8-98304-2048-identity]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[8-98304-2048-perm]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[8-98304-2048-perm]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[30-131072-512-identity]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[30-131072-512-identity]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[30-131072-512-perm]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[30-131072-512-perm]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[30-131072-1024-identity]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[30-131072-1024-identity]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[30-131072-1024-perm]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[30-131072-1024-perm]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[30-131072-2048-identity]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[30-131072-2048-identity]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[30-131072-2048-perm]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[30-131072-2048-perm]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[31-131072-512-identity]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[31-131072-512-identity]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[31-131072-512-perm]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[31-131072-512-perm]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[31-131072-1024-identity]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[31-131072-1024-identity]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[31-131072-1024-perm]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[31-131072-1024-perm]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[31-131072-2048-identity]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[31-131072-2048-identity]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[31-131072-2048-perm]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[31-131072-2048-perm]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[40-262144-512-identity]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[40-262144-512-identity]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[40-262144-512-perm]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[40-262144-512-perm]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[40-262144-1024-identity]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[40-262144-1024-identity]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[40-262144-1024-perm]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[40-262144-1024-perm]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[40-262144-2048-identity]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[40-262144-2048-identity]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[40-262144-2048-perm]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[40-262144-2048-perm]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[64-196608-512-identity]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[64-196608-512-identity]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[64-196608-512-perm]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[64-196608-512-perm]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[64-196608-1024-identity]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[64-196608-1024-identity]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[64-196608-1024-perm]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[64-196608-1024-perm]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[64-196608-2048-identity]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[64-196608-2048-identity]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[64-196608-2048-perm]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[64-196608-2048-perm]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[128-131072-512-identity]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[128-131072-512-identity]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[128-131072-512-perm]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[128-131072-512-perm]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[128-131072-1024-identity]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[128-131072-1024-identity]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[128-131072-1024-perm]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[128-131072-1024-perm]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[128-131072-2048-identity]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[128-131072-2048-identity]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.4}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[128-131072-2048-perm]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[128-131072-2048-perm]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.4}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[129-131072-512-identity]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[129-131072-512-identity]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[129-131072-512-perm]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[129-131072-512-perm]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[129-131072-1024-identity]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[129-131072-1024-identity]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[129-131072-1024-perm]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[129-131072-1024-perm]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[129-131072-2048-identity]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[129-131072-2048-identity]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.4}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[129-131072-2048-perm]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[129-131072-2048-perm]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.4}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[200-262144-512-identity]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[200-262144-512-identity]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.4}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[200-262144-512-perm]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[200-262144-512-perm]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.3}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[200-262144-1024-identity]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[200-262144-1024-identity]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.4}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[200-262144-1024-perm]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[200-262144-1024-perm]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.4}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[200-262144-2048-identity]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[200-262144-2048-identity]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.7}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[200-262144-2048-perm]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2[200-262144-2048-perm]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.7}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_waits_for_a_producer_that_releases_early[pool-lengths0-False]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_waits_for_a_producer_that_releases_early[pool-lengths0-False]", "outcome": "跳过", "why": "Skipped: the producer uses CUDA PDL and the PTX %globaltimer register", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_waits_for_a_producer_that_releases_early[pool-lengths0-True]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_waits_for_a_producer_that_releases_early[pool-lengths0-True]", "outcome": "跳过", "why": "Skipped: the producer uses CUDA PDL and the PTX %globaltimer register", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_waits_for_a_producer_that_releases_early[pool31-lengths1-False]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_waits_for_a_producer_that_releases_early[pool31-lengths1-False]", "outcome": "跳过", "why": "Skipped: the producer uses CUDA PDL and the PTX %globaltimer register", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_waits_for_a_producer_that_releases_early[pool31-lengths1-True]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_waits_for_a_producer_that_releases_early[pool31-lengths1-True]", "outcome": "跳过", "why": "Skipped: the producer uses CUDA PDL and the PTX %globaltimer register", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_waits_for_a_producer_that_releases_early[small_batch-lengths2-False]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_waits_for_a_producer_that_releases_early[small_batch-lengths2-False]", "outcome": "跳过", "why": "Skipped: the producer uses CUDA PDL and the PTX %globaltimer register", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_waits_for_a_producer_that_releases_early[small_batch-lengths2-True]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_waits_for_a_producer_that_releases_early[small_batch-lengths2-True]", "outcome": "跳过", "why": "Skipped: the producer uses CUDA PDL and the PTX %globaltimer register", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_waits_for_a_producer_that_releases_early[main_level2-lengths3-False]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_waits_for_a_producer_that_releases_early[main_level2-lengths3-False]", "outcome": "跳过", "why": "Skipped: the producer uses CUDA PDL and the PTX %globaltimer register", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_waits_for_a_producer_that_releases_early[main_level2-lengths3-True]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_waits_for_a_producer_that_releases_early[main_level2-lengths3-True]", "outcome": "跳过", "why": "Skipped: the producer uses CUDA PDL and the PTX %globaltimer register", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ragged[False-20-small_batch-512]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ragged[False-20-small_batch-512]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ragged[False-20-small_batch-1024]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ragged[False-20-small_batch-1024]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ragged[False-20-small_batch-2048]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ragged[False-20-small_batch-2048]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ragged[False-64-persistent-512]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ragged[False-64-persistent-512]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ragged[False-64-persistent-1024]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ragged[False-64-persistent-1024]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ragged[False-64-persistent-2048]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ragged[False-64-persistent-2048]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ragged[False-128-persistent-512]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ragged[False-128-persistent-512]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ragged[False-128-persistent-1024]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ragged[False-128-persistent-1024]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ragged[False-128-persistent-2048]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ragged[False-128-persistent-2048]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.4}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ragged[True-20-small_batch-512]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ragged[True-20-small_batch-512]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ragged[True-20-small_batch-1024]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ragged[True-20-small_batch-1024]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ragged[True-20-small_batch-2048]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ragged[True-20-small_batch-2048]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ragged[True-64-persistent-512]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ragged[True-64-persistent-512]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ragged[True-64-persistent-1024]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ragged[True-64-persistent-1024]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ragged[True-64-persistent-2048]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ragged[True-64-persistent-2048]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ragged[True-128-persistent-512]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ragged[True-128-persistent-512]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ragged[True-128-persistent-1024]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ragged[True-128-persistent-1024]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.3}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ragged[True-128-persistent-2048]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ragged[True-128-persistent-2048]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.4}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_output_indices[8-256-512]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_output_indices[8-256-512]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_output_indices[8-256-1024]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_output_indices[8-256-1024]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_output_indices[8-256-2048]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_output_indices[8-256-2048]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_output_indices[16-1024-512]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_output_indices[16-1024-512]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_output_indices[16-1024-1024]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_output_indices[16-1024-1024]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_output_indices[16-1024-2048]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_output_indices[16-1024-2048]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_output_indices[8-4096-512]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_output_indices[8-4096-512]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_output_indices[8-4096-1024]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_output_indices[8-4096-1024]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_output_indices[8-4096-2048]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_output_indices[8-4096-2048]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_output_indices[8-8192-512]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_output_indices[8-8192-512]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_output_indices[8-8192-1024]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_output_indices[8-8192-1024]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_output_indices[8-8192-2048]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_output_indices[8-8192-2048]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_output_indices[128-8192-512]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_output_indices[128-8192-512]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_output_indices[128-8192-1024]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_output_indices[128-8192-1024]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_output_indices[128-8192-2048]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_output_indices[128-8192-2048]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_output_indices[300-8192-512]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_output_indices[300-8192-512]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_output_indices[300-8192-1024]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_output_indices[300-8192-1024]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_output_indices[300-8192-2048]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_output_indices[300-8192-2048]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_output_indices[8-8193-512]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_output_indices[8-8193-512]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_output_indices[8-8193-1024]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_output_indices[8-8193-1024]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_output_indices[8-8193-2048]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_output_indices[8-8193-2048]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_output_indices[64-16384-512]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_output_indices[64-16384-512]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_output_indices[64-16384-1024]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_output_indices[64-16384-1024]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_output_indices[64-16384-2048]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_output_indices[64-16384-2048]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_output_indices[256-16384-512]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_output_indices[256-16384-512]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_output_indices[256-16384-1024]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_output_indices[256-16384-1024]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_output_indices[256-16384-2048]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_output_indices[256-16384-2048]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_output_indices[8-16385-512]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_output_indices[8-16385-512]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_output_indices[8-16385-1024]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_output_indices[8-16385-1024]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_output_indices[8-16385-2048]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_output_indices[8-16385-2048]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_output_indices[4-32768-512]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_output_indices[4-32768-512]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_output_indices[4-32768-1024]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_output_indices[4-32768-1024]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_output_indices[4-32768-2048]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_output_indices[4-32768-2048]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_output_indices[16-65535-512]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_output_indices[16-65535-512]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_output_indices[16-65535-1024]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_output_indices[16-65535-1024]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_output_indices[16-65535-2048]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_output_indices[16-65535-2048]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_output_indices[4-65536-512]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_output_indices[4-65536-512]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_output_indices[4-65536-1024]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_output_indices[4-65536-1024]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_output_indices[4-65536-2048]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_output_indices[4-65536-2048]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_output_indices[100-65536-512]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_output_indices[100-65536-512]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_output_indices[100-65536-1024]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_output_indices[100-65536-1024]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_output_indices[100-65536-2048]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_output_indices[100-65536-2048]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_output_indices[1-65537-512]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_output_indices[1-65537-512]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_output_indices[1-65537-1024]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_output_indices[1-65537-1024]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_output_indices[1-65537-2048]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_output_indices[1-65537-2048]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_output_indices[2-131072-512]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_output_indices[2-131072-512]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_output_indices[2-131072-1024]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_output_indices[2-131072-1024]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_output_indices[2-131072-2048]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_output_indices[2-131072-2048]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_output_indices[8-98304-512]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_output_indices[8-98304-512]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_output_indices[8-98304-1024]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_output_indices[8-98304-1024]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_output_indices[8-98304-2048]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_output_indices[8-98304-2048]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_output_indices[30-131072-512]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_output_indices[30-131072-512]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_output_indices[30-131072-1024]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_output_indices[30-131072-1024]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_output_indices[30-131072-2048]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_output_indices[30-131072-2048]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_output_indices[31-131072-512]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_output_indices[31-131072-512]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_output_indices[31-131072-1024]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_output_indices[31-131072-1024]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_output_indices[31-131072-2048]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_output_indices[31-131072-2048]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_output_indices[40-262144-512]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_output_indices[40-262144-512]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_output_indices[40-262144-1024]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_output_indices[40-262144-1024]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_output_indices[40-262144-2048]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_output_indices[40-262144-2048]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_output_indices[64-196608-512]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_output_indices[64-196608-512]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_output_indices[64-196608-1024]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_output_indices[64-196608-1024]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_output_indices[64-196608-2048]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_output_indices[64-196608-2048]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_output_indices[128-131072-512]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_output_indices[128-131072-512]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_output_indices[128-131072-1024]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_output_indices[128-131072-1024]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_output_indices[128-131072-2048]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_output_indices[128-131072-2048]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_output_indices[129-131072-512]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_output_indices[129-131072-512]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_output_indices[129-131072-1024]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_output_indices[129-131072-1024]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_output_indices[129-131072-2048]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_output_indices[129-131072-2048]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_output_indices[200-262144-512]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_output_indices[200-262144-512]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_output_indices[200-262144-1024]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_output_indices[200-262144-1024]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.3}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_output_indices[200-262144-2048]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_output_indices[200-262144-2048]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.3}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_dual_output[8-256]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_dual_output[8-256]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_dual_output[8-8192]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_dual_output[8-8192]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_dual_output[4-32768]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_dual_output[4-32768]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_dual_output[2-131072]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_dual_output[2-131072]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_dual_output[31-131072]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_dual_output[31-131072]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_cluster_refine_page_outputs[1]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_cluster_refine_page_outputs[1]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_cluster_refine_page_outputs[16]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_cluster_refine_page_outputs[16]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_single_coarse_bin_is_exact[6-8192-narrow]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_single_coarse_bin_is_exact[6-8192-narrow]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_single_coarse_bin_is_exact[6-8192-narrow_bin]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_single_coarse_bin_is_exact[6-8192-narrow_bin]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_single_coarse_bin_is_exact[6-8192-tiny]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_single_coarse_bin_is_exact[6-8192-tiny]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_single_coarse_bin_is_exact[6-8192-two_values]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_single_coarse_bin_is_exact[6-8192-two_values]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_single_coarse_bin_is_exact[6-8192-signed_zero]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_single_coarse_bin_is_exact[6-8192-signed_zero]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_single_coarse_bin_is_exact[6-8192-all_equal]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_single_coarse_bin_is_exact[6-8192-all_equal]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_single_coarse_bin_is_exact[6-8192-all_zero]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_single_coarse_bin_is_exact[6-8192-all_zero]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_single_coarse_bin_is_exact[4-20480-narrow]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_single_coarse_bin_is_exact[4-20480-narrow]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_single_coarse_bin_is_exact[4-20480-narrow_bin]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_single_coarse_bin_is_exact[4-20480-narrow_bin]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_single_coarse_bin_is_exact[4-20480-tiny]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_single_coarse_bin_is_exact[4-20480-tiny]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_single_coarse_bin_is_exact[4-20480-two_values]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_single_coarse_bin_is_exact[4-20480-two_values]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_single_coarse_bin_is_exact[4-20480-signed_zero]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_single_coarse_bin_is_exact[4-20480-signed_zero]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_single_coarse_bin_is_exact[4-20480-all_equal]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_single_coarse_bin_is_exact[4-20480-all_equal]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_single_coarse_bin_is_exact[4-20480-all_zero]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_single_coarse_bin_is_exact[4-20480-all_zero]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_single_coarse_bin_is_exact[4-32768-narrow]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_single_coarse_bin_is_exact[4-32768-narrow]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_single_coarse_bin_is_exact[4-32768-narrow_bin]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_single_coarse_bin_is_exact[4-32768-narrow_bin]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_single_coarse_bin_is_exact[4-32768-tiny]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_single_coarse_bin_is_exact[4-32768-tiny]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_single_coarse_bin_is_exact[4-32768-two_values]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_single_coarse_bin_is_exact[4-32768-two_values]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_single_coarse_bin_is_exact[4-32768-signed_zero]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_single_coarse_bin_is_exact[4-32768-signed_zero]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_single_coarse_bin_is_exact[4-32768-all_equal]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_single_coarse_bin_is_exact[4-32768-all_equal]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_single_coarse_bin_is_exact[4-32768-all_zero]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_single_coarse_bin_is_exact[4-32768-all_zero]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_single_coarse_bin_is_exact[4-65536-narrow]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_single_coarse_bin_is_exact[4-65536-narrow]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_single_coarse_bin_is_exact[4-65536-narrow_bin]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_single_coarse_bin_is_exact[4-65536-narrow_bin]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_single_coarse_bin_is_exact[4-65536-tiny]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_single_coarse_bin_is_exact[4-65536-tiny]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_single_coarse_bin_is_exact[4-65536-two_values]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_single_coarse_bin_is_exact[4-65536-two_values]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_single_coarse_bin_is_exact[4-65536-signed_zero]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_single_coarse_bin_is_exact[4-65536-signed_zero]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_single_coarse_bin_is_exact[4-65536-all_equal]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_single_coarse_bin_is_exact[4-65536-all_equal]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_single_coarse_bin_is_exact[4-65536-all_zero]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_single_coarse_bin_is_exact[4-65536-all_zero]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_modes[0]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_modes[0]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_modes[2]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_modes[2]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 14.1}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ragged_window[trivial-rows0-0-512]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ragged_window[trivial-rows0-0-512]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ragged_window[trivial-rows0-0-1024]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ragged_window[trivial-rows0-0-1024]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ragged_window[trivial-rows0-0-2048]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ragged_window[trivial-rows0-0-2048]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ragged_window[trivial-rows0-4321-512]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ragged_window[trivial-rows0-4321-512]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ragged_window[trivial-rows0-4321-1024]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ragged_window[trivial-rows0-4321-1024]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ragged_window[trivial-rows0-4321-2048]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ragged_window[trivial-rows0-4321-2048]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ragged_window[register2-rows1-0-512]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ragged_window[register2-rows1-0-512]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ragged_window[register2-rows1-0-1024]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ragged_window[register2-rows1-0-1024]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ragged_window[register2-rows1-0-2048]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ragged_window[register2-rows1-0-2048]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ragged_window[register2-rows1-4321-512]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ragged_window[register2-rows1-4321-512]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ragged_window[register2-rows1-4321-1024]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ragged_window[register2-rows1-4321-1024]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ragged_window[register2-rows1-4321-2048]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ragged_window[register2-rows1-4321-2048]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ragged_window[register4-rows2-0-512]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ragged_window[register4-rows2-0-512]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ragged_window[register4-rows2-0-1024]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ragged_window[register4-rows2-0-1024]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ragged_window[register4-rows2-0-2048]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ragged_window[register4-rows2-0-2048]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ragged_window[register4-rows2-4321-512]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ragged_window[register4-rows2-4321-512]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ragged_window[register4-rows2-4321-1024]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ragged_window[register4-rows2-4321-1024]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ragged_window[register4-rows2-4321-2048]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ragged_window[register4-rows2-4321-2048]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ragged_window[streaming-rows3-0-512]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ragged_window[streaming-rows3-0-512]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ragged_window[streaming-rows3-0-1024]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ragged_window[streaming-rows3-0-1024]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ragged_window[streaming-rows3-0-2048]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ragged_window[streaming-rows3-0-2048]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ragged_window[streaming-rows3-4321-512]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ragged_window[streaming-rows3-4321-512]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ragged_window[streaming-rows3-4321-1024]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ragged_window[streaming-rows3-4321-1024]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ragged_window[streaming-rows3-4321-2048]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ragged_window[streaming-rows3-4321-2048]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ragged_window[mixed-rows4-0-512]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ragged_window[mixed-rows4-0-512]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ragged_window[mixed-rows4-0-1024]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ragged_window[mixed-rows4-0-1024]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ragged_window[mixed-rows4-0-2048]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ragged_window[mixed-rows4-0-2048]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ragged_window[mixed-rows4-4321-512]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ragged_window[mixed-rows4-4321-512]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ragged_window[mixed-rows4-4321-1024]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ragged_window[mixed-rows4-4321-1024]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ragged_window[mixed-rows4-4321-2048]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ragged_window[mixed-rows4-4321-2048]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ragged_window[boundaries-rows5-0-512]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ragged_window[boundaries-rows5-0-512]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ragged_window[boundaries-rows5-0-1024]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ragged_window[boundaries-rows5-0-1024]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ragged_window[boundaries-rows5-0-2048]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ragged_window[boundaries-rows5-0-2048]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ragged_window[boundaries-rows5-4321-512]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ragged_window[boundaries-rows5-4321-512]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ragged_window[boundaries-rows5-4321-1024]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ragged_window[boundaries-rows5-4321-1024]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ragged_window[boundaries-rows5-4321-2048]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ragged_window[boundaries-rows5-4321-2048]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ragged_window[long_ctx-rows6-0-512]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ragged_window[long_ctx-rows6-0-512]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ragged_window[long_ctx-rows6-0-1024]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ragged_window[long_ctx-rows6-0-1024]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ragged_window[long_ctx-rows6-0-2048]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ragged_window[long_ctx-rows6-0-2048]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ragged_window[long_ctx-rows6-4321-512]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ragged_window[long_ctx-rows6-4321-512]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ragged_window[long_ctx-rows6-4321-1024]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ragged_window[long_ctx-rows6-4321-1024]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ragged_window[long_ctx-rows6-4321-2048]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ragged_window[long_ctx-rows6-4321-2048]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_negative_infinity_ties[48]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_negative_infinity_ties[48]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_negative_infinity_ties[96]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_negative_infinity_ties[96]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ragged_negative_infinity[257]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ragged_negative_infinity[257]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ragged_negative_infinity[8193]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ragged_negative_infinity[8193]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ragged_negative_infinity[16385]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ragged_negative_infinity[16385]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ragged_no_row_starts[512]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ragged_no_row_starts[512]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ragged_no_row_starts[2048]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ragged_no_row_starts[2048]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_packed_rows[extend_lens0-512]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_packed_rows[extend_lens0-512]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_packed_rows[extend_lens0-2048]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_packed_rows[extend_lens0-2048]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_packed_rows[extend_lens1-512]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_packed_rows[extend_lens1-512]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_packed_rows[extend_lens1-2048]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_packed_rows[extend_lens1-2048]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_packed_rows[extend_lens2-512]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_packed_rows[extend_lens2-512]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_packed_rows[extend_lens2-2048]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_packed_rows[extend_lens2-2048]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_packed_level_boundary[8192-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_packed_level_boundary[8192-1]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_packed_level_boundary[8192-2]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_packed_level_boundary[8192-2]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_packed_level_boundary[8192-3]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_packed_level_boundary[8192-3]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_packed_level_boundary[16384-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_packed_level_boundary[16384-1]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_packed_level_boundary[16384-2]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_packed_level_boundary[16384-2]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_packed_level_boundary[16384-3]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_packed_level_boundary[16384-3]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ties_by_index[paged-5000-129]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ties_by_index[paged-5000-129]", "outcome": "跳过", "why": "Skipped: ROCm split path keeps its own tie merge", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ties_by_index[paged-5000-700]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ties_by_index[paged-5000-700]", "outcome": "跳过", "why": "Skipped: ROCm split path keeps its own tie merge", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ties_by_index[paged-5000-1500]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ties_by_index[paged-5000-1500]", "outcome": "跳过", "why": "Skipped: ROCm split path keeps its own tie merge", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ties_by_index[paged-12000-129]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ties_by_index[paged-12000-129]", "outcome": "跳过", "why": "Skipped: ROCm split path keeps its own tie merge", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ties_by_index[paged-12000-700]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ties_by_index[paged-12000-700]", "outcome": "跳过", "why": "Skipped: ROCm split path keeps its own tie merge", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ties_by_index[paged-12000-1500]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ties_by_index[paged-12000-1500]", "outcome": "跳过", "why": "Skipped: ROCm split path keeps its own tie merge", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ties_by_index[paged-40000-129]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ties_by_index[paged-40000-129]", "outcome": "跳过", "why": "Skipped: ROCm split path keeps its own tie merge", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ties_by_index[paged-40000-700]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ties_by_index[paged-40000-700]", "outcome": "跳过", "why": "Skipped: ROCm split path keeps its own tie merge", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ties_by_index[paged-40000-1500]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ties_by_index[paged-40000-1500]", "outcome": "跳过", "why": "Skipped: ROCm split path keeps its own tie merge", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ties_by_index[paged-131072-129]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ties_by_index[paged-131072-129]", "outcome": "跳过", "why": "Skipped: ROCm split path keeps its own tie merge", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ties_by_index[paged-131072-700]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ties_by_index[paged-131072-700]", "outcome": "跳过", "why": "Skipped: ROCm split path keeps its own tie merge", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ties_by_index[paged-131072-1500]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ties_by_index[paged-131072-1500]", "outcome": "跳过", "why": "Skipped: ROCm split path keeps its own tie merge", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ties_by_index[ragged-5000-129]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ties_by_index[ragged-5000-129]", "outcome": "跳过", "why": "Skipped: ROCm split path keeps its own tie merge", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ties_by_index[ragged-5000-700]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ties_by_index[ragged-5000-700]", "outcome": "跳过", "why": "Skipped: ROCm split path keeps its own tie merge", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ties_by_index[ragged-5000-1500]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ties_by_index[ragged-5000-1500]", "outcome": "跳过", "why": "Skipped: ROCm split path keeps its own tie merge", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ties_by_index[ragged-12000-129]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ties_by_index[ragged-12000-129]", "outcome": "跳过", "why": "Skipped: ROCm split path keeps its own tie merge", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ties_by_index[ragged-12000-700]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ties_by_index[ragged-12000-700]", "outcome": "跳过", "why": "Skipped: ROCm split path keeps its own tie merge", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ties_by_index[ragged-12000-1500]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ties_by_index[ragged-12000-1500]", "outcome": "跳过", "why": "Skipped: ROCm split path keeps its own tie merge", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ties_by_index[ragged-40000-129]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ties_by_index[ragged-40000-129]", "outcome": "跳过", "why": "Skipped: ROCm split path keeps its own tie merge", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ties_by_index[ragged-40000-700]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ties_by_index[ragged-40000-700]", "outcome": "跳过", "why": "Skipped: ROCm split path keeps its own tie merge", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ties_by_index[ragged-40000-1500]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ties_by_index[ragged-40000-1500]", "outcome": "跳过", "why": "Skipped: ROCm split path keeps its own tie merge", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ties_by_index[ragged-131072-129]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ties_by_index[ragged-131072-129]", "outcome": "跳过", "why": "Skipped: ROCm split path keeps its own tie merge", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ties_by_index[ragged-131072-700]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ties_by_index[ragged-131072-700]", "outcome": "跳过", "why": "Skipped: ROCm split path keeps its own tie merge", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ties_by_index[ragged-131072-1500]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ties_by_index[ragged-131072-1500]", "outcome": "跳过", "why": "Skipped: ROCm split path keeps its own tie merge", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ties_by_index[packed-5000-129]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ties_by_index[packed-5000-129]", "outcome": "跳过", "why": "Skipped: ROCm split path keeps its own tie merge", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ties_by_index[packed-5000-700]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ties_by_index[packed-5000-700]", "outcome": "跳过", "why": "Skipped: ROCm split path keeps its own tie merge", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ties_by_index[packed-5000-1500]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ties_by_index[packed-5000-1500]", "outcome": "跳过", "why": "Skipped: ROCm split path keeps its own tie merge", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ties_by_index[packed-12000-129]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ties_by_index[packed-12000-129]", "outcome": "跳过", "why": "Skipped: ROCm split path keeps its own tie merge", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ties_by_index[packed-12000-700]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ties_by_index[packed-12000-700]", "outcome": "跳过", "why": "Skipped: ROCm split path keeps its own tie merge", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ties_by_index[packed-12000-1500]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ties_by_index[packed-12000-1500]", "outcome": "跳过", "why": "Skipped: ROCm split path keeps its own tie merge", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ties_by_index[packed-40000-129]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ties_by_index[packed-40000-129]", "outcome": "跳过", "why": "Skipped: ROCm split path keeps its own tie merge", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ties_by_index[packed-40000-700]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ties_by_index[packed-40000-700]", "outcome": "跳过", "why": "Skipped: ROCm split path keeps its own tie merge", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ties_by_index[packed-40000-1500]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ties_by_index[packed-40000-1500]", "outcome": "跳过", "why": "Skipped: ROCm split path keeps its own tie merge", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ties_by_index[packed-131072-129]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ties_by_index[packed-131072-129]", "outcome": "跳过", "why": "Skipped: ROCm split path keeps its own tie merge", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ties_by_index[packed-131072-700]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ties_by_index[packed-131072-700]", "outcome": "跳过", "why": "Skipped: ROCm split path keeps its own tie merge", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ties_by_index[packed-131072-1500]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_ties_by_index[packed-131072-1500]", "outcome": "跳过", "why": "Skipped: ROCm split path keeps its own tie merge", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_candidates_match_ragged[False-100]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_candidates_match_ragged[False-100]", "outcome": "跳过", "why": "Skipped: CUDA candidate epilogue", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_candidates_match_ragged[False-2048]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_candidates_match_ragged[False-2048]", "outcome": "跳过", "why": "Skipped: CUDA candidate epilogue", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_candidates_match_ragged[False-5000]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_candidates_match_ragged[False-5000]", "outcome": "跳过", "why": "Skipped: CUDA candidate epilogue", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_candidates_match_ragged[False-12000]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_candidates_match_ragged[False-12000]", "outcome": "跳过", "why": "Skipped: CUDA candidate epilogue", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_candidates_match_ragged[False-40000]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_candidates_match_ragged[False-40000]", "outcome": "跳过", "why": "Skipped: CUDA candidate epilogue", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_candidates_match_ragged[True-100]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_candidates_match_ragged[True-100]", "outcome": "跳过", "why": "Skipped: CUDA candidate epilogue", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_candidates_match_ragged[True-2048]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_candidates_match_ragged[True-2048]", "outcome": "跳过", "why": "Skipped: CUDA candidate epilogue", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_candidates_match_ragged[True-5000]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_candidates_match_ragged[True-5000]", "outcome": "跳过", "why": "Skipped: CUDA candidate epilogue", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_candidates_match_ragged[True-12000]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_candidates_match_ragged[True-12000]", "outcome": "跳过", "why": "Skipped: CUDA candidate epilogue", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_candidates_match_ragged[True-40000]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_candidates_match_ragged[True-40000]", "outcome": "跳过", "why": "Skipped: CUDA candidate epilogue", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_candidates_cluster_long_row_ties[2]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_candidates_cluster_long_row_ties[2]", "outcome": "跳过", "why": "Skipped: CUDA cluster candidate top-k (sm90 / sm100)", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_candidates_cluster_long_row_ties[4]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_candidates_cluster_long_row_ties[4]", "outcome": "跳过", "why": "Skipped: CUDA cluster candidate top-k (sm90 / sm100)", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_candidates_cluster_matches_one_block[randn-2]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_candidates_cluster_matches_one_block[randn-2]", "outcome": "跳过", "why": "Skipped: CUDA cluster candidate top-k (sm90 / sm100)", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_candidates_cluster_matches_one_block[randn-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_candidates_cluster_matches_one_block[randn-4]", "outcome": "跳过", "why": "Skipped: CUDA cluster candidate top-k (sm90 / sm100)", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_candidates_cluster_matches_one_block[ties-2]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_candidates_cluster_matches_one_block[ties-2]", "outcome": "跳过", "why": "Skipped: CUDA cluster candidate top-k (sm90 / sm100)", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_candidates_cluster_matches_one_block[ties-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_candidates_cluster_matches_one_block[ties-4]", "outcome": "跳过", "why": "Skipped: CUDA cluster candidate top-k (sm90 / sm100)", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_candidates_cluster_matches_one_block[dense_top-2]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_candidates_cluster_matches_one_block[dense_top-2]", "outcome": "跳过", "why": "Skipped: CUDA cluster candidate top-k (sm90 / sm100)", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_candidates_cluster_matches_one_block[dense_top-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_candidates_cluster_matches_one_block[dense_top-4]", "outcome": "跳过", "why": "Skipped: CUDA cluster candidate top-k (sm90 / sm100)", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_candidates_cluster_matches_one_block[top_bin-2]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_candidates_cluster_matches_one_block[top_bin-2]", "outcome": "跳过", "why": "Skipped: CUDA cluster candidate top-k (sm90 / sm100)", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_candidates_cluster_matches_one_block[top_bin-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_candidates_cluster_matches_one_block[top_bin-4]", "outcome": "跳过", "why": "Skipped: CUDA cluster candidate top-k (sm90 / sm100)", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_candidates_cluster_matches_one_block[narrow-2]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_candidates_cluster_matches_one_block[narrow-2]", "outcome": "跳过", "why": "Skipped: CUDA cluster candidate top-k (sm90 / sm100)", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_candidates_cluster_matches_one_block[narrow-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_candidates_cluster_matches_one_block[narrow-4]", "outcome": "跳过", "why": "Skipped: CUDA cluster candidate top-k (sm90 / sm100)", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_candidates_cluster_matches_one_block[narrow_bin-2]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_candidates_cluster_matches_one_block[narrow_bin-2]", "outcome": "跳过", "why": "Skipped: CUDA cluster candidate top-k (sm90 / sm100)", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_candidates_cluster_matches_one_block[narrow_bin-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_candidates_cluster_matches_one_block[narrow_bin-4]", "outcome": "跳过", "why": "Skipped: CUDA cluster candidate top-k (sm90 / sm100)", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_candidates_cluster_matches_one_block[tiny-2]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_candidates_cluster_matches_one_block[tiny-2]", "outcome": "跳过", "why": "Skipped: CUDA cluster candidate top-k (sm90 / sm100)", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_candidates_cluster_matches_one_block[tiny-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_candidates_cluster_matches_one_block[tiny-4]", "outcome": "跳过", "why": "Skipped: CUDA cluster candidate top-k (sm90 / sm100)", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_candidates_cluster_matches_one_block[two_values-2]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_candidates_cluster_matches_one_block[two_values-2]", "outcome": "跳过", "why": "Skipped: CUDA cluster candidate top-k (sm90 / sm100)", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_candidates_cluster_matches_one_block[two_values-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_candidates_cluster_matches_one_block[two_values-4]", "outcome": "跳过", "why": "Skipped: CUDA cluster candidate top-k (sm90 / sm100)", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_candidates_cluster_matches_one_block[signed_zero-2]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_candidates_cluster_matches_one_block[signed_zero-2]", "outcome": "跳过", "why": "Skipped: CUDA cluster candidate top-k (sm90 / sm100)", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_candidates_cluster_matches_one_block[signed_zero-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_candidates_cluster_matches_one_block[signed_zero-4]", "outcome": "跳过", "why": "Skipped: CUDA cluster candidate top-k (sm90 / sm100)", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_candidates_cluster_matches_one_block[all_equal-2]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_candidates_cluster_matches_one_block[all_equal-2]", "outcome": "跳过", "why": "Skipped: CUDA cluster candidate top-k (sm90 / sm100)", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_candidates_cluster_matches_one_block[all_equal-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_candidates_cluster_matches_one_block[all_equal-4]", "outcome": "跳过", "why": "Skipped: CUDA cluster candidate top-k (sm90 / sm100)", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_candidates_cluster_matches_one_block[all_zero-2]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_candidates_cluster_matches_one_block[all_zero-2]", "outcome": "跳过", "why": "Skipped: CUDA cluster candidate top-k (sm90 / sm100)", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_candidates_cluster_matches_one_block[all_zero-4]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_candidates_cluster_matches_one_block[all_zero-4]", "outcome": "跳过", "why": "Skipped: CUDA cluster candidate top-k (sm90 / sm100)", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_split_duplicate_scores[1-131072-64]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_split_duplicate_scores[1-131072-64]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_split_duplicate_scores[1-131072-1024]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_split_duplicate_scores[1-131072-1024]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_split_duplicate_scores[1-131072-16384]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_split_duplicate_scores[1-131072-16384]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_split_duplicate_scores[8-131072-64]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_split_duplicate_scores[8-131072-64]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_split_duplicate_scores[8-131072-1024]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_split_duplicate_scores[8-131072-1024]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_split_duplicate_scores[8-131072-16384]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_split_duplicate_scores[8-131072-16384]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_zero_candidates_graph_replay[8-8192-1024]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_zero_candidates_graph_replay[8-8192-1024]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_zero_candidates_graph_replay[8-8192-2048]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_zero_candidates_graph_replay[8-8192-2048]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_zero_candidates_graph_replay[8-16384-1024]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_zero_candidates_graph_replay[8-16384-1024]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_zero_candidates_graph_replay[8-16384-2048]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_zero_candidates_graph_replay[8-16384-2048]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_zero_candidates_graph_replay[68-65536-1024]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_zero_candidates_graph_replay[68-65536-1024]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.4}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_zero_candidates_graph_replay[68-65536-2048]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_zero_candidates_graph_replay[68-65536-2048]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.5}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_zero_candidates_graph_replay[56-262400-1024]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_zero_candidates_graph_replay[56-262400-1024]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 1.2}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_zero_candidates_graph_replay[56-262400-2048]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_zero_candidates_graph_replay[56-262400-2048]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 1.2}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_split_short_row_zero_bin_page_table[lens0-41024]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_split_short_row_zero_bin_page_table[lens0-41024]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_split_short_row_zero_bin_page_table[lens1-1048576]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_split_short_row_zero_bin_page_table[lens1-1048576]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_split_short_row_zero_bin_page_table[lens2-605824]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "test": "test_topk_v2_split_short_row_zero_bin_page_table[lens2-605824]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.1}
+{"event": "file", "file": "test/registered/kernels/ops/attention/test_topk_v2.py", "sec": 45.0, "rss_mb": 1376}

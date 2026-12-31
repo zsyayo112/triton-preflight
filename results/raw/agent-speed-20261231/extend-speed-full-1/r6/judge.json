@@ -1,0 +1,812 @@
+[
+ {
+  "case": "32x8x128-新1-前缀4095-平",
+  "ok": true,
+  "why": "",
+  "rmse_x": 0.9682,
+  "max_over_ulp": 0.0,
+  "against": "默认核",
+  "card": "AMD Radeon Graphics"
+ },
+ {
+  "case": "32x8x128-新1-前缀4095-尖",
+  "ok": true,
+  "why": "",
+  "rmse_x": 0.972,
+  "max_over_ulp": 0.0,
+  "against": "默认核",
+  "card": "AMD Radeon Graphics"
+ },
+ {
+  "case": "32x8x128-新1-前缀4097-平",
+  "ok": true,
+  "why": "",
+  "rmse_x": 0.9616,
+  "max_over_ulp": 0.0,
+  "against": "默认核",
+  "card": "AMD Radeon Graphics"
+ },
+ {
+  "case": "32x8x128-新1-前缀4097-尖",
+  "ok": true,
+  "why": "",
+  "rmse_x": 0.9733,
+  "max_over_ulp": 0.0,
+  "against": "默认核",
+  "card": "AMD Radeon Graphics"
+ },
+ {
+  "case": "32x8x128-新5-前缀4095-平",
+  "ok": true,
+  "why": "",
+  "rmse_x": 0.9675,
+  "max_over_ulp": 0.0876,
+  "against": "默认核",
+  "card": "AMD Radeon Graphics"
+ },
+ {
+  "case": "32x8x128-新5-前缀4095-尖",
+  "ok": true,
+  "why": "",
+  "rmse_x": 0.9743,
+  "max_over_ulp": 0.0,
+  "against": "默认核",
+  "card": "AMD Radeon Graphics"
+ },
+ {
+  "case": "32x8x128-新5-前缀4097-平",
+  "ok": true,
+  "why": "",
+  "rmse_x": 0.9673,
+  "max_over_ulp": 0.0,
+  "against": "默认核",
+  "card": "AMD Radeon Graphics"
+ },
+ {
+  "case": "32x8x128-新5-前缀4097-尖",
+  "ok": true,
+  "why": "",
+  "rmse_x": 0.9749,
+  "max_over_ulp": 0.0,
+  "against": "默认核",
+  "card": "AMD Radeon Graphics"
+ },
+ {
+  "case": "32x8x128-新17-前缀4095-平",
+  "ok": true,
+  "why": "",
+  "rmse_x": 0.9659,
+  "max_over_ulp": -0.0908,
+  "against": "默认核",
+  "card": "AMD Radeon Graphics"
+ },
+ {
+  "case": "32x8x128-新17-前缀4095-尖",
+  "ok": true,
+  "why": "",
+  "rmse_x": 0.9741,
+  "max_over_ulp": 0.0,
+  "against": "默认核",
+  "card": "AMD Radeon Graphics"
+ },
+ {
+  "case": "32x8x128-新17-前缀4097-平",
+  "ok": true,
+  "why": "",
+  "rmse_x": 0.9696,
+  "max_over_ulp": 0.0077,
+  "against": "默认核",
+  "card": "AMD Radeon Graphics"
+ },
+ {
+  "case": "32x8x128-新17-前缀4097-尖",
+  "ok": true,
+  "why": "",
+  "rmse_x": 0.9762,
+  "max_over_ulp": 0.0,
+  "against": "默认核",
+  "card": "AMD Radeon Graphics"
+ },
+ {
+  "case": "32x8x128-新17-前缀0-平",
+  "ok": true,
+  "why": "",
+  "rmse_x": 1.0,
+  "max_over_ulp": 0.0,
+  "against": "默认核",
+  "card": "AMD Radeon Graphics"
+ },
+ {
+  "case": "32x8x128-新17-前缀0-尖",
+  "ok": true,
+  "why": "",
+  "rmse_x": 1.0,
+  "max_over_ulp": 0.0,
+  "against": "默认核",
+  "card": "AMD Radeon Graphics"
+ },
+ {
+  "case": "32x8x128-新1-前缀0-平",
+  "ok": true,
+  "why": "",
+  "rmse_x": 1.0,
+  "max_over_ulp": 0.0,
+  "against": "默认核",
+  "card": "AMD Radeon Graphics"
+ },
+ {
+  "case": "32x8x128-新1-前缀0-尖",
+  "ok": true,
+  "why": "",
+  "rmse_x": 1.0,
+  "max_over_ulp": 0.0,
+  "against": "默认核",
+  "card": "AMD Radeon Graphics"
+ },
+ {
+  "case": "32x8x128-新5-前缀1-平",
+  "ok": true,
+  "why": "",
+  "rmse_x": 1.0,
+  "max_over_ulp": 0.0,
+  "against": "默认核",
+  "card": "AMD Radeon Graphics"
+ },
+ {
+  "case": "32x8x128-新5-前缀1-尖",
+  "ok": true,
+  "why": "",
+  "rmse_x": 1.0,
+  "max_over_ulp": 0.0,
+  "against": "默认核",
+  "card": "AMD Radeon Graphics"
+ },
+ {
+  "case": "32x8x128-新64-前缀31-平",
+  "ok": true,
+  "why": "",
+  "rmse_x": 1.0,
+  "max_over_ulp": 0.0,
+  "against": "默认核",
+  "card": "AMD Radeon Graphics"
+ },
+ {
+  "case": "32x8x128-新64-前缀31-尖",
+  "ok": true,
+  "why": "",
+  "rmse_x": 1.0,
+  "max_over_ulp": 0.0,
+  "against": "默认核",
+  "card": "AMD Radeon Graphics"
+ },
+ {
+  "case": "32x8x128-新65-前缀4096-平",
+  "ok": true,
+  "why": "",
+  "rmse_x": 0.9748,
+  "max_over_ulp": 0.0,
+  "against": "默认核",
+  "card": "AMD Radeon Graphics"
+ },
+ {
+  "case": "32x8x128-新65-前缀4096-尖",
+  "ok": true,
+  "why": "",
+  "rmse_x": 0.9752,
+  "max_over_ulp": 0.0,
+  "against": "默认核",
+  "card": "AMD Radeon Graphics"
+ },
+ {
+  "case": "32x8x128-新300-前缀8193-平",
+  "ok": true,
+  "why": "",
+  "rmse_x": 0.9859,
+  "max_over_ulp": 0.026,
+  "against": "默认核",
+  "card": "AMD Radeon Graphics"
+ },
+ {
+  "case": "32x8x128-新300-前缀8193-尖",
+  "ok": true,
+  "why": "",
+  "rmse_x": 0.9782,
+  "max_over_ulp": 0.0,
+  "against": "默认核",
+  "card": "AMD Radeon Graphics"
+ },
+ {
+  "case": "32x8x128-新1_17_5_64-前缀4097_0_1_4095-平",
+  "ok": true,
+  "why": "",
+  "rmse_x": 0.9923,
+  "max_over_ulp": 0.0,
+  "against": "默认核",
+  "card": "AMD Radeon Graphics"
+ },
+ {
+  "case": "32x8x128-新1_17_5_64-前缀4097_0_1_4095-尖",
+  "ok": true,
+  "why": "",
+  "rmse_x": 0.9877,
+  "max_over_ulp": 0.0,
+  "against": "默认核",
+  "card": "AMD Radeon Graphics"
+ },
+ {
+  "case": "32x8x128-新200_3-前缀4097_129-平",
+  "ok": true,
+  "why": "",
+  "rmse_x": 0.9837,
+  "max_over_ulp": 0.0,
+  "against": "默认核",
+  "card": "AMD Radeon Graphics"
+ },
+ {
+  "case": "32x8x128-新200_3-前缀4097_129-尖",
+  "ok": true,
+  "why": "",
+  "rmse_x": 0.9802,
+  "max_over_ulp": -0.0006,
+  "against": "默认核",
+  "card": "AMD Radeon Graphics"
+ },
+ {
+  "case": "32x8x128-新200-前缀4097-平",
+  "ok": true,
+  "why": "",
+  "rmse_x": 0.9748,
+  "max_over_ulp": 0.0,
+  "against": "默认核",
+  "card": "AMD Radeon Graphics"
+ },
+ {
+  "case": "32x8x128-新200-前缀4097-尖",
+  "ok": true,
+  "why": "",
+  "rmse_x": 0.9767,
+  "max_over_ulp": 0.0,
+  "against": "默认核",
+  "card": "AMD Radeon Graphics"
+ },
+ {
+  "case": "24x4x256-新1-前缀4095-平",
+  "ok": true,
+  "why": "",
+  "rmse_x": 0.9567,
+  "max_over_ulp": 0.0,
+  "against": "默认核",
+  "card": "AMD Radeon Graphics"
+ },
+ {
+  "case": "24x4x256-新1-前缀4095-尖",
+  "ok": true,
+  "why": "",
+  "rmse_x": 0.9659,
+  "max_over_ulp": 0.0,
+  "against": "默认核",
+  "card": "AMD Radeon Graphics"
+ },
+ {
+  "case": "24x4x256-新1-前缀4097-平",
+  "ok": true,
+  "why": "",
+  "rmse_x": 0.9689,
+  "max_over_ulp": -0.0208,
+  "against": "默认核",
+  "card": "AMD Radeon Graphics"
+ },
+ {
+  "case": "24x4x256-新1-前缀4097-尖",
+  "ok": true,
+  "why": "",
+  "rmse_x": 0.9747,
+  "max_over_ulp": -0.0182,
+  "against": "默认核",
+  "card": "AMD Radeon Graphics"
+ },
+ {
+  "case": "24x4x256-新5-前缀4095-平",
+  "ok": true,
+  "why": "",
+  "rmse_x": 0.9595,
+  "max_over_ulp": 0.0212,
+  "against": "默认核",
+  "card": "AMD Radeon Graphics"
+ },
+ {
+  "case": "24x4x256-新5-前缀4095-尖",
+  "ok": true,
+  "why": "",
+  "rmse_x": 0.9743,
+  "max_over_ulp": 0.0,
+  "against": "默认核",
+  "card": "AMD Radeon Graphics"
+ },
+ {
+  "case": "24x4x256-新5-前缀4097-平",
+  "ok": true,
+  "why": "",
+  "rmse_x": 0.9642,
+  "max_over_ulp": 0.024,
+  "against": "默认核",
+  "card": "AMD Radeon Graphics"
+ },
+ {
+  "case": "24x4x256-新5-前缀4097-尖",
+  "ok": true,
+  "why": "",
+  "rmse_x": 0.9774,
+  "max_over_ulp": 0.0,
+  "against": "默认核",
+  "card": "AMD Radeon Graphics"
+ },
+ {
+  "case": "24x4x256-新17-前缀4095-平",
+  "ok": true,
+  "why": "",
+  "rmse_x": 0.9618,
+  "max_over_ulp": 0.011,
+  "against": "默认核",
+  "card": "AMD Radeon Graphics"
+ },
+ {
+  "case": "24x4x256-新17-前缀4095-尖",
+  "ok": true,
+  "why": "",
+  "rmse_x": 0.9712,
+  "max_over_ulp": 0.0,
+  "against": "默认核",
+  "card": "AMD Radeon Graphics"
+ },
+ {
+  "case": "24x4x256-新17-前缀4097-平",
+  "ok": true,
+  "why": "",
+  "rmse_x": 0.9603,
+  "max_over_ulp": 0.0111,
+  "against": "默认核",
+  "card": "AMD Radeon Graphics"
+ },
+ {
+  "case": "24x4x256-新17-前缀4097-尖",
+  "ok": true,
+  "why": "",
+  "rmse_x": 0.9702,
+  "max_over_ulp": 0.0,
+  "against": "默认核",
+  "card": "AMD Radeon Graphics"
+ },
+ {
+  "case": "24x4x256-新17-前缀0-平",
+  "ok": true,
+  "why": "",
+  "rmse_x": 1.0,
+  "max_over_ulp": 0.0,
+  "against": "默认核",
+  "card": "AMD Radeon Graphics"
+ },
+ {
+  "case": "24x4x256-新17-前缀0-尖",
+  "ok": true,
+  "why": "",
+  "rmse_x": 1.0,
+  "max_over_ulp": 0.0,
+  "against": "默认核",
+  "card": "AMD Radeon Graphics"
+ },
+ {
+  "case": "24x4x256-新1-前缀0-平",
+  "ok": true,
+  "why": "",
+  "rmse_x": 1.0,
+  "max_over_ulp": 0.0,
+  "against": "默认核",
+  "card": "AMD Radeon Graphics"
+ },
+ {
+  "case": "24x4x256-新1-前缀0-尖",
+  "ok": true,
+  "why": "",
+  "rmse_x": 1.0,
+  "max_over_ulp": 0.0,
+  "against": "默认核",
+  "card": "AMD Radeon Graphics"
+ },
+ {
+  "case": "24x4x256-新5-前缀1-平",
+  "ok": true,
+  "why": "",
+  "rmse_x": 1.0,
+  "max_over_ulp": 0.0,
+  "against": "默认核",
+  "card": "AMD Radeon Graphics"
+ },
+ {
+  "case": "24x4x256-新5-前缀1-尖",
+  "ok": true,
+  "why": "",
+  "rmse_x": 1.0,
+  "max_over_ulp": 0.0,
+  "against": "默认核",
+  "card": "AMD Radeon Graphics"
+ },
+ {
+  "case": "24x4x256-新64-前缀31-平",
+  "ok": true,
+  "why": "",
+  "rmse_x": 1.0,
+  "max_over_ulp": 0.0,
+  "against": "默认核",
+  "card": "AMD Radeon Graphics"
+ },
+ {
+  "case": "24x4x256-新64-前缀31-尖",
+  "ok": true,
+  "why": "",
+  "rmse_x": 1.0,
+  "max_over_ulp": 0.0,
+  "against": "默认核",
+  "card": "AMD Radeon Graphics"
+ },
+ {
+  "case": "24x4x256-新65-前缀4096-平",
+  "ok": true,
+  "why": "",
+  "rmse_x": 0.9705,
+  "max_over_ulp": 0.0,
+  "against": "默认核",
+  "card": "AMD Radeon Graphics"
+ },
+ {
+  "case": "24x4x256-新65-前缀4096-尖",
+  "ok": true,
+  "why": "",
+  "rmse_x": 0.9751,
+  "max_over_ulp": -0.0025,
+  "against": "默认核",
+  "card": "AMD Radeon Graphics"
+ },
+ {
+  "case": "24x4x256-新300-前缀8193-平",
+  "ok": true,
+  "why": "",
+  "rmse_x": 0.9861,
+  "max_over_ulp": -0.0415,
+  "against": "默认核",
+  "card": "AMD Radeon Graphics"
+ },
+ {
+  "case": "24x4x256-新300-前缀8193-尖",
+  "ok": true,
+  "why": "",
+  "rmse_x": 0.9784,
+  "max_over_ulp": 0.0,
+  "against": "默认核",
+  "card": "AMD Radeon Graphics"
+ },
+ {
+  "case": "24x4x256-新1_17_5_64-前缀4097_0_1_4095-平",
+  "ok": true,
+  "why": "",
+  "rmse_x": 0.9922,
+  "max_over_ulp": 0.0,
+  "against": "默认核",
+  "card": "AMD Radeon Graphics"
+ },
+ {
+  "case": "24x4x256-新1_17_5_64-前缀4097_0_1_4095-尖",
+  "ok": true,
+  "why": "",
+  "rmse_x": 0.987,
+  "max_over_ulp": 0.0,
+  "against": "默认核",
+  "card": "AMD Radeon Graphics"
+ },
+ {
+  "case": "24x4x256-新200_3-前缀4097_129-平",
+  "ok": true,
+  "why": "",
+  "rmse_x": 0.9908,
+  "max_over_ulp": 0.0,
+  "against": "默认核",
+  "card": "AMD Radeon Graphics"
+ },
+ {
+  "case": "24x4x256-新200_3-前缀4097_129-尖",
+  "ok": true,
+  "why": "",
+  "rmse_x": 0.9869,
+  "max_over_ulp": 0.0,
+  "against": "默认核",
+  "card": "AMD Radeon Graphics"
+ },
+ {
+  "case": "24x4x256-新200-前缀4097-平",
+  "ok": true,
+  "why": "",
+  "rmse_x": 0.9802,
+  "max_over_ulp": -0.0043,
+  "against": "默认核",
+  "card": "AMD Radeon Graphics"
+ },
+ {
+  "case": "24x4x256-新200-前缀4097-尖",
+  "ok": true,
+  "why": "",
+  "rmse_x": 0.9796,
+  "max_over_ulp": -0.0038,
+  "against": "默认核",
+  "card": "AMD Radeon Graphics"
+ },
+ {
+  "case": "28x4x128-新1-前缀4095-平",
+  "ok": true,
+  "why": "",
+  "rmse_x": 0.9623,
+  "max_over_ulp": -0.015,
+  "against": "默认核",
+  "card": "AMD Radeon Graphics"
+ },
+ {
+  "case": "28x4x128-新1-前缀4095-尖",
+  "ok": true,
+  "why": "",
+  "rmse_x": 0.9683,
+  "max_over_ulp": 0.0,
+  "against": "默认核",
+  "card": "AMD Radeon Graphics"
+ },
+ {
+  "case": "28x4x128-新1-前缀4097-平",
+  "ok": true,
+  "why": "",
+  "rmse_x": 0.9564,
+  "max_over_ulp": -0.0932,
+  "against": "默认核",
+  "card": "AMD Radeon Graphics"
+ },
+ {
+  "case": "28x4x128-新1-前缀4097-尖",
+  "ok": true,
+  "why": "",
+  "rmse_x": 0.9709,
+  "max_over_ulp": 0.0,
+  "against": "默认核",
+  "card": "AMD Radeon Graphics"
+ },
+ {
+  "case": "28x4x128-新5-前缀4095-平",
+  "ok": true,
+  "why": "",
+  "rmse_x": 0.9617,
+  "max_over_ulp": -0.1545,
+  "against": "默认核",
+  "card": "AMD Radeon Graphics"
+ },
+ {
+  "case": "28x4x128-新5-前缀4095-尖",
+  "ok": true,
+  "why": "",
+  "rmse_x": 0.9697,
+  "max_over_ulp": -0.0014,
+  "against": "默认核",
+  "card": "AMD Radeon Graphics"
+ },
+ {
+  "case": "28x4x128-新5-前缀4097-平",
+  "ok": true,
+  "why": "",
+  "rmse_x": 0.9616,
+  "max_over_ulp": -0.0759,
+  "against": "默认核",
+  "card": "AMD Radeon Graphics"
+ },
+ {
+  "case": "28x4x128-新5-前缀4097-尖",
+  "ok": true,
+  "why": "",
+  "rmse_x": 0.9709,
+  "max_over_ulp": 0.0,
+  "against": "默认核",
+  "card": "AMD Radeon Graphics"
+ },
+ {
+  "case": "28x4x128-新17-前缀4095-平",
+  "ok": true,
+  "why": "",
+  "rmse_x": 0.9622,
+  "max_over_ulp": -0.0112,
+  "against": "默认核",
+  "card": "AMD Radeon Graphics"
+ },
+ {
+  "case": "28x4x128-新17-前缀4095-尖",
+  "ok": true,
+  "why": "",
+  "rmse_x": 0.975,
+  "max_over_ulp": 0.0,
+  "against": "默认核",
+  "card": "AMD Radeon Graphics"
+ },
+ {
+  "case": "28x4x128-新17-前缀4097-平",
+  "ok": true,
+  "why": "",
+  "rmse_x": 0.9581,
+  "max_over_ulp": 0.0,
+  "against": "默认核",
+  "card": "AMD Radeon Graphics"
+ },
+ {
+  "case": "28x4x128-新17-前缀4097-尖",
+  "ok": true,
+  "why": "",
+  "rmse_x": 0.9703,
+  "max_over_ulp": 0.0,
+  "against": "默认核",
+  "card": "AMD Radeon Graphics"
+ },
+ {
+  "case": "28x4x128-新17-前缀0-平",
+  "ok": true,
+  "why": "",
+  "rmse_x": 1.0,
+  "max_over_ulp": 0.0,
+  "against": "默认核",
+  "card": "AMD Radeon Graphics"
+ },
+ {
+  "case": "28x4x128-新17-前缀0-尖",
+  "ok": true,
+  "why": "",
+  "rmse_x": 1.0,
+  "max_over_ulp": 0.0,
+  "against": "默认核",
+  "card": "AMD Radeon Graphics"
+ },
+ {
+  "case": "28x4x128-新1-前缀0-平",
+  "ok": true,
+  "why": "",
+  "rmse_x": 1.0,
+  "max_over_ulp": 0.0,
+  "against": "默认核",
+  "card": "AMD Radeon Graphics"
+ },
+ {
+  "case": "28x4x128-新1-前缀0-尖",
+  "ok": true,
+  "why": "",
+  "rmse_x": 1.0,
+  "max_over_ulp": 0.0,
+  "against": "默认核",
+  "card": "AMD Radeon Graphics"
+ },
+ {
+  "case": "28x4x128-新5-前缀1-平",
+  "ok": true,
+  "why": "",
+  "rmse_x": 1.0,
+  "max_over_ulp": 0.0,
+  "against": "默认核",
+  "card": "AMD Radeon Graphics"
+ },
+ {
+  "case": "28x4x128-新5-前缀1-尖",
+  "ok": true,
+  "why": "",
+  "rmse_x": 1.0,
+  "max_over_ulp": 0.0,
+  "against": "默认核",
+  "card": "AMD Radeon Graphics"
+ },
+ {
+  "case": "28x4x128-新64-前缀31-平",
+  "ok": true,
+  "why": "",
+  "rmse_x": 1.0,
+  "max_over_ulp": 0.0,
+  "against": "默认核",
+  "card": "AMD Radeon Graphics"
+ },
+ {
+  "case": "28x4x128-新64-前缀31-尖",
+  "ok": true,
+  "why": "",
+  "rmse_x": 1.0,
+  "max_over_ulp": 0.0,
+  "against": "默认核",
+  "card": "AMD Radeon Graphics"
+ },
+ {
+  "case": "28x4x128-新65-前缀4096-平",
+  "ok": true,
+  "why": "",
+  "rmse_x": 0.9735,
+  "max_over_ulp": 0.0,
+  "against": "默认核",
+  "card": "AMD Radeon Graphics"
+ },
+ {
+  "case": "28x4x128-新65-前缀4096-尖",
+  "ok": true,
+  "why": "",
+  "rmse_x": 0.9739,
+  "max_over_ulp": 0.0,
+  "against": "默认核",
+  "card": "AMD Radeon Graphics"
+ },
+ {
+  "case": "28x4x128-新300-前缀8193-平",
+  "ok": true,
+  "why": "",
+  "rmse_x": 0.9831,
+  "max_over_ulp": -0.0191,
+  "against": "默认核",
+  "card": "AMD Radeon Graphics"
+ },
+ {
+  "case": "28x4x128-新300-前缀8193-尖",
+  "ok": true,
+  "why": "",
+  "rmse_x": 0.9773,
+  "max_over_ulp": 0.0,
+  "against": "默认核",
+  "card": "AMD Radeon Graphics"
+ },
+ {
+  "case": "28x4x128-新1_17_5_64-前缀4097_0_1_4095-平",
+  "ok": true,
+  "why": "",
+  "rmse_x": 0.9903,
+  "max_over_ulp": 0.0,
+  "against": "默认核",
+  "card": "AMD Radeon Graphics"
+ },
+ {
+  "case": "28x4x128-新1_17_5_64-前缀4097_0_1_4095-尖",
+  "ok": true,
+  "why": "",
+  "rmse_x": 0.9876,
+  "max_over_ulp": 0.0,
+  "against": "默认核",
+  "card": "AMD Radeon Graphics"
+ },
+ {
+  "case": "28x4x128-新200_3-前缀4097_129-平",
+  "ok": true,
+  "why": "",
+  "rmse_x": 0.9799,
+  "max_over_ulp": 0.0299,
+  "against": "默认核",
+  "card": "AMD Radeon Graphics"
+ },
+ {
+  "case": "28x4x128-新200_3-前缀4097_129-尖",
+  "ok": true,
+  "why": "",
+  "rmse_x": 0.9792,
+  "max_over_ulp": 0.0,
+  "against": "默认核",
+  "card": "AMD Radeon Graphics"
+ },
+ {
+  "case": "28x4x128-新200-前缀4097-平",
+  "ok": true,
+  "why": "",
+  "rmse_x": 0.9736,
+  "max_over_ulp": 0.0059,
+  "against": "默认核",
+  "card": "AMD Radeon Graphics"
+ },
+ {
+  "case": "28x4x128-新200-前缀4097-尖",
+  "ok": true,
+  "why": "",
+  "rmse_x": 0.9758,
+  "max_over_ulp": 0.0,
+  "against": "默认核",
+  "card": "AMD Radeon Graphics"
+ }
+]

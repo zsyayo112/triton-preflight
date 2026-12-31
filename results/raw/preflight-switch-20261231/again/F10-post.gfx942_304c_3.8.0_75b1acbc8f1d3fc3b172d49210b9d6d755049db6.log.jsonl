@@ -1,0 +1,7 @@
+{"event": "begin", "file": "F10.py", "test": "test_router[65]"}
+{"event": "test", "file": "F10.py", "test": "test_router[65]", "outcome": "跑完", "why": null, "calls": 4, "new": 3, "launches": ["998bbcf9ca60bf2e", "b001e39b2f0bee0c", "9b455af42c6e15ac"], "tried": [], "sec": 1.1}
+{"event": "begin", "file": "F10.py", "test": "test_router[96]"}
+{"event": "test", "file": "F10.py", "test": "test_router[96]", "outcome": "跑完", "why": null, "calls": 4, "new": 3, "launches": ["97ca7f8716fa4f92", "c273ac28c4ddc48a", "5f3bb9d27cf6d57b"], "tried": [], "sec": 1.6}
+{"event": "begin", "file": "F10.py", "test": "test_router[128]"}
+{"event": "test", "file": "F10.py", "test": "test_router[128]", "outcome": "跑完", "why": null, "calls": 4, "new": 0, "launches": ["97ca7f8716fa4f92", "c273ac28c4ddc48a", "5f3bb9d27cf6d57b"], "tried": [], "sec": 0.0}
+{"event": "file", "file": "F10.py", "sec": 4.8, "rss_mb": 834}

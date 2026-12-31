@@ -1,0 +1,38 @@
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_gdn_decode_fused_proj_conv.py", "test": "TestGDNDecodeFusedProjectionConv1D::test_contiguous_unpack_ratio8_microbenchmark_baseline"}
+{"event": "at", "step": "编译", "launch": "66a0fa4f96873cf4", "kernel": "fused_qkvzba_split_reshape_cat_contiguous_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "66a0fa4f96873cf4", "kernel": "fused_qkvzba_split_reshape_cat_contiguous_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "66a0fa4f96873cf4", "kernel": "fused_qkvzba_split_reshape_cat_contiguous_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_gdn_decode_fused_proj_conv.py", "test": "TestGDNDecodeFusedProjectionConv1D::test_contiguous_unpack_ratio8_microbenchmark_baseline", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["66a0fa4f96873cf4"], "tried": [], "sec": 0.5}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_gdn_decode_fused_proj_conv.py", "test": "TestGDNDecodeFusedProjectionConv1D::test_cuda_graph_replay"}
+{"event": "at", "step": "编译", "launch": "034324c1621970ef", "kernel": "_fused_qkvzba_causal_conv1d_update_contiguous_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "034324c1621970ef", "kernel": "_fused_qkvzba_causal_conv1d_update_contiguous_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "034324c1621970ef", "kernel": "_fused_qkvzba_causal_conv1d_update_contiguous_kernel"}
+{"event": "at", "step": "编译", "launch": "1be03a43dd2128be", "kernel": "fused_qkvzba_split_reshape_cat_contiguous_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "1be03a43dd2128be", "kernel": "fused_qkvzba_split_reshape_cat_contiguous_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "1be03a43dd2128be", "kernel": "fused_qkvzba_split_reshape_cat_contiguous_kernel"}
+{"event": "at", "step": "编译", "launch": "dc98d17119dc2340", "kernel": "_causal_conv1d_update_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "dc98d17119dc2340", "kernel": "_causal_conv1d_update_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "dc98d17119dc2340", "kernel": "_causal_conv1d_update_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_gdn_decode_fused_proj_conv.py", "test": "TestGDNDecodeFusedProjectionConv1D::test_cuda_graph_replay", "outcome": "跑完", "why": null, "calls": 4, "new": 3, "launches": ["034324c1621970ef", "1be03a43dd2128be", "dc98d17119dc2340"], "tried": [], "sec": 0.6}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_gdn_decode_fused_proj_conv.py", "test": "TestGDNDecodeFusedProjectionConv1D::test_fp8_activation_is_an_explicit_fallback"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_gdn_decode_fused_proj_conv.py", "test": "TestGDNDecodeFusedProjectionConv1D::test_fp8_activation_is_an_explicit_fallback", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_gdn_decode_fused_proj_conv.py", "test": "TestGDNDecodeFusedProjectionConv1D::test_out_of_range_state_slots_are_safely_masked"}
+{"event": "at", "step": "编译", "launch": "83c451b8e15a78d0", "kernel": "_fused_qkvzba_causal_conv1d_update_contiguous_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "83c451b8e15a78d0", "kernel": "_fused_qkvzba_causal_conv1d_update_contiguous_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "83c451b8e15a78d0", "kernel": "_fused_qkvzba_causal_conv1d_update_contiguous_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_gdn_decode_fused_proj_conv.py", "test": "TestGDNDecodeFusedProjectionConv1D::test_out_of_range_state_slots_are_safely_masked", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["83c451b8e15a78d0"], "tried": [], "sec": 0.3}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_gdn_decode_fused_proj_conv.py", "test": "TestGDNDecodeFusedProjectionConv1D::test_random_shapes_widths_dtypes_and_state_updates"}
+{"event": "at", "step": "编译", "launch": "252fd6e8f6cad31a", "kernel": "_fused_qkvzba_causal_conv1d_update_contiguous_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "252fd6e8f6cad31a", "kernel": "_fused_qkvzba_causal_conv1d_update_contiguous_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "252fd6e8f6cad31a", "kernel": "_fused_qkvzba_causal_conv1d_update_contiguous_kernel"}
+{"event": "at", "step": "编译", "launch": "310e16298fcc14e3", "kernel": "_fused_qkvzba_causal_conv1d_update_contiguous_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "310e16298fcc14e3", "kernel": "_fused_qkvzba_causal_conv1d_update_contiguous_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "310e16298fcc14e3", "kernel": "_fused_qkvzba_causal_conv1d_update_contiguous_kernel"}
+{"event": "at", "step": "编译", "launch": "25ae5a44f54901a2", "kernel": "_fused_qkvzba_causal_conv1d_update_contiguous_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "25ae5a44f54901a2", "kernel": "_fused_qkvzba_causal_conv1d_update_contiguous_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "25ae5a44f54901a2", "kernel": "_fused_qkvzba_causal_conv1d_update_contiguous_kernel"}
+{"event": "at", "step": "编译", "launch": "19fd6c7235a61d3c", "kernel": "_fused_qkvzba_causal_conv1d_update_contiguous_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "19fd6c7235a61d3c", "kernel": "_fused_qkvzba_causal_conv1d_update_contiguous_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "19fd6c7235a61d3c", "kernel": "_fused_qkvzba_causal_conv1d_update_contiguous_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_gdn_decode_fused_proj_conv.py", "test": "TestGDNDecodeFusedProjectionConv1D::test_random_shapes_widths_dtypes_and_state_updates", "outcome": "跑完", "why": null, "calls": 4, "new": 4, "launches": ["252fd6e8f6cad31a", "310e16298fcc14e3", "25ae5a44f54901a2", "19fd6c7235a61d3c"], "tried": [], "sec": 0.8}
+{"event": "file", "file": "test/registered/kernels/ops/attention/test_gdn_decode_fused_proj_conv.py", "sec": 4.2, "rss_mb": 1147}

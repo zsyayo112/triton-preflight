@@ -1,0 +1,53 @@
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_c128_v2.py", "test": "test_prefill_no_context[128-legacy]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_c128_v2.py", "test": "test_prefill_no_context[128-legacy]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 4.6}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_c128_v2.py", "test": "test_prefill_no_context[128-paged]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_c128_v2.py", "test": "test_prefill_no_context[128-paged]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_c128_v2.py", "test": "test_prefill_no_context[256-legacy]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_c128_v2.py", "test": "test_prefill_no_context[256-legacy]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_c128_v2.py", "test": "test_prefill_no_context[256-paged]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_c128_v2.py", "test": "test_prefill_no_context[256-paged]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_c128_v2.py", "test": "test_prefill_no_context[512-legacy]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_c128_v2.py", "test": "test_prefill_no_context[512-legacy]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_c128_v2.py", "test": "test_prefill_no_context[512-paged]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_c128_v2.py", "test": "test_prefill_no_context[512-paged]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_c128_v2.py", "test": "test_prefill_then_decode[0-legacy]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_c128_v2.py", "test": "test_prefill_then_decode[0-legacy]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_c128_v2.py", "test": "test_prefill_then_decode[0-paged]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_c128_v2.py", "test": "test_prefill_then_decode[0-paged]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_c128_v2.py", "test": "test_prefill_then_decode[128-legacy]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_c128_v2.py", "test": "test_prefill_then_decode[128-legacy]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_c128_v2.py", "test": "test_prefill_then_decode[128-paged]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_c128_v2.py", "test": "test_prefill_then_decode[128-paged]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_c128_v2.py", "test": "test_prefill_then_decode[256-legacy]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_c128_v2.py", "test": "test_prefill_then_decode[256-legacy]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_c128_v2.py", "test": "test_prefill_then_decode[256-paged]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_c128_v2.py", "test": "test_prefill_then_decode[256-paged]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_c128_v2.py", "test": "test_prefill_then_extend[128-128-legacy]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_c128_v2.py", "test": "test_prefill_then_extend[128-128-legacy]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_c128_v2.py", "test": "test_prefill_then_extend[128-128-paged]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_c128_v2.py", "test": "test_prefill_then_extend[128-128-paged]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_c128_v2.py", "test": "test_prefill_then_extend[128-120-legacy]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_c128_v2.py", "test": "test_prefill_then_extend[128-120-legacy]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_c128_v2.py", "test": "test_prefill_then_extend[128-120-paged]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_c128_v2.py", "test": "test_prefill_then_extend[128-120-paged]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_c128_v2.py", "test": "test_prefill_then_extend[128-256-legacy]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_c128_v2.py", "test": "test_prefill_then_extend[128-256-legacy]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_c128_v2.py", "test": "test_prefill_then_extend[128-256-paged]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_c128_v2.py", "test": "test_prefill_then_extend[128-256-paged]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_c128_v2.py", "test": "test_prefill_then_extend[256-128-legacy]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_c128_v2.py", "test": "test_prefill_then_extend[256-128-legacy]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_c128_v2.py", "test": "test_prefill_then_extend[256-128-paged]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_c128_v2.py", "test": "test_prefill_then_extend[256-128-paged]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_c128_v2.py", "test": "test_prefill_then_extend[256-120-legacy]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_c128_v2.py", "test": "test_prefill_then_extend[256-120-legacy]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_c128_v2.py", "test": "test_prefill_then_extend[256-120-paged]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_c128_v2.py", "test": "test_prefill_then_extend[256-120-paged]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_c128_v2.py", "test": "test_prefill_then_extend[256-256-legacy]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_c128_v2.py", "test": "test_prefill_then_extend[256-256-legacy]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_c128_v2.py", "test": "test_prefill_then_extend[256-256-paged]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_c128_v2.py", "test": "test_prefill_then_extend[256-256-paged]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_c128_v2.py", "test": "test_prefill_multibatch[legacy]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_c128_v2.py", "test": "test_prefill_multibatch[legacy]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_c128_v2.py", "test": "test_prefill_multibatch[paged]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_c128_v2.py", "test": "test_prefill_multibatch[paged]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "file", "file": "test/registered/kernels/ops/attention/test_c128_v2.py", "sec": 7.3, "rss_mb": 972}

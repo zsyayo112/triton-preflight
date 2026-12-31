@@ -1,0 +1,6 @@
+{"run": 1798669003, "chosen": {"BLOCK_M": 32, "BLOCK_N": 64, "num_warps": 4}, "mode": 1, "new": 64, "prefix": 32768, "batch": 1}
+{"run": 1798669003, "chosen": {"arm": "own_blocks"}, "mode": 2, "new": 64, "prefix": 32768, "batch": 1}
+{"run": 1798674720, "chosen": null, "mode": 1, "new": 256, "prefix": 32768, "batch": 1}
+{"run": 1798674720, "chosen": {"arm": "own_blocks"}, "mode": 2, "new": 256, "prefix": 32768, "batch": 1}
+{"run": 1798675181, "chosen": {"BLOCK_M": 32, "BLOCK_N": 64, "num_warps": 4}, "mode": 1, "new": 64, "prefix": 8192, "batch": 1}
+{"run": 1798675181, "chosen": {"arm": "own_blocks"}, "mode": 2, "new": 64, "prefix": 8192, "batch": 1}

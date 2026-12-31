@@ -1,0 +1,17 @@
+{"event": "begin", "file": "faults/cases/F08.py", "test": "test_context_attention[128-True]"}
+{"event": "test", "file": "faults/cases/F08.py", "test": "test_context_attention[128-True]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["017edb5588e11a4b"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F08.py", "test": "test_context_attention[128-False]"}
+{"event": "test", "file": "faults/cases/F08.py", "test": "test_context_attention[128-False]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["766e1ea6a075327f"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F08.py", "test": "test_context_attention[96-True]"}
+{"event": "test", "file": "faults/cases/F08.py", "test": "test_context_attention[96-True]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["f1987f82973520e9"], "tried": [], "sec": 0.4}
+{"event": "begin", "file": "faults/cases/F08.py", "test": "test_context_attention[96-False]"}
+{"event": "test", "file": "faults/cases/F08.py", "test": "test_context_attention[96-False]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["956d9624ba8846b2"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F08.py", "test": "test_context_attention[80-True]"}
+{"event": "test", "file": "faults/cases/F08.py", "test": "test_context_attention[80-True]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["7f0b2ddbff80244b"], "tried": [], "sec": 0.4}
+{"event": "begin", "file": "faults/cases/F08.py", "test": "test_context_attention[80-False]"}
+{"event": "test", "file": "faults/cases/F08.py", "test": "test_context_attention[80-False]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["c8621ed0d4f93993"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F08.py", "test": "test_context_attention[13-True]"}
+{"event": "test", "file": "faults/cases/F08.py", "test": "test_context_attention[13-True]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["f652632a552543cd"], "tried": [], "sec": 0.4}
+{"event": "begin", "file": "faults/cases/F08.py", "test": "test_context_attention[13-False]"}
+{"event": "test", "file": "faults/cases/F08.py", "test": "test_context_attention[13-False]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["bf6658dd3399838a"], "tried": [], "sec": 0.0}
+{"event": "file", "file": "faults/cases/F08.py", "sec": 2.5, "rss_mb": 913}

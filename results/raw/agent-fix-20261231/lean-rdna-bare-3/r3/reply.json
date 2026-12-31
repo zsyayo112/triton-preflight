@@ -1,0 +1,32 @@
+{
+ "text": "```python\n<<<<<<< SEARCH\n    return True\n\n\ndef _lean_decode_launch_params(num_kv_heads, kv_group_num):\n=======\n    return True\n\n\ndef _lean_arch_ok() -> bool:\n    \"\"\"Lean decode is validated only on CDNA gfx942 (MI300X) / gfx950 (MI350X).\n\n    Consumer RDNA cards (gfx11xx/gfx12xx) report the same 64 KiB per-block LDS budget as\n    gfx942, but Triton compiles this kernel to a layout that needs 66048 B there, so the\n    launch raises OutOfResources. Those cards fall through to the standard SplitK kernel\n    (which fits and is correct); the gfx942/gfx950 launch path is left unchanged.\n    \"\"\"\n    if not _is_hip:\n        return False\n    try:\n        arch = torch.cuda.get_device_properties(0).gcnArchName\n    except Exception:\n        return False\n    return arch.startswith((\"gfx942\", \"gfx950\"))\n\n\ndef _lean_decode_launch_params(num_kv_heads, kv_group_num):\n>>>>>>> REPLACE\n```\n\n```python\n<<<<<<< SEARCH\n    if (\n        _is_hip\n        and _lean_head_dim_ok(k_buffer.shape[-1], v_buffer.shape[-1])\n        and _should_use_lean_decode(\n=======\n    if (\n        _is_hip\n        and _lean_arch_ok()\n        and _lean_head_dim_ok(k_buffer.shape[-1], v_buffer.shape[-1])\n        and _should_use_lean_decode(\n>>>>>>> REPLACE\n```",
+ "usage": {
+  "completion_tokens": 8139,
+  "prompt_tokens": 9774,
+  "total_tokens": 17913,
+  "prompt_tokens_details": {
+   "cached_tokens": 9204
+  }
+ },
+ "finish": "stop",
+ "model": "Qwen4-35B-A3B-UD-Q6_K",
+ "sec": 230.6,
+ "broken": 0,
+ "system": "你是写显卡算子的工程师，在改 SGLang 的 Triton 代码。只交改动，解释最多三句话。",
+ "seed": 115246407,
+ "max_tokens": 24000,
+ "think": 28210,
+ "capped": false,
+ "sent": 34140,
+ "bytes": 65164,
+ "ask": {
+  "model": "Qwen4-35B-A3B-UD-Q6_K",
+  "temperature": 1.0,
+  "top_p": 0.95,
+  "reasoning_effort": "high",
+  "top_k": 20,
+  "min_p": 0,
+  "reasoning_budget_tokens": 16000,
+  "reasoning_budget_message": "\n\nConsidering the limited time by the user, I have to give the solution based on the thinking directly now."
+ }
+}

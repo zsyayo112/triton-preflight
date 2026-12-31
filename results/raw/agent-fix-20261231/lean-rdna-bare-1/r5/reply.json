@@ -1,0 +1,32 @@
+{
+ "text": "```python\n<<<<<<< SEARCH\ndef _should_use_lean_decode(\n    enable_lean: Optional[bool],\n=======\n_LEAN_DEVICE_OK = None\n\n\ndef _lean_device_ok() -> bool:\n    \"\"\"Whether the current AMD GPU can run the Lean decode kernel.\n\n    The kernel's shared-memory footprint is codegen- and thus arch-dependent: the\n    64 KiB-LDS RDNA parts (gfx10xx-gfx12xx, e.g. gfx1100/gfx1151/gfx1201) raise\n    OutOfResources at launch, while the CDNA parts Lean was validated on (gfx9xx,\n    MI300X/MI350X) launch fine even though they report the same 64 KiB limit. Keep\n    Lean on the validated CDNA arches; RDNA falls through to the standard SplitK\n    kernels, which are known to run there. A failed device query disables Lean too.\n    \"\"\"\n    global _LEAN_DEVICE_OK\n    if _LEAN_DEVICE_OK is None:\n        try:\n            arch = torch.cuda.get_device_properties(0).gcnArchName\n        except Exception:\n            arch = \"\"\n        _LEAN_DEVICE_OK = bool(arch) and not arch.startswith(\"gfx1\")\n    return _LEAN_DEVICE_OK\n\n\ndef _should_use_lean_decode(\n    enable_lean: Optional[bool],\n>>>>>>> REPLACE\n```\n\n```python\n<<<<<<< SEARCH\n    if (\n        _is_hip\n        and _lean_head_dim_ok(k_buffer.shape[-1], v_buffer.shape[-1))\n=======\n    if (\n        _is_hip\n        and _lean_device_ok()\n        and _lean_head_dim_ok(k_buffer.shape[-1], v_buffer.shape[-1])\n>>>>>>> REPLACE\n```\n\nWAIT — the SEARCH above has a typo (`)` vs `]`). Corrected block:\n\n```python\n<<<<<<< SEARCH\n    if (\n        _is_hip\n        and _lean_head_dim_ok(k_buffer.shape[-1], v_buffer.shape[-1])\n=======\n    if (\n        _is_hip\n        and _lean_device_ok()\n        and _lean_head_dim_ok(k_buffer.shape[-1], v_buffer.shape[-1])\n>>>>>>> REPLACE\n```\n\nLean 的内核和 gfx942/gfx950 的启动参数完全没动；RDNA（gfx1xxx）上 `enable_lean=True` 会落到旁边的标准 SplitK 内核，结果正确。设备查询失败时同样保守地回退到标准内核，任何一张卡都不会被跳过。",
+ "usage": {
+  "completion_tokens": 7052,
+  "prompt_tokens": 9818,
+  "total_tokens": 16870,
+  "prompt_tokens_details": {
+   "cached_tokens": 9287
+  }
+ },
+ "finish": "stop",
+ "model": "Qwen4-35B-A3B-UD-Q6_K",
+ "sec": 178.5,
+ "broken": 0,
+ "system": "你是写显卡算子的工程师，在改 SGLang 的 Triton 代码。只交改动，解释最多三句话。",
+ "seed": 209449591,
+ "max_tokens": 24000,
+ "think": 22989,
+ "capped": false,
+ "sent": 34251,
+ "bytes": 59962,
+ "ask": {
+  "model": "Qwen4-35B-A3B-UD-Q6_K",
+  "temperature": 1.0,
+  "top_p": 0.95,
+  "reasoning_effort": "high",
+  "top_k": 20,
+  "min_p": 0,
+  "reasoning_budget_tokens": 16000,
+  "reasoning_budget_message": "\n\nConsidering the limited time by the user, I have to give the solution based on the thinking directly now."
+ }
+}

@@ -1,0 +1,22 @@
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_dsv4_dequant_k_cache.py", "test": "TestDSV4DequantKCachePaged::test_int64_page_table"}
+{"event": "at", "step": "编译", "launch": "dd99060430d1bb10", "kernel": "_dequantize_k_cache_paged_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "dd99060430d1bb10", "kernel": "_dequantize_k_cache_paged_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "dd99060430d1bb10", "kernel": "_dequantize_k_cache_paged_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_dsv4_dequant_k_cache.py", "test": "TestDSV4DequantKCachePaged::test_int64_page_table", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["dd99060430d1bb10"], "tried": [], "sec": 1.5}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_dsv4_dequant_k_cache.py", "test": "TestDSV4DequantKCachePaged::test_matches_reference"}
+{"event": "at", "step": "编译", "launch": "c541970e8236f8bd", "kernel": "_dequantize_k_cache_paged_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "c541970e8236f8bd", "kernel": "_dequantize_k_cache_paged_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "c541970e8236f8bd", "kernel": "_dequantize_k_cache_paged_kernel"}
+{"event": "at", "step": "编译", "launch": "9606ccd0c1058b3c", "kernel": "_dequantize_k_cache_paged_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "9606ccd0c1058b3c", "kernel": "_dequantize_k_cache_paged_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "9606ccd0c1058b3c", "kernel": "_dequantize_k_cache_paged_kernel"}
+{"event": "at", "step": "编译", "launch": "3d30bbd9d3f36c1c", "kernel": "_dequantize_k_cache_paged_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "3d30bbd9d3f36c1c", "kernel": "_dequantize_k_cache_paged_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "3d30bbd9d3f36c1c", "kernel": "_dequantize_k_cache_paged_kernel"}
+{"event": "at", "step": "编译", "launch": "820480d4bbb9aeea", "kernel": "_dequantize_k_cache_paged_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "820480d4bbb9aeea", "kernel": "_dequantize_k_cache_paged_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "820480d4bbb9aeea", "kernel": "_dequantize_k_cache_paged_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_dsv4_dequant_k_cache.py", "test": "TestDSV4DequantKCachePaged::test_matches_reference", "outcome": "跑完", "why": null, "calls": 5, "new": 4, "launches": ["c541970e8236f8bd", "9606ccd0c1058b3c", "3d30bbd9d3f36c1c", "820480d4bbb9aeea"], "tried": [], "sec": 0.8}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_dsv4_dequant_k_cache.py", "test": "TestDSV4DequantKCachePaged::test_workspace_slice_output"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_dsv4_dequant_k_cache.py", "test": "TestDSV4DequantKCachePaged::test_workspace_slice_output", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["820480d4bbb9aeea"], "tried": [], "sec": 0.1}
+{"event": "file", "file": "test/registered/kernels/ops/attention/test_dsv4_dequant_k_cache.py", "sec": 8.6, "rss_mb": 1413}

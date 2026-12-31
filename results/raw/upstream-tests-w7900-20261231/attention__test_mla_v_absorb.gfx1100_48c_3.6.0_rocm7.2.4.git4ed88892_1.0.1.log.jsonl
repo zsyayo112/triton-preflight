@@ -1,0 +1,37 @@
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_mla_v_absorb.py", "test": "test_matches_bmm[1-transposed]"}
+{"event": "at", "step": "编译", "launch": "de710a7342d2d807", "kernel": "_v_absorb_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "de710a7342d2d807", "kernel": "_v_absorb_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "de710a7342d2d807", "kernel": "_v_absorb_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_mla_v_absorb.py", "test": "test_matches_bmm[1-transposed]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["de710a7342d2d807"], "tried": [], "sec": 1.2}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_mla_v_absorb.py", "test": "test_matches_bmm[1-contiguous]"}
+{"event": "at", "step": "编译", "launch": "b37f03b607ee0c74", "kernel": "_v_absorb_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "b37f03b607ee0c74", "kernel": "_v_absorb_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "b37f03b607ee0c74", "kernel": "_v_absorb_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_mla_v_absorb.py", "test": "test_matches_bmm[1-contiguous]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["b37f03b607ee0c74"], "tried": [], "sec": 0.4}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_mla_v_absorb.py", "test": "test_matches_bmm[6-transposed]"}
+{"event": "at", "step": "编译", "launch": "283c98f8a9686964", "kernel": "_v_absorb_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "283c98f8a9686964", "kernel": "_v_absorb_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "283c98f8a9686964", "kernel": "_v_absorb_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_mla_v_absorb.py", "test": "test_matches_bmm[6-transposed]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["283c98f8a9686964"], "tried": [], "sec": 0.3}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_mla_v_absorb.py", "test": "test_matches_bmm[6-contiguous]"}
+{"event": "at", "step": "编译", "launch": "5fa4845c6200c3f5", "kernel": "_v_absorb_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "5fa4845c6200c3f5", "kernel": "_v_absorb_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "5fa4845c6200c3f5", "kernel": "_v_absorb_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_mla_v_absorb.py", "test": "test_matches_bmm[6-contiguous]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["5fa4845c6200c3f5"], "tried": [], "sec": 0.5}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_mla_v_absorb.py", "test": "test_matches_bmm[8-transposed]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_mla_v_absorb.py", "test": "test_matches_bmm[8-transposed]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["283c98f8a9686964"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_mla_v_absorb.py", "test": "test_matches_bmm[8-contiguous]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_mla_v_absorb.py", "test": "test_matches_bmm[8-contiguous]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["5fa4845c6200c3f5"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_mla_v_absorb.py", "test": "test_matches_bmm[64-transposed]"}
+{"event": "at", "step": "编译", "launch": "a9e54ba779437ff0", "kernel": "_v_absorb_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "a9e54ba779437ff0", "kernel": "_v_absorb_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "a9e54ba779437ff0", "kernel": "_v_absorb_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_mla_v_absorb.py", "test": "test_matches_bmm[64-transposed]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["a9e54ba779437ff0"], "tried": [], "sec": 0.6}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_mla_v_absorb.py", "test": "test_matches_bmm[64-contiguous]"}
+{"event": "at", "step": "编译", "launch": "935af47bdf85bcaf", "kernel": "_v_absorb_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "935af47bdf85bcaf", "kernel": "_v_absorb_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "935af47bdf85bcaf", "kernel": "_v_absorb_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_mla_v_absorb.py", "test": "test_matches_bmm[64-contiguous]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["935af47bdf85bcaf"], "tried": [], "sec": 0.5}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_mla_v_absorb.py", "test": "test_covered_rejects"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_mla_v_absorb.py", "test": "test_covered_rejects", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "file", "file": "test/registered/kernels/ops/attention/test_mla_v_absorb.py", "sec": 4.3, "rss_mb": 1049}

@@ -1,0 +1,737 @@
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_usp_merge_heads_bitwise[dtype0-4-7936-1-14-128]"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_usp_merge_heads_bitwise[dtype0-4-7936-1-14-128]", "outcome": "跳过", "why": "Skipped: the USP merge-heads JIT fast path is CUDA-only by design -- can_use_usp_merge_heads() returns False under HIP, and the aten fallback it degrades to is covered by the unsupported-inputs test b", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_usp_merge_heads_bitwise[dtype0-2-64-3-4-64]"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_usp_merge_heads_bitwise[dtype0-2-64-3-4-64]", "outcome": "跳过", "why": "Skipped: the USP merge-heads JIT fast path is CUDA-only by design -- can_use_usp_merge_heads() returns False under HIP, and the aten fallback it degrades to is covered by the unsupported-inputs test b", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_usp_merge_heads_bitwise[dtype0-4-33-2-4-100]"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_usp_merge_heads_bitwise[dtype0-4-33-2-4-100]", "outcome": "跳过", "why": "Skipped: the USP merge-heads JIT fast path is CUDA-only by design -- can_use_usp_merge_heads() returns False under HIP, and the aten fallback it degrades to is covered by the unsupported-inputs test b", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_usp_merge_heads_bitwise[dtype1-4-7936-1-14-128]"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_usp_merge_heads_bitwise[dtype1-4-7936-1-14-128]", "outcome": "跳过", "why": "Skipped: the USP merge-heads JIT fast path is CUDA-only by design -- can_use_usp_merge_heads() returns False under HIP, and the aten fallback it degrades to is covered by the unsupported-inputs test b", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_usp_merge_heads_bitwise[dtype1-2-64-3-4-64]"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_usp_merge_heads_bitwise[dtype1-2-64-3-4-64]", "outcome": "跳过", "why": "Skipped: the USP merge-heads JIT fast path is CUDA-only by design -- can_use_usp_merge_heads() returns False under HIP, and the aten fallback it degrades to is covered by the unsupported-inputs test b", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_usp_merge_heads_bitwise[dtype1-4-33-2-4-100]"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_usp_merge_heads_bitwise[dtype1-4-33-2-4-100]", "outcome": "跳过", "why": "Skipped: the USP merge-heads JIT fast path is CUDA-only by design -- can_use_usp_merge_heads() returns False under HIP, and the aten fallback it degrades to is covered by the unsupported-inputs test b", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_usp_merge_heads_bitwise[dtype2-4-7936-1-14-128]"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_usp_merge_heads_bitwise[dtype2-4-7936-1-14-128]", "outcome": "跳过", "why": "Skipped: the USP merge-heads JIT fast path is CUDA-only by design -- can_use_usp_merge_heads() returns False under HIP, and the aten fallback it degrades to is covered by the unsupported-inputs test b", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_usp_merge_heads_bitwise[dtype2-2-64-3-4-64]"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_usp_merge_heads_bitwise[dtype2-2-64-3-4-64]", "outcome": "跳过", "why": "Skipped: the USP merge-heads JIT fast path is CUDA-only by design -- can_use_usp_merge_heads() returns False under HIP, and the aten fallback it degrades to is covered by the unsupported-inputs test b", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_usp_merge_heads_bitwise[dtype2-4-33-2-4-100]"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_usp_merge_heads_bitwise[dtype2-4-33-2-4-100]", "outcome": "跳过", "why": "Skipped: the USP merge-heads JIT fast path is CUDA-only by design -- can_use_usp_merge_heads() returns False under HIP, and the aten fallback it degrades to is covered by the unsupported-inputs test b", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_usp_merge_heads_unsupported_inputs_use_exact_fallback"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_usp_merge_heads_unsupported_inputs_use_exact_fallback", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_pack_qkv_destination_major_is_bit_exact[dtype0]"}
+{"event": "at", "step": "编译", "launch": "dc677c6a9a931b9b", "kernel": "_pack_qkv_destination_major_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "dc677c6a9a931b9b", "kernel": "_pack_qkv_destination_major_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "dc677c6a9a931b9b", "kernel": "_pack_qkv_destination_major_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_pack_qkv_destination_major_is_bit_exact[dtype0]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["dc677c6a9a931b9b"], "tried": [], "sec": 0.7}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_pack_qkv_destination_major_is_bit_exact[dtype1]"}
+{"event": "at", "step": "编译", "launch": "b10fc35002dff9ba", "kernel": "_pack_qkv_destination_major_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "b10fc35002dff9ba", "kernel": "_pack_qkv_destination_major_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "b10fc35002dff9ba", "kernel": "_pack_qkv_destination_major_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_pack_qkv_destination_major_is_bit_exact[dtype1]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["b10fc35002dff9ba"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_pack_qkv_destination_major_rows_past_int32"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_pack_qkv_destination_major_rows_past_int32", "outcome": "跳过", "why": "Skipped: needs a CUDA GPU with 24 GiB free", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_copy_head_groups_is_bit_exact[1-37-5-4-dtype0]"}
+{"event": "at", "step": "编译", "launch": "4b7d7d2cc179c71c", "kernel": "_copy_head_groups_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "4b7d7d2cc179c71c", "kernel": "_copy_head_groups_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "4b7d7d2cc179c71c", "kernel": "_copy_head_groups_kernel"}
+{"event": "at", "step": "编译", "launch": "2faabca7a44140a7", "kernel": "_copy_head_groups_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "2faabca7a44140a7", "kernel": "_copy_head_groups_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "2faabca7a44140a7", "kernel": "_copy_head_groups_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_copy_head_groups_is_bit_exact[1-37-5-4-dtype0]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["4b7d7d2cc179c71c", "2faabca7a44140a7"], "tried": [], "sec": 0.3}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_copy_head_groups_is_bit_exact[1-37-5-4-dtype1]"}
+{"event": "at", "step": "编译", "launch": "41fe25804f422fda", "kernel": "_copy_head_groups_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "41fe25804f422fda", "kernel": "_copy_head_groups_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "41fe25804f422fda", "kernel": "_copy_head_groups_kernel"}
+{"event": "at", "step": "编译", "launch": "1f22ac219f03584f", "kernel": "_copy_head_groups_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "1f22ac219f03584f", "kernel": "_copy_head_groups_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "1f22ac219f03584f", "kernel": "_copy_head_groups_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_copy_head_groups_is_bit_exact[1-37-5-4-dtype1]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["41fe25804f422fda", "1f22ac219f03584f"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_copy_head_groups_is_bit_exact[2-9-3-2-dtype0]"}
+{"event": "at", "step": "编译", "launch": "38664386d69f7607", "kernel": "_copy_head_groups_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "38664386d69f7607", "kernel": "_copy_head_groups_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "38664386d69f7607", "kernel": "_copy_head_groups_kernel"}
+{"event": "at", "step": "编译", "launch": "83a1aa33e35af98a", "kernel": "_copy_head_groups_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "83a1aa33e35af98a", "kernel": "_copy_head_groups_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "83a1aa33e35af98a", "kernel": "_copy_head_groups_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_copy_head_groups_is_bit_exact[2-9-3-2-dtype0]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["38664386d69f7607", "83a1aa33e35af98a"], "tried": [], "sec": 0.3}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_copy_head_groups_is_bit_exact[2-9-3-2-dtype1]"}
+{"event": "at", "step": "编译", "launch": "975e28e5e9803971", "kernel": "_copy_head_groups_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "975e28e5e9803971", "kernel": "_copy_head_groups_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "975e28e5e9803971", "kernel": "_copy_head_groups_kernel"}
+{"event": "at", "step": "编译", "launch": "a4f35babe33bd77d", "kernel": "_copy_head_groups_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "a4f35babe33bd77d", "kernel": "_copy_head_groups_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "a4f35babe33bd77d", "kernel": "_copy_head_groups_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_copy_head_groups_is_bit_exact[2-9-3-2-dtype1]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["975e28e5e9803971", "a4f35babe33bd77d"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_varlen_pack_matches_index_select[small_c2-dtype0]"}
+{"event": "at", "step": "编译", "launch": "0da3b2931e2efa55", "kernel": "_fused_pack_qkv_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "0da3b2931e2efa55", "kernel": "_fused_pack_qkv_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "0da3b2931e2efa55", "kernel": "_fused_pack_qkv_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_varlen_pack_matches_index_select[small_c2-dtype0]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["0da3b2931e2efa55"], "tried": [], "sec": 0.5}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_varlen_pack_matches_index_select[small_c2-dtype1]"}
+{"event": "at", "step": "编译", "launch": "2eda35543961819b", "kernel": "_fused_pack_qkv_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "2eda35543961819b", "kernel": "_fused_pack_qkv_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "2eda35543961819b", "kernel": "_fused_pack_qkv_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_varlen_pack_matches_index_select[small_c2-dtype1]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["2eda35543961819b"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_varlen_pack_matches_index_select[prod_c2-dtype0]"}
+{"event": "at", "step": "编译", "launch": "b84add364a91d4d4", "kernel": "_fused_pack_qkv_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "b84add364a91d4d4", "kernel": "_fused_pack_qkv_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "b84add364a91d4d4", "kernel": "_fused_pack_qkv_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_varlen_pack_matches_index_select[prod_c2-dtype0]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["b84add364a91d4d4"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_varlen_pack_matches_index_select[prod_c2-dtype1]"}
+{"event": "at", "step": "编译", "launch": "d4694e01cd11f620", "kernel": "_fused_pack_qkv_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "d4694e01cd11f620", "kernel": "_fused_pack_qkv_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "d4694e01cd11f620", "kernel": "_fused_pack_qkv_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_varlen_pack_matches_index_select[prod_c2-dtype1]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["d4694e01cd11f620"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_varlen_pack_matches_index_select[all_valid_b1-dtype0]"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_varlen_pack_matches_index_select[all_valid_b1-dtype0]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["0da3b2931e2efa55"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_varlen_pack_matches_index_select[all_valid_b1-dtype1]"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_varlen_pack_matches_index_select[all_valid_b1-dtype1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["2eda35543961819b"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_varlen_pack_matches_index_select[all_valid_b4-dtype0]"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_varlen_pack_matches_index_select[all_valid_b4-dtype0]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["0da3b2931e2efa55"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_varlen_pack_matches_index_select[all_valid_b4-dtype1]"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_varlen_pack_matches_index_select[all_valid_b4-dtype1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["2eda35543961819b"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_varlen_pack_matches_index_select[c8_prod-dtype0]"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_varlen_pack_matches_index_select[c8_prod-dtype0]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["b84add364a91d4d4"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_varlen_pack_matches_index_select[c8_prod-dtype1]"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_varlen_pack_matches_index_select[c8_prod-dtype1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["d4694e01cd11f620"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_varlen_pack_matches_index_select[zero_txt_one_batch-dtype0]"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_varlen_pack_matches_index_select[zero_txt_one_batch-dtype0]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["0da3b2931e2efa55"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_varlen_pack_matches_index_select[zero_txt_one_batch-dtype1]"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_varlen_pack_matches_index_select[zero_txt_one_batch-dtype1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["2eda35543961819b"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_varlen_pack_matches_index_select[bs1_zero_txt-dtype0]"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_varlen_pack_matches_index_select[bs1_zero_txt-dtype0]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["0da3b2931e2efa55"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_varlen_pack_matches_index_select[bs1_zero_txt-dtype1]"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_varlen_pack_matches_index_select[bs1_zero_txt-dtype1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["2eda35543961819b"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_varlen_segmented_pack_matches_materialized_joint[small_c2-dtype0]"}
+{"event": "at", "step": "编译", "launch": "b18ee1b388a7fada", "kernel": "_fused_pack_segmented_qkv_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "b18ee1b388a7fada", "kernel": "_fused_pack_segmented_qkv_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "b18ee1b388a7fada", "kernel": "_fused_pack_segmented_qkv_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_varlen_segmented_pack_matches_materialized_joint[small_c2-dtype0]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["b18ee1b388a7fada"], "tried": [], "sec": 0.3}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_varlen_segmented_pack_matches_materialized_joint[small_c2-dtype1]"}
+{"event": "at", "step": "编译", "launch": "8fc07b9b4b71ac2d", "kernel": "_fused_pack_segmented_qkv_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "8fc07b9b4b71ac2d", "kernel": "_fused_pack_segmented_qkv_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "8fc07b9b4b71ac2d", "kernel": "_fused_pack_segmented_qkv_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_varlen_segmented_pack_matches_materialized_joint[small_c2-dtype1]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["8fc07b9b4b71ac2d"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_varlen_segmented_pack_matches_materialized_joint[prod_c2-dtype0]"}
+{"event": "at", "step": "编译", "launch": "fba06472c1d40572", "kernel": "_fused_pack_segmented_qkv_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "fba06472c1d40572", "kernel": "_fused_pack_segmented_qkv_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "fba06472c1d40572", "kernel": "_fused_pack_segmented_qkv_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_varlen_segmented_pack_matches_materialized_joint[prod_c2-dtype0]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["fba06472c1d40572"], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_varlen_segmented_pack_matches_materialized_joint[prod_c2-dtype1]"}
+{"event": "at", "step": "编译", "launch": "89c77f6d74978325", "kernel": "_fused_pack_segmented_qkv_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "89c77f6d74978325", "kernel": "_fused_pack_segmented_qkv_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "89c77f6d74978325", "kernel": "_fused_pack_segmented_qkv_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_varlen_segmented_pack_matches_materialized_joint[prod_c2-dtype1]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["89c77f6d74978325"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_varlen_segmented_pack_matches_materialized_joint[all_valid_b1-dtype0]"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_varlen_segmented_pack_matches_materialized_joint[all_valid_b1-dtype0]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["b18ee1b388a7fada"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_varlen_segmented_pack_matches_materialized_joint[all_valid_b1-dtype1]"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_varlen_segmented_pack_matches_materialized_joint[all_valid_b1-dtype1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["8fc07b9b4b71ac2d"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_varlen_segmented_pack_matches_materialized_joint[all_valid_b4-dtype0]"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_varlen_segmented_pack_matches_materialized_joint[all_valid_b4-dtype0]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["b18ee1b388a7fada"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_varlen_segmented_pack_matches_materialized_joint[all_valid_b4-dtype1]"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_varlen_segmented_pack_matches_materialized_joint[all_valid_b4-dtype1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["8fc07b9b4b71ac2d"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_varlen_segmented_pack_matches_materialized_joint[c8_prod-dtype0]"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_varlen_segmented_pack_matches_materialized_joint[c8_prod-dtype0]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["fba06472c1d40572"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_varlen_segmented_pack_matches_materialized_joint[c8_prod-dtype1]"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_varlen_segmented_pack_matches_materialized_joint[c8_prod-dtype1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["89c77f6d74978325"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_varlen_segmented_pack_matches_materialized_joint[zero_txt_one_batch-dtype0]"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_varlen_segmented_pack_matches_materialized_joint[zero_txt_one_batch-dtype0]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["b18ee1b388a7fada"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_varlen_segmented_pack_matches_materialized_joint[zero_txt_one_batch-dtype1]"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_varlen_segmented_pack_matches_materialized_joint[zero_txt_one_batch-dtype1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["8fc07b9b4b71ac2d"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_varlen_segmented_pack_matches_materialized_joint[bs1_zero_txt-dtype0]"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_varlen_segmented_pack_matches_materialized_joint[bs1_zero_txt-dtype0]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["b18ee1b388a7fada"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_varlen_segmented_pack_matches_materialized_joint[bs1_zero_txt-dtype1]"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_varlen_segmented_pack_matches_materialized_joint[bs1_zero_txt-dtype1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["8fc07b9b4b71ac2d"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_varlen_scatter_matches_index_copy[small_c2-dtype0]"}
+{"event": "at", "step": "编译", "launch": "f4917d4a2c5df4ce", "kernel": "_fused_scatter_to_padded_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "f4917d4a2c5df4ce", "kernel": "_fused_scatter_to_padded_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "f4917d4a2c5df4ce", "kernel": "_fused_scatter_to_padded_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_varlen_scatter_matches_index_copy[small_c2-dtype0]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["f4917d4a2c5df4ce"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_varlen_scatter_matches_index_copy[small_c2-dtype1]"}
+{"event": "at", "step": "编译", "launch": "a4b8c43efa7115dc", "kernel": "_fused_scatter_to_padded_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "a4b8c43efa7115dc", "kernel": "_fused_scatter_to_padded_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "a4b8c43efa7115dc", "kernel": "_fused_scatter_to_padded_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_varlen_scatter_matches_index_copy[small_c2-dtype1]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["a4b8c43efa7115dc"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_varlen_scatter_matches_index_copy[prod_c2-dtype0]"}
+{"event": "at", "step": "编译", "launch": "3ecc35862271176a", "kernel": "_fused_scatter_to_padded_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "3ecc35862271176a", "kernel": "_fused_scatter_to_padded_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "3ecc35862271176a", "kernel": "_fused_scatter_to_padded_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_varlen_scatter_matches_index_copy[prod_c2-dtype0]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["3ecc35862271176a"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_varlen_scatter_matches_index_copy[prod_c2-dtype1]"}
+{"event": "at", "step": "编译", "launch": "c7836d691ff5dca2", "kernel": "_fused_scatter_to_padded_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "c7836d691ff5dca2", "kernel": "_fused_scatter_to_padded_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "c7836d691ff5dca2", "kernel": "_fused_scatter_to_padded_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_varlen_scatter_matches_index_copy[prod_c2-dtype1]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["c7836d691ff5dca2"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_varlen_scatter_matches_index_copy[all_valid_b1-dtype0]"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_varlen_scatter_matches_index_copy[all_valid_b1-dtype0]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["f4917d4a2c5df4ce"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_varlen_scatter_matches_index_copy[all_valid_b1-dtype1]"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_varlen_scatter_matches_index_copy[all_valid_b1-dtype1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["a4b8c43efa7115dc"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_varlen_scatter_matches_index_copy[all_valid_b4-dtype0]"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_varlen_scatter_matches_index_copy[all_valid_b4-dtype0]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["f4917d4a2c5df4ce"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_varlen_scatter_matches_index_copy[all_valid_b4-dtype1]"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_varlen_scatter_matches_index_copy[all_valid_b4-dtype1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["a4b8c43efa7115dc"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_varlen_scatter_matches_index_copy[c8_prod-dtype0]"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_varlen_scatter_matches_index_copy[c8_prod-dtype0]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["3ecc35862271176a"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_varlen_scatter_matches_index_copy[c8_prod-dtype1]"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_varlen_scatter_matches_index_copy[c8_prod-dtype1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["c7836d691ff5dca2"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_varlen_scatter_matches_index_copy[zero_txt_one_batch-dtype0]"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_varlen_scatter_matches_index_copy[zero_txt_one_batch-dtype0]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["f4917d4a2c5df4ce"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_varlen_scatter_matches_index_copy[zero_txt_one_batch-dtype1]"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_varlen_scatter_matches_index_copy[zero_txt_one_batch-dtype1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["a4b8c43efa7115dc"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_varlen_scatter_matches_index_copy[bs1_zero_txt-dtype0]"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_varlen_scatter_matches_index_copy[bs1_zero_txt-dtype0]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["f4917d4a2c5df4ce"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_varlen_scatter_matches_index_copy[bs1_zero_txt-dtype1]"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_varlen_scatter_matches_index_copy[bs1_zero_txt-dtype1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["a4b8c43efa7115dc"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_varlen_pack_handles_non_contiguous_input"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_varlen_pack_handles_non_contiguous_input", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["0da3b2931e2efa55"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_build_inv_indices_matches_manual"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_build_inv_indices_matches_manual", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_varlen_empty_valid_set_handled"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_varlen_empty_valid_set_handled", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["f4917d4a2c5df4ce"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_fa_dense_scheduler_matches_single_sequence_varlen[dtype0]"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_fa_dense_scheduler_matches_single_sequence_varlen[dtype0]", "outcome": "中断", "why": "ModuleNotFoundError: No module named 'aiter.ops.triton.gemm'（quark_w4a4_mxfp4.py:168）", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 5.9}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_fa_dense_scheduler_matches_single_sequence_varlen[dtype1]"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_fa_dense_scheduler_matches_single_sequence_varlen[dtype1]", "outcome": "跳过", "why": "Skipped: FlashAttention unavailable: No module named 'flash_attn'", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.5}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_varlen_path_matches_sdpa_on_valid_rows[small_c2-dtype0]"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_varlen_path_matches_sdpa_on_valid_rows[small_c2-dtype0]", "outcome": "跳过", "why": "Skipped: FlashAttention varlen v3 unavailable: No module named 'flash_attn'", "calls": 1, "new": 0, "launches": ["0da3b2931e2efa55"], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_varlen_path_matches_sdpa_on_valid_rows[small_c2-dtype1]"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_varlen_path_matches_sdpa_on_valid_rows[small_c2-dtype1]", "outcome": "跳过", "why": "Skipped: FlashAttention varlen v3 unavailable: No module named 'flash_attn'", "calls": 1, "new": 0, "launches": ["2eda35543961819b"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_varlen_path_matches_sdpa_on_valid_rows[prod_c2-dtype0]"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_varlen_path_matches_sdpa_on_valid_rows[prod_c2-dtype0]", "outcome": "跳过", "why": "Skipped: FlashAttention varlen v3 unavailable: No module named 'flash_attn'", "calls": 1, "new": 0, "launches": ["b84add364a91d4d4"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_varlen_path_matches_sdpa_on_valid_rows[prod_c2-dtype1]"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_varlen_path_matches_sdpa_on_valid_rows[prod_c2-dtype1]", "outcome": "跳过", "why": "Skipped: FlashAttention varlen v3 unavailable: No module named 'flash_attn'", "calls": 1, "new": 0, "launches": ["d4694e01cd11f620"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_varlen_path_matches_sdpa_on_valid_rows[all_valid_b1-dtype0]"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_varlen_path_matches_sdpa_on_valid_rows[all_valid_b1-dtype0]", "outcome": "跳过", "why": "Skipped: FlashAttention varlen v3 unavailable: No module named 'flash_attn'", "calls": 1, "new": 0, "launches": ["0da3b2931e2efa55"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_varlen_path_matches_sdpa_on_valid_rows[all_valid_b1-dtype1]"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_varlen_path_matches_sdpa_on_valid_rows[all_valid_b1-dtype1]", "outcome": "跳过", "why": "Skipped: FlashAttention varlen v3 unavailable: No module named 'flash_attn'", "calls": 1, "new": 0, "launches": ["2eda35543961819b"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_varlen_path_matches_sdpa_on_valid_rows[all_valid_b4-dtype0]"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_varlen_path_matches_sdpa_on_valid_rows[all_valid_b4-dtype0]", "outcome": "跳过", "why": "Skipped: FlashAttention varlen v3 unavailable: No module named 'flash_attn'", "calls": 1, "new": 0, "launches": ["0da3b2931e2efa55"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_varlen_path_matches_sdpa_on_valid_rows[all_valid_b4-dtype1]"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_varlen_path_matches_sdpa_on_valid_rows[all_valid_b4-dtype1]", "outcome": "跳过", "why": "Skipped: FlashAttention varlen v3 unavailable: No module named 'flash_attn'", "calls": 1, "new": 0, "launches": ["2eda35543961819b"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_varlen_path_matches_sdpa_on_valid_rows[c8_prod-dtype0]"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_varlen_path_matches_sdpa_on_valid_rows[c8_prod-dtype0]", "outcome": "跳过", "why": "Skipped: FlashAttention varlen v3 unavailable: No module named 'flash_attn'", "calls": 1, "new": 0, "launches": ["b84add364a91d4d4"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_varlen_path_matches_sdpa_on_valid_rows[c8_prod-dtype1]"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_varlen_path_matches_sdpa_on_valid_rows[c8_prod-dtype1]", "outcome": "中断", "why": "OutOfMemoryError: HIP out of memory. Tried to allocate 200.00 MiB. GPU 0 has a total capacity of 47.98 GiB of which 4.97 GiB is free. 2.44 GiB allowed; Of the allocated memory 2.38 GiB is allocated by PyTorch, and 5.62 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting（varlen_pack_pad_triton.py:85）", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_varlen_path_matches_sdpa_on_valid_rows[zero_txt_one_batch-dtype0]"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_varlen_path_matches_sdpa_on_valid_rows[zero_txt_one_batch-dtype0]", "outcome": "跳过", "why": "Skipped: FlashAttention varlen v3 unavailable: No module named 'flash_attn'", "calls": 1, "new": 0, "launches": ["0da3b2931e2efa55"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_varlen_path_matches_sdpa_on_valid_rows[zero_txt_one_batch-dtype1]"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_varlen_path_matches_sdpa_on_valid_rows[zero_txt_one_batch-dtype1]", "outcome": "跳过", "why": "Skipped: FlashAttention varlen v3 unavailable: No module named 'flash_attn'", "calls": 1, "new": 0, "launches": ["2eda35543961819b"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_varlen_path_matches_sdpa_on_valid_rows[bs1_zero_txt-dtype0]"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_varlen_path_matches_sdpa_on_valid_rows[bs1_zero_txt-dtype0]", "outcome": "跳过", "why": "Skipped: FlashAttention varlen v3 unavailable: No module named 'flash_attn'", "calls": 1, "new": 0, "launches": ["0da3b2931e2efa55"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_varlen_path_matches_sdpa_on_valid_rows[bs1_zero_txt-dtype1]"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_varlen_path_matches_sdpa_on_valid_rows[bs1_zero_txt-dtype1]", "outcome": "跳过", "why": "Skipped: FlashAttention varlen v3 unavailable: No module named 'flash_attn'", "calls": 1, "new": 0, "launches": ["2eda35543961819b"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_varlen_path_zeros_masked_rows[small_c2-dtype0]"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_varlen_path_zeros_masked_rows[small_c2-dtype0]", "outcome": "跳过", "why": "Skipped: FlashAttention varlen v3 unavailable: No module named 'flash_attn'", "calls": 1, "new": 0, "launches": ["0da3b2931e2efa55"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_varlen_path_zeros_masked_rows[small_c2-dtype1]"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_varlen_path_zeros_masked_rows[small_c2-dtype1]", "outcome": "跳过", "why": "Skipped: FlashAttention varlen v3 unavailable: No module named 'flash_attn'", "calls": 1, "new": 0, "launches": ["2eda35543961819b"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_varlen_path_zeros_masked_rows[prod_c2-dtype0]"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_varlen_path_zeros_masked_rows[prod_c2-dtype0]", "outcome": "跳过", "why": "Skipped: FlashAttention varlen v3 unavailable: No module named 'flash_attn'", "calls": 1, "new": 0, "launches": ["b84add364a91d4d4"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_varlen_path_zeros_masked_rows[prod_c2-dtype1]"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_varlen_path_zeros_masked_rows[prod_c2-dtype1]", "outcome": "跳过", "why": "Skipped: FlashAttention varlen v3 unavailable: No module named 'flash_attn'", "calls": 1, "new": 0, "launches": ["d4694e01cd11f620"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_varlen_path_zeros_masked_rows[all_valid_b1-dtype0]"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_varlen_path_zeros_masked_rows[all_valid_b1-dtype0]", "outcome": "跳过", "why": "Skipped: FlashAttention varlen v3 unavailable: No module named 'flash_attn'", "calls": 1, "new": 0, "launches": ["0da3b2931e2efa55"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_varlen_path_zeros_masked_rows[all_valid_b1-dtype1]"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_varlen_path_zeros_masked_rows[all_valid_b1-dtype1]", "outcome": "跳过", "why": "Skipped: FlashAttention varlen v3 unavailable: No module named 'flash_attn'", "calls": 1, "new": 0, "launches": ["2eda35543961819b"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_varlen_path_zeros_masked_rows[all_valid_b4-dtype0]"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_varlen_path_zeros_masked_rows[all_valid_b4-dtype0]", "outcome": "跳过", "why": "Skipped: FlashAttention varlen v3 unavailable: No module named 'flash_attn'", "calls": 1, "new": 0, "launches": ["0da3b2931e2efa55"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_varlen_path_zeros_masked_rows[all_valid_b4-dtype1]"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_varlen_path_zeros_masked_rows[all_valid_b4-dtype1]", "outcome": "跳过", "why": "Skipped: FlashAttention varlen v3 unavailable: No module named 'flash_attn'", "calls": 1, "new": 0, "launches": ["2eda35543961819b"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_varlen_path_zeros_masked_rows[c8_prod-dtype0]"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_varlen_path_zeros_masked_rows[c8_prod-dtype0]", "outcome": "跳过", "why": "Skipped: FlashAttention varlen v3 unavailable: No module named 'flash_attn'", "calls": 1, "new": 0, "launches": ["b84add364a91d4d4"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_varlen_path_zeros_masked_rows[c8_prod-dtype1]"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_varlen_path_zeros_masked_rows[c8_prod-dtype1]", "outcome": "中断", "why": "OutOfMemoryError: HIP out of memory. Tried to allocate 204.00 MiB. GPU 0 has a total capacity of 47.98 GiB of which 4.97 GiB is free. 2.44 GiB allowed; Of the allocated memory 2.38 GiB is allocated by PyTorch, and 6.43 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting（test_layout.py:538）", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_varlen_path_zeros_masked_rows[zero_txt_one_batch-dtype0]"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_varlen_path_zeros_masked_rows[zero_txt_one_batch-dtype0]", "outcome": "跳过", "why": "Skipped: FlashAttention varlen v3 unavailable: No module named 'flash_attn'", "calls": 1, "new": 0, "launches": ["0da3b2931e2efa55"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_varlen_path_zeros_masked_rows[zero_txt_one_batch-dtype1]"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_varlen_path_zeros_masked_rows[zero_txt_one_batch-dtype1]", "outcome": "跳过", "why": "Skipped: FlashAttention varlen v3 unavailable: No module named 'flash_attn'", "calls": 1, "new": 0, "launches": ["2eda35543961819b"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_varlen_path_zeros_masked_rows[bs1_zero_txt-dtype0]"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_varlen_path_zeros_masked_rows[bs1_zero_txt-dtype0]", "outcome": "跳过", "why": "Skipped: FlashAttention varlen v3 unavailable: No module named 'flash_attn'", "calls": 1, "new": 0, "launches": ["0da3b2931e2efa55"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_varlen_path_zeros_masked_rows[bs1_zero_txt-dtype1]"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_varlen_path_zeros_masked_rows[bs1_zero_txt-dtype1]", "outcome": "跳过", "why": "Skipped: FlashAttention varlen v3 unavailable: No module named 'flash_attn'", "calls": 1, "new": 0, "launches": ["2eda35543961819b"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_causal_conv3d_cat_pad_cuda_matches_triton[1024-1-30-52-1]"}
+{"event": "at", "step": "编译", "launch": "00b7bf663a9dc8f6", "kernel": "_fused_cat_pad_5d_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "00b7bf663a9dc8f6", "kernel": "_fused_cat_pad_5d_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "00b7bf663a9dc8f6", "kernel": "_fused_cat_pad_5d_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_causal_conv3d_cat_pad_cuda_matches_triton[1024-1-30-52-1]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["00b7bf663a9dc8f6"], "tried": [], "sec": 4.7}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_causal_conv3d_cat_pad_cuda_matches_triton[1024-1-30-52-2]"}
+{"event": "at", "step": "编译", "launch": "f2e2aa3c25be4d4e", "kernel": "_fused_cat_pad_5d_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "f2e2aa3c25be4d4e", "kernel": "_fused_cat_pad_5d_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "f2e2aa3c25be4d4e", "kernel": "_fused_cat_pad_5d_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_causal_conv3d_cat_pad_cuda_matches_triton[1024-1-30-52-2]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["f2e2aa3c25be4d4e"], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_causal_conv3d_cat_pad_cuda_matches_triton[1024-2-60-104-1]"}
+{"event": "at", "step": "编译", "launch": "852170ba01a5ca2e", "kernel": "_fused_cat_pad_5d_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "852170ba01a5ca2e", "kernel": "_fused_cat_pad_5d_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "852170ba01a5ca2e", "kernel": "_fused_cat_pad_5d_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_causal_conv3d_cat_pad_cuda_matches_triton[1024-2-60-104-1]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["852170ba01a5ca2e"], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_causal_conv3d_cat_pad_cuda_matches_triton[1024-2-60-104-2]"}
+{"event": "at", "step": "编译", "launch": "214c5a9ec138cbcc", "kernel": "_fused_cat_pad_5d_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "214c5a9ec138cbcc", "kernel": "_fused_cat_pad_5d_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "214c5a9ec138cbcc", "kernel": "_fused_cat_pad_5d_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_causal_conv3d_cat_pad_cuda_matches_triton[1024-2-60-104-2]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["214c5a9ec138cbcc"], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_causal_conv3d_cat_pad_cuda_matches_triton[512-4-120-208-1]"}
+{"event": "at", "step": "编译", "launch": "00f085ea9882867a", "kernel": "_fused_cat_pad_5d_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "00f085ea9882867a", "kernel": "_fused_cat_pad_5d_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "00f085ea9882867a", "kernel": "_fused_cat_pad_5d_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_causal_conv3d_cat_pad_cuda_matches_triton[512-4-120-208-1]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["00f085ea9882867a"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_causal_conv3d_cat_pad_cuda_matches_triton[512-4-120-208-2]"}
+{"event": "at", "step": "编译", "launch": "89b29c76fbc22613", "kernel": "_fused_cat_pad_5d_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "89b29c76fbc22613", "kernel": "_fused_cat_pad_5d_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "89b29c76fbc22613", "kernel": "_fused_cat_pad_5d_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_causal_conv3d_cat_pad_cuda_matches_triton[512-4-120-208-2]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["89b29c76fbc22613"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_causal_conv3d_cat_pad_cuda_matches_triton[256-4-240-416-1]"}
+{"event": "at", "step": "编译", "launch": "81ea784997ad4685", "kernel": "_fused_cat_pad_5d_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "81ea784997ad4685", "kernel": "_fused_cat_pad_5d_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "81ea784997ad4685", "kernel": "_fused_cat_pad_5d_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_causal_conv3d_cat_pad_cuda_matches_triton[256-4-240-416-1]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["81ea784997ad4685"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_causal_conv3d_cat_pad_cuda_matches_triton[256-4-240-416-2]"}
+{"event": "at", "step": "编译", "launch": "fba79ec6e45fe0c9", "kernel": "_fused_cat_pad_5d_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "fba79ec6e45fe0c9", "kernel": "_fused_cat_pad_5d_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "fba79ec6e45fe0c9", "kernel": "_fused_cat_pad_5d_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_causal_conv3d_cat_pad_cuda_matches_triton[256-4-240-416-2]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["fba79ec6e45fe0c9"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_causal_conv3d_cat_pad_torch_compile"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_causal_conv3d_cat_pad_torch_compile", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["00b7bf663a9dc8f6"], "tried": [], "sec": 0.4}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_cat_pad_channels_last_3d_bitwise[96-1-10-14-0-pads0-dtype0-cl]"}
+{"event": "at", "step": "编译", "launch": "7f88fc13c58d1f72", "kernel": "_cat_pad_cl3d"}
+{"event": "at", "step": "装进驱动", "launch": "7f88fc13c58d1f72", "kernel": "_cat_pad_cl3d"}
+{"event": "at", "step": "跑完返回", "launch": "7f88fc13c58d1f72", "kernel": "_cat_pad_cl3d"}
+{"event": "at", "step": "编译", "launch": "6dd8cdd5704ec037", "kernel": "_cat_pad_cl3d"}
+{"event": "at", "step": "装进驱动", "launch": "6dd8cdd5704ec037", "kernel": "_cat_pad_cl3d"}
+{"event": "at", "step": "跑完返回", "launch": "6dd8cdd5704ec037", "kernel": "_cat_pad_cl3d"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_cat_pad_channels_last_3d_bitwise[96-1-10-14-0-pads0-dtype0-cl]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["7f88fc13c58d1f72", "6dd8cdd5704ec037"], "tried": [], "sec": 0.3}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_cat_pad_channels_last_3d_bitwise[96-1-10-14-0-pads0-dtype0-cf]"}
+{"event": "at", "step": "编译", "launch": "b113c23f9c8c5a01", "kernel": "_cat_pad_cl3d"}
+{"event": "at", "step": "装进驱动", "launch": "b113c23f9c8c5a01", "kernel": "_cat_pad_cl3d"}
+{"event": "at", "step": "跑完返回", "launch": "b113c23f9c8c5a01", "kernel": "_cat_pad_cl3d"}
+{"event": "at", "step": "编译", "launch": "12001a66bf308f8a", "kernel": "_cat_pad_cl3d"}
+{"event": "at", "step": "装进驱动", "launch": "12001a66bf308f8a", "kernel": "_cat_pad_cl3d"}
+{"event": "at", "step": "跑完返回", "launch": "12001a66bf308f8a", "kernel": "_cat_pad_cl3d"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_cat_pad_channels_last_3d_bitwise[96-1-10-14-0-pads0-dtype0-cf]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["b113c23f9c8c5a01", "12001a66bf308f8a"], "tried": [], "sec": 0.3}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_cat_pad_channels_last_3d_bitwise[96-1-10-14-0-pads0-dtype1-cl]"}
+{"event": "at", "step": "编译", "launch": "d83682c4328a7c63", "kernel": "_cat_pad_cl3d"}
+{"event": "at", "step": "装进驱动", "launch": "d83682c4328a7c63", "kernel": "_cat_pad_cl3d"}
+{"event": "at", "step": "跑完返回", "launch": "d83682c4328a7c63", "kernel": "_cat_pad_cl3d"}
+{"event": "at", "step": "编译", "launch": "fab931088ee99f80", "kernel": "_cat_pad_cl3d"}
+{"event": "at", "step": "装进驱动", "launch": "fab931088ee99f80", "kernel": "_cat_pad_cl3d"}
+{"event": "at", "step": "跑完返回", "launch": "fab931088ee99f80", "kernel": "_cat_pad_cl3d"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_cat_pad_channels_last_3d_bitwise[96-1-10-14-0-pads0-dtype1-cl]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["d83682c4328a7c63", "fab931088ee99f80"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_cat_pad_channels_last_3d_bitwise[96-1-10-14-0-pads0-dtype1-cf]"}
+{"event": "at", "step": "编译", "launch": "4d3d21791a54162f", "kernel": "_cat_pad_cl3d"}
+{"event": "at", "step": "装进驱动", "launch": "4d3d21791a54162f", "kernel": "_cat_pad_cl3d"}
+{"event": "at", "step": "跑完返回", "launch": "4d3d21791a54162f", "kernel": "_cat_pad_cl3d"}
+{"event": "at", "step": "编译", "launch": "e86389f0c5c91d22", "kernel": "_cat_pad_cl3d"}
+{"event": "at", "step": "装进驱动", "launch": "e86389f0c5c91d22", "kernel": "_cat_pad_cl3d"}
+{"event": "at", "step": "跑完返回", "launch": "e86389f0c5c91d22", "kernel": "_cat_pad_cl3d"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_cat_pad_channels_last_3d_bitwise[96-1-10-14-0-pads0-dtype1-cf]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["4d3d21791a54162f", "e86389f0c5c91d22"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_cat_pad_channels_last_3d_bitwise[96-1-10-14-1-pads1-dtype0-cl]"}
+{"event": "at", "step": "编译", "launch": "3472595272963ffb", "kernel": "_cat_pad_cl3d"}
+{"event": "at", "step": "装进驱动", "launch": "3472595272963ffb", "kernel": "_cat_pad_cl3d"}
+{"event": "at", "step": "跑完返回", "launch": "3472595272963ffb", "kernel": "_cat_pad_cl3d"}
+{"event": "at", "step": "编译", "launch": "509658d9d3148202", "kernel": "_cat_pad_cl3d"}
+{"event": "at", "step": "装进驱动", "launch": "509658d9d3148202", "kernel": "_cat_pad_cl3d"}
+{"event": "at", "step": "跑完返回", "launch": "509658d9d3148202", "kernel": "_cat_pad_cl3d"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_cat_pad_channels_last_3d_bitwise[96-1-10-14-1-pads1-dtype0-cl]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["3472595272963ffb", "509658d9d3148202"], "tried": [], "sec": 0.3}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_cat_pad_channels_last_3d_bitwise[96-1-10-14-1-pads1-dtype0-cf]"}
+{"event": "at", "step": "编译", "launch": "115e039ec65f2b5e", "kernel": "_cat_pad_cl3d"}
+{"event": "at", "step": "装进驱动", "launch": "115e039ec65f2b5e", "kernel": "_cat_pad_cl3d"}
+{"event": "at", "step": "跑完返回", "launch": "115e039ec65f2b5e", "kernel": "_cat_pad_cl3d"}
+{"event": "at", "step": "编译", "launch": "17ec923ad82fa65c", "kernel": "_cat_pad_cl3d"}
+{"event": "at", "step": "装进驱动", "launch": "17ec923ad82fa65c", "kernel": "_cat_pad_cl3d"}
+{"event": "at", "step": "跑完返回", "launch": "17ec923ad82fa65c", "kernel": "_cat_pad_cl3d"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_cat_pad_channels_last_3d_bitwise[96-1-10-14-1-pads1-dtype0-cf]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["115e039ec65f2b5e", "17ec923ad82fa65c"], "tried": [], "sec": 0.3}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_cat_pad_channels_last_3d_bitwise[96-1-10-14-1-pads1-dtype1-cl]"}
+{"event": "at", "step": "编译", "launch": "cb63dd0fc5603fe3", "kernel": "_cat_pad_cl3d"}
+{"event": "at", "step": "装进驱动", "launch": "cb63dd0fc5603fe3", "kernel": "_cat_pad_cl3d"}
+{"event": "at", "step": "跑完返回", "launch": "cb63dd0fc5603fe3", "kernel": "_cat_pad_cl3d"}
+{"event": "at", "step": "编译", "launch": "5dc8b44175561c1e", "kernel": "_cat_pad_cl3d"}
+{"event": "at", "step": "装进驱动", "launch": "5dc8b44175561c1e", "kernel": "_cat_pad_cl3d"}
+{"event": "at", "step": "跑完返回", "launch": "5dc8b44175561c1e", "kernel": "_cat_pad_cl3d"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_cat_pad_channels_last_3d_bitwise[96-1-10-14-1-pads1-dtype1-cl]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["cb63dd0fc5603fe3", "5dc8b44175561c1e"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_cat_pad_channels_last_3d_bitwise[96-1-10-14-1-pads1-dtype1-cf]"}
+{"event": "at", "step": "编译", "launch": "a381cd439228e653", "kernel": "_cat_pad_cl3d"}
+{"event": "at", "step": "装进驱动", "launch": "a381cd439228e653", "kernel": "_cat_pad_cl3d"}
+{"event": "at", "step": "跑完返回", "launch": "a381cd439228e653", "kernel": "_cat_pad_cl3d"}
+{"event": "at", "step": "编译", "launch": "f26d35c5e8536ed4", "kernel": "_cat_pad_cl3d"}
+{"event": "at", "step": "装进驱动", "launch": "f26d35c5e8536ed4", "kernel": "_cat_pad_cl3d"}
+{"event": "at", "step": "跑完返回", "launch": "f26d35c5e8536ed4", "kernel": "_cat_pad_cl3d"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_cat_pad_channels_last_3d_bitwise[96-1-10-14-1-pads1-dtype1-cf]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["a381cd439228e653", "f26d35c5e8536ed4"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_cat_pad_channels_last_3d_bitwise[96-1-10-14-2-pads2-dtype0-cl]"}
+{"event": "at", "step": "编译", "launch": "9c8eb1cb07ccb4a7", "kernel": "_cat_pad_cl3d"}
+{"event": "at", "step": "装进驱动", "launch": "9c8eb1cb07ccb4a7", "kernel": "_cat_pad_cl3d"}
+{"event": "at", "step": "跑完返回", "launch": "9c8eb1cb07ccb4a7", "kernel": "_cat_pad_cl3d"}
+{"event": "at", "step": "编译", "launch": "8a9a45e515552210", "kernel": "_cat_pad_cl3d"}
+{"event": "at", "step": "装进驱动", "launch": "8a9a45e515552210", "kernel": "_cat_pad_cl3d"}
+{"event": "at", "step": "跑完返回", "launch": "8a9a45e515552210", "kernel": "_cat_pad_cl3d"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_cat_pad_channels_last_3d_bitwise[96-1-10-14-2-pads2-dtype0-cl]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["9c8eb1cb07ccb4a7", "8a9a45e515552210"], "tried": [], "sec": 0.3}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_cat_pad_channels_last_3d_bitwise[96-1-10-14-2-pads2-dtype0-cf]"}
+{"event": "at", "step": "编译", "launch": "8a813d8b33a7b845", "kernel": "_cat_pad_cl3d"}
+{"event": "at", "step": "装进驱动", "launch": "8a813d8b33a7b845", "kernel": "_cat_pad_cl3d"}
+{"event": "at", "step": "跑完返回", "launch": "8a813d8b33a7b845", "kernel": "_cat_pad_cl3d"}
+{"event": "at", "step": "编译", "launch": "38800a93d78fb3b9", "kernel": "_cat_pad_cl3d"}
+{"event": "at", "step": "装进驱动", "launch": "38800a93d78fb3b9", "kernel": "_cat_pad_cl3d"}
+{"event": "at", "step": "跑完返回", "launch": "38800a93d78fb3b9", "kernel": "_cat_pad_cl3d"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_cat_pad_channels_last_3d_bitwise[96-1-10-14-2-pads2-dtype0-cf]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["8a813d8b33a7b845", "38800a93d78fb3b9"], "tried": [], "sec": 0.3}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_cat_pad_channels_last_3d_bitwise[96-1-10-14-2-pads2-dtype1-cl]"}
+{"event": "at", "step": "编译", "launch": "bea4254abbc1778c", "kernel": "_cat_pad_cl3d"}
+{"event": "at", "step": "装进驱动", "launch": "bea4254abbc1778c", "kernel": "_cat_pad_cl3d"}
+{"event": "at", "step": "跑完返回", "launch": "bea4254abbc1778c", "kernel": "_cat_pad_cl3d"}
+{"event": "at", "step": "编译", "launch": "e70eee5b5fbec039", "kernel": "_cat_pad_cl3d"}
+{"event": "at", "step": "装进驱动", "launch": "e70eee5b5fbec039", "kernel": "_cat_pad_cl3d"}
+{"event": "at", "step": "跑完返回", "launch": "e70eee5b5fbec039", "kernel": "_cat_pad_cl3d"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_cat_pad_channels_last_3d_bitwise[96-1-10-14-2-pads2-dtype1-cl]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["bea4254abbc1778c", "e70eee5b5fbec039"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_cat_pad_channels_last_3d_bitwise[96-1-10-14-2-pads2-dtype1-cf]"}
+{"event": "at", "step": "编译", "launch": "98252e8c597587c4", "kernel": "_cat_pad_cl3d"}
+{"event": "at", "step": "装进驱动", "launch": "98252e8c597587c4", "kernel": "_cat_pad_cl3d"}
+{"event": "at", "step": "跑完返回", "launch": "98252e8c597587c4", "kernel": "_cat_pad_cl3d"}
+{"event": "at", "step": "编译", "launch": "19cf5ab23d66c383", "kernel": "_cat_pad_cl3d"}
+{"event": "at", "step": "装进驱动", "launch": "19cf5ab23d66c383", "kernel": "_cat_pad_cl3d"}
+{"event": "at", "step": "跑完返回", "launch": "19cf5ab23d66c383", "kernel": "_cat_pad_cl3d"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_cat_pad_channels_last_3d_bitwise[96-1-10-14-2-pads2-dtype1-cf]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["98252e8c597587c4", "19cf5ab23d66c383"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_cat_pad_channels_last_3d_bitwise[64-1-10-14-2-pads3-dtype0-cl]"}
+{"event": "at", "step": "编译", "launch": "b714dd51dc86035b", "kernel": "_cat_pad_cl3d"}
+{"event": "at", "step": "装进驱动", "launch": "b714dd51dc86035b", "kernel": "_cat_pad_cl3d"}
+{"event": "at", "step": "跑完返回", "launch": "b714dd51dc86035b", "kernel": "_cat_pad_cl3d"}
+{"event": "at", "step": "编译", "launch": "39de1004caf11c1d", "kernel": "_cat_pad_cl3d"}
+{"event": "at", "step": "装进驱动", "launch": "39de1004caf11c1d", "kernel": "_cat_pad_cl3d"}
+{"event": "at", "step": "跑完返回", "launch": "39de1004caf11c1d", "kernel": "_cat_pad_cl3d"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_cat_pad_channels_last_3d_bitwise[64-1-10-14-2-pads3-dtype0-cl]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["b714dd51dc86035b", "39de1004caf11c1d"], "tried": [], "sec": 0.3}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_cat_pad_channels_last_3d_bitwise[64-1-10-14-2-pads3-dtype0-cf]"}
+{"event": "at", "step": "编译", "launch": "f10b9ec6a9e76d68", "kernel": "_cat_pad_cl3d"}
+{"event": "at", "step": "装进驱动", "launch": "f10b9ec6a9e76d68", "kernel": "_cat_pad_cl3d"}
+{"event": "at", "step": "跑完返回", "launch": "f10b9ec6a9e76d68", "kernel": "_cat_pad_cl3d"}
+{"event": "at", "step": "编译", "launch": "7e448095d3309b7f", "kernel": "_cat_pad_cl3d"}
+{"event": "at", "step": "装进驱动", "launch": "7e448095d3309b7f", "kernel": "_cat_pad_cl3d"}
+{"event": "at", "step": "跑完返回", "launch": "7e448095d3309b7f", "kernel": "_cat_pad_cl3d"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_cat_pad_channels_last_3d_bitwise[64-1-10-14-2-pads3-dtype0-cf]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["f10b9ec6a9e76d68", "7e448095d3309b7f"], "tried": [], "sec": 0.3}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_cat_pad_channels_last_3d_bitwise[64-1-10-14-2-pads3-dtype1-cl]"}
+{"event": "at", "step": "编译", "launch": "1af080cbad8e31dc", "kernel": "_cat_pad_cl3d"}
+{"event": "at", "step": "装进驱动", "launch": "1af080cbad8e31dc", "kernel": "_cat_pad_cl3d"}
+{"event": "at", "step": "跑完返回", "launch": "1af080cbad8e31dc", "kernel": "_cat_pad_cl3d"}
+{"event": "at", "step": "编译", "launch": "6c0d1aea46ceeaec", "kernel": "_cat_pad_cl3d"}
+{"event": "at", "step": "装进驱动", "launch": "6c0d1aea46ceeaec", "kernel": "_cat_pad_cl3d"}
+{"event": "at", "step": "跑完返回", "launch": "6c0d1aea46ceeaec", "kernel": "_cat_pad_cl3d"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_cat_pad_channels_last_3d_bitwise[64-1-10-14-2-pads3-dtype1-cl]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["1af080cbad8e31dc", "6c0d1aea46ceeaec"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_cat_pad_channels_last_3d_bitwise[64-1-10-14-2-pads3-dtype1-cf]"}
+{"event": "at", "step": "编译", "launch": "818b1c1ed731a2f0", "kernel": "_cat_pad_cl3d"}
+{"event": "at", "step": "装进驱动", "launch": "818b1c1ed731a2f0", "kernel": "_cat_pad_cl3d"}
+{"event": "at", "step": "跑完返回", "launch": "818b1c1ed731a2f0", "kernel": "_cat_pad_cl3d"}
+{"event": "at", "step": "编译", "launch": "8fbe760a2035338b", "kernel": "_cat_pad_cl3d"}
+{"event": "at", "step": "装进驱动", "launch": "8fbe760a2035338b", "kernel": "_cat_pad_cl3d"}
+{"event": "at", "step": "跑完返回", "launch": "8fbe760a2035338b", "kernel": "_cat_pad_cl3d"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_cat_pad_channels_last_3d_bitwise[64-1-10-14-2-pads3-dtype1-cf]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["818b1c1ed731a2f0", "8fbe760a2035338b"], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_cat_pad_channels_last_3d_bitwise[48-4-10-14-2-pads4-dtype0-cl]"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_cat_pad_channels_last_3d_bitwise[48-4-10-14-2-pads4-dtype0-cl]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["9c8eb1cb07ccb4a7", "8a9a45e515552210"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_cat_pad_channels_last_3d_bitwise[48-4-10-14-2-pads4-dtype0-cf]"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_cat_pad_channels_last_3d_bitwise[48-4-10-14-2-pads4-dtype0-cf]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["8a813d8b33a7b845", "38800a93d78fb3b9"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_cat_pad_channels_last_3d_bitwise[48-4-10-14-2-pads4-dtype1-cl]"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_cat_pad_channels_last_3d_bitwise[48-4-10-14-2-pads4-dtype1-cl]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["bea4254abbc1778c", "e70eee5b5fbec039"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_cat_pad_channels_last_3d_bitwise[48-4-10-14-2-pads4-dtype1-cf]"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_cat_pad_channels_last_3d_bitwise[48-4-10-14-2-pads4-dtype1-cf]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["98252e8c597587c4", "19cf5ab23d66c383"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_dup_up3d_add_bitwise[128-64-1-10-14-2-2-False-cf-cl-dtype0]"}
+{"event": "at", "step": "编译", "launch": "3d5a4db11e466725", "kernel": "_dup_up3d_add_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "3d5a4db11e466725", "kernel": "_dup_up3d_add_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "3d5a4db11e466725", "kernel": "_dup_up3d_add_kernel"}
+{"event": "at", "step": "编译", "launch": "35d45f99ea8fe404", "kernel": "_dup_up3d_add_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "35d45f99ea8fe404", "kernel": "_dup_up3d_add_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "35d45f99ea8fe404", "kernel": "_dup_up3d_add_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_dup_up3d_add_bitwise[128-64-1-10-14-2-2-False-cf-cl-dtype0]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["3d5a4db11e466725", "35d45f99ea8fe404"], "tried": [], "sec": 0.3}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_dup_up3d_add_bitwise[128-64-1-10-14-2-2-False-cf-cl-dtype1]"}
+{"event": "at", "step": "编译", "launch": "01f34c4cba60f18c", "kernel": "_dup_up3d_add_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "01f34c4cba60f18c", "kernel": "_dup_up3d_add_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "01f34c4cba60f18c", "kernel": "_dup_up3d_add_kernel"}
+{"event": "at", "step": "编译", "launch": "6b446cb3bc72a2ee", "kernel": "_dup_up3d_add_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "6b446cb3bc72a2ee", "kernel": "_dup_up3d_add_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "6b446cb3bc72a2ee", "kernel": "_dup_up3d_add_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_dup_up3d_add_bitwise[128-64-1-10-14-2-2-False-cf-cl-dtype1]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["01f34c4cba60f18c", "6b446cb3bc72a2ee"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_dup_up3d_add_bitwise[128-64-1-10-14-2-2-False-cf-cf-dtype0]"}
+{"event": "at", "step": "编译", "launch": "1f307e0e4be8db3b", "kernel": "_dup_up3d_add_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "1f307e0e4be8db3b", "kernel": "_dup_up3d_add_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "1f307e0e4be8db3b", "kernel": "_dup_up3d_add_kernel"}
+{"event": "at", "step": "编译", "launch": "88dd68811d3059e2", "kernel": "_dup_up3d_add_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "88dd68811d3059e2", "kernel": "_dup_up3d_add_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "88dd68811d3059e2", "kernel": "_dup_up3d_add_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_dup_up3d_add_bitwise[128-64-1-10-14-2-2-False-cf-cf-dtype0]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["1f307e0e4be8db3b", "88dd68811d3059e2"], "tried": [], "sec": 0.3}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_dup_up3d_add_bitwise[128-64-1-10-14-2-2-False-cf-cf-dtype1]"}
+{"event": "at", "step": "编译", "launch": "983e9ff2ddf0926b", "kernel": "_dup_up3d_add_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "983e9ff2ddf0926b", "kernel": "_dup_up3d_add_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "983e9ff2ddf0926b", "kernel": "_dup_up3d_add_kernel"}
+{"event": "at", "step": "编译", "launch": "4a22fd864a49bcde", "kernel": "_dup_up3d_add_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "4a22fd864a49bcde", "kernel": "_dup_up3d_add_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "4a22fd864a49bcde", "kernel": "_dup_up3d_add_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_dup_up3d_add_bitwise[128-64-1-10-14-2-2-False-cf-cf-dtype1]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["983e9ff2ddf0926b", "4a22fd864a49bcde"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_dup_up3d_add_bitwise[128-64-1-10-14-2-2-False-cl-cf-dtype0]"}
+{"event": "at", "step": "编译", "launch": "fe820b7d71302b1a", "kernel": "_dup_up3d_add_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "fe820b7d71302b1a", "kernel": "_dup_up3d_add_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "fe820b7d71302b1a", "kernel": "_dup_up3d_add_kernel"}
+{"event": "at", "step": "编译", "launch": "fb2f0c7b21c20482", "kernel": "_dup_up3d_add_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "fb2f0c7b21c20482", "kernel": "_dup_up3d_add_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "fb2f0c7b21c20482", "kernel": "_dup_up3d_add_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_dup_up3d_add_bitwise[128-64-1-10-14-2-2-False-cl-cf-dtype0]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["fe820b7d71302b1a", "fb2f0c7b21c20482"], "tried": [], "sec": 0.3}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_dup_up3d_add_bitwise[128-64-1-10-14-2-2-False-cl-cf-dtype1]"}
+{"event": "at", "step": "编译", "launch": "528a738d2f5c8f40", "kernel": "_dup_up3d_add_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "528a738d2f5c8f40", "kernel": "_dup_up3d_add_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "528a738d2f5c8f40", "kernel": "_dup_up3d_add_kernel"}
+{"event": "at", "step": "编译", "launch": "25a4ef470782ba4d", "kernel": "_dup_up3d_add_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "25a4ef470782ba4d", "kernel": "_dup_up3d_add_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "25a4ef470782ba4d", "kernel": "_dup_up3d_add_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_dup_up3d_add_bitwise[128-64-1-10-14-2-2-False-cl-cf-dtype1]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["528a738d2f5c8f40", "25a4ef470782ba4d"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_dup_up3d_add_bitwise[128-64-1-10-14-2-2-False-cl-cl-dtype0]"}
+{"event": "at", "step": "编译", "launch": "a32496efca21e5fb", "kernel": "_dup_up3d_add_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "a32496efca21e5fb", "kernel": "_dup_up3d_add_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "a32496efca21e5fb", "kernel": "_dup_up3d_add_kernel"}
+{"event": "at", "step": "编译", "launch": "c6730349bcd2550e", "kernel": "_dup_up3d_add_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "c6730349bcd2550e", "kernel": "_dup_up3d_add_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "c6730349bcd2550e", "kernel": "_dup_up3d_add_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_dup_up3d_add_bitwise[128-64-1-10-14-2-2-False-cl-cl-dtype0]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["a32496efca21e5fb", "c6730349bcd2550e"], "tried": [], "sec": 0.3}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_dup_up3d_add_bitwise[128-64-1-10-14-2-2-False-cl-cl-dtype1]"}
+{"event": "at", "step": "编译", "launch": "7ece88b8c0ca67d0", "kernel": "_dup_up3d_add_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "7ece88b8c0ca67d0", "kernel": "_dup_up3d_add_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "7ece88b8c0ca67d0", "kernel": "_dup_up3d_add_kernel"}
+{"event": "at", "step": "编译", "launch": "25fd6f952f8cfcb9", "kernel": "_dup_up3d_add_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "25fd6f952f8cfcb9", "kernel": "_dup_up3d_add_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "25fd6f952f8cfcb9", "kernel": "_dup_up3d_add_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_dup_up3d_add_bitwise[128-64-1-10-14-2-2-False-cl-cl-dtype1]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["7ece88b8c0ca67d0", "25fd6f952f8cfcb9"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_dup_up3d_add_bitwise[128-64-1-10-14-2-2-True-cf-cl-dtype0]"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_dup_up3d_add_bitwise[128-64-1-10-14-2-2-True-cf-cl-dtype0]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["3d5a4db11e466725", "35d45f99ea8fe404"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_dup_up3d_add_bitwise[128-64-1-10-14-2-2-True-cf-cl-dtype1]"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_dup_up3d_add_bitwise[128-64-1-10-14-2-2-True-cf-cl-dtype1]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["01f34c4cba60f18c", "6b446cb3bc72a2ee"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_dup_up3d_add_bitwise[128-64-1-10-14-2-2-True-cf-cf-dtype0]"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_dup_up3d_add_bitwise[128-64-1-10-14-2-2-True-cf-cf-dtype0]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["1f307e0e4be8db3b", "88dd68811d3059e2"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_dup_up3d_add_bitwise[128-64-1-10-14-2-2-True-cf-cf-dtype1]"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_dup_up3d_add_bitwise[128-64-1-10-14-2-2-True-cf-cf-dtype1]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["983e9ff2ddf0926b", "4a22fd864a49bcde"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_dup_up3d_add_bitwise[128-64-1-10-14-2-2-True-cl-cf-dtype0]"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_dup_up3d_add_bitwise[128-64-1-10-14-2-2-True-cl-cf-dtype0]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["fe820b7d71302b1a", "fb2f0c7b21c20482"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_dup_up3d_add_bitwise[128-64-1-10-14-2-2-True-cl-cf-dtype1]"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_dup_up3d_add_bitwise[128-64-1-10-14-2-2-True-cl-cf-dtype1]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["528a738d2f5c8f40", "25a4ef470782ba4d"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_dup_up3d_add_bitwise[128-64-1-10-14-2-2-True-cl-cl-dtype0]"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_dup_up3d_add_bitwise[128-64-1-10-14-2-2-True-cl-cl-dtype0]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["a32496efca21e5fb", "c6730349bcd2550e"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_dup_up3d_add_bitwise[128-64-1-10-14-2-2-True-cl-cl-dtype1]"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_dup_up3d_add_bitwise[128-64-1-10-14-2-2-True-cl-cl-dtype1]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["7ece88b8c0ca67d0", "25fd6f952f8cfcb9"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_dup_up3d_add_bitwise[64-32-2-10-14-1-2-False-cf-cl-dtype0]"}
+{"event": "at", "step": "编译", "launch": "7de0bb1aece34c32", "kernel": "_dup_up3d_add_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "7de0bb1aece34c32", "kernel": "_dup_up3d_add_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "7de0bb1aece34c32", "kernel": "_dup_up3d_add_kernel"}
+{"event": "at", "step": "编译", "launch": "e36d48b392412fb2", "kernel": "_dup_up3d_add_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "e36d48b392412fb2", "kernel": "_dup_up3d_add_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "e36d48b392412fb2", "kernel": "_dup_up3d_add_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_dup_up3d_add_bitwise[64-32-2-10-14-1-2-False-cf-cl-dtype0]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["7de0bb1aece34c32", "e36d48b392412fb2"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_dup_up3d_add_bitwise[64-32-2-10-14-1-2-False-cf-cl-dtype1]"}
+{"event": "at", "step": "编译", "launch": "242b1c30e8f54103", "kernel": "_dup_up3d_add_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "242b1c30e8f54103", "kernel": "_dup_up3d_add_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "242b1c30e8f54103", "kernel": "_dup_up3d_add_kernel"}
+{"event": "at", "step": "编译", "launch": "70f54f49a6ed334c", "kernel": "_dup_up3d_add_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "70f54f49a6ed334c", "kernel": "_dup_up3d_add_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "70f54f49a6ed334c", "kernel": "_dup_up3d_add_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_dup_up3d_add_bitwise[64-32-2-10-14-1-2-False-cf-cl-dtype1]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["242b1c30e8f54103", "70f54f49a6ed334c"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_dup_up3d_add_bitwise[64-32-2-10-14-1-2-False-cf-cf-dtype0]"}
+{"event": "at", "step": "编译", "launch": "6c736ee331d3b428", "kernel": "_dup_up3d_add_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "6c736ee331d3b428", "kernel": "_dup_up3d_add_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "6c736ee331d3b428", "kernel": "_dup_up3d_add_kernel"}
+{"event": "at", "step": "编译", "launch": "ee7e8468adb4684c", "kernel": "_dup_up3d_add_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "ee7e8468adb4684c", "kernel": "_dup_up3d_add_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "ee7e8468adb4684c", "kernel": "_dup_up3d_add_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_dup_up3d_add_bitwise[64-32-2-10-14-1-2-False-cf-cf-dtype0]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["6c736ee331d3b428", "ee7e8468adb4684c"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_dup_up3d_add_bitwise[64-32-2-10-14-1-2-False-cf-cf-dtype1]"}
+{"event": "at", "step": "编译", "launch": "cba37e757946e465", "kernel": "_dup_up3d_add_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "cba37e757946e465", "kernel": "_dup_up3d_add_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "cba37e757946e465", "kernel": "_dup_up3d_add_kernel"}
+{"event": "at", "step": "编译", "launch": "49cffa5d2d66b8d0", "kernel": "_dup_up3d_add_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "49cffa5d2d66b8d0", "kernel": "_dup_up3d_add_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "49cffa5d2d66b8d0", "kernel": "_dup_up3d_add_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_dup_up3d_add_bitwise[64-32-2-10-14-1-2-False-cf-cf-dtype1]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["cba37e757946e465", "49cffa5d2d66b8d0"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_dup_up3d_add_bitwise[64-32-2-10-14-1-2-False-cl-cf-dtype0]"}
+{"event": "at", "step": "编译", "launch": "6b0ddc71e7753f8e", "kernel": "_dup_up3d_add_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "6b0ddc71e7753f8e", "kernel": "_dup_up3d_add_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "6b0ddc71e7753f8e", "kernel": "_dup_up3d_add_kernel"}
+{"event": "at", "step": "编译", "launch": "4cd3af9aa2299410", "kernel": "_dup_up3d_add_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "4cd3af9aa2299410", "kernel": "_dup_up3d_add_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "4cd3af9aa2299410", "kernel": "_dup_up3d_add_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_dup_up3d_add_bitwise[64-32-2-10-14-1-2-False-cl-cf-dtype0]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["6b0ddc71e7753f8e", "4cd3af9aa2299410"], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_dup_up3d_add_bitwise[64-32-2-10-14-1-2-False-cl-cf-dtype1]"}
+{"event": "at", "step": "编译", "launch": "ce648f13e4a4a4a8", "kernel": "_dup_up3d_add_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "ce648f13e4a4a4a8", "kernel": "_dup_up3d_add_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "ce648f13e4a4a4a8", "kernel": "_dup_up3d_add_kernel"}
+{"event": "at", "step": "编译", "launch": "a8d2109a17138868", "kernel": "_dup_up3d_add_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "a8d2109a17138868", "kernel": "_dup_up3d_add_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "a8d2109a17138868", "kernel": "_dup_up3d_add_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_dup_up3d_add_bitwise[64-32-2-10-14-1-2-False-cl-cf-dtype1]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["ce648f13e4a4a4a8", "a8d2109a17138868"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_dup_up3d_add_bitwise[64-32-2-10-14-1-2-False-cl-cl-dtype0]"}
+{"event": "at", "step": "编译", "launch": "679532657a5b2a81", "kernel": "_dup_up3d_add_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "679532657a5b2a81", "kernel": "_dup_up3d_add_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "679532657a5b2a81", "kernel": "_dup_up3d_add_kernel"}
+{"event": "at", "step": "编译", "launch": "f990b4c676fa65ad", "kernel": "_dup_up3d_add_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "f990b4c676fa65ad", "kernel": "_dup_up3d_add_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "f990b4c676fa65ad", "kernel": "_dup_up3d_add_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_dup_up3d_add_bitwise[64-32-2-10-14-1-2-False-cl-cl-dtype0]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["679532657a5b2a81", "f990b4c676fa65ad"], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_dup_up3d_add_bitwise[64-32-2-10-14-1-2-False-cl-cl-dtype1]"}
+{"event": "at", "step": "编译", "launch": "3470b57968a207f5", "kernel": "_dup_up3d_add_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "3470b57968a207f5", "kernel": "_dup_up3d_add_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "3470b57968a207f5", "kernel": "_dup_up3d_add_kernel"}
+{"event": "at", "step": "编译", "launch": "a7a1dcbd82de7c7b", "kernel": "_dup_up3d_add_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "a7a1dcbd82de7c7b", "kernel": "_dup_up3d_add_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "a7a1dcbd82de7c7b", "kernel": "_dup_up3d_add_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_dup_up3d_add_bitwise[64-32-2-10-14-1-2-False-cl-cl-dtype1]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["3470b57968a207f5", "a7a1dcbd82de7c7b"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_dup_up3d_add_bitwise[128-64-1-10-7-2-2-False-cf-cl-dtype0]"}
+{"event": "at", "step": "编译", "launch": "c59efb54eb4918da", "kernel": "_dup_up3d_add_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "c59efb54eb4918da", "kernel": "_dup_up3d_add_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "c59efb54eb4918da", "kernel": "_dup_up3d_add_kernel"}
+{"event": "at", "step": "编译", "launch": "967a670ab3f1a975", "kernel": "_dup_up3d_add_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "967a670ab3f1a975", "kernel": "_dup_up3d_add_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "967a670ab3f1a975", "kernel": "_dup_up3d_add_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_dup_up3d_add_bitwise[128-64-1-10-7-2-2-False-cf-cl-dtype0]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["c59efb54eb4918da", "967a670ab3f1a975"], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_dup_up3d_add_bitwise[128-64-1-10-7-2-2-False-cf-cl-dtype1]"}
+{"event": "at", "step": "编译", "launch": "7716d6991065f545", "kernel": "_dup_up3d_add_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "7716d6991065f545", "kernel": "_dup_up3d_add_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "7716d6991065f545", "kernel": "_dup_up3d_add_kernel"}
+{"event": "at", "step": "编译", "launch": "a5da0fd6e84a47c6", "kernel": "_dup_up3d_add_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "a5da0fd6e84a47c6", "kernel": "_dup_up3d_add_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "a5da0fd6e84a47c6", "kernel": "_dup_up3d_add_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_dup_up3d_add_bitwise[128-64-1-10-7-2-2-False-cf-cl-dtype1]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["7716d6991065f545", "a5da0fd6e84a47c6"], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_dup_up3d_add_bitwise[128-64-1-10-7-2-2-False-cf-cf-dtype0]"}
+{"event": "at", "step": "编译", "launch": "31f1cb3b2a25c6b1", "kernel": "_dup_up3d_add_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "31f1cb3b2a25c6b1", "kernel": "_dup_up3d_add_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "31f1cb3b2a25c6b1", "kernel": "_dup_up3d_add_kernel"}
+{"event": "at", "step": "编译", "launch": "9d3365f8ce7ad55e", "kernel": "_dup_up3d_add_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "9d3365f8ce7ad55e", "kernel": "_dup_up3d_add_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "9d3365f8ce7ad55e", "kernel": "_dup_up3d_add_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_dup_up3d_add_bitwise[128-64-1-10-7-2-2-False-cf-cf-dtype0]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["31f1cb3b2a25c6b1", "9d3365f8ce7ad55e"], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_dup_up3d_add_bitwise[128-64-1-10-7-2-2-False-cf-cf-dtype1]"}
+{"event": "at", "step": "编译", "launch": "d821c79b132da249", "kernel": "_dup_up3d_add_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "d821c79b132da249", "kernel": "_dup_up3d_add_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "d821c79b132da249", "kernel": "_dup_up3d_add_kernel"}
+{"event": "at", "step": "编译", "launch": "3e6ed336d6405f34", "kernel": "_dup_up3d_add_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "3e6ed336d6405f34", "kernel": "_dup_up3d_add_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "3e6ed336d6405f34", "kernel": "_dup_up3d_add_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_dup_up3d_add_bitwise[128-64-1-10-7-2-2-False-cf-cf-dtype1]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["d821c79b132da249", "3e6ed336d6405f34"], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_dup_up3d_add_bitwise[128-64-1-10-7-2-2-False-cl-cf-dtype0]"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_dup_up3d_add_bitwise[128-64-1-10-7-2-2-False-cl-cf-dtype0]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["fe820b7d71302b1a", "fb2f0c7b21c20482"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_dup_up3d_add_bitwise[128-64-1-10-7-2-2-False-cl-cf-dtype1]"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_dup_up3d_add_bitwise[128-64-1-10-7-2-2-False-cl-cf-dtype1]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["528a738d2f5c8f40", "25a4ef470782ba4d"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_dup_up3d_add_bitwise[128-64-1-10-7-2-2-False-cl-cl-dtype0]"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_dup_up3d_add_bitwise[128-64-1-10-7-2-2-False-cl-cl-dtype0]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["a32496efca21e5fb", "c6730349bcd2550e"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_dup_up3d_add_bitwise[128-64-1-10-7-2-2-False-cl-cl-dtype1]"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_dup_up3d_add_bitwise[128-64-1-10-7-2-2-False-cl-cl-dtype1]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["7ece88b8c0ca67d0", "25fd6f952f8cfcb9"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_dup_up3d_add_bitwise[32-32-2-10-7-1-1-False-cf-cl-dtype0]"}
+{"event": "at", "step": "编译", "launch": "31250a530dabe158", "kernel": "_dup_up3d_add_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "31250a530dabe158", "kernel": "_dup_up3d_add_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "31250a530dabe158", "kernel": "_dup_up3d_add_kernel"}
+{"event": "at", "step": "编译", "launch": "3b446108c5791943", "kernel": "_dup_up3d_add_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "3b446108c5791943", "kernel": "_dup_up3d_add_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "3b446108c5791943", "kernel": "_dup_up3d_add_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_dup_up3d_add_bitwise[32-32-2-10-7-1-1-False-cf-cl-dtype0]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["31250a530dabe158", "3b446108c5791943"], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_dup_up3d_add_bitwise[32-32-2-10-7-1-1-False-cf-cl-dtype1]"}
+{"event": "at", "step": "编译", "launch": "e26d94679c24d667", "kernel": "_dup_up3d_add_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "e26d94679c24d667", "kernel": "_dup_up3d_add_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "e26d94679c24d667", "kernel": "_dup_up3d_add_kernel"}
+{"event": "at", "step": "编译", "launch": "882843ed4a5cd6bc", "kernel": "_dup_up3d_add_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "882843ed4a5cd6bc", "kernel": "_dup_up3d_add_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "882843ed4a5cd6bc", "kernel": "_dup_up3d_add_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_dup_up3d_add_bitwise[32-32-2-10-7-1-1-False-cf-cl-dtype1]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["e26d94679c24d667", "882843ed4a5cd6bc"], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_dup_up3d_add_bitwise[32-32-2-10-7-1-1-False-cf-cf-dtype0]"}
+{"event": "at", "step": "编译", "launch": "6e714b6c24888b5a", "kernel": "_dup_up3d_add_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "6e714b6c24888b5a", "kernel": "_dup_up3d_add_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "6e714b6c24888b5a", "kernel": "_dup_up3d_add_kernel"}
+{"event": "at", "step": "编译", "launch": "d7416d4924a51702", "kernel": "_dup_up3d_add_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "d7416d4924a51702", "kernel": "_dup_up3d_add_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "d7416d4924a51702", "kernel": "_dup_up3d_add_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_dup_up3d_add_bitwise[32-32-2-10-7-1-1-False-cf-cf-dtype0]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["6e714b6c24888b5a", "d7416d4924a51702"], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_dup_up3d_add_bitwise[32-32-2-10-7-1-1-False-cf-cf-dtype1]"}
+{"event": "at", "step": "编译", "launch": "a114d8237ef60ef3", "kernel": "_dup_up3d_add_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "a114d8237ef60ef3", "kernel": "_dup_up3d_add_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "a114d8237ef60ef3", "kernel": "_dup_up3d_add_kernel"}
+{"event": "at", "step": "编译", "launch": "84f64d7864baa254", "kernel": "_dup_up3d_add_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "84f64d7864baa254", "kernel": "_dup_up3d_add_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "84f64d7864baa254", "kernel": "_dup_up3d_add_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_dup_up3d_add_bitwise[32-32-2-10-7-1-1-False-cf-cf-dtype1]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["a114d8237ef60ef3", "84f64d7864baa254"], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_dup_up3d_add_bitwise[32-32-2-10-7-1-1-False-cl-cf-dtype0]"}
+{"event": "at", "step": "编译", "launch": "be423e794028a9ec", "kernel": "_dup_up3d_add_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "be423e794028a9ec", "kernel": "_dup_up3d_add_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "be423e794028a9ec", "kernel": "_dup_up3d_add_kernel"}
+{"event": "at", "step": "编译", "launch": "c32974931277dcde", "kernel": "_dup_up3d_add_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "c32974931277dcde", "kernel": "_dup_up3d_add_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "c32974931277dcde", "kernel": "_dup_up3d_add_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_dup_up3d_add_bitwise[32-32-2-10-7-1-1-False-cl-cf-dtype0]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["be423e794028a9ec", "c32974931277dcde"], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_dup_up3d_add_bitwise[32-32-2-10-7-1-1-False-cl-cf-dtype1]"}
+{"event": "at", "step": "编译", "launch": "99c0a6c6f8b5ba3f", "kernel": "_dup_up3d_add_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "99c0a6c6f8b5ba3f", "kernel": "_dup_up3d_add_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "99c0a6c6f8b5ba3f", "kernel": "_dup_up3d_add_kernel"}
+{"event": "at", "step": "编译", "launch": "54c10dd181c0485a", "kernel": "_dup_up3d_add_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "54c10dd181c0485a", "kernel": "_dup_up3d_add_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "54c10dd181c0485a", "kernel": "_dup_up3d_add_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_dup_up3d_add_bitwise[32-32-2-10-7-1-1-False-cl-cf-dtype1]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["99c0a6c6f8b5ba3f", "54c10dd181c0485a"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_dup_up3d_add_bitwise[32-32-2-10-7-1-1-False-cl-cl-dtype0]"}
+{"event": "at", "step": "编译", "launch": "399ed6955df9fc64", "kernel": "_dup_up3d_add_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "399ed6955df9fc64", "kernel": "_dup_up3d_add_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "399ed6955df9fc64", "kernel": "_dup_up3d_add_kernel"}
+{"event": "at", "step": "编译", "launch": "d9b3acf3cc9b43ce", "kernel": "_dup_up3d_add_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "d9b3acf3cc9b43ce", "kernel": "_dup_up3d_add_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "d9b3acf3cc9b43ce", "kernel": "_dup_up3d_add_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_dup_up3d_add_bitwise[32-32-2-10-7-1-1-False-cl-cl-dtype0]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["399ed6955df9fc64", "d9b3acf3cc9b43ce"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_dup_up3d_add_bitwise[32-32-2-10-7-1-1-False-cl-cl-dtype1]"}
+{"event": "at", "step": "编译", "launch": "1f8d5dfef507cf99", "kernel": "_dup_up3d_add_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "1f8d5dfef507cf99", "kernel": "_dup_up3d_add_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "1f8d5dfef507cf99", "kernel": "_dup_up3d_add_kernel"}
+{"event": "at", "step": "编译", "launch": "8ce238ed4c21c291", "kernel": "_dup_up3d_add_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "8ce238ed4c21c291", "kernel": "_dup_up3d_add_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "8ce238ed4c21c291", "kernel": "_dup_up3d_add_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_dup_up3d_add_bitwise[32-32-2-10-7-1-1-False-cl-cl-dtype1]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["1f8d5dfef507cf99", "8ce238ed4c21c291"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_wan_cached_conv_chunk_loop_bitwise[False]"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_wan_cached_conv_chunk_loop_bitwise[False]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 3.8}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_wan_cached_conv_chunk_loop_bitwise[True]"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_wan_cached_conv_chunk_loop_bitwise[True]", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_nearest_upsample_nhwc_is_bit_exact[nearest-shape0-2-dtype0]"}
+{"event": "at", "step": "编译", "launch": "c9afbaaadb9e79e2", "kernel": "_nearest_upsample_nhwc_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "c9afbaaadb9e79e2", "kernel": "_nearest_upsample_nhwc_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "c9afbaaadb9e79e2", "kernel": "_nearest_upsample_nhwc_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_nearest_upsample_nhwc_is_bit_exact[nearest-shape0-2-dtype0]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["c9afbaaadb9e79e2"], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_nearest_upsample_nhwc_is_bit_exact[nearest-shape0-2-dtype1]"}
+{"event": "at", "step": "编译", "launch": "a432004ff5d724ee", "kernel": "_nearest_upsample_nhwc_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "a432004ff5d724ee", "kernel": "_nearest_upsample_nhwc_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "a432004ff5d724ee", "kernel": "_nearest_upsample_nhwc_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_nearest_upsample_nhwc_is_bit_exact[nearest-shape0-2-dtype1]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["a432004ff5d724ee"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_nearest_upsample_nhwc_is_bit_exact[nearest-shape0-2-dtype2]"}
+{"event": "at", "step": "编译", "launch": "eaef23a60a80640a", "kernel": "_nearest_upsample_nhwc_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "eaef23a60a80640a", "kernel": "_nearest_upsample_nhwc_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "eaef23a60a80640a", "kernel": "_nearest_upsample_nhwc_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_nearest_upsample_nhwc_is_bit_exact[nearest-shape0-2-dtype2]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["eaef23a60a80640a"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_nearest_upsample_nhwc_is_bit_exact[nearest-shape1-2-dtype0]"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_nearest_upsample_nhwc_is_bit_exact[nearest-shape1-2-dtype0]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["c9afbaaadb9e79e2"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_nearest_upsample_nhwc_is_bit_exact[nearest-shape1-2-dtype1]"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_nearest_upsample_nhwc_is_bit_exact[nearest-shape1-2-dtype1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["a432004ff5d724ee"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_nearest_upsample_nhwc_is_bit_exact[nearest-shape1-2-dtype2]"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_nearest_upsample_nhwc_is_bit_exact[nearest-shape1-2-dtype2]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["eaef23a60a80640a"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_nearest_upsample_nhwc_is_bit_exact[nearest-shape2-scale2-dtype0]"}
+{"event": "at", "step": "编译", "launch": "4e0e2bf8225b2a8f", "kernel": "_nearest_upsample_nhwc_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "4e0e2bf8225b2a8f", "kernel": "_nearest_upsample_nhwc_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "4e0e2bf8225b2a8f", "kernel": "_nearest_upsample_nhwc_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_nearest_upsample_nhwc_is_bit_exact[nearest-shape2-scale2-dtype0]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["4e0e2bf8225b2a8f"], "tried": [], "sec": 0.5}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_nearest_upsample_nhwc_is_bit_exact[nearest-shape2-scale2-dtype1]"}
+{"event": "at", "step": "编译", "launch": "6ec3d846f1f7a153", "kernel": "_nearest_upsample_nhwc_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "6ec3d846f1f7a153", "kernel": "_nearest_upsample_nhwc_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "6ec3d846f1f7a153", "kernel": "_nearest_upsample_nhwc_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_nearest_upsample_nhwc_is_bit_exact[nearest-shape2-scale2-dtype1]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["6ec3d846f1f7a153"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_nearest_upsample_nhwc_is_bit_exact[nearest-shape2-scale2-dtype2]"}
+{"event": "at", "step": "编译", "launch": "2e893a85bc7eab94", "kernel": "_nearest_upsample_nhwc_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "2e893a85bc7eab94", "kernel": "_nearest_upsample_nhwc_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "2e893a85bc7eab94", "kernel": "_nearest_upsample_nhwc_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_nearest_upsample_nhwc_is_bit_exact[nearest-shape2-scale2-dtype2]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["2e893a85bc7eab94"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_nearest_upsample_nhwc_is_bit_exact[nearest-exact-shape0-2-dtype0]"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_nearest_upsample_nhwc_is_bit_exact[nearest-exact-shape0-2-dtype0]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["c9afbaaadb9e79e2"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_nearest_upsample_nhwc_is_bit_exact[nearest-exact-shape0-2-dtype1]"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_nearest_upsample_nhwc_is_bit_exact[nearest-exact-shape0-2-dtype1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["a432004ff5d724ee"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_nearest_upsample_nhwc_is_bit_exact[nearest-exact-shape0-2-dtype2]"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_nearest_upsample_nhwc_is_bit_exact[nearest-exact-shape0-2-dtype2]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["eaef23a60a80640a"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_nearest_upsample_nhwc_is_bit_exact[nearest-exact-shape1-2-dtype0]"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_nearest_upsample_nhwc_is_bit_exact[nearest-exact-shape1-2-dtype0]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["c9afbaaadb9e79e2"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_nearest_upsample_nhwc_is_bit_exact[nearest-exact-shape1-2-dtype1]"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_nearest_upsample_nhwc_is_bit_exact[nearest-exact-shape1-2-dtype1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["a432004ff5d724ee"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_nearest_upsample_nhwc_is_bit_exact[nearest-exact-shape1-2-dtype2]"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_nearest_upsample_nhwc_is_bit_exact[nearest-exact-shape1-2-dtype2]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["eaef23a60a80640a"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_nearest_upsample_nhwc_is_bit_exact[nearest-exact-shape2-scale2-dtype0]"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_nearest_upsample_nhwc_is_bit_exact[nearest-exact-shape2-scale2-dtype0]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["4e0e2bf8225b2a8f"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_nearest_upsample_nhwc_is_bit_exact[nearest-exact-shape2-scale2-dtype1]"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_nearest_upsample_nhwc_is_bit_exact[nearest-exact-shape2-scale2-dtype1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["6ec3d846f1f7a153"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_nearest_upsample_nhwc_is_bit_exact[nearest-exact-shape2-scale2-dtype2]"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_nearest_upsample_nhwc_is_bit_exact[nearest-exact-shape2-scale2-dtype2]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["2e893a85bc7eab94"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_nearest_upsample_nhwc_rejects_unsupported_inputs"}
+{"event": "test", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "test": "test_nearest_upsample_nhwc_rejects_unsupported_inputs", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "file", "file": "test/registered/kernels/ops/diffusion/test_layout.py", "sec": 33.0, "rss_mb": 2099}

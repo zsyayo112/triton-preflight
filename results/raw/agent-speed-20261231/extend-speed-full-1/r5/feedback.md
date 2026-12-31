@@ -1,0 +1,5 @@
+体检、对错都过了。真卡测速，每层毫秒：
+- 新 16：原来 3.126 毫秒，你的 0.850 毫秒，3.68 倍。派出的工作组：_extend_split_g_kernel 392 个（1×1×392）、_extend_reduce_g_kernel 8 个（1×1×8）。把历史的 K、V 各读一遍，折合每秒 158 GB。体检：_extend_split_g_kernel 要共享内存 16,384 字节，向量寄存器溢出 156 个；_extend_reduce_g_kernel 要共享内存 256 字节，向量寄存器溢出 0 个，没用上矩阵指令。
+- 新 64：原来 3.130 毫秒，你的 1.609 毫秒，1.95 倍。派出的工作组：_extend_split_g_kernel 416 个（1×4×104）、_extend_reduce_g_kernel 32 个（1×4×8）。把历史的 K、V 各读一遍，折合每秒 83 GB。体检：_extend_split_g_kernel 要共享内存 16,384 字节，向量寄存器溢出 156 个；_extend_reduce_g_kernel 要共享内存 256 字节，向量寄存器溢出 0 个，没用上矩阵指令。
+- 新 256：原来 4.113 毫秒，你的 5.915 毫秒，0.70 倍。派出的工作组：_extend_split_g_kernel 512 个（1×16×32）、_extend_reduce_g_kernel 128 个（1×16×8）。把历史的 K、V 各读一遍，折合每秒 23 GB。体检：_extend_split_g_kernel 要共享内存 16,384 字节，向量寄存器溢出 156 个；_extend_reduce_g_kernel 要共享内存 256 字节，向量寄存器溢出 0 个，没用上矩阵指令。
+这一轮的成绩：1.71 倍。到现在最快的是第 3 轮，2.48 倍。

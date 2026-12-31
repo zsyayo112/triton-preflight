@@ -1,0 +1,5 @@
+Metadata-Version: 2.1
+Name: linear-switch
+Version: 1.0
+Summary: 在同一个 SGLang 服务进程里切换线性层的算法，测解码用
+License: Apache-2.0

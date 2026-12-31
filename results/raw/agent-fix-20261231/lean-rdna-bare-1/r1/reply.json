@@ -1,0 +1,32 @@
+{
+ "text": "分析：gfx1201 上 Lean 内核需要 66048 B，超过 64 KiB 上限；各架构 LDS 需求不同（MI300X 同上限却能跑），无法静态算出安全参数。因此在 Lean 启动抛 `OutOfResources` 时回退到旁边可用的标准内核，MI300X/MI350X 不触发该路径、参数不变。\n\n<<<<<<< SEARCH\ndef decode_attention_fwd(\n    q,\n=======\ndef _lean_is_out_of_resources(exc: BaseException) -> bool:\n    \"\"\"True if ``exc`` is Triton's shared-memory OutOfResources error.\n\n    Consumer AMD cards (RDNA gfx11xx/gfx12xx, 64 KiB LDS) cannot hold the Lean\n    decode kernel's KV tiles and raise this at launch; the entry point uses it to\n    fall back to the standard SplitK kernel (which fits and is correct there)\n    without altering the launch on MI300X/MI350X, which never hit this path.\n    \"\"\"\n    try:\n        import triton.runtime.errors as _errs\n    except Exception:\n        return False\n    oore = getattr(_errs, \"OutOfResources\", None)\n    return oore is not None and isinstance(exc, oore)\n\n\ndef decode_attention_fwd(\n    q,\n>>>>>>> REPLACE\n\n<<<<<<< SEARCH\n        total_programs, XCD_REMAP, NUM_XCDS = _lean_decode_launch_params(\n            v_buffer.shape[-2], kv_group_num\n        )\n        _decode_lean_attention_fwd(\n            q,\n            k_buffer,\n            v_buffer,\n            o,\n            kv_indptr,\n            kv_indices,\n            total_programs,\n            # Fold k_scale into sm_scale and pass v_scale, exactly as the standard grouped\n            # kernel does, so Lean dequantizes fp8 KV consistently (both are 1.0 for bf16/fp16).\n            sm_scale * k_scale,\n            v_scale,\n            XCD_REMAP,\n            NUM_XCDS,\n            lean_Mp,\n            lean_Lp,\n            lean_Op,\n            lean_locks,\n            page_size=page_size,\n        )\n        return\n=======\n        total_programs, XCD_REMAP, NUM_XCDS = _lean_decode_launch_params(\n            v_buffer.shape[-2], kv_group_num\n        )\n        try:\n            _decode_lean_attention_fwd(\n                q,\n                k_buffer,\n                v_buffer,\n                o,\n                kv_indptr,\n                kv_indices,\n                total_programs,\n                # Fold k_scale into sm_scale and pass v_scale, exactly as the standard grouped\n                # kernel does, so Lean dequantizes fp8 KV consistently (both are 1.0 for bf16/fp16).\n                sm_scale * k_scale,\n                v_scale,\n                XCD_REMAP,\n                NUM_XCDS,\n                lean_Mp,\n                lean_Lp,\n                lean_Op,\n                lean_locks,\n                page_size=page_size,\n            )\n            return\n        except Exception as _lean_exc:\n            # Consumer AMD cards (RDNA gfx11xx/gfx12xx, 64 KiB LDS) cannot hold the\n            # Lean kernel's KV tiles and raise OutOfResources at launch (before any\n            # GPU work is queued). Fall through to the standard SplitK kernel, which\n            # fits and produces correct results there. MI300X/MI350X never raise here,\n            # so their launch parameters stay untouched.\n            if not _lean_is_out_of_resources(_lean_exc):\n                raise\n>>>>>>> REPLACE",
+ "usage": {
+  "completion_tokens": 5507,
+  "prompt_tokens": 9648,
+  "total_tokens": 15155,
+  "prompt_tokens_details": {
+   "cached_tokens": 46
+  }
+ },
+ "finish": "stop",
+ "model": "Qwen4-35B-A3B-UD-Q6_K",
+ "sec": 140.4,
+ "broken": 0,
+ "system": "你是写显卡算子的工程师，在改 SGLang 的 Triton 代码。只交改动，解释最多三句话。",
+ "seed": 4732727,
+ "max_tokens": 24000,
+ "think": 17366,
+ "capped": false,
+ "sent": 33708,
+ "bytes": 54612,
+ "ask": {
+  "model": "Qwen4-35B-A3B-UD-Q6_K",
+  "temperature": 1.0,
+  "top_p": 0.95,
+  "reasoning_effort": "high",
+  "top_k": 20,
+  "min_p": 0,
+  "reasoning_budget_tokens": 16000,
+  "reasoning_budget_message": "\n\nConsidering the limited time by the user, I have to give the solution based on the thinking directly now."
+ }
+}

@@ -1,0 +1,77 @@
+{"event": "begin", "file": "test/registered/kernels/ops/elementwise/test_row_sum.py", "test": "test_row_sum_matches_triton_sum_bitwise[1-1]"}
+{"event": "at", "step": "编译", "launch": "a03c4759bf5c6fb1", "kernel": "_triton_sum_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "a03c4759bf5c6fb1", "kernel": "_triton_sum_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "a03c4759bf5c6fb1", "kernel": "_triton_sum_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/elementwise/test_row_sum.py", "test": "test_row_sum_matches_triton_sum_bitwise[1-1]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["a03c4759bf5c6fb1"], "tried": [], "sec": 5.2}
+{"event": "begin", "file": "test/registered/kernels/ops/elementwise/test_row_sum.py", "test": "test_row_sum_matches_triton_sum_bitwise[1-7]"}
+{"event": "at", "step": "编译", "launch": "6daa88f07337494b", "kernel": "_triton_sum_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "6daa88f07337494b", "kernel": "_triton_sum_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "6daa88f07337494b", "kernel": "_triton_sum_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/elementwise/test_row_sum.py", "test": "test_row_sum_matches_triton_sum_bitwise[1-7]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["6daa88f07337494b"], "tried": [], "sec": 0.3}
+{"event": "begin", "file": "test/registered/kernels/ops/elementwise/test_row_sum.py", "test": "test_row_sum_matches_triton_sum_bitwise[1-129]"}
+{"event": "test", "file": "test/registered/kernels/ops/elementwise/test_row_sum.py", "test": "test_row_sum_matches_triton_sum_bitwise[1-129]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["6daa88f07337494b"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/elementwise/test_row_sum.py", "test": "test_row_sum_matches_triton_sum_bitwise[1-4096]"}
+{"event": "at", "step": "编译", "launch": "adfcf7979ef2466f", "kernel": "_triton_sum_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "adfcf7979ef2466f", "kernel": "_triton_sum_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "adfcf7979ef2466f", "kernel": "_triton_sum_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/elementwise/test_row_sum.py", "test": "test_row_sum_matches_triton_sum_bitwise[1-4096]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["adfcf7979ef2466f"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/elementwise/test_row_sum.py", "test": "test_row_sum_matches_triton_sum_bitwise[6-1]"}
+{"event": "at", "step": "编译", "launch": "3952ec51b2d71c46", "kernel": "_triton_sum_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "3952ec51b2d71c46", "kernel": "_triton_sum_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "3952ec51b2d71c46", "kernel": "_triton_sum_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/elementwise/test_row_sum.py", "test": "test_row_sum_matches_triton_sum_bitwise[6-1]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["3952ec51b2d71c46"], "tried": [], "sec": 4.2}
+{"event": "begin", "file": "test/registered/kernels/ops/elementwise/test_row_sum.py", "test": "test_row_sum_matches_triton_sum_bitwise[6-7]"}
+{"event": "at", "step": "编译", "launch": "8c2018c7fdb01b10", "kernel": "_triton_sum_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "8c2018c7fdb01b10", "kernel": "_triton_sum_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "8c2018c7fdb01b10", "kernel": "_triton_sum_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/elementwise/test_row_sum.py", "test": "test_row_sum_matches_triton_sum_bitwise[6-7]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["8c2018c7fdb01b10"], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "test/registered/kernels/ops/elementwise/test_row_sum.py", "test": "test_row_sum_matches_triton_sum_bitwise[6-129]"}
+{"event": "test", "file": "test/registered/kernels/ops/elementwise/test_row_sum.py", "test": "test_row_sum_matches_triton_sum_bitwise[6-129]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["8c2018c7fdb01b10"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/elementwise/test_row_sum.py", "test": "test_row_sum_matches_triton_sum_bitwise[6-4096]"}
+{"event": "at", "step": "编译", "launch": "307cdc6c569674c7", "kernel": "_triton_sum_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "307cdc6c569674c7", "kernel": "_triton_sum_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "307cdc6c569674c7", "kernel": "_triton_sum_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/elementwise/test_row_sum.py", "test": "test_row_sum_matches_triton_sum_bitwise[6-4096]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["307cdc6c569674c7"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/elementwise/test_row_sum.py", "test": "test_row_sum_matches_triton_sum_bitwise[8-1]"}
+{"event": "test", "file": "test/registered/kernels/ops/elementwise/test_row_sum.py", "test": "test_row_sum_matches_triton_sum_bitwise[8-1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["3952ec51b2d71c46"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/elementwise/test_row_sum.py", "test": "test_row_sum_matches_triton_sum_bitwise[8-7]"}
+{"event": "test", "file": "test/registered/kernels/ops/elementwise/test_row_sum.py", "test": "test_row_sum_matches_triton_sum_bitwise[8-7]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["8c2018c7fdb01b10"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/elementwise/test_row_sum.py", "test": "test_row_sum_matches_triton_sum_bitwise[8-129]"}
+{"event": "test", "file": "test/registered/kernels/ops/elementwise/test_row_sum.py", "test": "test_row_sum_matches_triton_sum_bitwise[8-129]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["8c2018c7fdb01b10"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/elementwise/test_row_sum.py", "test": "test_row_sum_matches_triton_sum_bitwise[8-4096]"}
+{"event": "test", "file": "test/registered/kernels/ops/elementwise/test_row_sum.py", "test": "test_row_sum_matches_triton_sum_bitwise[8-4096]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["307cdc6c569674c7"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/elementwise/test_row_sum.py", "test": "test_row_sum_matches_triton_sum_bitwise[13-1]"}
+{"event": "at", "step": "编译", "launch": "b6731daaaec6325a", "kernel": "_triton_sum_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "b6731daaaec6325a", "kernel": "_triton_sum_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "b6731daaaec6325a", "kernel": "_triton_sum_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/elementwise/test_row_sum.py", "test": "test_row_sum_matches_triton_sum_bitwise[13-1]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["b6731daaaec6325a"], "tried": [], "sec": 4.1}
+{"event": "begin", "file": "test/registered/kernels/ops/elementwise/test_row_sum.py", "test": "test_row_sum_matches_triton_sum_bitwise[13-7]"}
+{"event": "at", "step": "编译", "launch": "0f6788e595dd77cb", "kernel": "_triton_sum_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "0f6788e595dd77cb", "kernel": "_triton_sum_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "0f6788e595dd77cb", "kernel": "_triton_sum_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/elementwise/test_row_sum.py", "test": "test_row_sum_matches_triton_sum_bitwise[13-7]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["0f6788e595dd77cb"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/elementwise/test_row_sum.py", "test": "test_row_sum_matches_triton_sum_bitwise[13-129]"}
+{"event": "test", "file": "test/registered/kernels/ops/elementwise/test_row_sum.py", "test": "test_row_sum_matches_triton_sum_bitwise[13-129]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["0f6788e595dd77cb"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/elementwise/test_row_sum.py", "test": "test_row_sum_matches_triton_sum_bitwise[13-4096]"}
+{"event": "at", "step": "编译", "launch": "0f2f50e13cda9d1c", "kernel": "_triton_sum_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "0f2f50e13cda9d1c", "kernel": "_triton_sum_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "0f2f50e13cda9d1c", "kernel": "_triton_sum_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/elementwise/test_row_sum.py", "test": "test_row_sum_matches_triton_sum_bitwise[13-4096]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["0f2f50e13cda9d1c"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/elementwise/test_row_sum.py", "test": "test_row_sum_matches_triton_sum_bitwise[31-1]"}
+{"event": "at", "step": "编译", "launch": "f70734fade68a5b9", "kernel": "_triton_sum_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "f70734fade68a5b9", "kernel": "_triton_sum_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "f70734fade68a5b9", "kernel": "_triton_sum_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/elementwise/test_row_sum.py", "test": "test_row_sum_matches_triton_sum_bitwise[31-1]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["f70734fade68a5b9"], "tried": [], "sec": 4.3}
+{"event": "begin", "file": "test/registered/kernels/ops/elementwise/test_row_sum.py", "test": "test_row_sum_matches_triton_sum_bitwise[31-7]"}
+{"event": "at", "step": "编译", "launch": "b0f37fdf4763b0b0", "kernel": "_triton_sum_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "b0f37fdf4763b0b0", "kernel": "_triton_sum_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "b0f37fdf4763b0b0", "kernel": "_triton_sum_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/elementwise/test_row_sum.py", "test": "test_row_sum_matches_triton_sum_bitwise[31-7]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["b0f37fdf4763b0b0"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/elementwise/test_row_sum.py", "test": "test_row_sum_matches_triton_sum_bitwise[31-129]"}
+{"event": "test", "file": "test/registered/kernels/ops/elementwise/test_row_sum.py", "test": "test_row_sum_matches_triton_sum_bitwise[31-129]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["b0f37fdf4763b0b0"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/elementwise/test_row_sum.py", "test": "test_row_sum_matches_triton_sum_bitwise[31-4096]"}
+{"event": "at", "step": "编译", "launch": "a02798412b9957d3", "kernel": "_triton_sum_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "a02798412b9957d3", "kernel": "_triton_sum_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "a02798412b9957d3", "kernel": "_triton_sum_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/elementwise/test_row_sum.py", "test": "test_row_sum_matches_triton_sum_bitwise[31-4096]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["a02798412b9957d3"], "tried": [], "sec": 0.1}
+{"event": "file", "file": "test/registered/kernels/ops/elementwise/test_row_sum.py", "sec": 20.6, "rss_mb": 1029}

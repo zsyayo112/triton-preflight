@@ -1,0 +1,32 @@
+{
+ "text": "<<<<<<< SEARCH\n    if (\n        _is_hip\n        and _lean_head_dim_ok(k_buffer.shape[-1], v_buffer.shape[-1])\n        and _should_use_lean_decode(\n            enable_lean, logit_cap, sinks, xai_temperature_len, score_mod\n        )\n        and lean_locks is not None\n    ):\n        total_programs, XCD_REMAP, NUM_XCDS = _lean_decode_launch_params(\n            v_buffer.shape[-2], kv_group_num\n        )\n        _decode_lean_attention_fwd(\n            q,\n            k_buffer,\n            v_buffer,\n            o,\n            kv_indptr,\n            kv_indices,\n            total_programs,\n            # Fold k_scale into sm_scale and pass v_scale, exactly as the standard grouped\n            # kernel does, so Lean dequantizes fp8 KV consistently (both are 1.0 for bf16/fp16).\n            sm_scale * k_scale,\n            v_scale,\n            XCD_REMAP,\n            NUM_XCDS,\n            lean_Mp,\n            lean_Lp,\n            lean_Op,\n            lean_locks,\n            page_size=page_size,\n        )\n        return\n=======\n    if (\n        _is_hip\n        and _lean_head_dim_ok(k_buffer.shape[-1], v_buffer.shape[-1])\n        and _should_use_lean_decode(\n            enable_lean, logit_cap, sinks, xai_temperature_len, score_mod\n        )\n        and lean_locks is not None\n    ):\n        total_programs, XCD_REMAP, NUM_XCDS = _lean_decode_launch_params(\n            v_buffer.shape[-2], kv_group_num\n        )\n        try:\n            _decode_lean_attention_fwd(\n                q,\n                k_buffer,\n                v_buffer,\n                o,\n                kv_indptr,\n                kv_indices,\n                total_programs,\n                # Fold k_scale into sm_scale and pass v_scale, exactly as the standard grouped\n                # kernel does, so Lean dequantizes fp8 KV consistently (both are 1.0 for bf16/fp16).\n                sm_scale * k_scale,\n                v_scale,\n                XCD_REMAP,\n                NUM_XCDS,\n                lean_Mp,\n                lean_Lp,\n                lean_Op,\n                lean_locks,\n                page_size=page_size,\n            )\n            return\n        except Exception as _lean_exc:\n            # Lean's persistent tiles exceed the 64 KiB shared-memory budget on consumer\n            # RDNA parts (gfx1201/gfx1100/gfx1151); Triton raises OutOfResources at launch.\n            # Fall through to the standard SplitK kernels, validated on those parts. Any\n            # other exception is a real error and must propagate.\n            if _lean_exc.__class__.__name__ != \"OutOfResources\":\n                raise\n>>>>>>> REPLACE",
+ "usage": {
+  "completion_tokens": 9594,
+  "prompt_tokens": 9803,
+  "total_tokens": 19397,
+  "prompt_tokens_details": {
+   "cached_tokens": 9277
+  }
+ },
+ "finish": "stop",
+ "model": "Qwen4-35B-A3B-UD-Q6_K",
+ "sec": 252.3,
+ "broken": 0,
+ "system": "你是写显卡算子的工程师，在改 SGLang 的 Triton 代码。只交改动，解释最多三句话。",
+ "seed": 116365882,
+ "max_tokens": 24000,
+ "think": 21364,
+ "capped": false,
+ "sent": 34233,
+ "bytes": 70074,
+ "ask": {
+  "model": "Qwen4-35B-A3B-UD-Q6_K",
+  "temperature": 1.0,
+  "top_p": 0.95,
+  "reasoning_effort": "high",
+  "top_k": 20,
+  "min_p": 0,
+  "reasoning_budget_tokens": 16000,
+  "reasoning_budget_message": "\n\nConsidering the limited time by the user, I have to give the solution based on the thinking directly now."
+ }
+}

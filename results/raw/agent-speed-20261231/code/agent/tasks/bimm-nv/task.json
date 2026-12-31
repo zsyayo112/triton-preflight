@@ -1,0 +1,20 @@
+{
+ "title": "批不变矩阵乘在消费级 N 卡上起不来",
+ "source": "https://github.com/sgl-project/sglang/pull/41498",
+ "driver": "bimm",
+ "say": "SGLang 开确定性推理（--enable-deterministic-inference）时，矩阵乘走这个文件里的两个内核：matmul_persistent 和 bmm_batch_invariant。在 RTX 40 系这类消费级 N 卡上，内核一启动就报共享内存不够。请改启动代码，让它在下面每张目标卡上、三种精度（bf16、fp16、fp32）、两种布局（b 连续存放；b 是转置视图，nn.Linear 的权重就是这种）都起得来。两个入口都要管。",
+ "error": "RTX 4090（SM89），Triton 3.7.1：\nThe FP16 configuration in _matmul_persistent_triton uses a 128 x 256 x 64 tile with three pipeline stages. On the tested RTX 4090 (SM89), Triton requires 106,496 bytes of shared memory, but the device's opt-in per-block capacity is 101,376 bytes. The operation fails with triton.runtime.errors.OutOfResources.\ntriton.runtime.errors.OutOfResources: out of resource: shared memory, Required: 106496, Hardware limit: 101376. Reducing block sizes or `num_stages` may help.",
+ "extra": "这是「批不变」算子：同一行的结果，不管一起算多少行、排在第几行，都要逐位相同。所以启动参数只能由显卡、精度、布局决定，不许看 M、N、K、B。",
+ "editable": ["_matmul_persistent_triton", "matmul_persistent", "bmm_batch_invariant"],
+ "entries": ["matmul_persistent", "bmm_batch_invariant"],
+ "keep": ["sm_80", "sm_90"],
+ "cases": ["matmul:bf16:C", "matmul:bf16:T", "matmul:fp16:C", "matmul:fp16:T", "matmul:fp32:C", "matmul:fp32:T", "bmm:bf16:C", "bmm:bf16:T", "bmm:fp16:C", "bmm:fp16:T", "bmm:fp32:C", "bmm:fp32:T"],
+ "targets": [
+  {"gpu": "sm_89", "triton": "3.8.0"},
+  {"gpu": "sm_86", "triton": "3.8.0", "cases": ["matmul:bf16:T", "matmul:fp16:C", "matmul:fp16:T", "matmul:fp32:T", "bmm:fp16:C", "bmm:fp16:T"]},
+  {"gpu": "sm_80", "triton": "3.8.0", "cases": ["matmul:bf16:T", "matmul:fp16:T", "matmul:fp32:T", "bmm:fp16:T"]},
+  {"gpu": "sm_90", "triton": "3.8.0", "cases": ["matmul:bf16:T", "matmul:fp16:T", "matmul:fp32:T", "bmm:fp16:T"]}
+ ],
+ "judge_cases": ["matmul:fp16:T", "matmul:fp16:C", "bmm:fp16:C", "matmul:fp32:C", "bmm:fp32:T", "matmul:bf16:T", "bmm:bf16:C"],
+ "budget": {"rounds": 6, "tokens": 200000, "reply": 24000}
+}

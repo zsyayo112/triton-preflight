@@ -1,0 +1,4 @@
+{"event": "begin", "file": "case:extend:bf16:128", "test": ""}
+{"event": "test", "file": "case:extend:bf16:128", "test": "", "outcome": "跑完", "why": null, "calls": 12, "new": 12, "launches": ["63f6a9bc135a7458", "13bb2096934c6afb", "332fc7c8d26d909b", "771f62d0386e0db3", "4d740fc637846419", "96eca26eaaea1c10", "d48a06eb9a6ef136", "cab330fd8d6a80b6", "3556ddebd98983c9", "c54532e4b798e519", "c722acac16e24721", "327ee663cf050761"], "sec": 504.5}
+{"event": "begin", "file": "case:extend:fp16:128", "test": ""}
+{"event": "test", "file": "case:extend:fp16:128", "test": "", "outcome": "跑完", "why": null, "calls": 12, "new": 12, "launches": ["1e154f1e8ed55ea9", "60a0877834caf91a", "b073568b9144dbb4", "5abcfe85cc5a79ef", "32148a3f4781ffe5", "744e99f6f8b5b469", "40fa0243c91879f7", "7f2c09e3d65a0eb8", "eb42f5e3e059ea38", "319a16cc38a4d07c", "e7c1e76f5ad33fe0", "fb32b2275da64479"], "sec": 460.9}

@@ -1,0 +1,26 @@
+{"event": "begin", "file": "test/registered/unit/mem_cache/test_store_cache_4d.py", "test": "TestStoreCache4D::test_store_cache_4d_dtype_fp8_e5m2"}
+{"event": "test", "file": "test/registered/unit/mem_cache/test_store_cache_4d.py", "test": "TestStoreCache4D::test_store_cache_4d_dtype_fp8_e5m2", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["66a7b1812de57f8a"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/unit/mem_cache/test_store_cache_4d.py", "test": "TestStoreCache4D::test_store_cache_4d_empty_loc"}
+{"event": "test", "file": "test/registered/unit/mem_cache/test_store_cache_4d.py", "test": "TestStoreCache4D::test_store_cache_4d_empty_loc", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/unit/mem_cache/test_store_cache_4d.py", "test": "TestStoreCache4D::test_store_cache_4d_int32_loc"}
+{"event": "test", "file": "test/registered/unit/mem_cache/test_store_cache_4d.py", "test": "TestStoreCache4D::test_store_cache_4d_int32_loc", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["4a9afab0cf03a245"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/unit/mem_cache/test_store_cache_4d.py", "test": "TestStoreCache4D::test_store_cache_4d_ps1_byte_identical"}
+{"event": "test", "file": "test/registered/unit/mem_cache/test_store_cache_4d.py", "test": "TestStoreCache4D::test_store_cache_4d_ps1_byte_identical", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["2c4a6389b19b1133"], "tried": [], "sec": 0.3}
+{"event": "begin", "file": "test/registered/unit/mem_cache/test_store_cache_4d.py", "test": "TestStoreCache4D::test_store_cache_4d_ps_gt1_byte_identical"}
+{"event": "test", "file": "test/registered/unit/mem_cache/test_store_cache_4d.py", "test": "TestStoreCache4D::test_store_cache_4d_ps_gt1_byte_identical", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["ce63473e1e97dcd3"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/unit/mem_cache/test_store_cache_4d.py", "test": "TestStoreCache4D::test_store_cache_4d_v_head_dim_differs"}
+{"event": "test", "file": "test/registered/unit/mem_cache/test_store_cache_4d.py", "test": "TestStoreCache4D::test_store_cache_4d_v_head_dim_differs", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["d7486ef6923cf626"], "tried": [], "sec": 0.3}
+{"event": "begin", "file": "test/registered/unit/mem_cache/test_store_cache_4d.py", "test": "TestStoreCache4DAssertions::test_rejects_dtype_mismatch"}
+{"event": "test", "file": "test/registered/unit/mem_cache/test_store_cache_4d.py", "test": "TestStoreCache4DAssertions::test_rejects_dtype_mismatch", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/unit/mem_cache/test_store_cache_4d.py", "test": "TestStoreCache4DAssertions::test_rejects_non_contiguous_view_trailing_dim"}
+{"event": "test", "file": "test/registered/unit/mem_cache/test_store_cache_4d.py", "test": "TestStoreCache4DAssertions::test_rejects_non_contiguous_view_trailing_dim", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/unit/mem_cache/test_store_cache_4d.py", "test": "TestStoreCache4DThroughSetKVBuffer::test_integration_ps1"}
+{"event": "test", "file": "test/registered/unit/mem_cache/test_store_cache_4d.py", "test": "TestStoreCache4DThroughSetKVBuffer::test_integration_ps1", "outcome": "中断", "why": "ModuleNotFoundError: No module named 'aiter'（quark_w4a4_mxfp4.py:32）", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 7.8, "later": true}
+{"event": "begin", "file": "test/registered/unit/mem_cache/test_store_cache_4d.py", "test": "TestStoreCache4DThroughSetKVBuffer::test_integration_ps64"}
+{"event": "test", "file": "test/registered/unit/mem_cache/test_store_cache_4d.py", "test": "TestStoreCache4DThroughSetKVBuffer::test_integration_ps64", "outcome": "中断", "why": "ModuleNotFoundError: No module named 'aiter'（quark_w4a4_mxfp4.py:32）", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.4, "later": true}
+{"event": "file", "file": "test/registered/unit/mem_cache/test_store_cache_4d.py", "sec": 10.8, "rss_mb": 976}
+{"event": "begin", "file": "test/registered/unit/mem_cache/test_store_cache_4d.py", "test": "TestStoreCache4DThroughSetKVBuffer::test_integration_ps1", "hollow": true}
+{"event": "test", "file": "test/registered/unit/mem_cache/test_store_cache_4d.py", "test": "TestStoreCache4DThroughSetKVBuffer::test_integration_ps1", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["d932e9c5ba7459e7"], "tried": [], "sec": 4.9, "hollow": true}
+{"event": "begin", "file": "test/registered/unit/mem_cache/test_store_cache_4d.py", "test": "TestStoreCache4DThroughSetKVBuffer::test_integration_ps64", "hollow": true}
+{"event": "test", "file": "test/registered/unit/mem_cache/test_store_cache_4d.py", "test": "TestStoreCache4DThroughSetKVBuffer::test_integration_ps64", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["9f48f57771a39dcc"], "tried": [], "sec": 0.1, "hollow": true}
+{"event": "file", "file": "test/registered/unit/mem_cache/test_store_cache_4d.py", "sec": 7.7, "rss_mb": 960, "hollow": true}

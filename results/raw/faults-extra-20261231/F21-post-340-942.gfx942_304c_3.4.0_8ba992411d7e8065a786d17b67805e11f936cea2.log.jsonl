@@ -1,0 +1,579 @@
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[512-6-1-dtype0]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[512-6-1-dtype0]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["1230a6ae5d182f1d", "961a1302217cf9ef"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[512-6-1-dtype1]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[512-6-1-dtype1]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["d01d920304242600", "bfe38384c0b22ced"], "tried": [], "sec": 0.5}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[512-6-1-dtype2]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[512-6-1-dtype2]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["e4284089790f2d8f", "8dce95e4e1e6b9eb"], "tried": [], "sec": 0.5}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[512-6-2-dtype0]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[512-6-2-dtype0]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["1230a6ae5d182f1d", "961a1302217cf9ef"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[512-6-2-dtype1]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[512-6-2-dtype1]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["d01d920304242600", "bfe38384c0b22ced"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[512-6-2-dtype2]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[512-6-2-dtype2]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["e4284089790f2d8f", "8dce95e4e1e6b9eb"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[512-6-4-dtype0]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[512-6-4-dtype0]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["1230a6ae5d182f1d", "961a1302217cf9ef"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[512-6-4-dtype1]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[512-6-4-dtype1]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["d01d920304242600", "bfe38384c0b22ced"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[512-6-4-dtype2]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[512-6-4-dtype2]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["e4284089790f2d8f", "8dce95e4e1e6b9eb"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[512-33-1-dtype0]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[512-33-1-dtype0]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["1230a6ae5d182f1d", "961a1302217cf9ef"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[512-33-1-dtype1]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[512-33-1-dtype1]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["d01d920304242600", "bfe38384c0b22ced"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[512-33-1-dtype2]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[512-33-1-dtype2]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["e4284089790f2d8f", "8dce95e4e1e6b9eb"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[512-33-2-dtype0]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[512-33-2-dtype0]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["1230a6ae5d182f1d", "961a1302217cf9ef"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[512-33-2-dtype1]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[512-33-2-dtype1]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["d01d920304242600", "bfe38384c0b22ced"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[512-33-2-dtype2]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[512-33-2-dtype2]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["e4284089790f2d8f", "8dce95e4e1e6b9eb"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[512-33-4-dtype0]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[512-33-4-dtype0]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["1230a6ae5d182f1d", "961a1302217cf9ef"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[512-33-4-dtype1]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[512-33-4-dtype1]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["d01d920304242600", "bfe38384c0b22ced"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[512-33-4-dtype2]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[512-33-4-dtype2]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["e4284089790f2d8f", "8dce95e4e1e6b9eb"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[512-128-1-dtype0]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[512-128-1-dtype0]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["1d2a45bd348173bb", "4fea53f3ed32e9e1"], "tried": [], "sec": 0.5}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[512-128-1-dtype1]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[512-128-1-dtype1]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["c5dc6d92f9eb4ac7", "ed8e1b7dbc8b1da9"], "tried": [], "sec": 0.5}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[512-128-1-dtype2]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[512-128-1-dtype2]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["9707772f62c320e2", "fe65cd2bbc7d8955"], "tried": [], "sec": 0.6}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[512-128-2-dtype0]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[512-128-2-dtype0]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["1d2a45bd348173bb", "4fea53f3ed32e9e1"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[512-128-2-dtype1]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[512-128-2-dtype1]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["c5dc6d92f9eb4ac7", "ed8e1b7dbc8b1da9"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[512-128-2-dtype2]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[512-128-2-dtype2]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["9707772f62c320e2", "fe65cd2bbc7d8955"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[512-128-4-dtype0]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[512-128-4-dtype0]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["1d2a45bd348173bb", "4fea53f3ed32e9e1"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[512-128-4-dtype1]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[512-128-4-dtype1]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["c5dc6d92f9eb4ac7", "ed8e1b7dbc8b1da9"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[512-128-4-dtype2]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[512-128-4-dtype2]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["9707772f62c320e2", "fe65cd2bbc7d8955"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[512-257-1-dtype0]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[512-257-1-dtype0]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["1230a6ae5d182f1d", "961a1302217cf9ef"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[512-257-1-dtype1]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[512-257-1-dtype1]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["d01d920304242600", "bfe38384c0b22ced"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[512-257-1-dtype2]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[512-257-1-dtype2]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["e4284089790f2d8f", "8dce95e4e1e6b9eb"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[512-257-2-dtype0]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[512-257-2-dtype0]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["1230a6ae5d182f1d", "961a1302217cf9ef"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[512-257-2-dtype1]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[512-257-2-dtype1]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["d01d920304242600", "bfe38384c0b22ced"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[512-257-2-dtype2]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[512-257-2-dtype2]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["e4284089790f2d8f", "8dce95e4e1e6b9eb"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[512-257-4-dtype0]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[512-257-4-dtype0]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["1230a6ae5d182f1d", "961a1302217cf9ef"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[512-257-4-dtype1]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[512-257-4-dtype1]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["d01d920304242600", "bfe38384c0b22ced"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[512-257-4-dtype2]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[512-257-4-dtype2]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["e4284089790f2d8f", "8dce95e4e1e6b9eb"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[1024-6-1-dtype0]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[1024-6-1-dtype0]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["86a0d2635973f852", "c3b8dd1d137cb02f"], "tried": [], "sec": 0.4}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[1024-6-1-dtype1]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[1024-6-1-dtype1]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["732da64b40acc145", "cd81df6cc16c1620"], "tried": [], "sec": 0.6}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[1024-6-1-dtype2]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[1024-6-1-dtype2]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["7c36d9de5e5f5ef1", "2e0c4271a3ebf180"], "tried": [], "sec": 0.6}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[1024-6-2-dtype0]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[1024-6-2-dtype0]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["86a0d2635973f852", "c3b8dd1d137cb02f"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[1024-6-2-dtype1]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[1024-6-2-dtype1]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["732da64b40acc145", "cd81df6cc16c1620"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[1024-6-2-dtype2]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[1024-6-2-dtype2]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["7c36d9de5e5f5ef1", "2e0c4271a3ebf180"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[1024-6-4-dtype0]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[1024-6-4-dtype0]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["86a0d2635973f852", "c3b8dd1d137cb02f"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[1024-6-4-dtype1]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[1024-6-4-dtype1]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["732da64b40acc145", "cd81df6cc16c1620"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[1024-6-4-dtype2]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[1024-6-4-dtype2]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["7c36d9de5e5f5ef1", "2e0c4271a3ebf180"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[1024-33-1-dtype0]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[1024-33-1-dtype0]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["86a0d2635973f852", "c3b8dd1d137cb02f"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[1024-33-1-dtype1]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[1024-33-1-dtype1]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["732da64b40acc145", "cd81df6cc16c1620"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[1024-33-1-dtype2]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[1024-33-1-dtype2]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["7c36d9de5e5f5ef1", "2e0c4271a3ebf180"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[1024-33-2-dtype0]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[1024-33-2-dtype0]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["86a0d2635973f852", "c3b8dd1d137cb02f"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[1024-33-2-dtype1]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[1024-33-2-dtype1]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["732da64b40acc145", "cd81df6cc16c1620"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[1024-33-2-dtype2]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[1024-33-2-dtype2]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["7c36d9de5e5f5ef1", "2e0c4271a3ebf180"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[1024-33-4-dtype0]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[1024-33-4-dtype0]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["86a0d2635973f852", "c3b8dd1d137cb02f"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[1024-33-4-dtype1]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[1024-33-4-dtype1]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["732da64b40acc145", "cd81df6cc16c1620"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[1024-33-4-dtype2]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[1024-33-4-dtype2]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["7c36d9de5e5f5ef1", "2e0c4271a3ebf180"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[1024-128-1-dtype0]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[1024-128-1-dtype0]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["316e95a1b7500909", "6ae3d34f2dcf9468"], "tried": [], "sec": 0.5}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[1024-128-1-dtype1]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[1024-128-1-dtype1]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["58cf666ac904ee49", "aa40b7d356b0b637"], "tried": [], "sec": 0.6}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[1024-128-1-dtype2]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[1024-128-1-dtype2]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["16bed862372026ce", "5f773515f7a3b16e"], "tried": [], "sec": 0.5}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[1024-128-2-dtype0]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[1024-128-2-dtype0]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["316e95a1b7500909", "6ae3d34f2dcf9468"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[1024-128-2-dtype1]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[1024-128-2-dtype1]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["58cf666ac904ee49", "aa40b7d356b0b637"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[1024-128-2-dtype2]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[1024-128-2-dtype2]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["16bed862372026ce", "5f773515f7a3b16e"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[1024-128-4-dtype0]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[1024-128-4-dtype0]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["316e95a1b7500909", "6ae3d34f2dcf9468"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[1024-128-4-dtype1]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[1024-128-4-dtype1]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["58cf666ac904ee49", "aa40b7d356b0b637"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[1024-128-4-dtype2]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[1024-128-4-dtype2]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["16bed862372026ce", "5f773515f7a3b16e"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[1024-257-1-dtype0]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[1024-257-1-dtype0]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["86a0d2635973f852", "c3b8dd1d137cb02f"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[1024-257-1-dtype1]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[1024-257-1-dtype1]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["732da64b40acc145", "cd81df6cc16c1620"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[1024-257-1-dtype2]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[1024-257-1-dtype2]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["7c36d9de5e5f5ef1", "2e0c4271a3ebf180"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[1024-257-2-dtype0]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[1024-257-2-dtype0]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["86a0d2635973f852", "c3b8dd1d137cb02f"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[1024-257-2-dtype1]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[1024-257-2-dtype1]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["732da64b40acc145", "cd81df6cc16c1620"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[1024-257-2-dtype2]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[1024-257-2-dtype2]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["7c36d9de5e5f5ef1", "2e0c4271a3ebf180"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[1024-257-4-dtype0]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[1024-257-4-dtype0]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["86a0d2635973f852", "c3b8dd1d137cb02f"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[1024-257-4-dtype1]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[1024-257-4-dtype1]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["732da64b40acc145", "cd81df6cc16c1620"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[1024-257-4-dtype2]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[1024-257-4-dtype2]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["7c36d9de5e5f5ef1", "2e0c4271a3ebf180"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[1536-6-1-dtype0]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[1536-6-1-dtype0]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["f764762a29ca8a54", "950fddf7cbd6125f"], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[1536-6-1-dtype1]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[1536-6-1-dtype1]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["d4f11948afe652dc", "47103ffb9b07e1ba"], "tried": [], "sec": 0.6}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[1536-6-1-dtype2]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[1536-6-1-dtype2]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["ce98c4d6eb6d5ce4", "30e96c764f034d73"], "tried": [], "sec": 0.6}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[1536-6-2-dtype0]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[1536-6-2-dtype0]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["f764762a29ca8a54", "950fddf7cbd6125f"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[1536-6-2-dtype1]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[1536-6-2-dtype1]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["d4f11948afe652dc", "47103ffb9b07e1ba"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[1536-6-2-dtype2]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[1536-6-2-dtype2]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["ce98c4d6eb6d5ce4", "30e96c764f034d73"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[1536-6-4-dtype0]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[1536-6-4-dtype0]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["f764762a29ca8a54", "950fddf7cbd6125f"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[1536-6-4-dtype1]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[1536-6-4-dtype1]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["d4f11948afe652dc", "47103ffb9b07e1ba"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[1536-6-4-dtype2]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[1536-6-4-dtype2]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["ce98c4d6eb6d5ce4", "30e96c764f034d73"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[1536-33-1-dtype0]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[1536-33-1-dtype0]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["f764762a29ca8a54", "950fddf7cbd6125f"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[1536-33-1-dtype1]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[1536-33-1-dtype1]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["d4f11948afe652dc", "47103ffb9b07e1ba"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[1536-33-1-dtype2]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[1536-33-1-dtype2]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["ce98c4d6eb6d5ce4", "30e96c764f034d73"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[1536-33-2-dtype0]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[1536-33-2-dtype0]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["f764762a29ca8a54", "950fddf7cbd6125f"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[1536-33-2-dtype1]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[1536-33-2-dtype1]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["d4f11948afe652dc", "47103ffb9b07e1ba"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[1536-33-2-dtype2]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[1536-33-2-dtype2]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["ce98c4d6eb6d5ce4", "30e96c764f034d73"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[1536-33-4-dtype0]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[1536-33-4-dtype0]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["f764762a29ca8a54", "950fddf7cbd6125f"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[1536-33-4-dtype1]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[1536-33-4-dtype1]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["d4f11948afe652dc", "47103ffb9b07e1ba"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[1536-33-4-dtype2]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[1536-33-4-dtype2]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["ce98c4d6eb6d5ce4", "30e96c764f034d73"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[1536-128-1-dtype0]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[1536-128-1-dtype0]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["d1d74d6eb3dce4d2", "8888de64d5f289d0"], "tried": [], "sec": 0.5}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[1536-128-1-dtype1]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[1536-128-1-dtype1]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["f59c1d4556ca363f", "bffb70a8b7c3f2cf"], "tried": [], "sec": 0.6}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[1536-128-1-dtype2]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[1536-128-1-dtype2]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["4f33dc9b0e6cc9af", "4d98df766a22cf74"], "tried": [], "sec": 0.5}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[1536-128-2-dtype0]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[1536-128-2-dtype0]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["d1d74d6eb3dce4d2", "8888de64d5f289d0"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[1536-128-2-dtype1]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[1536-128-2-dtype1]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["f59c1d4556ca363f", "bffb70a8b7c3f2cf"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[1536-128-2-dtype2]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[1536-128-2-dtype2]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["4f33dc9b0e6cc9af", "4d98df766a22cf74"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[1536-128-4-dtype0]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[1536-128-4-dtype0]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["d1d74d6eb3dce4d2", "8888de64d5f289d0"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[1536-128-4-dtype1]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[1536-128-4-dtype1]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["f59c1d4556ca363f", "bffb70a8b7c3f2cf"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[1536-128-4-dtype2]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[1536-128-4-dtype2]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["4f33dc9b0e6cc9af", "4d98df766a22cf74"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[1536-257-1-dtype0]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[1536-257-1-dtype0]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["f764762a29ca8a54", "950fddf7cbd6125f"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[1536-257-1-dtype1]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[1536-257-1-dtype1]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["d4f11948afe652dc", "47103ffb9b07e1ba"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[1536-257-1-dtype2]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[1536-257-1-dtype2]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["ce98c4d6eb6d5ce4", "30e96c764f034d73"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[1536-257-2-dtype0]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[1536-257-2-dtype0]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["f764762a29ca8a54", "950fddf7cbd6125f"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[1536-257-2-dtype1]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[1536-257-2-dtype1]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["d4f11948afe652dc", "47103ffb9b07e1ba"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[1536-257-2-dtype2]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[1536-257-2-dtype2]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["ce98c4d6eb6d5ce4", "30e96c764f034d73"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[1536-257-4-dtype0]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[1536-257-4-dtype0]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["f764762a29ca8a54", "950fddf7cbd6125f"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[1536-257-4-dtype1]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[1536-257-4-dtype1]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["d4f11948afe652dc", "47103ffb9b07e1ba"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[1536-257-4-dtype2]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[1536-257-4-dtype2]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["ce98c4d6eb6d5ce4", "30e96c764f034d73"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[3072-6-1-dtype0]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[3072-6-1-dtype0]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["ac80704b51a17009", "3c52432f604900c9"], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[3072-6-1-dtype1]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[3072-6-1-dtype1]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["30837285d666c608", "c82eaad219ee99ba"], "tried": [], "sec": 0.7}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[3072-6-1-dtype2]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[3072-6-1-dtype2]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["eb436259df7560d6", "ba833ebc5c7f2c3d"], "tried": [], "sec": 0.6}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[3072-6-2-dtype0]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[3072-6-2-dtype0]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["ac80704b51a17009", "3c52432f604900c9"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[3072-6-2-dtype1]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[3072-6-2-dtype1]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["30837285d666c608", "c82eaad219ee99ba"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[3072-6-2-dtype2]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[3072-6-2-dtype2]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["eb436259df7560d6", "ba833ebc5c7f2c3d"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[3072-6-4-dtype0]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[3072-6-4-dtype0]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["ac80704b51a17009", "3c52432f604900c9"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[3072-6-4-dtype1]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[3072-6-4-dtype1]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["30837285d666c608", "c82eaad219ee99ba"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[3072-6-4-dtype2]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[3072-6-4-dtype2]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["eb436259df7560d6", "ba833ebc5c7f2c3d"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[3072-33-1-dtype0]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[3072-33-1-dtype0]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["ac80704b51a17009", "3c52432f604900c9"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[3072-33-1-dtype1]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[3072-33-1-dtype1]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["30837285d666c608", "c82eaad219ee99ba"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[3072-33-1-dtype2]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[3072-33-1-dtype2]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["eb436259df7560d6", "ba833ebc5c7f2c3d"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[3072-33-2-dtype0]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[3072-33-2-dtype0]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["ac80704b51a17009", "3c52432f604900c9"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[3072-33-2-dtype1]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[3072-33-2-dtype1]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["30837285d666c608", "c82eaad219ee99ba"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[3072-33-2-dtype2]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[3072-33-2-dtype2]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["eb436259df7560d6", "ba833ebc5c7f2c3d"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[3072-33-4-dtype0]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[3072-33-4-dtype0]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["ac80704b51a17009", "3c52432f604900c9"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[3072-33-4-dtype1]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[3072-33-4-dtype1]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["30837285d666c608", "c82eaad219ee99ba"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[3072-33-4-dtype2]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[3072-33-4-dtype2]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["eb436259df7560d6", "ba833ebc5c7f2c3d"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[3072-128-1-dtype0]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[3072-128-1-dtype0]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["726ba8b36e99f9be", "8b82ce3133c815c5"], "tried": [], "sec": 0.5}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[3072-128-1-dtype1]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[3072-128-1-dtype1]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["1e640156cfb99eb6", "ac2ab68b208cd06d"], "tried": [], "sec": 0.6}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[3072-128-1-dtype2]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[3072-128-1-dtype2]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["89978d7d64a37b98", "286cc2ffb20342d4"], "tried": [], "sec": 0.6}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[3072-128-2-dtype0]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[3072-128-2-dtype0]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["726ba8b36e99f9be", "8b82ce3133c815c5"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[3072-128-2-dtype1]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[3072-128-2-dtype1]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["1e640156cfb99eb6", "ac2ab68b208cd06d"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[3072-128-2-dtype2]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[3072-128-2-dtype2]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["89978d7d64a37b98", "286cc2ffb20342d4"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[3072-128-4-dtype0]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[3072-128-4-dtype0]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["726ba8b36e99f9be", "8b82ce3133c815c5"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[3072-128-4-dtype1]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[3072-128-4-dtype1]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["1e640156cfb99eb6", "ac2ab68b208cd06d"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[3072-128-4-dtype2]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[3072-128-4-dtype2]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["89978d7d64a37b98", "286cc2ffb20342d4"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[3072-257-1-dtype0]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[3072-257-1-dtype0]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["ac80704b51a17009", "3c52432f604900c9"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[3072-257-1-dtype1]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[3072-257-1-dtype1]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["30837285d666c608", "c82eaad219ee99ba"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[3072-257-1-dtype2]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[3072-257-1-dtype2]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["eb436259df7560d6", "ba833ebc5c7f2c3d"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[3072-257-2-dtype0]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[3072-257-2-dtype0]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["ac80704b51a17009", "3c52432f604900c9"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[3072-257-2-dtype1]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[3072-257-2-dtype1]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["30837285d666c608", "c82eaad219ee99ba"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[3072-257-2-dtype2]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[3072-257-2-dtype2]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["eb436259df7560d6", "ba833ebc5c7f2c3d"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[3072-257-4-dtype0]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[3072-257-4-dtype0]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["ac80704b51a17009", "3c52432f604900c9"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[3072-257-4-dtype1]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[3072-257-4-dtype1]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["30837285d666c608", "c82eaad219ee99ba"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[3072-257-4-dtype2]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_layernorm_scale_shift_gate_select01[3072-257-4-dtype2]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["eb436259df7560d6", "ba833ebc5c7f2c3d"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[512-6-1-dtype0]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[512-6-1-dtype0]", "outcome": "跑完", "why": null, "calls": 2, "new": 1, "launches": ["1230a6ae5d182f1d", "5745e8800e2ac29f"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[512-6-1-dtype1]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[512-6-1-dtype1]", "outcome": "跑完", "why": null, "calls": 2, "new": 1, "launches": ["d01d920304242600", "3f607a0222f973c3"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[512-6-1-dtype2]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[512-6-1-dtype2]", "outcome": "跑完", "why": null, "calls": 2, "new": 1, "launches": ["e4284089790f2d8f", "5e7f97775cde73d1"], "tried": [], "sec": 0.6}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[512-6-2-dtype0]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[512-6-2-dtype0]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["1230a6ae5d182f1d", "5745e8800e2ac29f"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[512-6-2-dtype1]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[512-6-2-dtype1]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["d01d920304242600", "3f607a0222f973c3"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[512-6-2-dtype2]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[512-6-2-dtype2]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["e4284089790f2d8f", "5e7f97775cde73d1"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[512-6-4-dtype0]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[512-6-4-dtype0]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["1230a6ae5d182f1d", "5745e8800e2ac29f"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[512-6-4-dtype1]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[512-6-4-dtype1]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["d01d920304242600", "3f607a0222f973c3"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[512-6-4-dtype2]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[512-6-4-dtype2]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["e4284089790f2d8f", "5e7f97775cde73d1"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[512-33-1-dtype0]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[512-33-1-dtype0]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["1230a6ae5d182f1d", "5745e8800e2ac29f"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[512-33-1-dtype1]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[512-33-1-dtype1]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["d01d920304242600", "3f607a0222f973c3"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[512-33-1-dtype2]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[512-33-1-dtype2]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["e4284089790f2d8f", "5e7f97775cde73d1"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[512-33-2-dtype0]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[512-33-2-dtype0]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["1230a6ae5d182f1d", "5745e8800e2ac29f"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[512-33-2-dtype1]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[512-33-2-dtype1]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["d01d920304242600", "3f607a0222f973c3"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[512-33-2-dtype2]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[512-33-2-dtype2]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["e4284089790f2d8f", "5e7f97775cde73d1"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[512-33-4-dtype0]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[512-33-4-dtype0]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["1230a6ae5d182f1d", "5745e8800e2ac29f"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[512-33-4-dtype1]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[512-33-4-dtype1]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["d01d920304242600", "3f607a0222f973c3"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[512-33-4-dtype2]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[512-33-4-dtype2]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["e4284089790f2d8f", "5e7f97775cde73d1"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[512-128-1-dtype0]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[512-128-1-dtype0]", "outcome": "跑完", "why": null, "calls": 2, "new": 1, "launches": ["1d2a45bd348173bb", "1de5fc778bbc39ec"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[512-128-1-dtype1]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[512-128-1-dtype1]", "outcome": "跑完", "why": null, "calls": 2, "new": 1, "launches": ["c5dc6d92f9eb4ac7", "27532263b33cf410"], "tried": [], "sec": 0.6}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[512-128-1-dtype2]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[512-128-1-dtype2]", "outcome": "跑完", "why": null, "calls": 2, "new": 1, "launches": ["9707772f62c320e2", "78d4bb71a8923f9d"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[512-128-2-dtype0]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[512-128-2-dtype0]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["1d2a45bd348173bb", "1de5fc778bbc39ec"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[512-128-2-dtype1]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[512-128-2-dtype1]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["c5dc6d92f9eb4ac7", "27532263b33cf410"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[512-128-2-dtype2]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[512-128-2-dtype2]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["9707772f62c320e2", "78d4bb71a8923f9d"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[512-128-4-dtype0]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[512-128-4-dtype0]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["1d2a45bd348173bb", "1de5fc778bbc39ec"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[512-128-4-dtype1]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[512-128-4-dtype1]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["c5dc6d92f9eb4ac7", "27532263b33cf410"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[512-128-4-dtype2]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[512-128-4-dtype2]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["9707772f62c320e2", "78d4bb71a8923f9d"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[512-257-1-dtype0]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[512-257-1-dtype0]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["1230a6ae5d182f1d", "5745e8800e2ac29f"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[512-257-1-dtype1]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[512-257-1-dtype1]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["d01d920304242600", "3f607a0222f973c3"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[512-257-1-dtype2]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[512-257-1-dtype2]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["e4284089790f2d8f", "5e7f97775cde73d1"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[512-257-2-dtype0]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[512-257-2-dtype0]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["1230a6ae5d182f1d", "5745e8800e2ac29f"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[512-257-2-dtype1]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[512-257-2-dtype1]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["d01d920304242600", "3f607a0222f973c3"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[512-257-2-dtype2]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[512-257-2-dtype2]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["e4284089790f2d8f", "5e7f97775cde73d1"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[512-257-4-dtype0]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[512-257-4-dtype0]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["1230a6ae5d182f1d", "5745e8800e2ac29f"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[512-257-4-dtype1]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[512-257-4-dtype1]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["d01d920304242600", "3f607a0222f973c3"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[512-257-4-dtype2]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[512-257-4-dtype2]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["e4284089790f2d8f", "5e7f97775cde73d1"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[1024-6-1-dtype0]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[1024-6-1-dtype0]", "outcome": "跑完", "why": null, "calls": 2, "new": 1, "launches": ["86a0d2635973f852", "2c94b0a7c3475448"], "tried": [], "sec": 0.3}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[1024-6-1-dtype1]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[1024-6-1-dtype1]", "outcome": "跑完", "why": null, "calls": 2, "new": 1, "launches": ["732da64b40acc145", "fbf0e6eda735e970"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[1024-6-1-dtype2]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[1024-6-1-dtype2]", "outcome": "跑完", "why": null, "calls": 2, "new": 1, "launches": ["7c36d9de5e5f5ef1", "ddea9f9385aca64a"], "tried": [], "sec": 0.7}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[1024-6-2-dtype0]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[1024-6-2-dtype0]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["86a0d2635973f852", "2c94b0a7c3475448"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[1024-6-2-dtype1]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[1024-6-2-dtype1]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["732da64b40acc145", "fbf0e6eda735e970"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[1024-6-2-dtype2]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[1024-6-2-dtype2]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["7c36d9de5e5f5ef1", "ddea9f9385aca64a"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[1024-6-4-dtype0]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[1024-6-4-dtype0]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["86a0d2635973f852", "2c94b0a7c3475448"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[1024-6-4-dtype1]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[1024-6-4-dtype1]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["732da64b40acc145", "fbf0e6eda735e970"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[1024-6-4-dtype2]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[1024-6-4-dtype2]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["7c36d9de5e5f5ef1", "ddea9f9385aca64a"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[1024-33-1-dtype0]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[1024-33-1-dtype0]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["86a0d2635973f852", "2c94b0a7c3475448"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[1024-33-1-dtype1]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[1024-33-1-dtype1]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["732da64b40acc145", "fbf0e6eda735e970"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[1024-33-1-dtype2]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[1024-33-1-dtype2]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["7c36d9de5e5f5ef1", "ddea9f9385aca64a"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[1024-33-2-dtype0]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[1024-33-2-dtype0]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["86a0d2635973f852", "2c94b0a7c3475448"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[1024-33-2-dtype1]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[1024-33-2-dtype1]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["732da64b40acc145", "fbf0e6eda735e970"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[1024-33-2-dtype2]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[1024-33-2-dtype2]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["7c36d9de5e5f5ef1", "ddea9f9385aca64a"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[1024-33-4-dtype0]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[1024-33-4-dtype0]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["86a0d2635973f852", "2c94b0a7c3475448"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[1024-33-4-dtype1]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[1024-33-4-dtype1]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["732da64b40acc145", "fbf0e6eda735e970"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[1024-33-4-dtype2]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[1024-33-4-dtype2]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["7c36d9de5e5f5ef1", "ddea9f9385aca64a"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[1024-128-1-dtype0]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[1024-128-1-dtype0]", "outcome": "跑完", "why": null, "calls": 2, "new": 1, "launches": ["316e95a1b7500909", "e0198de842f2c227"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[1024-128-1-dtype1]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[1024-128-1-dtype1]", "outcome": "跑完", "why": null, "calls": 2, "new": 1, "launches": ["58cf666ac904ee49", "4a52dc1093129300"], "tried": [], "sec": 0.5}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[1024-128-1-dtype2]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[1024-128-1-dtype2]", "outcome": "跑完", "why": null, "calls": 2, "new": 1, "launches": ["16bed862372026ce", "40055353f9b59a52"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[1024-128-2-dtype0]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[1024-128-2-dtype0]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["316e95a1b7500909", "e0198de842f2c227"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[1024-128-2-dtype1]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[1024-128-2-dtype1]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["58cf666ac904ee49", "4a52dc1093129300"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[1024-128-2-dtype2]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[1024-128-2-dtype2]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["16bed862372026ce", "40055353f9b59a52"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[1024-128-4-dtype0]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[1024-128-4-dtype0]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["316e95a1b7500909", "e0198de842f2c227"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[1024-128-4-dtype1]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[1024-128-4-dtype1]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["58cf666ac904ee49", "4a52dc1093129300"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[1024-128-4-dtype2]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[1024-128-4-dtype2]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["16bed862372026ce", "40055353f9b59a52"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[1024-257-1-dtype0]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[1024-257-1-dtype0]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["86a0d2635973f852", "2c94b0a7c3475448"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[1024-257-1-dtype1]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[1024-257-1-dtype1]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["732da64b40acc145", "fbf0e6eda735e970"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[1024-257-1-dtype2]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[1024-257-1-dtype2]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["7c36d9de5e5f5ef1", "ddea9f9385aca64a"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[1024-257-2-dtype0]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[1024-257-2-dtype0]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["86a0d2635973f852", "2c94b0a7c3475448"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[1024-257-2-dtype1]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[1024-257-2-dtype1]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["732da64b40acc145", "fbf0e6eda735e970"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[1024-257-2-dtype2]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[1024-257-2-dtype2]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["7c36d9de5e5f5ef1", "ddea9f9385aca64a"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[1024-257-4-dtype0]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[1024-257-4-dtype0]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["86a0d2635973f852", "2c94b0a7c3475448"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[1024-257-4-dtype1]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[1024-257-4-dtype1]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["732da64b40acc145", "fbf0e6eda735e970"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[1024-257-4-dtype2]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[1024-257-4-dtype2]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["7c36d9de5e5f5ef1", "ddea9f9385aca64a"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[1536-6-1-dtype0]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[1536-6-1-dtype0]", "outcome": "跑完", "why": null, "calls": 2, "new": 1, "launches": ["f764762a29ca8a54", "7df8fa4e72bfb074"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[1536-6-1-dtype1]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[1536-6-1-dtype1]", "outcome": "跑完", "why": null, "calls": 2, "new": 1, "launches": ["d4f11948afe652dc", "33e5d54203371098"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[1536-6-1-dtype2]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[1536-6-1-dtype2]", "outcome": "跑完", "why": null, "calls": 2, "new": 1, "launches": ["ce98c4d6eb6d5ce4", "f0a4136654f132f1"], "tried": [], "sec": 0.7}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[1536-6-2-dtype0]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[1536-6-2-dtype0]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["f764762a29ca8a54", "7df8fa4e72bfb074"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[1536-6-2-dtype1]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[1536-6-2-dtype1]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["d4f11948afe652dc", "33e5d54203371098"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[1536-6-2-dtype2]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[1536-6-2-dtype2]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["ce98c4d6eb6d5ce4", "f0a4136654f132f1"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[1536-6-4-dtype0]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[1536-6-4-dtype0]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["f764762a29ca8a54", "7df8fa4e72bfb074"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[1536-6-4-dtype1]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[1536-6-4-dtype1]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["d4f11948afe652dc", "33e5d54203371098"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[1536-6-4-dtype2]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[1536-6-4-dtype2]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["ce98c4d6eb6d5ce4", "f0a4136654f132f1"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[1536-33-1-dtype0]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[1536-33-1-dtype0]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["f764762a29ca8a54", "7df8fa4e72bfb074"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[1536-33-1-dtype1]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[1536-33-1-dtype1]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["d4f11948afe652dc", "33e5d54203371098"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[1536-33-1-dtype2]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[1536-33-1-dtype2]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["ce98c4d6eb6d5ce4", "f0a4136654f132f1"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[1536-33-2-dtype0]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[1536-33-2-dtype0]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["f764762a29ca8a54", "7df8fa4e72bfb074"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[1536-33-2-dtype1]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[1536-33-2-dtype1]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["d4f11948afe652dc", "33e5d54203371098"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[1536-33-2-dtype2]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[1536-33-2-dtype2]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["ce98c4d6eb6d5ce4", "f0a4136654f132f1"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[1536-33-4-dtype0]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[1536-33-4-dtype0]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["f764762a29ca8a54", "7df8fa4e72bfb074"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[1536-33-4-dtype1]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[1536-33-4-dtype1]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["d4f11948afe652dc", "33e5d54203371098"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[1536-33-4-dtype2]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[1536-33-4-dtype2]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["ce98c4d6eb6d5ce4", "f0a4136654f132f1"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[1536-128-1-dtype0]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[1536-128-1-dtype0]", "outcome": "跑完", "why": null, "calls": 2, "new": 1, "launches": ["d1d74d6eb3dce4d2", "858b84f923d036c9"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[1536-128-1-dtype1]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[1536-128-1-dtype1]", "outcome": "跑完", "why": null, "calls": 2, "new": 1, "launches": ["f59c1d4556ca363f", "f2bb616f6fa53b45"], "tried": [], "sec": 0.6}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[1536-128-1-dtype2]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[1536-128-1-dtype2]", "outcome": "跑完", "why": null, "calls": 2, "new": 1, "launches": ["4f33dc9b0e6cc9af", "a6dc53142298a30b"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[1536-128-2-dtype0]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[1536-128-2-dtype0]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["d1d74d6eb3dce4d2", "858b84f923d036c9"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[1536-128-2-dtype1]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[1536-128-2-dtype1]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["f59c1d4556ca363f", "f2bb616f6fa53b45"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[1536-128-2-dtype2]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[1536-128-2-dtype2]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["4f33dc9b0e6cc9af", "a6dc53142298a30b"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[1536-128-4-dtype0]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[1536-128-4-dtype0]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["d1d74d6eb3dce4d2", "858b84f923d036c9"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[1536-128-4-dtype1]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[1536-128-4-dtype1]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["f59c1d4556ca363f", "f2bb616f6fa53b45"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[1536-128-4-dtype2]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[1536-128-4-dtype2]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["4f33dc9b0e6cc9af", "a6dc53142298a30b"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[1536-257-1-dtype0]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[1536-257-1-dtype0]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["f764762a29ca8a54", "7df8fa4e72bfb074"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[1536-257-1-dtype1]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[1536-257-1-dtype1]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["d4f11948afe652dc", "33e5d54203371098"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[1536-257-1-dtype2]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[1536-257-1-dtype2]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["ce98c4d6eb6d5ce4", "f0a4136654f132f1"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[1536-257-2-dtype0]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[1536-257-2-dtype0]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["f764762a29ca8a54", "7df8fa4e72bfb074"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[1536-257-2-dtype1]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[1536-257-2-dtype1]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["d4f11948afe652dc", "33e5d54203371098"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[1536-257-2-dtype2]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[1536-257-2-dtype2]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["ce98c4d6eb6d5ce4", "f0a4136654f132f1"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[1536-257-4-dtype0]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[1536-257-4-dtype0]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["f764762a29ca8a54", "7df8fa4e72bfb074"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[1536-257-4-dtype1]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[1536-257-4-dtype1]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["d4f11948afe652dc", "33e5d54203371098"], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[1536-257-4-dtype2]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[1536-257-4-dtype2]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["ce98c4d6eb6d5ce4", "f0a4136654f132f1"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[3072-6-1-dtype0]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[3072-6-1-dtype0]", "outcome": "跑完", "why": null, "calls": 2, "new": 1, "launches": ["ac80704b51a17009", "3a1f2ee8f0b48c13"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[3072-6-1-dtype1]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[3072-6-1-dtype1]", "outcome": "跑完", "why": null, "calls": 2, "new": 1, "launches": ["30837285d666c608", "8b9c77443a573cdc"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[3072-6-1-dtype2]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[3072-6-1-dtype2]", "outcome": "跑完", "why": null, "calls": 2, "new": 1, "launches": ["eb436259df7560d6", "30c34d5ec7ab59c4"], "tried": [], "sec": 0.7}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[3072-6-2-dtype0]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[3072-6-2-dtype0]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["ac80704b51a17009", "3a1f2ee8f0b48c13"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[3072-6-2-dtype1]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[3072-6-2-dtype1]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["30837285d666c608", "8b9c77443a573cdc"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[3072-6-2-dtype2]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[3072-6-2-dtype2]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["eb436259df7560d6", "30c34d5ec7ab59c4"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[3072-6-4-dtype0]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[3072-6-4-dtype0]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["ac80704b51a17009", "3a1f2ee8f0b48c13"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[3072-6-4-dtype1]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[3072-6-4-dtype1]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["30837285d666c608", "8b9c77443a573cdc"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[3072-6-4-dtype2]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[3072-6-4-dtype2]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["eb436259df7560d6", "30c34d5ec7ab59c4"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[3072-33-1-dtype0]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[3072-33-1-dtype0]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["ac80704b51a17009", "3a1f2ee8f0b48c13"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[3072-33-1-dtype1]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[3072-33-1-dtype1]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["30837285d666c608", "8b9c77443a573cdc"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[3072-33-1-dtype2]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[3072-33-1-dtype2]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["eb436259df7560d6", "30c34d5ec7ab59c4"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[3072-33-2-dtype0]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[3072-33-2-dtype0]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["ac80704b51a17009", "3a1f2ee8f0b48c13"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[3072-33-2-dtype1]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[3072-33-2-dtype1]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["30837285d666c608", "8b9c77443a573cdc"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[3072-33-2-dtype2]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[3072-33-2-dtype2]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["eb436259df7560d6", "30c34d5ec7ab59c4"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[3072-33-4-dtype0]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[3072-33-4-dtype0]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["ac80704b51a17009", "3a1f2ee8f0b48c13"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[3072-33-4-dtype1]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[3072-33-4-dtype1]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["30837285d666c608", "8b9c77443a573cdc"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[3072-33-4-dtype2]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[3072-33-4-dtype2]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["eb436259df7560d6", "30c34d5ec7ab59c4"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[3072-128-1-dtype0]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[3072-128-1-dtype0]", "outcome": "跑完", "why": null, "calls": 2, "new": 1, "launches": ["726ba8b36e99f9be", "b888684b7c5f7c0b"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[3072-128-1-dtype1]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[3072-128-1-dtype1]", "outcome": "跑完", "why": null, "calls": 2, "new": 1, "launches": ["1e640156cfb99eb6", "ea9ebbe8f4499b5f"], "tried": [], "sec": 0.6}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[3072-128-1-dtype2]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[3072-128-1-dtype2]", "outcome": "跑完", "why": null, "calls": 2, "new": 1, "launches": ["89978d7d64a37b98", "1aa75ff9e261fc62"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[3072-128-2-dtype0]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[3072-128-2-dtype0]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["726ba8b36e99f9be", "b888684b7c5f7c0b"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[3072-128-2-dtype1]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[3072-128-2-dtype1]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["1e640156cfb99eb6", "ea9ebbe8f4499b5f"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[3072-128-2-dtype2]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[3072-128-2-dtype2]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["89978d7d64a37b98", "1aa75ff9e261fc62"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[3072-128-4-dtype0]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[3072-128-4-dtype0]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["726ba8b36e99f9be", "b888684b7c5f7c0b"], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[3072-128-4-dtype1]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[3072-128-4-dtype1]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["1e640156cfb99eb6", "ea9ebbe8f4499b5f"], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[3072-128-4-dtype2]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[3072-128-4-dtype2]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["89978d7d64a37b98", "1aa75ff9e261fc62"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[3072-257-1-dtype0]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[3072-257-1-dtype0]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["ac80704b51a17009", "3a1f2ee8f0b48c13"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[3072-257-1-dtype1]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[3072-257-1-dtype1]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["30837285d666c608", "8b9c77443a573cdc"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[3072-257-1-dtype2]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[3072-257-1-dtype2]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["eb436259df7560d6", "30c34d5ec7ab59c4"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[3072-257-2-dtype0]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[3072-257-2-dtype0]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["ac80704b51a17009", "3a1f2ee8f0b48c13"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[3072-257-2-dtype1]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[3072-257-2-dtype1]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["30837285d666c608", "8b9c77443a573cdc"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[3072-257-2-dtype2]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[3072-257-2-dtype2]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["eb436259df7560d6", "30c34d5ec7ab59c4"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[3072-257-4-dtype0]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[3072-257-4-dtype0]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["ac80704b51a17009", "3a1f2ee8f0b48c13"], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[3072-257-4-dtype1]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[3072-257-4-dtype1]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["30837285d666c608", "8b9c77443a573cdc"], "tried": [], "sec": 0.3}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[3072-257-4-dtype2]"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_fused_residual_layernorm_scale_shift_gate_select01[3072-257-4-dtype2]", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["eb436259df7560d6", "30c34d5ec7ab59c4"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "faults/cases/F21.py", "test": "test_loaded"}
+{"event": "test", "file": "faults/cases/F21.py", "test": "test_loaded", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "file", "file": "faults/cases/F21.py", "sec": 32.9, "rss_mb": 1160}

@@ -1,0 +1,29 @@
+{"event": "begin", "file": "F28.py", "test": "test_linear[1536-7168-1]"}
+{"event": "test", "file": "F28.py", "test": "test_linear[1536-7168-1]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["9acaf7c80ed76e90"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "F28.py", "test": "test_linear[1536-7168-4096]"}
+{"event": "test", "file": "F28.py", "test": "test_linear[1536-7168-4096]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["3a09b7d14cf39270"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "F28.py", "test": "test_linear[3072-1536-1]"}
+{"event": "test", "file": "F28.py", "test": "test_linear[3072-1536-1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["9acaf7c80ed76e90"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "F28.py", "test": "test_linear[3072-1536-4096]"}
+{"event": "test", "file": "F28.py", "test": "test_linear[3072-1536-4096]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["3a09b7d14cf39270"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "F28.py", "test": "test_linear[4096-512-1]"}
+{"event": "test", "file": "F28.py", "test": "test_linear[4096-512-1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["9acaf7c80ed76e90"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "F28.py", "test": "test_linear[4096-512-4096]"}
+{"event": "test", "file": "F28.py", "test": "test_linear[4096-512-4096]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["3a09b7d14cf39270"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "F28.py", "test": "test_linear[7168-2048-1]"}
+{"event": "test", "file": "F28.py", "test": "test_linear[7168-2048-1]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["c9eadc6b4f4c39d4"], "tried": [], "sec": 44.1}
+{"event": "begin", "file": "F28.py", "test": "test_linear[7168-2048-4096]"}
+{"event": "test", "file": "F28.py", "test": "test_linear[7168-2048-4096]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["b1d19777824ef187"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "F28.py", "test": "test_linear[512-7168-1]"}
+{"event": "test", "file": "F28.py", "test": "test_linear[512-7168-1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["9acaf7c80ed76e90"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "F28.py", "test": "test_linear[512-7168-4096]"}
+{"event": "test", "file": "F28.py", "test": "test_linear[512-7168-4096]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["434963342d19085e"], "tried": [], "sec": 46.9}
+{"event": "begin", "file": "F28.py", "test": "test_linear[576-7168-1]"}
+{"event": "test", "file": "F28.py", "test": "test_linear[576-7168-1]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["9acaf7c80ed76e90"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "F28.py", "test": "test_linear[576-7168-4096]"}
+{"event": "test", "file": "F28.py", "test": "test_linear[576-7168-4096]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["3a09b7d14cf39270"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "F28.py", "test": "test_moe[1]"}
+{"event": "test", "file": "F28.py", "test": "test_moe[1]", "outcome": "跑完", "why": null, "calls": 4, "new": 3, "launches": ["80da71bac1ecb380", "fd6d59f5a7b8b782", "f4a820dd97d6c36e"], "tried": [], "sec": 53.1}
+{"event": "begin", "file": "F28.py", "test": "test_moe[4096]"}
+{"event": "test", "file": "F28.py", "test": "test_moe[4096]", "outcome": "跑完", "why": null, "calls": 4, "new": 2, "launches": ["80da71bac1ecb380", "f6c237c625f212bd", "2497b31fb0cccb81"], "tried": [], "sec": 21.2}
+{"event": "file", "file": "F28.py", "sec": 176.1, "rss_mb": 727}

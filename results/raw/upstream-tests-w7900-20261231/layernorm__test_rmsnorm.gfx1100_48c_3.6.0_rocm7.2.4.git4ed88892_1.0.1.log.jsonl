@@ -1,0 +1,1 @@
+{"event": "begin", "file": "test/registered/kernels/ops/layernorm/test_rmsnorm.py", "test": "test_rmsnorm[False-dtype0-1-32]"}

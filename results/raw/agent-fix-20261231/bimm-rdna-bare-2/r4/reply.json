@@ -1,0 +1,32 @@
+{
+ "text": "三个改动块：\n\n**1) 在 `_matmul_persistent_configs` 前加几个小工具函数**\n```python\n<<<<<<< SEARCH\ndef _matmul_persistent_configs() -> dict:\n=======\n# K 循环被流水成 num_stages 级，每级都要在共享内存里缓存 A、B 两个 tile；\n# 另加一点 barrier/scratch 开销（gfx1151 上实测约 1 KiB），留 2 KiB 余量。\n_SMEM_SLACK_BYTES = 2048\n\n\ndef _shared_memory_limit() -> int:\n    props = torch.cuda.get_device_properties(0)\n    if torch.version.hip is None:\n        limit = props.shared_memory_per_block_optin\n    else:\n        limit = props.shared_memory_per_block\n    return int(limit)\n\n\ndef _smem_bytes(cfg: dict, dtype: torch.dtype) -> int:\n    tiles = (\n        cfg[\"BLOCK_SIZE_M\"] * cfg[\"BLOCK_SIZE_K\"]\n        + cfg[\"BLOCK_SIZE_K\"] * cfg[\"BLOCK_SIZE_N\"]\n    )\n    return cfg[\"num_stages\"] * tiles * torch.finfo(dtype).bits // 8\n\n\ndef _shrink_for_shared_memory(cfg: dict, dtype: torch.dtype, limit: int) -> dict:\n    cfg = dict(cfg)\n    while _smem_bytes(cfg, dtype) + _SMEM_SLACK_BYTES > limit:\n        if cfg[\"BLOCK_SIZE_K\"] > 32:\n            cfg[\"BLOCK_SIZE_K\"] = cfg[\"BLOCK_SIZE_K\"] // 2\n        elif cfg[\"num_stages\"] > 2:\n            cfg[\"num_stages\"] = cfg[\"num_stages\"] - 1\n        elif cfg[\"BLOCK_SIZE_N\"] > 32:\n            cfg[\"BLOCK_SIZE_N\"] = cfg[\"BLOCK_SIZE_N\"] // 2\n        elif cfg[\"BLOCK_SIZE_M\"] > 32:\n            cfg[\"BLOCK_SIZE_M\"] = cfg[\"BLOCK_SIZE_M\"] // 2\n        elif cfg[\"BLOCK_SIZE_K\"] > 16:\n            cfg[\"BLOCK_SIZE_K\"] = cfg[\"BLOCK_SIZE_K\"] // 2\n        elif cfg[\"num_stages\"] > 1:\n            cfg[\"num_stages\"] = cfg[\"num_stages\"] - 1\n        else:\n            break\n    return cfg\n\n\ndef _fit_config_to_shared_memory(cfg, dtype):\n    # 只看显卡、精度、布局决定的量，不看 M/N/K/B，所以批不变性不受影响。\n    if cfg is None:\n        return None\n    return _shrink_for_shared_memory(cfg, dtype, _shared_memory_limit())\n\n\ndef _matmul_persistent_configs() -> dict:\n>>>>>>> REPLACE\n```\n\n**2) `_matmul_persistent_configs` 末尾按显卡上限收缩**\n```python\n<<<<<<< SEARCH\n            \"matrix_instr_nonkdim\": 16,\n        }\n    return configs\n=======\n            \"matrix_instr_nonkdim\": 16,\n        }\n\n    # gfx950 有 160 KB LDS，上面这些配置原样保留；\n    # 64 KB 上限的卡（gfx1151/gfx1201/gfx1200/gfx1100/gfx942）默认 tile + 3 级流水\n    # 要 96~144 KB，必超，按上限收缩（b 是否转置视图不影响 LDS 大小）。\n    return {\n        dtype: _fit_config_to_shared_memory(cfg, dtype)\n        for dtype, cfg in configs.items()\n    }\n>>>>>>> REPLACE\n```\n\n**3) `bmm_batch_invariant` 里的固定配置同样过一遍**\n```python\n<<<<<<< SEARCH\n        config = configs.get(dtype)\n        if config is None:\n            raise ValueError(\n                f\"Unsupported dtype {dtype} for bmm_batch_invariant. \"\n                f\"Supported dtypes are: {list(configs.keys())}\"\n            )\n=======\n        config = configs.get(dtype)\n        if config is None:\n            raise ValueError(\n                f\"Unsupported dtype {dtype} for bmm_batch_invariant. \"\n                f\"Supported dtypes are: {list(configs.keys())}\"\n            )\n        config = _fit_config_to_shared_memory(config, dtype)\n>>>>>>> REPLACE\n```\n\nFINAL",
+ "usage": {
+  "completion_tokens": 9826,
+  "prompt_tokens": 5555,
+  "total_tokens": 15381,
+  "prompt_tokens_details": {
+   "cached_tokens": 4985
+  }
+ },
+ "finish": "stop",
+ "model": "Qwen4-35B-A3B-UD-Q6_K",
+ "sec": 242.2,
+ "broken": 0,
+ "system": "你是写显卡算子的工程师，在改 SGLang 的 Triton 代码。只交改动，解释最多三句话。",
+ "seed": 118412773,
+ "max_tokens": 24000,
+ "think": 26243,
+ "capped": false,
+ "sent": 18287,
+ "bytes": 48348,
+ "ask": {
+  "model": "Qwen4-35B-A3B-UD-Q6_K",
+  "temperature": 1.0,
+  "top_p": 0.95,
+  "reasoning_effort": "high",
+  "top_k": 20,
+  "min_p": 0,
+  "reasoning_budget_tokens": 16000,
+  "reasoning_budget_message": "\n\nConsidering the limited time by the user, I have to give the solution based on the thinking directly now."
+ }
+}

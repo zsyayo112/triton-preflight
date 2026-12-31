@@ -1,0 +1,5 @@
+{"event": "begin", "file": "faults/cases/F01_1.py", "test": "test_gemma4[64]"}
+{"event": "test", "file": "faults/cases/F01_1.py", "test": "test_gemma4[64]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["722f383896b0137e", "34b5513960794484"], "tried": [], "sec": 2.9}
+{"event": "begin", "file": "faults/cases/F01_1.py", "test": "test_gemma4[2048]"}
+{"event": "test", "file": "faults/cases/F01_1.py", "test": "test_gemma4[2048]", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["9e6d16e153ee2228", "965e94ebfcd285dc"], "tried": [], "sec": 0.7}
+{"event": "file", "file": "faults/cases/F01_1.py", "sec": 5.4, "rss_mb": 1790}

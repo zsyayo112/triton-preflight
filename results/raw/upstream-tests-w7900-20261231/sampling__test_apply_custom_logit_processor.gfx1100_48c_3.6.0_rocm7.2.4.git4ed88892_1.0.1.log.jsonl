@@ -1,0 +1,5 @@
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_apply_custom_logit_processor.py", "test": "TestApplyCustomLogitProcessorCUDA::test_cached_decode_does_not_read_row_indices_back_to_cpu"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_apply_custom_logit_processor.py", "test": "TestApplyCustomLogitProcessorCUDA::test_cached_decode_does_not_read_row_indices_back_to_cpu", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.3}
+{"event": "begin", "file": "test/registered/kernels/ops/sampling/test_apply_custom_logit_processor.py", "test": "TestApplyCustomLogitProcessorCUDA::test_casts_processor_result_to_logits_dtype"}
+{"event": "test", "file": "test/registered/kernels/ops/sampling/test_apply_custom_logit_processor.py", "test": "TestApplyCustomLogitProcessorCUDA::test_casts_processor_result_to_logits_dtype", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0}
+{"event": "file", "file": "test/registered/kernels/ops/sampling/test_apply_custom_logit_processor.py", "sec": 8.7, "rss_mb": 1326}

@@ -1,0 +1,8 @@
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_vision_rope.py", "test": "TestVisionRoPE::test_vision_rope"}
+{"event": "at", "step": "编译", "launch": "85512548a91c0c19", "kernel": "_fused_qk_complex_rope_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "85512548a91c0c19", "kernel": "_fused_qk_complex_rope_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "85512548a91c0c19", "kernel": "_fused_qk_complex_rope_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_vision_rope.py", "test": "TestVisionRoPE::test_vision_rope", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["85512548a91c0c19"], "tried": [], "sec": 0.9}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_vision_rope.py", "test": "TestVisionRoPE::test_vision_rope_inplace"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_vision_rope.py", "test": "TestVisionRoPE::test_vision_rope_inplace", "outcome": "跑完", "why": null, "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 9.7}
+{"event": "file", "file": "test/registered/kernels/ops/attention/test_vision_rope.py", "sec": 16.9, "rss_mb": 1225}

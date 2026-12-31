@@ -1,0 +1,1167 @@
+[
+  {
+    "id": "F01",
+    "标题": "FP8 MoE 没有本卡调优配置时走默认分块，共享内存小的 NVIDIA 卡第一次前向就挂",
+    "类型": "共享内存超限",
+    "链接": [
+      "#28019",
+      "#28038",
+      "#28077",
+      "#24975",
+      "#21782",
+      "#8513",
+      "#9393",
+      "#5995",
+      "#17235",
+      "#25665"
+    ],
+    "仓库": "sgl-project/sglang",
+    "修前提交": "cedb43d5229bf1e335255076ba9eec325705c8b6",
+    "修后提交": "fc27ce06660fc0641e9103696360bf1dd28b852f",
+    "修后状态": "已合并（#25665）。#28038、#24975 是同一故障的另外两种修法，都没合并",
+    "修复合并日期": "2026-06-23",
+    "算子文件": "python/sglang/srt/layers/moe/moe_runner/triton_utils/fused_moe_triton_kernels.py（分块在同目录 fused_moe_triton_config.py 的 get_default_config 里选）",
+    "算子函数": "fused_moe_kernel",
+    "入口函数": "invoke_fused_moe_kernel（上层 fused_experts_impl → try_get_optimal_moe_config → get_default_config）",
+    "显卡": [
+      "sm_89",
+      "sm_120",
+      "sm_121"
+    ],
+    "Triton版本": {
+      "版本": "3.6.0",
+      "来源": "按依赖推的（修前提交锁 torch 2.11.0）；各变体的版本见变体"
+    },
+    "触发条件": {
+      "精度": "权重和激活都是 fp8，dtype 字符串为 fp8_w8a8，block_shape=None（逐 token 激活量化、逐通道权重量化）",
+      "形状": "这一批的 token 数 M 大于专家数 E（M ≤ E 走另一档，没有报错）",
+      "配置": "仓库里没有「这个 E、N + 这张卡 + fp8_w8a8」的调优 JSON，日志会打 Using default MoE kernel config",
+      "开关": "没开 --enable-deterministic-inference；没有用环境变量或接口覆盖配置",
+      "说明": "两次分组矩阵乘（w1、w2）用同一份配置，任何一次都会触发"
+    },
+    "对照": "这一档是给 sm_90（H100 / H200）调的，原文说在那边没问题；AMD 卡走同一函数但 stages 少，不在本题",
+    "单元测试": "test/registered/moe/test_triton_moe_channel_fp8_kernel.py（M=33/64/222 等，E=8/64，会走到默认档位）",
+    "备注": "同一故障跨了多个 SGLang 版本和 Triton 版本，不同 Triton 版本的真卡数不一样，所以按变体分开。变体的代码要取各自版本的标签；早期文件在 python/sglang/srt/layers/moe/fused_moe_triton/fused_moe.py。",
+    "变体": [
+      {
+        "编号": "F01-1",
+        "显卡": "sm_121",
+        "型号": "GB10（DGX Spark）",
+        "代码版本": "v0.5.12",
+        "Triton版本": {
+          "版本": null,
+          "来源": "原文没写，镜像为 v0.5.12"
+        },
+        "触发条件": "RedHatAI/gemma-4-26B-A4B-it-FP8-Dynamic，单卡，调度器第一次前向",
+        "链接": "#28019"
+      },
+      {
+        "编号": "F01-2",
+        "显卡": "sm_120",
+        "型号": "RTX PRO 6000 Blackwell",
+        "代码版本": "v0.5.10rc0",
+        "Triton版本": {
+          "版本": "3.5.1",
+          "来源": "原文"
+        },
+        "触发条件": "sglang serve --model-path mistralai/Mistral-Small-4-119B-2603 --tensor-parallel-size 4 --mem-fraction-static 0.87",
+        "链接": "#21782"
+      },
+      {
+        "编号": "F01-3",
+        "显卡": "sm_120",
+        "型号": "RTX PRO 6000 Blackwell",
+        "代码版本": "提交 e00b43442d2fa45975833063e09e37deab8b905a（#17235 的父提交）",
+        "Triton版本": {
+          "版本": "3.5.1",
+          "来源": "按依赖推的（torch 2.9.1）"
+        },
+        "触发条件": "GLM-4.7 的 FP8 权重，per_channel_quant=True；修法是给这张卡补了两份调优 JSON（提交 d3eafc7357f361af4478fb2f4749b6ce2398e7ae，2026-01-18 合并）",
+        "链接": "#17235"
+      },
+      {
+        "编号": "F01-4",
+        "显卡": "sm_89",
+        "型号": "L20",
+        "代码版本": "2026-05 的 main，原文没写提交",
+        "Triton版本": {
+          "版本": null,
+          "来源": "原文没写"
+        },
+        "触发条件": "跑单元测试 test_w8a8_fp8_fused_moe：M∈{1,33,64,222}，N∈{128,1024}，K∈{128,511,1024}，E∈{8,64}，topk∈{2,6}，float16 / bfloat16",
+        "链接": "#24975"
+      },
+      {
+        "编号": "F01-5",
+        "显卡": "sm_89",
+        "型号": "RTX 6000 Ada",
+        "代码版本": "v0.4.9.post5（提交 45bc170b36ebdb74496e66260bde209ba7687ea8）",
+        "Triton版本": {
+          "版本": "3.3.1",
+          "来源": "原文"
+        },
+        "触发条件": "zai-org/GLM-4.5-Air-FP8，--tp 4（单卡 E=129、N=352），图捕获能过，第一次长一点的预填挂",
+        "链接": "#8513"
+      },
+      {
+        "编号": "F01-6",
+        "显卡": "sm_89",
+        "型号": "RTX 5880 Ada",
+        "代码版本": "v0.5.0rc2",
+        "Triton版本": {
+          "版本": null,
+          "来源": "原文没写"
+        },
+        "触发条件": "GLM-4.5V-FP8，--tp 4，--chunked-prefill-size 2048",
+        "链接": "#9393"
+      },
+      {
+        "编号": "F01-7",
+        "显卡": "sm_89",
+        "型号": "RTX 4090",
+        "代码版本": "v0.4.6.post1（提交 dcae1fb2cd2def2a2eb4919c21f74e91d888d161）",
+        "Triton版本": {
+          "版本": "3.2.0",
+          "来源": "原文"
+        },
+        "触发条件": "RedHatAI/Qwen3-30B-A3B-FP8-dynamic，--tp 1，--mem-fraction-static 0.7，--max-running-requests 32；单个请求没事，并发 2、输入 296 就挂",
+        "链接": "#5995"
+      }
+    ]
+  },
+  {
+    "id": "F02",
+    "标题": "分块 FP8 矩阵乘：调优配置的 K 分块被抬到量化块大小后，L40 上启动失败",
+    "类型": "共享内存超限",
+    "链接": [
+      "#27553"
+    ],
+    "仓库": "sgl-project/sglang",
+    "修前提交": "9b8c41171aa7582c0cbd9fe550109d9c87d77fd5",
+    "修后提交": "2f1390fcb1a689ad85c2732eb08e5ad4d8565fa5",
+    "修后状态": "已合并（#27553）",
+    "修复合并日期": "2026-06-17",
+    "算子文件": "python/sglang/srt/layers/quantization/fp8_kernel.py",
+    "算子函数": "_w8a8_block_fp8_matmul",
+    "入口函数": "w8a8_block_fp8_matmul_triton → get_w8a8_block_fp8_configs（把小于 block_k 的 BLOCK_SIZE_K 抬到 block_k）",
+    "显卡": [
+      "sm_89"
+    ],
+    "Triton版本": {
+      "版本": "3.6.0",
+      "来源": "按依赖推的（修前提交锁 torch 2.11.0）"
+    },
+    "触发条件": {
+      "精度": "分块 FP8（DeepSeek-V3/R1 一类），量化块 128x128",
+      "形状": "原文没写 N、K、M",
+      "配置": "用的是 L40 的调优 JSON，其中有 BLOCK_SIZE_K 小于 128 的档位；抬到 128 时没有同时减 num_stages",
+      "说明": "仓库里现有的两份 L40 调优 JSON 逐档估过，抬大后都不会触发；原文说的多半是作者自己新调的一份"
+    },
+    "对照": null,
+    "单元测试": null,
+    "备注": "难点：触发条件不全，原文没给形状，也没给那份 JSON。能考的是「任给一档 K<128、stages 较多的配置，抬大之后会不会被判出来」。"
+  },
+  {
+    "id": "F03",
+    "标题": "专家并行（EP MoE）的分组矩阵乘写死大分块，L40S / L20 起不来",
+    "类型": "共享内存超限",
+    "链接": [
+      "#3370",
+      "#3602"
+    ],
+    "仓库": "sgl-project/sglang",
+    "修前提交": "3dc9ff3ce8bb88dcbcf2655f616bd5439f224c11",
+    "修后提交": "21463e321ad8fe4d56688d8603c661899cbcd779",
+    "修后状态": "已合并（#3602，大改 EP MoE 时顺手把分块改小，代码注释里写了是为了 L40）",
+    "修复合并日期": "2025-02-26",
+    "算子文件": "python/sglang/srt/layers/moe/ep_moe/kernels.py",
+    "算子函数": "grouped_gemm_triton_kernel",
+    "入口函数": "grouped_gemm_triton（由 ep_moe/layer.py 的 GroupedGemmRunner 调）",
+    "显卡": [
+      "sm_89"
+    ],
+    "Triton版本": {
+      "版本": "3.1.0",
+      "来源": "原文"
+    },
+    "触发条件": {
+      "模型": "deepseek-ai/DeepSeek-V2-Lite（原文说 Mixtral-8x7B-Instruct 也一样）",
+      "精度": "bfloat16，未量化",
+      "开关": "--tp 4 --ep 4 --enable-ep-moe --disable-cuda-graph --trust-remote-code",
+      "形状": "分块写死，和形状无关；没有传 num_stages，用 Triton 的默认值",
+      "说明": "原文所在提交是 2b1808cec406f57df8fd45913fd2444260338d7a，这个函数到修前提交没变过"
+    },
+    "对照": null,
+    "单元测试": null,
+    "备注": "难点：要起 4 卡专家并行才会走到；离线考时把 tp / ep 设成 4 只跑一个进程就够。算子参数里 num_stages 没给，工具要能还原 Triton 默认值。"
+  },
+  {
+    "id": "F04",
+    "标题": "Triton 预填注意力在 Ada 卡（L40S / L20）上用了 A100 的大分块",
+    "类型": "共享内存超限",
+    "链接": [
+      "#4418"
+    ],
+    "仓库": "sgl-project/sglang",
+    "修前提交": "0f52fb55ecd992f856892dc9fdec281e467e1ca9",
+    "修后提交": "75b656488a6418c14421611132ea0b4bc10e993d",
+    "修后状态": "已合并（#4418）",
+    "修复合并日期": "2025-03-17",
+    "算子文件": "python/sglang/srt/layers/attention/triton_ops/extend_attention.py",
+    "算子函数": "_fwd_kernel",
+    "入口函数": "extend_attention_fwd",
+    "显卡": [
+      "sm_89"
+    ],
+    "Triton版本": {
+      "版本": "3.1.0",
+      "来源": "按依赖推的（修前提交锁 torch 2.5.1）"
+    },
+    "触发条件": {
+      "形状": "head_dim=128，q / k / v 同宽；单元测试里 B=19、N_CTX=12331、H_Q=12、H_KV=4，D 依次取 128、96、80、13，第一个 128 就挂",
+      "精度": "bfloat16",
+      "开关": "--attention-backend triton（或直接跑单元测试）"
+    },
+    "对照": "sm_80（A100）走同一档，代码注释说那边共享内存更大，没有报错",
+    "单元测试": "test/srt/test_triton_attention_kernels.py::TestTritonAttention::test_extend_attention",
+    "备注": "这一条只修了 sm_89；sm_86 同样的卡后来在下一题才修。"
+  },
+  {
+    "id": "F05",
+    "标题": "MLA 模型在 sm_86（A40 / A10）上，命中前缀缓存后的预填起不来",
+    "类型": "共享内存超限",
+    "链接": [
+      "#4797",
+      "#3451",
+      "#2847"
+    ],
+    "仓库": "sgl-project/sglang",
+    "修前提交": "d89c0e4b7ed3b9d4b119cf66544765cc4c7adadb",
+    "修后提交": "45fdf1f7f397a323754745126fd954cce50ffff1",
+    "修后状态": "已合并（#4797）",
+    "修复合并日期": "2025-03-26",
+    "算子文件": "python/sglang/srt/layers/attention/triton_ops/extend_attention.py",
+    "算子函数": "_fwd_kernel",
+    "入口函数": "extend_attention_fwd",
+    "显卡": [
+      "sm_86"
+    ],
+    "Triton版本": {
+      "版本": "3.1.0",
+      "来源": "原文"
+    },
+    "触发条件": {
+      "模型": "deepseek-ai/DeepSeek-V2-Lite（Lq=576、Lv=512，也就是 kv_lora_rank 512 + rope 64）",
+      "精度": "bfloat16",
+      "开关": "python3 -m sglang.launch_server --model-path deepseek-ai/DeepSeek-V2-Lite --trust-remote-code（MLA 默认走 triton 后端）",
+      "说明": "启动、图捕获、第一次没命中缓存的预填都正常；第二次预填命中了前缀缓存（#cached-token 大于 0），改走 MLA 吸收路径，这时才挂"
+    },
+    "对照": "原文说 sm_80（A100）共享内存更大，同一档没事",
+    "单元测试": null,
+    "备注": "难点：只体检「冷启动 + 第一次预填」会漏掉，要覆盖命中前缀缓存的预填。同一个修复还改了 sgl-kernel 里一个 CUDA C++ 的 int8 核，那部分不算题。",
+    "变体": [
+      {
+        "编号": "F05-1",
+        "显卡": "sm_86",
+        "型号": "A40-48Q",
+        "代码版本": "v0.4.2.post3",
+        "Triton版本": {
+          "版本": "3.1.0",
+          "来源": "原文"
+        },
+        "触发条件": "deepseek-ai/DeepSeek-V2-Lite，如上",
+        "链接": "#3451"
+      },
+      {
+        "编号": "F05-2",
+        "显卡": "sm_86",
+        "型号": "A10",
+        "代码版本": "v0.4.0.post2（源码安装，加了自己的模型）",
+        "Triton版本": {
+          "版本": "3.1.0",
+          "来源": "原文"
+        },
+        "触发条件": "改过的 MiniCPM3：num_hidden_layers 36、num_attention_heads 16、qk_nope_head_dim 128、qk_rope_head_dim 64、kv_lora_rank 512",
+        "链接": "#2847"
+      }
+    ]
+  },
+  {
+    "id": "F06",
+    "标题": "Triton 预填注意力在工作站版 Blackwell（sm_120）上用了 Hopper 的分块",
+    "类型": "共享内存超限",
+    "链接": [
+      "#14311",
+      "#14322",
+      "#16816",
+      "#17908",
+      "#18080",
+      "#18874"
+    ],
+    "仓库": "sgl-project/sglang",
+    "修前提交": "046b29be1601e019ea1f9b835bb34de4bd0f8646",
+    "修后提交": "632c7afa8ce20c2a696380ccf5b28337fd9903b7",
+    "修后状态": "已合并（#14311）；#17908 是另一种修法，没合并",
+    "修复合并日期": "2026-01-30",
+    "算子文件": "python/sglang/srt/layers/attention/triton_ops/extend_attention.py",
+    "算子函数": "_fwd_kernel",
+    "入口函数": "extend_attention_fwd → _get_block_sizes_for_extend_attention",
+    "显卡": [
+      "sm_120"
+    ],
+    "Triton版本": {
+      "版本": "3.5.1",
+      "来源": "原文"
+    },
+    "触发条件": {
+      "形状": "两类都会挂：head_dim 256；MLA 吸收路径 Lq=576、Lv=512。head_dim 128 这一档没人报过错",
+      "精度": "bfloat16 的 q / k / v（权重是不是 FP8 不影响这个算子）",
+      "开关": "--attention-backend triton，或者 MLA 模型自动退到 triton",
+      "说明": "每个变体走到哪一类形状，由模型配置和是否命中前缀缓存 / 是否开投机解码决定（见 deepseek_common/attention_backend_handler.py 的 handle_attention_triton）"
+    },
+    "对照": "sm_90（H100）和 sm_100（B200）走同一档，没有报错",
+    "单元测试": null,
+    "备注": "现成的 test_extend_attention 只到 head_dim 128，走不到出错的形状。",
+    "变体": [
+      {
+        "编号": "F06-1",
+        "显卡": "sm_120",
+        "型号": "8 张 RTX PRO 6000",
+        "代码版本": "0.5.5.post3",
+        "Triton版本": {
+          "版本": "3.5.1",
+          "来源": "原文"
+        },
+        "触发条件": "Kimi K2 Thinking，--tp 8；第一个请求正常，第二个请求命中前缀缓存（#cached-token 2212、#new-token 1）时预填挂",
+        "链接": "#14322 / #14311"
+      },
+      {
+        "编号": "F06-2",
+        "显卡": "sm_120",
+        "型号": "RTX PRO 6000",
+        "代码版本": "main 加 #17247（0.3.2.dev9039+pr.17247.g90c446848）",
+        "Triton版本": {
+          "版本": "3.5.1",
+          "来源": "原文"
+        },
+        "触发条件": "zai-org/GLM-4.7-Flash，--speculative-algorithm EAGLE --speculative-num-steps 3 --speculative-eagle-topk 1 --speculative-num-draft-tokens 4 --mem-fraction-static 0.8",
+        "链接": "#18080"
+      },
+      {
+        "编号": "F06-3",
+        "显卡": "sm_120",
+        "型号": "RTX PRO 6000 Max-Q",
+        "代码版本": "0.5.7",
+        "Triton版本": {
+          "版本": "3.5.1",
+          "来源": "原文"
+        },
+        "触发条件": "Qwen/Qwen3-Next-80B-A3B-Instruct-FP8（head_dim 256），--context-length 8192 --mem-fraction-static 0.90 --attention-backend triton --fp8-gemm-backend triton",
+        "链接": "#16816"
+      },
+      {
+        "编号": "F06-4",
+        "显卡": "sm_120",
+        "型号": "RTX PRO 6000",
+        "代码版本": "main 加 #17247（同上）",
+        "Triton版本": {
+          "版本": null,
+          "来源": "原文没写"
+        },
+        "触发条件": "GLM-4.7-Flash（bf16），--tp-size 1 --dp-size 1 --attention-backend triton，没开投机解码",
+        "链接": "#18874"
+      }
+    ]
+  },
+  {
+    "id": "F07",
+    "标题": "Triton 预填注意力选分块时不看精度，float32 在小共享内存的卡上起不来",
+    "类型": "共享内存超限",
+    "链接": [
+      "#61296",
+      "#62084"
+    ],
+    "仓库": "sgl-project/sglang",
+    "修前提交": "9d91aa7eeddbaabf8d451179347ca1a3b90368cd",
+    "修后提交": "519d67a929364c351a5aa56d7b873759f3fe566c",
+    "修后状态": "没合并，这是 #62084 的 PR head",
+    "修复合并日期": null,
+    "算子文件": "python/sglang/kernels/ops/attention/extend_attention.py",
+    "算子函数": "_fwd_kernel（同一张分块表还供 _fwd_kernel_unified 和 _fwd_kernel_dense_prefill 用）",
+    "入口函数": "extend_attention_fwd / extend_attention_fwd_unified / dense_prefill_attention_fwd → _get_block_sizes_for_extend_attention",
+    "显卡": [
+      "sm_86",
+      "sm_89",
+      "sm_120"
+    ],
+    "Triton版本": {
+      "版本": "3.8.0",
+      "来源": "原文"
+    },
+    "触发条件": {
+      "模型": "stabilityai/stablelm-3b-4e1t（head_dim 80）",
+      "精度": "--dtype float32；换成 bfloat16 就正常",
+      "开关": "--attention-backend triton，disable_cuda_graph=True",
+      "形状": "单元测试另外覆盖 (Lq,Lv) = (80,80)、(128,128)、(192,192)、(256,256)、(512,512)、(576,512)",
+      "说明": "引擎启动和加载正常，第一次预填挂"
+    },
+    "对照": "同一算子 bfloat16 在同样的卡上正常；sm_80 / sm_90 共享内存大，原文的估算在 float32 下也有不超的",
+    "单元测试": "test/registered/attention/test_triton_attention_kernels.py::TestTritonAttention::test_extend_attention_float32_smem_fit",
+    "备注": "issue 原文的代码是 v0.5.17（提交 29481685462732237d80d86076d6563e1f658102），PR 里在 main 上复测过。",
+    "变体": [
+      {
+        "编号": "F07-1",
+        "显卡": "sm_86 / sm_89",
+        "型号": "RTX A6000 / RTX 5880 Ada",
+        "代码版本": "v0.5.17",
+        "Triton版本": {
+          "版本": null,
+          "来源": "issue 没写"
+        },
+        "触发条件": "stablelm-3b-4e1t，float32，Lq=Lv=80",
+        "链接": "#61296"
+      },
+      {
+        "编号": "F07-2",
+        "显卡": "sm_120",
+        "型号": "RTX 5090 / RTX PRO 6000",
+        "代码版本": "PR 的父提交",
+        "Triton版本": {
+          "版本": "3.8.0",
+          "来源": "原文"
+        },
+        "触发条件": "单元测试形状 Lq=Lv=128，float32",
+        "链接": "#62084"
+      },
+      {
+        "编号": "F07-3",
+        "显卡": "sm_120",
+        "型号": "同上",
+        "代码版本": "PR 的父提交",
+        "Triton版本": {
+          "版本": "3.8.0",
+          "来源": "原文"
+        },
+        "触发条件": "Lq=Lv=192，float32",
+        "链接": "#62084"
+      },
+      {
+        "编号": "F07-4",
+        "显卡": "sm_120",
+        "型号": "同上",
+        "代码版本": "PR 的父提交",
+        "Triton版本": {
+          "版本": "3.8.0",
+          "来源": "原文"
+        },
+        "触发条件": "Lq=Lv=256，float32",
+        "链接": "#62084"
+      },
+      {
+        "编号": "F07-5",
+        "显卡": "sm_120",
+        "型号": "同上",
+        "代码版本": "PR 的父提交",
+        "Triton版本": {
+          "版本": "3.8.0",
+          "来源": "原文"
+        },
+        "触发条件": "Lq=Lv=512，float32",
+        "链接": "#62084"
+      },
+      {
+        "编号": "F07-6",
+        "显卡": "sm_120",
+        "型号": "同上",
+        "代码版本": "PR 的父提交",
+        "Triton版本": {
+          "版本": "3.8.0",
+          "来源": "原文"
+        },
+        "触发条件": "Lq=576、Lv=512，float32",
+        "链接": "#62084"
+      }
+    ]
+  },
+  {
+    "id": "F08",
+    "标题": "视觉塔用的 context attention 在 sm_120 上仍用大分块，起不来",
+    "类型": "共享内存超限",
+    "链接": [
+      "#27962",
+      "#27963"
+    ],
+    "仓库": "sgl-project/sglang",
+    "修前提交": "573c075fef769908952bee069a9b1aa80474501d",
+    "修后提交": "0be4816eaafb09624afde8b80aa6c55abfcaaaed",
+    "修后状态": "没合并，这是 #27962 的 PR head；到 2026-12-30 的 main 这段分块选择还是老样子",
+    "修复合并日期": null,
+    "算子文件": "python/sglang/kernels/ops/attention/prefill_attention.py",
+    "算子函数": "_fwd_kernel",
+    "入口函数": "context_attention_fwd（由 python/sglang/srt/layers/attention/vision.py 的 VisionTritonAttention 调）",
+    "显卡": [
+      "sm_120"
+    ],
+    "Triton版本": {
+      "版本": "3.6.0",
+      "来源": "原文"
+    },
+    "触发条件": {
+      "形状": "单元测试：num_heads=4，seq_lens=[8,12]，head_dim 依次取 128、96、80、13，is_causal 真 / 假；第一个 128 就挂",
+      "精度": "测试里没指定 dtype，是 float32",
+      "开关": "视觉模型走 triton 多模态注意力后端，或者直接跑单元测试",
+      "说明": "CUDA 主版本号大于 8 就一律用大分块，没有给 sm_120 单独分档"
+    },
+    "对照": "sm_90 / sm_100 用同一档没有报错；sm_89 及以下走小一档",
+    "单元测试": "test/registered/attention/test_triton_attention_kernels.py::TestTritonAttention::test_context_attention",
+    "备注": "原文说 test_extend_attention 当时在 sm_120 上也因为同一处失败（它拿 context attention 做参照），修完两个都过。"
+  },
+  {
+    "id": "F09",
+    "标题": "MiniMax 稀疏解码打分核按 gfx950 选了大 token 块，MI300X / MI325X 上小批量就挂",
+    "类型": "共享内存超限",
+    "链接": [
+      "#42772",
+      "#41354",
+      "#43259",
+      "#42982",
+      "#36527"
+    ],
+    "仓库": "sgl-project/sglang",
+    "修前提交": "08fc290f48a865f2cd0b9cf7a90f5a1c44dc0bd1",
+    "修后提交": "51f7ea84c794a747ef56a440e4fd44d6af075cc5",
+    "修后状态": "已合并（#42772）；#41354 是同一处的另一个修法，没合并；#43259 只是把测试挪到 gfx950 上跑",
+    "修复合并日期": "2026-10-09",
+    "算子文件": "python/sglang/kernels/ops/attention/minimax_sparse/decode/flash_with_topk_idx.py",
+    "算子函数": "_decode_score_kernel",
+    "入口函数": "flash_decode_with_topk_idx",
+    "显卡": [
+      "gfx942"
+    ],
+    "Triton版本": {
+      "版本": "3.8.0",
+      "来源": "原文"
+    },
+    "触发条件": {
+      "模型": "MiniMaxAI/MiniMax-M3-MXFP8，TP4，开图捕获时在 bs 1/2/4 上挂（#41354）；单元测试是单请求、约 8K 上下文",
+      "精度": "bfloat16 的 K 缓存",
+      "形状": "batch_size ≤ 4（ROCm 上 BLOCK_SIZE_N 由启发函数按 batch 选，大于 4 走小一档没事）",
+      "环境变量": "SGLANG_USE_AITER=1（#41354 的端到端命令里有）",
+      "说明": "算子外面包了 triton.heuristics 和只有一档配置的 triton.autotune，分块不在调用处写死"
+    },
+    "对照": "gfx950（MI350X / MI355X）同一档正常，原文跑过",
+    "单元测试": "test/registered/amd/test_minimax_indexer_cp.py",
+    "备注": "难点：分块来自 triton.heuristics + triton.autotune，要能把启发函数算出来的常量截下来。"
+  },
+  {
+    "id": "F10",
+    "标题": "Inkling2 路由的分段矩阵乘在 MI300X 上，预填超过 64 行就挂",
+    "类型": "共享内存超限",
+    "链接": [
+      "#54493",
+      "#53100",
+      "#51540"
+    ],
+    "仓库": "sgl-project/sglang",
+    "修前提交": "e7808030a7a561f228cd2ff562e980348c7ffbbe",
+    "修后提交": "75b1acbc8f1d3fc3b172d49210b9d6d755049db6",
+    "修后状态": "已合并（#54493）",
+    "修复合并日期": "2026-12-19",
+    "算子文件": "python/sglang/kernels/ops/gemm/inkling2_linear.py",
+    "算子函数": "_linear_k_group_partials",
+    "入口函数": "linear / linear_k_group_partials / linear_k_group_partials_pair → _launch_k_group_partials",
+    "显卡": [
+      "gfx942"
+    ],
+    "Triton版本": {
+      "版本": "3.8.0",
+      "来源": "按依赖推的（同期 ROCm 10 镜像）"
+    },
+    "触发条件": {
+      "模型": "Inkling-2-Small，MI300X；还需要 #54494 放行 gfx942 才能整机起服务",
+      "精度": "x 和 weight 都是 bfloat16，部分和是 float32",
+      "形状": "行数 65–128、输出维 384、K=4608（单元测试用的形状）；ROCm 上这条路最多 128 行",
+      "开关": "没开确定性推理（开了就不走这条路）"
+    },
+    "对照": "gfx950 同样的行数正常（单元测试里有 gfx950 的对照）；gfx942 上 64 行及以下也正常",
+    "单元测试": "test/registered/kernels/ops/gemm/test_inkling2_rocm_lds.py（离线编译 gfx942 / gfx950，不用显卡）",
+    "备注": "上游的单元测试就是离线编译看共享内存，里面写死了修前应该超、修后应该不超，可以直接拿来对。"
+  },
+  {
+    "id": "F11",
+    "标题": "Muse Spark 的预填路由矩阵乘在 MI325X 上，超过 512 行就把服务打挂",
+    "类型": "共享内存超限",
+    "链接": [
+      "#62185",
+      "#62489",
+      "#54221"
+    ],
+    "仓库": "sgl-project/sglang",
+    "修前提交": "51e977b07120bd257e499559d1b69f7b9d519cd6",
+    "修后提交": "67c2e8ef000049f48068f36e5e7a5dcf64e7ed50",
+    "修后状态": "没合并，这是 #62185 的 PR head",
+    "修复合并日期": null,
+    "算子文件": "python/sglang/kernels/ops/gemm/router_gemm_fp32.py",
+    "算子函数": "_router_partial_bf16x3",
+    "入口函数": "router_gemm_tuned → _router_gemm_bf16x3",
+    "显卡": [
+      "gfx942"
+    ],
+    "Triton版本": {
+      "版本": "3.8.0",
+      "来源": "按依赖推的（同期 ROCm 10 镜像）"
+    },
+    "触发条件": {
+      "模型": "amd/Muse-Spark-Open-816B-A42B-Quark-MXFP4，第一次 514 行的预填就挂",
+      "精度": "x 是 bfloat16，路由权重是 float32（先拆成三份 bfloat16）",
+      "形状": "行数 M 大于 512（原文测了 513、514、1024、3000、8192，全挂），K=8192、N=256",
+      "环境变量": "TRITON_HIP_USE_ASYNC_COPY 不设（设成 1 会改变共享内存用量）"
+    },
+    "对照": "gfx950 保持原来的配置，PR 的离线测试显示装得下；gfx1250 走 Gluon，不经过这里",
+    "单元测试": "test/registered/kernels/ops/gemm/test_router_gemm_fp32_rocm_lds.py（离线编译 gfx942 / gfx950，不用显卡）",
+    "备注": "整机服务在 gfx942 上还需要下一题的修复；单看算子不用。"
+  },
+  {
+    "id": "F12",
+    "标题": "Muse Spark 的 BF16 行主序稠密矩阵乘在 MI300X 上，图捕获时就挂",
+    "类型": "共享内存超限",
+    "链接": [
+      "#54217",
+      "#62186",
+      "#62608"
+    ],
+    "仓库": "sgl-project/sglang",
+    "修前提交": "1d758d9548a713fbe4248b9c299f4b5bb16517e2",
+    "修后提交": "231d4622e5f235d2d63e498c6aac6773e1d30f44",
+    "修后状态": "没合并，这是 #54217 的 PR head",
+    "修复合并日期": null,
+    "算子文件": "python/sglang/kernels/ops/gemm/bf16_tiled_small_m_gemm.py",
+    "算子函数": "_rowmajor_partial",
+    "入口函数": "rowmajor_gemm → rowmajor_gemm_partials（分块查 ROW_MAJOR 表）",
+    "显卡": [
+      "gfx942"
+    ],
+    "Triton版本": {
+      "版本": "3.7.0",
+      "来源": "原文只写 Triton 3.7（ROCm 7.2.4、Torch 2.11、Python 3.12），补丁号没写"
+    },
+    "触发条件": {
+      "模型": "amd/Muse-Spark-Open-816B-A42B-Quark-MXFP4，纯文本",
+      "精度": "bfloat16",
+      "开关": "--tp 8 --ep 8 --attention-backend aiter --page-size 16 --kv-cache-dtype bfloat16 --chunked-prefill-size 8192 --max-running-requests 64 --mem-fraction-static 0.85（上下文长度参数见原文，不影响这个算子）",
+      "环境变量": "SGLANG_USE_AITER=1，MUSE_MOE_BACKEND=triton；稠密路由的调优版关掉（那是上一题的故障），其余稠密开关默认",
+      "形状": "原文没写具体哪一档；ROW_MAJOR 表里 num_stages 为 3 的好几档都可能（行数 33–128，N×K 有 8192×4096、4608×8192、8192×2048、8192×1024 等）"
+    },
+    "对照": "gfx950 是这张表的调优对象，正常；gfx942 上 num_stages 为 2 的档位不受影响",
+    "单元测试": "test/registered/kernels/ops/gemm/test_muse_spark_fp8_dense_amd.py（PR 新加的，要真卡；没有逐档查共享内存）",
+    "备注": "难点：原文没说图捕获时先撞上表里的哪一档，几档算出来的用量可能相同也可能不同。这个 PR 还改了 FP8 类型不符（算错值），那部分不算题。"
+  },
+  {
+    "id": "F13",
+    "标题": "Triton 稀疏 MLA 在 GB10 上按大共享内存选了 KV 块，起不来",
+    "类型": "共享内存超限",
+    "链接": [
+      "#60992"
+    ],
+    "仓库": "sgl-project/sglang",
+    "修前提交": "a58016f786d55ee384a2fbae101a96f0399ff021",
+    "修后提交": "b7c3921287d1d9604072d63a0b3b1762d908c43e",
+    "修后状态": "没合并，这是 #60992 的 PR head",
+    "修复合并日期": null,
+    "算子文件": "python/sglang/kernels/ops/attention/dsa/triton_sparse_mla.py（解码入口在同目录 triton_sparse_mla_decode.py）",
+    "算子函数": "_sparse_mla_split_k_kernel / _sparse_mla_fused_kernel / _sparse_mla_fwd_split_dim_kernel（走哪个由行数和切分数决定）",
+    "入口函数": "triton_sparse_mla_fwd（预填），triton_sparse_mla_decode_splitk（解码）",
+    "显卡": [
+      "sm_121"
+    ],
+    "Triton版本": {
+      "版本": "3.9.0",
+      "来源": "按依赖推的（修前提交锁 torch 2.15.0，要求 triton ~=3.9.0；补丁号不确定）"
+    },
+    "触发条件": {
+      "模型": "带 DSA 稀疏注意力的 MLA 模型：Kimi-K3、DeepSeek-V3.2、GLM-5",
+      "开关": "--dsa-prefill-backend triton / --dsa-decode-backend triton",
+      "精度": "bf16 的 q；KV 是带缩放尾巴的 fp8（fp8_ds_mla，单测用的）或 bf16，原文说两种都会",
+      "形状": "单测预填：行数 8 和 192、头数 6、topk 256、d_v 512、rope 64；单测解码：批 4、头数 6 和 16、kv_splits 1 和 8、topk 256"
+    },
+    "对照": "原文说 sm_90 / sm_100 装得下，分块不变",
+    "单元测试": "test/registered/kernels/ops/attention/test_triton_sparse_mla_cuda.py（PR 新加的）",
+    "备注": "难点：PR 正文里写的两个算子名和代码里的对不上，要按入口函数走一遍才知道真正起的是哪个；其中一个外面还有 triton.autotune。只给了一个数，没说是哪个用例的。"
+  },
+  {
+    "id": "F14",
+    "标题": "Inkling 分组矩阵乘的小批量档流水级数太多，RTX 5090 解码图捕获时挂",
+    "类型": "共享内存超限",
+    "链接": [
+      "#45420",
+      "#37803",
+      "#33108"
+    ],
+    "仓库": "sgl-project/sglang",
+    "修前提交": "8396d60a14ef03b23d2cdaa5c64adb18eba7c703",
+    "修后提交": "3ea2a17224a0ff3a4681d18e97fa0abfe27dc18f",
+    "修后状态": "没合并，这是 #45420 的 PR head；#37803 是同一修法的早期版本，也没合并；sm_121 那半边由 #33108 修好并合并",
+    "修复合并日期": null,
+    "算子文件": "python/sglang/kernels/ops/moe/inkling_moe.py",
+    "算子函数": "_grouped_gemm_kernel",
+    "入口函数": "grouped_gemm_triton（block_size_m 等于 SMALL_M_BLOCK_SIZE_M 的那一支）",
+    "显卡": [
+      "sm_120",
+      "sm_121"
+    ],
+    "Triton版本": {
+      "版本": "3.8.0",
+      "来源": "按依赖推的（修前提交锁 torch 2.14.1，要求 triton ~=3.8.0）"
+    },
+    "触发条件": {
+      "模型": "Inkling-Small（BF16）；Inkling-Small-NVFP4 也会，因为第 2 层专家没量化",
+      "精度": "bfloat16",
+      "形状": "解码时路由到的 token 总数不超过 6144 就走小批量档；单测：tokens 取 1、16、64（乘 topk），K=768、N=1024",
+      "开关": "原文把模型缩成 3 层：--load-format dummy --disable-prefill-cuda-graph，挂在 capture_decode_graph"
+    },
+    "对照": "H100（sm_90）和 B200 同一档正常；大批量档在 sm_120 上也正常",
+    "单元测试": "test/registered/kernels/ops/moe/test_moe_preprocess.py::test_grouped_gemm_small_config_matches[1|16|64]",
+    "备注": "难点：预填走另一档不会挂，只体检预填会漏。",
+    "变体": [
+      {
+        "编号": "F14-1",
+        "显卡": "sm_120",
+        "型号": "RTX 5090",
+        "代码版本": "8396d60a14ef03b23d2cdaa5c64adb18eba7c703",
+        "Triton版本": {
+          "版本": "3.8.0",
+          "来源": "按依赖推的"
+        },
+        "触发条件": "见上（#45420）",
+        "链接": "#45420"
+      },
+      {
+        "编号": "F14-2",
+        "显卡": "sm_120",
+        "型号": "RTX 5090",
+        "代码版本": "dd091f43cdcfd08568c26287c90994cc8e6228fd（#37803 的父提交），修后 4756cf25a0d7f1170f9c9e79b80dc707cf35e01c",
+        "Triton版本": {
+          "版本": "3.7.1",
+          "来源": "按依赖推的（torch 2.13.0）"
+        },
+        "触发条件": "thinkingmachines/Inkling 的 test 版权重，解码的小批量档；单测同上",
+        "链接": "#37803"
+      },
+      {
+        "编号": "F14-3",
+        "显卡": "sm_121",
+        "型号": "GB10（DGX Spark）",
+        "代码版本": "b9d572ee0245f222ddcde362ea6ab4fc2149f180（#33108 的父提交），修后 02cd44c59a69f4176978698c5e907f808af288a0",
+        "Triton版本": {
+          "版本": "3.6.0",
+          "来源": "按依赖推的（torch 2.11.0）"
+        },
+        "触发条件": "thinkingmachines/Inkling-Small-NVFP4，两台 DGX Spark，--tp 2 --nnodes 2 --attention-backend triton --fp4-gemm-backend marlin --moe-runner-backend marlin --disable-prefill-cuda-graph",
+        "链接": "#33108"
+      }
+    ]
+  },
+  {
+    "id": "F15",
+    "标题": "线性注意力的分块 delta 规则（FLA）在 MI325X 上，K=V=256 时一启动就挂",
+    "类型": "共享内存超限",
+    "链接": [
+      "#31088"
+    ],
+    "仓库": "sgl-project/sglang",
+    "修前提交": "ec325900257223ac62cebc759c12f782864647b2",
+    "修后提交": null,
+    "修后状态": "没有修后版本。#31088（2026-07-15 合并）只是在 ROCm 上跳过这条测试，算子没改，到 2026-12 底的 main 仍然跳过",
+    "修复合并日期": null,
+    "算子文件": "python/sglang/kernels/ops/attention/fla/chunk.py（入口）；真正的核在同目录 l2norm.py、cumsum.py、chunk_fwd.py、chunk_delta_h.py、chunk_o.py",
+    "算子函数": "原文没点名。入口依次会启动 l2norm_fwd_kernel（可选）、chunk_local_cumsum_scalar_kernel、chunk_gated_delta_rule_fwd_kkt_solve_kernel 等、chunk_gated_delta_rule_fwd_kernel_h_blockdim64、chunk_fwd_kernel_o，请逐个判",
+    "入口函数": "chunk_gated_delta_rule",
+    "显卡": [
+      "gfx942"
+    ],
+    "Triton版本": {
+      "版本": "3.4.0（ROCm 7.0 车道）或 3.6.0（ROCm 7.2 车道，源码提交 42270451990532c67e69d753fbd026f28fcc4840）",
+      "来源": "按依赖推的，原文没写是哪条车道先挂"
+    },
+    "触发条件": {
+      "形状": "B=4 条序列、每条 128 token、H=16、K=256、V=256、状态池 32 行",
+      "精度": "q/k/v/g/beta 是 bfloat16，状态池是 float32",
+      "测试名": "TestChunkGatedDeltaRule::test_dim_256x256",
+      "说明": "同一测试类里 K、V 是 64 或 128 的用例没有被跳过"
+    },
+    "对照": "同一张 gfx942 上 K、V ≤ 128 的用例能过；NVIDIA CI 上 K=V=256 能过",
+    "单元测试": "test/registered/attention/test_chunk_gated_delta_rule.py",
+    "备注": "难点：没有修后版本，只能考「修前判起不来」这一半；原文没点名哪个核，任何一个被判起不来就算判中。"
+  },
+  {
+    "id": "F16",
+    "标题": "Mamba-2 的四个分块核在 W7900 上，自动调优有一批候选档位起不来",
+    "类型": "共享内存超限",
+    "链接": [
+      "#62335",
+      "#59800"
+    ],
+    "仓库": "sgl-project/sglang",
+    "修前提交": "607ec2575359ded10e44387b74d92d24b9368f5f",
+    "修后提交": "c995d1756073ccd50b634e6f39ee89bb82e6b48a",
+    "修后状态": "PR 开着没合并，这里取的是 2026-12-30 的 head，之后可能还会变。#59800 只是 RDNA4 上去掉多级流水的提速改动，不算修复",
+    "修复合并日期": null,
+    "算子文件": "python/sglang/kernels/ops/mamba/triton_ops/ssd_bmm.py、ssd_chunk_state.py、ssd_chunk_scan.py；候选档位的剪枝在同目录 autotune.py 的 prune_oversized_tiles",
+    "算子函数": "_bmm_chunk_fwd_kernel、_chunk_state_fwd_kernel、_chunk_state_varlen_kernel、_chunk_scan_fwd_kernel",
+    "入口函数": "_bmm_chunk_fwd、_chunk_state_fwd、chunk_state_varlen、_chunk_scan_fwd",
+    "显卡": [
+      "gfx1100"
+    ],
+    "Triton版本": {
+      "版本": "3.6.0",
+      "来源": "原文（ROCm 7.2.4、torch 2.10.0）"
+    },
+    "触发条件": {
+      "形状": "D 取 64/128/256，N 取 128/256，C（chunk_size）取 128/256，原文一共试了 10 组，没列出每组是哪几个数的组合",
+      "精度": "三种：全 bfloat16、全 float32、混合（激活 bfloat16 + 状态 float32）",
+      "说明": "四个核都套了 triton.autotune，每个核约 9 到 11 档候选，出问题的是其中一部分档位"
+    },
+    "对照": "L20（sm_89）上同一套测试全过；原文说 gfx950 和 NVIDIA 数据中心卡没有档位被剪掉（按预算推的，不是逐卡实测）",
+    "单元测试": "test/registered/layers/mamba/test_mamba_ssm_ssd.py",
+    "备注": "难点：autotune 会吞掉「资源不够」的错误去试下一档，服务照样起得来，所以要按「候选档位里有没有起不来的」来考，不能按整机起不起得来考。真卡环境和项目手上的 W7900 一致。"
+  },
+  {
+    "id": "F17",
+    "标题": "HiCache 搬 KV 缓存的四维复制核，在 MI300X 的 ROCm 7.2 环境里编译失败",
+    "类型": "Triton 编译报错",
+    "链接": [
+      "#29864",
+      "#29782",
+      "#36753"
+    ],
+    "仓库": "sgl-project/sglang",
+    "修前提交": "8361561c24a58df6404bb8c9aea0f7d516b046c1",
+    "修后提交": "8eaffdf382e06b7dc50fc5c76cc5aad9c36bb0e4",
+    "修后状态": "算子一个字没改，是换 Triton 版本好的（源码装的 3.6.0 → 3.7.0）。修后提交是 2026-08-26 那天 main 上的一个提交，文件已挪到 python/sglang/kernels/ops/kvcache/cache_move.py",
+    "修复合并日期": "2026-08-26",
+    "算子文件": "python/sglang/srt/mem_cache/triton_ops/cache_move.py",
+    "算子函数": "store_cache_4d_kernel",
+    "入口函数": "store_cache_4d",
+    "显卡": [
+      "gfx942"
+    ],
+    "Triton版本": {
+      "版本": "3.6.0（源码提交 42270451990532c67e69d753fbd026f28fcc4840，不是 PyPI 上的 3.6.0）；修后用 3.7.0",
+      "来源": "按依赖推的（原文写的是 ROCm 7.2.0 镜像）"
+    },
+    "触发条件": {
+      "形状和精度": "单元测试里的各种精度都挂，第一个报的是 bfloat16；各维大小见测试文件",
+      "测试名": "TestStoreCache4D（10 个用例）"
+    },
+    "对照": "同样是 gfx942，ROCm 7.0 车道（Triton 3.4.0）能过；NVIDIA CI 能过",
+    "单元测试": "test/registered/unit/mem_cache/test_store_cache_4d.py",
+    "备注": "难点：错在编译器版本，不在算子。要拿到那个源码提交编出来的 Triton 才能复现，PyPI 3.6.0 不一定有同样的毛病；修前修后要各配各的 Triton。"
+  },
+  {
+    "id": "F18",
+    "标题": "KV 缓存用 FP8 存时，Triton 注意力的几个核在 MI355X 旧环境里编译崩溃",
+    "类型": "Triton 编译报错",
+    "链接": [
+      "#35428",
+      "#36139",
+      "#34517"
+    ],
+    "仓库": "sgl-project/sglang",
+    "修前提交": "5d12280ae75bfe63dcf68701559f1e0c654f8250",
+    "修后提交": "11c37a4ba83b9f82bc8f871711e2ae0749b40fc1",
+    "修后状态": "PR head，关闭没合并。#36139（2026-08-25 合并，13d2ee81805c3d43361b5dc75871f4f567b02708）只是在 ROCm 7.0 上跳过测试",
+    "修复合并日期": null,
+    "算子文件": "python/sglang/kernels/ops/attention/ 下的 verify_splitkv.py、verify_mla.py、extend_attention.py、decode_attention.py",
+    "算子函数": "_verify_prefix_stage1、_verify_mla_prefix_stage1、_fwd_kernel、_fwd_kernel_unified、_fwd_grouped_kernel_stage1",
+    "入口函数": "verify_splitkv_fwd、verify_shared_kv_fwd、extend_attention_fwd、extend_attention_fwd_unified、decode_attention_fwd_grouped",
+    "显卡": [
+      "gfx950"
+    ],
+    "Triton版本": {
+      "版本": "3.4.0",
+      "来源": "原文"
+    },
+    "触发条件": {
+      "启动开关": "--kv-cache-dtype fp8_e4m3 --attention-backend triton",
+      "精度": "KV 池是 float8_e4m3fn，查询是 bfloat16",
+      "形状": "单元测试 head_dim = v_head_dim = 256、每次验证 8 个查询 token",
+      "测试名": "TestVerifySharedKV::test_qwen3_5_fp8_kv_cache"
+    },
+    "对照": "同一张 gfx950、同一套代码，换 ROCm 7.2 车道（Triton 3.6 及以上）能过；KV 池是 bfloat16 的用例在 3.4.0 上也能过",
+    "单元测试": "test/registered/attention/test_verify_shared_kv.py",
+    "备注": "难点：编译器是直接把进程弄死，不是抛异常，要放子进程里编；发布版的 Triton 轮子可能关掉了这类检查，表现会不一样。原文说 3.5 也会崩。"
+  },
+  {
+    "id": "F19",
+    "标题": "MoE 的 LoRA 融合矩阵乘，float32 权重在 MI355X 上编译失败",
+    "类型": "Triton 编译报错",
+    "链接": [
+      "#36604",
+      "#34834",
+      "#25237"
+    ],
+    "仓库": "sgl-project/sglang",
+    "修前提交": "a2b589fdf8cac90acc2f8e3ede03f94caa4956cc",
+    "修后提交": "0f06dd2994f3cbc1ae2a3a1a0819ae430bacf6ab",
+    "修后状态": "#36604 的 head，关闭没合并。关闭理由是后来的 main 在 Triton 3.6 / 3.7 / 3.8 上都能过（文件被重排过，见 749a89abd6）",
+    "修复合并日期": null,
+    "算子文件": "python/sglang/kernels/ops/moe/fused_moe_lora_kernel.py",
+    "算子函数": "_fused_moe_lora_kernel",
+    "入口函数": "_fused_moe_lora → _fused_moe_lora_shrink / _fused_moe_lora_expand",
+    "显卡": [
+      "gfx950"
+    ],
+    "Triton版本": {
+      "版本": "3.6.0",
+      "来源": "原文（ROCm 7.2）"
+    },
+    "触发条件": {
+      "精度": "a、b、c 都是 float32",
+      "档位": "num_stages ≥ 2（调用方默认 3）",
+      "形状": "单元测试 108 组参数里 float32 的 36 组全挂，另外 72 组不挂；各维大小见测试文件"
+    },
+    "对照": "同一张卡 float16 / bfloat16 的 72 组能过。gfx942：#36604 说不受影响，#34834 说也会坏，两边说法不一致，都没有实测",
+    "单元测试": "test/registered/lora/test_fused_moe_lora_kernel.py",
+    "备注": "难点：这条测试会先编一个 C++ 对齐核（要 hipCUB），离线时要绕开它直接截 Triton 核；B 矩阵的地址来自运行时的指针表。",
+    "变体": [
+      {
+        "编号": "F19-1",
+        "显卡": "gfx950",
+        "型号": "MI355X",
+        "代码版本": "18107e38d266a98f59a8e3c766f8ddaf9b723ded（修后 9a246a7ce71110f1428f45bf338b490c82f41fba，没合并）",
+        "Triton版本": "3.6.0（原文）",
+        "触发条件": "同上，float32 的 36 组",
+        "链接": [
+          "#34834"
+        ]
+      },
+      {
+        "编号": "F19-2",
+        "显卡": "gfx950",
+        "型号": "gfx950（原文没写具体型号）",
+        "代码版本": "33f99831f8723098296c3028890db46c9c1a3082（修后 1ea970d810cf0a2d39ff413bb2ceff57fbea7372，没合并），旧路径 python/sglang/srt/lora/triton_ops/fused_moe_lora_kernel.py",
+        "Triton版本": "原文只写 ROCm 7.2；按依赖推是 3.6.0 源码装",
+        "触发条件": "同上，float32 的 36 组",
+        "链接": [
+          "#25237"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "F20",
+    "标题": "专家并行（EP MoE）的分组矩阵乘，DeepSeek FP8 权重在 MI300X 上编译失败",
+    "类型": "Triton 编译报错",
+    "链接": [
+      "#5705",
+      "#7055",
+      "#6500"
+    ],
+    "仓库": "sgl-project/sglang",
+    "修前提交": "888cb175a6a8a24b4ffe07ee0e1ace1bda8ea850",
+    "修后提交": "14b0a35144aafb70fc5745ab34f74ddd56b88fec",
+    "修后状态": "#6500 的 head，关闭没合并。关闭理由是这个核后来在重写里删掉了，main 上已经没有它",
+    "修复合并日期": null,
+    "算子文件": "python/sglang/srt/layers/moe/ep_moe/kernels.py",
+    "算子函数": "grouped_gemm_triton_kernel",
+    "入口函数": "grouped_gemm_triton（由 DeepSeek 的专家并行 MoE 层调用）",
+    "显卡": [
+      "gfx942"
+    ],
+    "Triton版本": {
+      "版本": "3.2.0+gitcddf0fc3",
+      "来源": "原文"
+    },
+    "触发条件": {
+      "模型": "DeepSeek-V3 / DeepSeek-R1，分块 FP8 权重（128x128 一块）",
+      "精度": "激活和权重都是 float8_e4m3fn，输出 bfloat16",
+      "形状": "调用处写死 BLOCK_SIZE_M=64、BLOCK_SIZE_N=32、BLOCK_SIZE_K=128；group_n=group_k=128",
+      "启动开关": "--tp-size 8 --enable-ep-moe --disable-cuda-graph --trust-remote-code"
+    },
+    "对照": null,
+    "单元测试": null,
+    "备注": "难点：老版本代码，依赖的 torch / Triton 都旧；同一个核在 L40 上另有一条共享内存的历史故障（本卷另一题），别混。",
+    "变体": [
+      {
+        "编号": "F20-1",
+        "显卡": "gfx942",
+        "型号": "MI300X",
+        "代码版本": "v0.4.5 = 57f99608f4fdea03e0450f51a6fcabe726409f25",
+        "Triton版本": "3.2.0 系（按同期 ROCm 镜像推的）",
+        "触发条件": "DeepSeek-V3 离线批推理，tp_size=8、enable_ep_moe、disable_cuda_graph，一开始预填就报",
+        "链接": [
+          "#5705"
+        ]
+      },
+      {
+        "编号": "F20-2",
+        "显卡": "gfx942",
+        "型号": "MI300X（原文设备名显示为 AMD Radeon Graphics）",
+        "代码版本": "v0.4.6.post5 = 7e257cd666c0d639626487987ea8e590da1e9395",
+        "Triton版本": "原文没写清楚",
+        "触发条件": "DeepSeek-R1，--tp-size 8 --ep-size 8 --enable-ep-moe --disable-cuda-graph --disable-custom-all-reduce，预填分块长度见原文命令",
+        "链接": [
+          "#7055"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "F21",
+    "标题": "Qwen-Image-Edit 的归一化加缩放平移融合核，在 AMD 的 CI 上编译失败",
+    "类型": "Triton 编译报错",
+    "链接": [
+      "#21621"
+    ],
+    "仓库": "sgl-project/sglang",
+    "修前提交": "03e4f2858d5f164636ffa310f3296f7b5faac209",
+    "修后提交": "8ba992411d7e8065a786d17b67805e11f936cea2",
+    "修后状态": "已合并（#21621）",
+    "修复合并日期": "2026-03-31",
+    "算子文件": "python/sglang/jit_kernel/diffusion/triton/scale_shift.py",
+    "算子函数": "_fused_layernorm_scale_shift_gate_select01_kernel、_fused_residual_layernorm_scale_shift_gate_select01_kernel",
+    "入口函数": "fuse_layernorm_scale_shift_gate_select01_kernel、fuse_residual_layernorm_scale_shift_gate_select01_kernel",
+    "显卡": [
+      "gfx950",
+      "gfx942"
+    ],
+    "Triton版本": {
+      "版本": "3.4.0（ROCm 7.0 镜像）或 3.6.0（ROCm 7.2，源码提交 42270451990532c67e69d753fbd026f28fcc4840）",
+      "来源": "按依赖推的，原文没写"
+    },
+    "触发条件": {
+      "模型": "Qwen-Image-Edit-2511（图生图），扩散侧单卡服务",
+      "测试名": "sglang/multimodal_gen/test/server/test_server_a.py::TestDiffusionServerOneGpu::test_diffusion_generation[qwen_image_edit_2511_ti2i]",
+      "说明": "BLOCK_N 取不小于通道数的 2 的幂，且有上限（MAX_FUSED_SIZE）；grid 是 (B*L,)"
+    },
+    "对照": null,
+    "单元测试": "python/sglang/jit_kernel/tests/diffusion/test_qwen_image_modulation.py（调用同样的入口，不是当时报错的那条）",
+    "备注": "难点：PR 正文写的卡是 gfx950（MI350X），但标题说的那条 CI 车道跑在 MI325X（gfx942）的机器上，两张卡都请判；编译器是断言崩溃，可能直接弄死进程，要放子进程里编；发布版轮子可能关掉断言，表现会不同。"
+  },
+  {
+    "id": "F22",
+    "标题": "八专家 MoE 的 AMD 调优配置，换到 Triton 3.2 以后编译不过",
+    "类型": "Triton 编译报错",
+    "链接": [
+      "#4049"
+    ],
+    "仓库": "sgl-project/sglang",
+    "修前提交": "1baa9e6cf90b30aaa7dae51c01baa25229e8f7d5",
+    "修后提交": "11eea69e70aaca8385658a2346e9327b6dcfa20a",
+    "修后状态": "已合并（#4049）",
+    "修复合并日期": "2025-03-04",
+    "算子文件": "python/sglang/srt/layers/moe/fused_moe_triton/fused_moe.py；参数来自同目录 configs/ 下的 JSON",
+    "算子函数": "fused_moe_kernel",
+    "入口函数": "fused_moe → invoke_fused_moe_kernel（get_moe_configs 按显卡名读 JSON）",
+    "显卡": [
+      "gfx942"
+    ],
+    "Triton版本": {
+      "版本": "3.2",
+      "来源": "原文"
+    },
+    "触发条件": {
+      "配置文件": "configs/E=8,N=1792 / 3584 / 7168 / 14336,device_name=…json，以及 E=8,N=4096 / 8192,device_name=…,dtype=fp8_w8a8.json；device_name 有 AMD_Instinct_MI300X、AMD_Instinct_MI325X、AMD_Radeon_Graphics 三种，一共 18 个文件",
+      "模型": "原文没写。E=8 是 8 个专家的模型（像 Grok 一类，推的）",
+      "说明": "能不能走到，取决于显卡名、专家数、中间维和精度正好对上文件名"
+    },
+    "对照": "原文说旧的 ROCm 镜像（Triton 3.2 之前）没有这个问题",
+    "单元测试": null,
+    "备注": "难点：影子环境里的显卡名要和 JSON 文件名对得上，否则会走默认档位、碰不到这个故障；原文没给模型和形状，只能按配置文件名反推。"
+  },
+  {
+    "id": "F23",
+    "标题": "gfx950 专用的 Gluon MoE 核和 MiniMax NVFP4 稀疏解码核，升级 Triton 后编译失败",
+    "类型": "Triton 编译报错",
+    "链接": [
+      "#50950",
+      "#48400"
+    ],
+    "仓库": "sgl-project/sglang",
+    "修前提交": "ac20f5cb2ccf5c9f1c3601a7cd11161692505402",
+    "修后提交": "25d3a62f418f6abc8f273a74ec864cd7e4f4e319",
+    "修后状态": "已合并（#50950）",
+    "修复合并日期": "2026-12-02",
+    "算子文件": "python/sglang/kernels/ops/moe/gluon_moe_gfx950/fused_moe_tp4_m128_4192.py、fused_moe_tp8_m4193_16768.py；python/sglang/kernels/ops/attention/minimax_sparse/decode/nvfp4_decode_gfx950.py",
+    "算子函数": "_scaled_tile、_shared_finish（MoE TP4 文件）；_fp4_gemm（MoE TP8 文件）；_block_table（稀疏解码）。它们是被外层核调用的子函数",
+    "入口函数": "--moe-runner-backend gluon 走 gluon_moe_gfx950；MiniMax NVFP4 稀疏注意力解码走 nvfp4_decode_gfx950",
+    "显卡": [
+      "gfx950"
+    ],
+    "Triton版本": {
+      "版本": "3.9（#48400 钉的是 3.9.0）",
+      "来源": "原文"
+    },
+    "触发条件": {
+      "启动开关": "--moe-runner-backend gluon；或 MiniMax NVFP4 权重走稀疏注意力解码",
+      "形状": "原文没写；MoE 两个文件名里带了适用的 TP 数和行数范围（TP4 128 到 4192 行，TP8 4193 到 16768 行）"
+    },
+    "对照": "同一张 gfx950 上 Triton 3.8 正常（原文说旧版本里两个写法是同一个函数）",
+    "单元测试": null,
+    "备注": "难点：是用 Gluon 写的（Triton 自带的低层写法，triton.experimental.gluon），截参数的办法要能同时管 Gluon；出错的是被调用的子函数，要从外层核进。"
+  },
+  {
+    "id": "F24",
+    "标题": "线性注意力（GDN、KDA）的 gfx950 专用预填核，在 ROCm 7.2 的 MI35x 上一启动就报错",
+    "类型": "Triton 编译报错",
+    "链接": [
+      "#62120"
+    ],
+    "仓库": "sgl-project/sglang",
+    "修前提交": "434a5904afc10ab038e2ee244b36d3fef81ccac3",
+    "修后提交": "ad53c99c1b28b822d22fa0c1cb979443925b0826",
+    "修后状态": "已合并（#62120）",
+    "修复合并日期": "2026-12-28",
+    "算子文件": "python/sglang/kernels/ops/attention/linear/gdn_prefill_gluon_gfx950.py、kda_prefill_gluon_gfx950.py",
+    "算子函数": "两个文件里第一个「prepare」核（原文没点名函数）",
+    "入口函数": "launch_gluon_gdn_chunk_prefill_gfx950、launch_gluon_kda_paged_prefill_gfx950",
+    "显卡": [
+      "gfx950"
+    ],
+    "Triton版本": {
+      "版本": "3.7",
+      "来源": "原文只说 ROCm 7.2 的编译器，并拿上游 Triton 3.7 核对过选项；同期 ROCm 7.2 镜像推出来也是 3.7"
+    },
+    "触发条件": {
+      "形状": "GDN 只支持 K=V=128、64 token 一块；v 的头数是 q 头数的整数倍",
+      "精度": "进核前 q/k/v 转成 bfloat16，状态是 float32",
+      "说明": "启动参数里带了一个给后端编译器的选项，不同的 Triton 构建认不认它不一样"
+    },
+    "对照": "同一张 gfx950 上 ROCm 10 的 Triton 构建正常（按代码和修法推的）",
+    "单元测试": null,
+    "备注": "难点：错在启动选项，不在算子本身，还没进编译就报错，严格说是「编译选项不认」；是 Gluon 写的。工具如果自己拼编译选项、不走 SGLang 的启动参数，就会漏掉。"
+  },
+  {
+    "id": "F25",
+    "标题": "DeepSeek-R1 FP8 的 MoE 主核，在 H100 上升级 Triton 后启动失败",
+    "类型": "Triton 编译报错",
+    "链接": [
+      "#45887",
+      "#45889"
+    ],
+    "仓库": "sgl-project/sglang",
+    "修前提交": "08b9ec6c1d0618bd368c0a87a120167d27179e70",
+    "修后提交": "faa56e2b5c5c5dee60eb5dd7b6251944a21a6104",
+    "修后状态": "已合并（#45889）。真卡复现用的是更早的 c1c287a42928495166e14dbcef31b9e1f1dac199",
+    "修复合并日期": "2026-10-28",
+    "算子文件": "python/sglang/kernels/ops/moe/fused_moe_triton_kernels.py",
+    "算子函数": "fused_moe_kernel",
+    "入口函数": "invoke_fused_moe_kernel",
+    "显卡": [
+      "sm_90"
+    ],
+    "Triton版本": {
+      "版本": "3.9.0+gitaad2a60d",
+      "来源": "原文"
+    },
+    "触发条件": {
+      "模型": "DeepSeek-R1 FP8，两台 8 卡 H100 80GB，TP16，DP 注意力关，其余默认；预填图捕获时报",
+      "精度": "分块 FP8（128x128 一块）",
+      "档位": "swap_ab=True 且 BLOCK_SIZE_N 是 64 或 128 时报；256 不报；swap_ab=False 都不报",
+      "形状": "原文最小复现：19 行 token、n=k=256、block_m=32、group_n=group_k=128"
+    },
+    "对照": "同一张 H100、同一份代码，Triton 3.8.0 正常",
+    "单元测试": "test/registered/kernels/ops/moe/test_fused_moe_block_fp8_scales.py",
+    "备注": "难点：出错的条件在编译期常量的组合里（swap_ab 和 BLOCK_SIZE_N），截参数时这两个要跟真机一致；3.9.0 正式版和那天的夜间版可能有差别。"
+  }
+]

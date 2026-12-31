@@ -1,0 +1,5 @@
+{"event": "begin", "file": "F18.py", "test": "TestVerifySharedKV::test_qwen3_5_fp8_kv_cache"}
+{"event": "test", "file": "F18.py", "test": "TestVerifySharedKV::test_qwen3_5_fp8_kv_cache", "outcome": "中断", "why": "AssertionError: gfx950 only accepts kpack == 1（compiler.py:77）", "calls": 1, "new": 1, "launches": [], "tried": [], "sec": 0.5}
+{"event": "begin", "file": "F18.py", "test": "TestVerifySharedKV::test_qwen3_5_tp_shapes"}
+{"event": "test", "file": "F18.py", "test": "TestVerifySharedKV::test_qwen3_5_tp_shapes", "outcome": "启动被拒", "why": "AssertionError: gfx950 only accepts kpack == 1（compiler.py:77）", "calls": 3, "new": 3, "launches": [], "tried": [], "sec": 0.6}
+{"event": "file", "file": "F18.py", "sec": 10.2, "rss_mb": 1109}

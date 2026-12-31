@@ -1,0 +1,4 @@
+{"event": "begin", "file": "case:matmul:fp16:C", "test": ""}
+{"event": "test", "file": "case:matmul:fp16:C", "test": "", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["399e3f4f790de558"], "tried": [], "sec": 0.6}
+{"event": "begin", "file": "case:lean:int64", "test": ""}
+{"event": "test", "file": "case:lean:int64", "test": "", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["112b24911b2ccb38"], "tried": [], "sec": 28.1}

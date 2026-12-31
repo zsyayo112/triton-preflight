@@ -1,0 +1,15 @@
+换版的全部凭据。时间都是 2026-12-31。
+old/        换下来的那一版，整份
+after-rerun.diff  重跑用的那一版（2d8b40ad…）和换进去的这一版差在哪。凡是受影响的，都用换进去的这一版又跑了一遍，run.log 里标了从哪里开始
+again/      新版重跑主卷 18 题、补充 11 题、自检的记录；run.log 是经过，时间是本机的（比北京晚 18 小时）
+  first-try/      头一次没跑成的。F29、F30 断在本机环境：torch 版本不一样、多装了一个 N 卡的库。F23-*-replay 是工具的毛病：照参数重编时，把 Gluon 写的算子当成普通 Triton 编了，好的也报编译不过。补好以后重跑的都在外面
+  self-test-final.* self-test-light.*  换进去的这一版跑的自检：全装的 SGLang、照 README 轻装的 SGLang 各一遍。self-test.* 是重跑用的那一版跑的
+  changed-cases/  为了在本机跑得动，改过的三个入口，改了哪里写在第一行；F34 去掉了 128 个请求的用例，只有它们才有的 30 次启动照 in-*.jsonl 里封存的参数重编，记录是 *-replay.jsonl。F23 没改用例，有一个在本机先撞内存上限，没截到的启动也照封存的参数重编
+  *.cut3000       内存上限 3,000 MB 时被掐断的用例，后来放宽到 4,000 MB 补跑过
+main.txt extra.txt f23.txt  哪一题用哪个提交、哪份 Triton、哪张卡。f23.txt 是单独拿 F23 去和考完以后重跑的那份 F23-final 比
+readme/     换进仓库以后，在仓库目录里照 README「快速开始」原样跑的示例和自检（轻装的 SGLang，五份 Triton 都放在 tritons/ 里，编译缓存从空的开始）。torch 用的是同一版本带 CUDA 的包，不是 CPU 版
+compare.py  逐条比的程序；compare.txt 比出来的结果
+gluon/      数一遍封存过的记录：有没有哪个数既是照参数重编的、又是 Gluon 写的内核
+tvm/        TVM_FFI_DISABLE_TORCH_C_DLPACK 加（on）和不加（off）各跑一遍自检
+labels/     旧标签标错的 13 次；考试用的 459 份封存记录，两种标签下各是什么退出码
+record/     在 RTX 2070 上录、再重编的小测试

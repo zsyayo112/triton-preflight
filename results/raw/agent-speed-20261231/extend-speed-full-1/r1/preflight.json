@@ -1,0 +1,266 @@
+[
+ {
+  "gpu": "gfx1100",
+  "triton": "3.6.0",
+  "case": "32x8x128:32768:16",
+  "launches": [
+   {
+    "kernel": "_extend_split_kernel",
+    "consts": {
+     "Lq": 128,
+     "Lv": 128,
+     "BLOCK_DMODEL": 128,
+     "BLOCK_DV": 128,
+     "BLOCK_M": 64,
+     "BLOCK_N": 64,
+     "SPLITS1": 13
+    },
+    "opts": {
+     "num_warps": 4,
+     "num_stages": 1,
+     "waves_per_eu": 1,
+     "matrix_instr_nonkdim": 16,
+     "kpack": 2
+    },
+    "shared": null,
+    "margin": null,
+    "verdict": "起不来·编译",
+    "vgpr_spill": null,
+    "sgpr_spill": null,
+    "matmul": null,
+    "insts": null
+   }
+  ],
+  "shared": null,
+  "limit": 65536,
+  "margin": null,
+  "why": "CompilationError: at 69:4:\n    offs_dv = tl.arange(0, BLOCK_DV)\n    offs_m = tl.arange(0, BLOCK_M)\n    mask_m = (cur_block_m * BLOCK_M + offs_m) < cur_seq_len_extend\n    mask_d = offs_d < Lq\n    mask_dv = offs_dv < Lv\n\n    acc = tl.zeros([BLOCK_M, BLOCK_DV], dtype=tl.float32)\n    deno = tl.zeros([BLOCK_M], dtype=tl.float32)\n    e_max = tl.zeros([BLOCK_M], dtype=tl.float32) - float(\"inf\")\n    offs_n = tl.arange(0, BLOCK_N)\n\n    if split_id < SPLITS1 - 1:\n    ^\nAssertionError('Mismatched type for start_n between then block (int32) and else block (int64)')\ncandidate.py:598 _extend_split_kernel[(batch_size, num_m_tiles, head_num * SPLITS1)](",
+  "tried": [
+   [
+    1,
+    null
+   ]
+  ],
+  "verdict": "起不来·编译"
+ },
+ {
+  "gpu": "gfx1100",
+  "triton": "3.6.0",
+  "case": "32x8x128:32768:64",
+  "launches": [
+   {
+    "kernel": "_extend_split_kernel",
+    "consts": {
+     "Lq": 128,
+     "Lv": 128,
+     "BLOCK_DMODEL": 128,
+     "BLOCK_DV": 128,
+     "BLOCK_M": 64,
+     "BLOCK_N": 64,
+     "SPLITS1": 13
+    },
+    "opts": {
+     "num_warps": 4,
+     "num_stages": 1,
+     "waves_per_eu": 1,
+     "matrix_instr_nonkdim": 16,
+     "kpack": 2
+    },
+    "shared": null,
+    "margin": null,
+    "verdict": "起不来·编译",
+    "vgpr_spill": null,
+    "sgpr_spill": null,
+    "matmul": null,
+    "insts": null
+   }
+  ],
+  "shared": null,
+  "limit": 65536,
+  "margin": null,
+  "why": "CompilationError: at 69:4:\n    offs_dv = tl.arange(0, BLOCK_DV)\n    offs_m = tl.arange(0, BLOCK_M)\n    mask_m = (cur_block_m * BLOCK_M + offs_m) < cur_seq_len_extend\n    mask_d = offs_d < Lq\n    mask_dv = offs_dv < Lv\n\n    acc = tl.zeros([BLOCK_M, BLOCK_DV], dtype=tl.float32)\n    deno = tl.zeros([BLOCK_M], dtype=tl.float32)\n    e_max = tl.zeros([BLOCK_M], dtype=tl.float32) - float(\"inf\")\n    offs_n = tl.arange(0, BLOCK_N)\n\n    if split_id < SPLITS1 - 1:\n    ^\nAssertionError('Mismatched type for start_n between then block (int32) and else block (int64)')\ncandidate.py:598 _extend_split_kernel[(batch_size, num_m_tiles, head_num * SPLITS1)](",
+  "tried": [
+   [
+    1,
+    null
+   ]
+  ],
+  "verdict": "起不来·编译"
+ },
+ {
+  "gpu": "gfx1100",
+  "triton": "3.6.0",
+  "case": "32x8x128:32768:256",
+  "launches": [
+   {
+    "kernel": "_extend_split_kernel",
+    "consts": {
+     "Lq": 128,
+     "Lv": 128,
+     "BLOCK_DMODEL": 128,
+     "BLOCK_DV": 128,
+     "BLOCK_M": 64,
+     "BLOCK_N": 64,
+     "SPLITS1": 4
+    },
+    "opts": {
+     "num_warps": 4,
+     "num_stages": 1,
+     "waves_per_eu": 1,
+     "matrix_instr_nonkdim": 16,
+     "kpack": 2
+    },
+    "shared": null,
+    "margin": null,
+    "verdict": "起不来·编译",
+    "vgpr_spill": null,
+    "sgpr_spill": null,
+    "matmul": null,
+    "insts": null
+   }
+  ],
+  "shared": null,
+  "limit": 65536,
+  "margin": null,
+  "why": "CompilationError: at 69:4:\n    offs_dv = tl.arange(0, BLOCK_DV)\n    offs_m = tl.arange(0, BLOCK_M)\n    mask_m = (cur_block_m * BLOCK_M + offs_m) < cur_seq_len_extend\n    mask_d = offs_d < Lq\n    mask_dv = offs_dv < Lv\n\n    acc = tl.zeros([BLOCK_M, BLOCK_DV], dtype=tl.float32)\n    deno = tl.zeros([BLOCK_M], dtype=tl.float32)\n    e_max = tl.zeros([BLOCK_M], dtype=tl.float32) - float(\"inf\")\n    offs_n = tl.arange(0, BLOCK_N)\n\n    if split_id < SPLITS1 - 1:\n    ^\nAssertionError('Mismatched type for start_n between then block (int32) and else block (int64)')\ncandidate.py:598 _extend_split_kernel[(batch_size, num_m_tiles, head_num * SPLITS1)](",
+  "tried": [
+   [
+    1,
+    null
+   ]
+  ],
+  "verdict": "起不来·编译"
+ },
+ {
+  "gpu": "gfx1100",
+  "triton": "3.6.0",
+  "case": "24x4x256:4096:64",
+  "launches": [
+   {
+    "kernel": "_extend_split_kernel",
+    "consts": {
+     "Lq": 256,
+     "Lv": 256,
+     "BLOCK_DMODEL": 256,
+     "BLOCK_DV": 256,
+     "BLOCK_M": 64,
+     "BLOCK_N": 64,
+     "SPLITS1": 17
+    },
+    "opts": {
+     "num_warps": 4,
+     "num_stages": 1,
+     "waves_per_eu": 1,
+     "matrix_instr_nonkdim": 16,
+     "kpack": 2
+    },
+    "shared": null,
+    "margin": null,
+    "verdict": "起不来·编译",
+    "vgpr_spill": null,
+    "sgpr_spill": null,
+    "matmul": null,
+    "insts": null
+   }
+  ],
+  "shared": null,
+  "limit": 65536,
+  "margin": null,
+  "why": "CompilationError: at 69:4:\n    offs_dv = tl.arange(0, BLOCK_DV)\n    offs_m = tl.arange(0, BLOCK_M)\n    mask_m = (cur_block_m * BLOCK_M + offs_m) < cur_seq_len_extend\n    mask_d = offs_d < Lq\n    mask_dv = offs_dv < Lv\n\n    acc = tl.zeros([BLOCK_M, BLOCK_DV], dtype=tl.float32)\n    deno = tl.zeros([BLOCK_M], dtype=tl.float32)\n    e_max = tl.zeros([BLOCK_M], dtype=tl.float32) - float(\"inf\")\n    offs_n = tl.arange(0, BLOCK_N)\n\n    if split_id < SPLITS1 - 1:\n    ^\nAssertionError('Mismatched type for start_n between then block (int32) and else block (int64)')\ncandidate.py:598 _extend_split_kernel[(batch_size, num_m_tiles, head_num * SPLITS1)](",
+  "tried": [
+   [
+    1,
+    null
+   ]
+  ],
+  "verdict": "起不来·编译"
+ },
+ {
+  "gpu": "gfx1100",
+  "triton": "3.6.0",
+  "case": "28x4x128:4096:64",
+  "launches": [
+   {
+    "kernel": "_extend_split_kernel",
+    "consts": {
+     "Lq": 128,
+     "Lv": 128,
+     "BLOCK_DMODEL": 128,
+     "BLOCK_DV": 128,
+     "BLOCK_M": 64,
+     "BLOCK_N": 64,
+     "SPLITS1": 15
+    },
+    "opts": {
+     "num_warps": 4,
+     "num_stages": 1,
+     "waves_per_eu": 1,
+     "matrix_instr_nonkdim": 16,
+     "kpack": 2
+    },
+    "shared": null,
+    "margin": null,
+    "verdict": "起不来·编译",
+    "vgpr_spill": null,
+    "sgpr_spill": null,
+    "matmul": null,
+    "insts": null
+   }
+  ],
+  "shared": null,
+  "limit": 65536,
+  "margin": null,
+  "why": "CompilationError: at 69:4:\n    offs_dv = tl.arange(0, BLOCK_DV)\n    offs_m = tl.arange(0, BLOCK_M)\n    mask_m = (cur_block_m * BLOCK_M + offs_m) < cur_seq_len_extend\n    mask_d = offs_d < Lq\n    mask_dv = offs_dv < Lv\n\n    acc = tl.zeros([BLOCK_M, BLOCK_DV], dtype=tl.float32)\n    deno = tl.zeros([BLOCK_M], dtype=tl.float32)\n    e_max = tl.zeros([BLOCK_M], dtype=tl.float32) - float(\"inf\")\n    offs_n = tl.arange(0, BLOCK_N)\n\n    if split_id < SPLITS1 - 1:\n    ^\nAssertionError('Mismatched type for start_n between then block (int32) and else block (int64)')\ncandidate.py:598 _extend_split_kernel[(batch_size, num_m_tiles, head_num * SPLITS1)](",
+  "tried": [
+   [
+    1,
+    null
+   ]
+  ],
+  "verdict": "起不来·编译"
+ },
+ {
+  "gpu": "gfx1100",
+  "triton": "3.6.0",
+  "case": "32x8x128:4096:64:4",
+  "launches": [
+   {
+    "kernel": "_extend_split_kernel",
+    "consts": {
+     "Lq": 128,
+     "Lv": 128,
+     "BLOCK_DMODEL": 128,
+     "BLOCK_DV": 128,
+     "BLOCK_M": 64,
+     "BLOCK_N": 64,
+     "SPLITS1": 4
+    },
+    "opts": {
+     "num_warps": 4,
+     "num_stages": 1,
+     "waves_per_eu": 1,
+     "matrix_instr_nonkdim": 16,
+     "kpack": 2
+    },
+    "shared": null,
+    "margin": null,
+    "verdict": "起不来·编译",
+    "vgpr_spill": null,
+    "sgpr_spill": null,
+    "matmul": null,
+    "insts": null
+   }
+  ],
+  "shared": null,
+  "limit": 65536,
+  "margin": null,
+  "why": "CompilationError: at 69:4:\n    offs_dv = tl.arange(0, BLOCK_DV)\n    offs_m = tl.arange(0, BLOCK_M)\n    mask_m = (cur_block_m * BLOCK_M + offs_m) < cur_seq_len_extend\n    mask_d = offs_d < Lq\n    mask_dv = offs_dv < Lv\n\n    acc = tl.zeros([BLOCK_M, BLOCK_DV], dtype=tl.float32)\n    deno = tl.zeros([BLOCK_M], dtype=tl.float32)\n    e_max = tl.zeros([BLOCK_M], dtype=tl.float32) - float(\"inf\")\n    offs_n = tl.arange(0, BLOCK_N)\n\n    if split_id < SPLITS1 - 1:\n    ^\nAssertionError('Mismatched type for start_n between then block (int32) and else block (int64)')\ncandidate.py:598 _extend_split_kernel[(batch_size, num_m_tiles, head_num * SPLITS1)](",
+  "tried": [
+   [
+    1,
+    null
+   ]
+  ],
+  "verdict": "起不来·编译"
+ }
+]

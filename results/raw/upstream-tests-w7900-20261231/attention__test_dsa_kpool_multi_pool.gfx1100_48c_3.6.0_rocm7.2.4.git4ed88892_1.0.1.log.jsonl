@@ -1,0 +1,16 @@
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_dsa_kpool_multi_pool.py", "test": "TestDsaKpoolMultiPool::test_compresses_two_pools_when_draft_window_closes_two"}
+{"event": "at", "step": "编译", "launch": "6495c952cce27c1c", "kernel": "_kpool_assemble_softmax_rotate_write_cache_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "6495c952cce27c1c", "kernel": "_kpool_assemble_softmax_rotate_write_cache_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "6495c952cce27c1c", "kernel": "_kpool_assemble_softmax_rotate_write_cache_kernel"}
+{"event": "at", "step": "编译", "launch": "765b7902befba1a0", "kernel": "_kpool_write_tail_and_maybe_compress_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "765b7902befba1a0", "kernel": "_kpool_write_tail_and_maybe_compress_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "765b7902befba1a0", "kernel": "_kpool_write_tail_and_maybe_compress_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_dsa_kpool_multi_pool.py", "test": "TestDsaKpoolMultiPool::test_compresses_two_pools_when_draft_window_closes_two", "outcome": "跑完", "why": null, "calls": 2, "new": 2, "launches": ["6495c952cce27c1c", "765b7902befba1a0"], "tried": [], "sec": 1.7}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_dsa_kpool_multi_pool.py", "test": "TestDsaKpoolMultiPool::test_effective_n_only_compresses_accepted_pools"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_dsa_kpool_multi_pool.py", "test": "TestDsaKpoolMultiPool::test_effective_n_only_compresses_accepted_pools", "outcome": "跑完", "why": null, "calls": 2, "new": 0, "launches": ["6495c952cce27c1c", "765b7902befba1a0"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_dsa_kpool_multi_pool.py", "test": "TestDsaKpoolMultiPool::test_write_plan_records_every_candidate_pool"}
+{"event": "at", "step": "编译", "launch": "0cfe725adcc00df2", "kernel": "_update_kpool_write_plan_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "0cfe725adcc00df2", "kernel": "_update_kpool_write_plan_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "0cfe725adcc00df2", "kernel": "_update_kpool_write_plan_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_dsa_kpool_multi_pool.py", "test": "TestDsaKpoolMultiPool::test_write_plan_records_every_candidate_pool", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["0cfe725adcc00df2"], "tried": [], "sec": 0.2}
+{"event": "file", "file": "test/registered/kernels/ops/attention/test_dsa_kpool_multi_pool.py", "sec": 8.4, "rss_mb": 1197}

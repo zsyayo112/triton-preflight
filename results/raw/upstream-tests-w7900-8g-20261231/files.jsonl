@@ -1,0 +1,6 @@
+{"at":"2026-12-31T00:53:08Z","file":"test/registered/kernels/ops/moe/test_inkling_silu_and_mul.py","rc":2,"sec":6,"limit":900,"card_mb":8000,"note":""}
+{"at":"2026-12-31T00:53:18Z","file":"test/registered/kernels/ops/memory/test_interleave_rows.py","rc":2,"sec":10,"limit":900,"card_mb":8000,"note":""}
+{"at":"2026-12-31T00:53:26Z","file":"test/registered/kernels/ops/attention/test_kda_input_pack.py","rc":1,"sec":8,"limit":900,"card_mb":8000,"note":""}
+{"at":"2026-12-31T00:53:30Z","file":"test/registered/kernels/ops/attention/qsa/test_qsa_strided_zero_fill.py","rc":2,"sec":4,"limit":900,"card_mb":8000,"note":""}
+{"at":"2026-12-31T00:53:38Z","file":"test/registered/kernels/ops/attention/test_attn_res_mix_large_tokens.py","rc":2,"sec":8,"limit":900,"card_mb":8000,"note":""}
+{"at":"2026-12-31T00:54:37Z","file":"test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py","rc":1,"sec":59,"limit":1800,"card_mb":8000,"note":""}

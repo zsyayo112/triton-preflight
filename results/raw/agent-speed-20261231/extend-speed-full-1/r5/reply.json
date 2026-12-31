@@ -1,0 +1,32 @@
+{
+ "text": "上一轮的 PassManager 失败根因：新 token 数=1 时 `BLOCK_M=1`、G=4 → `R=4`，`tl.dot` 的 M 维小于 16，AMD 后端无法下降成 MMA。给 R 加 16 的下限（顺手删掉一行死代码）。\n\n<<<<<<< SEARCH\n    BLOCK_M = max(1, min(triton.next_power_of_2(max_len_extend), R_TARGET // G))\n    if BLOCK_M * G > R_TARGET:\n        return None\n    R = BLOCK_M * G\n=======\n    BLOCK_M = max(1, min(triton.next_power_of_2(max_len_extend), R_TARGET // G))\n    if BLOCK_M * G > R_TARGET:\n        return None\n    # tl.dot 的 M 维在 gfx1100 上必须 >= 16，否则 PassManager 直接编译失败\n    if BLOCK_M * G < 16:\n        BLOCK_M = max(1, 16 // G)\n    R = BLOCK_M * G\n>>>>>>> REPLACE\n\n<<<<<<< SEARCH\n    e_max_safe = tl.maximum(e_max, -1e20)\n    base = (cur_seq * num_m_tiles + cur_block_m) * tl.num_programs(2) // SPLITS1 + cur_kv_head\n    kv_head_num = tl.num_programs(2) // SPLITS1\n    base = (cur_seq * num_m_tiles + cur_block_m) * kv_head_num + cur_kv_head\n=======\n    e_max_safe = tl.maximum(e_max, -1e20)\n    kv_head_num = tl.num_programs(2) // SPLITS1\n    base = (cur_seq * num_m_tiles + cur_block_m) * kv_head_num + cur_kv_head\n>>>>>>> REPLACE\n\n下一轮请带体检（共享内存/寄存器溢出）和 90 用例结果。",
+ "usage": {
+  "completion_tokens": 2043,
+  "prompt_tokens": 12811,
+  "total_tokens": 14854,
+  "prompt_tokens_details": {
+   "cached_tokens": 46
+  }
+ },
+ "finish": "stop",
+ "model": "Qwen4-35B-A3B-UD-Q6_K",
+ "sec": 55.5,
+ "broken": 0,
+ "system": "你是写显卡算子的工程师，在改 SGLang 的 Triton 代码。只交改动，解释最多三句话。",
+ "seed": 166559402,
+ "max_tokens": 24000,
+ "think": 5041,
+ "capped": false,
+ "sent": 40837,
+ "bytes": 47177,
+ "ask": {
+  "model": "Qwen4-35B-A3B-UD-Q6_K",
+  "temperature": 1.0,
+  "top_p": 0.95,
+  "reasoning_effort": "high",
+  "top_k": 20,
+  "min_p": 0,
+  "reasoning_budget_tokens": 16000,
+  "reasoning_budget_message": "\n\nConsidering the limited time by the user, I have to give the solution based on the thinking directly now."
+ }
+}

@@ -1,0 +1,73 @@
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_muse_spark_qk_norm_rope_store.py", "test": "test_qk_norm_matches_native[None-False-1]"}
+{"event": "at", "step": "编译", "launch": "710c11484e1943fd", "kernel": "_qk_rms_norm_fwd_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "710c11484e1943fd", "kernel": "_qk_rms_norm_fwd_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "710c11484e1943fd", "kernel": "_qk_rms_norm_fwd_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_muse_spark_qk_norm_rope_store.py", "test": "test_qk_norm_matches_native[None-False-1]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["710c11484e1943fd"], "tried": [], "sec": 0.9}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_muse_spark_qk_norm_rope_store.py", "test": "test_qk_norm_matches_native[None-False-17]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_muse_spark_qk_norm_rope_store.py", "test": "test_qk_norm_matches_native[None-False-17]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["710c11484e1943fd"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_muse_spark_qk_norm_rope_store.py", "test": "test_qk_norm_matches_native[None-False-700]"}
+{"event": "at", "step": "编译", "launch": "3fdabd6d31866af0", "kernel": "_qk_rms_norm_fwd_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "3fdabd6d31866af0", "kernel": "_qk_rms_norm_fwd_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "3fdabd6d31866af0", "kernel": "_qk_rms_norm_fwd_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_muse_spark_qk_norm_rope_store.py", "test": "test_qk_norm_matches_native[None-False-700]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["3fdabd6d31866af0"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_muse_spark_qk_norm_rope_store.py", "test": "test_qk_norm_matches_native[None-True-1]"}
+{"event": "at", "step": "编译", "launch": "31714026f740ada8", "kernel": "_qk_rms_norm_fwd_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "31714026f740ada8", "kernel": "_qk_rms_norm_fwd_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "31714026f740ada8", "kernel": "_qk_rms_norm_fwd_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_muse_spark_qk_norm_rope_store.py", "test": "test_qk_norm_matches_native[None-True-1]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["31714026f740ada8"], "tried": [], "sec": 0.4}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_muse_spark_qk_norm_rope_store.py", "test": "test_qk_norm_matches_native[None-True-17]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_muse_spark_qk_norm_rope_store.py", "test": "test_qk_norm_matches_native[None-True-17]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["31714026f740ada8"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_muse_spark_qk_norm_rope_store.py", "test": "test_qk_norm_matches_native[None-True-700]"}
+{"event": "at", "step": "编译", "launch": "8069ed0d38578038", "kernel": "_qk_rms_norm_fwd_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "8069ed0d38578038", "kernel": "_qk_rms_norm_fwd_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "8069ed0d38578038", "kernel": "_qk_rms_norm_fwd_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_muse_spark_qk_norm_rope_store.py", "test": "test_qk_norm_matches_native[None-True-700]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["8069ed0d38578038"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_muse_spark_qk_norm_rope_store.py", "test": "test_qk_norm_matches_native[cache_dtype1-False-1]"}
+{"event": "at", "step": "编译", "launch": "cc8df5a2ed748901", "kernel": "_qk_rms_norm_fwd_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "cc8df5a2ed748901", "kernel": "_qk_rms_norm_fwd_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "cc8df5a2ed748901", "kernel": "_qk_rms_norm_fwd_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_muse_spark_qk_norm_rope_store.py", "test": "test_qk_norm_matches_native[cache_dtype1-False-1]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["cc8df5a2ed748901"], "tried": [], "sec": 0.8}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_muse_spark_qk_norm_rope_store.py", "test": "test_qk_norm_matches_native[cache_dtype1-False-17]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_muse_spark_qk_norm_rope_store.py", "test": "test_qk_norm_matches_native[cache_dtype1-False-17]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["cc8df5a2ed748901"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_muse_spark_qk_norm_rope_store.py", "test": "test_qk_norm_matches_native[cache_dtype1-False-700]"}
+{"event": "at", "step": "编译", "launch": "c566ff32756d58dd", "kernel": "_qk_rms_norm_fwd_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "c566ff32756d58dd", "kernel": "_qk_rms_norm_fwd_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "c566ff32756d58dd", "kernel": "_qk_rms_norm_fwd_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_muse_spark_qk_norm_rope_store.py", "test": "test_qk_norm_matches_native[cache_dtype1-False-700]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["c566ff32756d58dd"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_muse_spark_qk_norm_rope_store.py", "test": "test_qk_norm_matches_native[cache_dtype1-True-1]"}
+{"event": "at", "step": "编译", "launch": "1c50c695071fc215", "kernel": "_qk_rms_norm_fwd_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "1c50c695071fc215", "kernel": "_qk_rms_norm_fwd_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "1c50c695071fc215", "kernel": "_qk_rms_norm_fwd_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_muse_spark_qk_norm_rope_store.py", "test": "test_qk_norm_matches_native[cache_dtype1-True-1]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["1c50c695071fc215"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_muse_spark_qk_norm_rope_store.py", "test": "test_qk_norm_matches_native[cache_dtype1-True-17]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_muse_spark_qk_norm_rope_store.py", "test": "test_qk_norm_matches_native[cache_dtype1-True-17]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["1c50c695071fc215"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_muse_spark_qk_norm_rope_store.py", "test": "test_qk_norm_matches_native[cache_dtype1-True-700]"}
+{"event": "at", "step": "编译", "launch": "53b6314c32ba6333", "kernel": "_qk_rms_norm_fwd_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "53b6314c32ba6333", "kernel": "_qk_rms_norm_fwd_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "53b6314c32ba6333", "kernel": "_qk_rms_norm_fwd_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_muse_spark_qk_norm_rope_store.py", "test": "test_qk_norm_matches_native[cache_dtype1-True-700]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["53b6314c32ba6333"], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_muse_spark_qk_norm_rope_store.py", "test": "test_qk_norm_matches_native[cache_dtype2-False-1]"}
+{"event": "at", "step": "编译", "launch": "e890af92551826d9", "kernel": "_qk_rms_norm_fwd_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "e890af92551826d9", "kernel": "_qk_rms_norm_fwd_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "e890af92551826d9", "kernel": "_qk_rms_norm_fwd_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_muse_spark_qk_norm_rope_store.py", "test": "test_qk_norm_matches_native[cache_dtype2-False-1]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["e890af92551826d9"], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_muse_spark_qk_norm_rope_store.py", "test": "test_qk_norm_matches_native[cache_dtype2-False-17]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_muse_spark_qk_norm_rope_store.py", "test": "test_qk_norm_matches_native[cache_dtype2-False-17]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["e890af92551826d9"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_muse_spark_qk_norm_rope_store.py", "test": "test_qk_norm_matches_native[cache_dtype2-False-700]"}
+{"event": "at", "step": "编译", "launch": "d6f0a551ef4af5d5", "kernel": "_qk_rms_norm_fwd_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "d6f0a551ef4af5d5", "kernel": "_qk_rms_norm_fwd_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "d6f0a551ef4af5d5", "kernel": "_qk_rms_norm_fwd_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_muse_spark_qk_norm_rope_store.py", "test": "test_qk_norm_matches_native[cache_dtype2-False-700]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["d6f0a551ef4af5d5"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_muse_spark_qk_norm_rope_store.py", "test": "test_qk_norm_matches_native[cache_dtype2-True-1]"}
+{"event": "at", "step": "编译", "launch": "3724b5aa3a71ad13", "kernel": "_qk_rms_norm_fwd_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "3724b5aa3a71ad13", "kernel": "_qk_rms_norm_fwd_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "3724b5aa3a71ad13", "kernel": "_qk_rms_norm_fwd_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_muse_spark_qk_norm_rope_store.py", "test": "test_qk_norm_matches_native[cache_dtype2-True-1]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["3724b5aa3a71ad13"], "tried": [], "sec": 0.1}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_muse_spark_qk_norm_rope_store.py", "test": "test_qk_norm_matches_native[cache_dtype2-True-17]"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_muse_spark_qk_norm_rope_store.py", "test": "test_qk_norm_matches_native[cache_dtype2-True-17]", "outcome": "跑完", "why": null, "calls": 1, "new": 0, "launches": ["3724b5aa3a71ad13"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_muse_spark_qk_norm_rope_store.py", "test": "test_qk_norm_matches_native[cache_dtype2-True-700]"}
+{"event": "at", "step": "编译", "launch": "84bce1988e3c747e", "kernel": "_qk_rms_norm_fwd_kernel"}
+{"event": "at", "step": "装进驱动", "launch": "84bce1988e3c747e", "kernel": "_qk_rms_norm_fwd_kernel"}
+{"event": "at", "step": "跑完返回", "launch": "84bce1988e3c747e", "kernel": "_qk_rms_norm_fwd_kernel"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_muse_spark_qk_norm_rope_store.py", "test": "test_qk_norm_matches_native[cache_dtype2-True-700]", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["84bce1988e3c747e"], "tried": [], "sec": 0.2}
+{"event": "file", "file": "test/registered/kernels/ops/attention/test_muse_spark_qk_norm_rope_store.py", "sec": 5.4, "rss_mb": 1397}

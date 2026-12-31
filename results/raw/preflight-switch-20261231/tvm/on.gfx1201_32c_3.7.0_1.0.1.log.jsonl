@@ -1,0 +1,12 @@
+{"event": "begin", "file": "case:matmul:fp16:C", "test": ""}
+{"event": "test", "file": "case:matmul:fp16:C", "test": "", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["5f5a3e1532325d1e"], "tried": [], "sec": 0.3}
+{"event": "begin", "file": "case:matmul:fp16:T", "test": ""}
+{"event": "test", "file": "case:matmul:fp16:T", "test": "", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["a169cf26b3a10b88"], "tried": [], "sec": 7.8}
+{"event": "begin", "file": "case:matmul:bf16:C", "test": ""}
+{"event": "test", "file": "case:matmul:bf16:C", "test": "", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["db18df6a9b2fc288"], "tried": [], "sec": 6.0}
+{"event": "begin", "file": "case:matmul:bf16:T", "test": ""}
+{"event": "test", "file": "case:matmul:bf16:T", "test": "", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["7dc839b823aeb57f"], "tried": [], "sec": 4.6}
+{"event": "begin", "file": "case:matmul:fp32:C", "test": ""}
+{"event": "test", "file": "case:matmul:fp32:C", "test": "", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["3cb89eef21d8f315"], "tried": [], "sec": 3.8}
+{"event": "begin", "file": "case:matmul:fp32:T", "test": ""}
+{"event": "test", "file": "case:matmul:fp32:T", "test": "", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["81bb44dec5edb6bc"], "tried": [], "sec": 9.6}
