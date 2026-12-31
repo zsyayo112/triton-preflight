@@ -88,7 +88,7 @@ jobs:
   gpu-check:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - uses: zsyayo112/triton-preflight@main
         with:
           tests: 会启动内核的测试文件.py

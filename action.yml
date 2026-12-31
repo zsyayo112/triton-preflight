@@ -2,19 +2,19 @@ name: 显卡兼容性检查（triton-preflight）
 description: 只用 CPU，检查 SGLang 的 Triton 内核能否在指定的显卡上启动，并把结果表贴到 PR 下面
 branding: {icon: cpu, color: green}
 inputs:
-  tests: {required: true, description: 测试文件，或自带入口 case:…（写法见 preflight/cases.py），多个用空格隔开}
-  gpus: {default: "gfx950,gfx942,gfx1201,gfx1100,gfx1151", description: 要检查的芯片，逗号隔开}
-  triton: {default: "3.6.0", description: 目标机器上 Triton 的完整版本号，包括加号后面的部分}
-  sglang: {default: "1.0.1", description: PyPI 上的版本号，或者本仓库里 SGLang 源码的目录}
-  overlay: {default: "", description: 只维护几个改动文件时用。目录里的 sglang/ 会覆盖到安装好的 SGLang 上}
-  comment: {default: "true", description: 是否在 PR 下面贴结果表，需要 pull-requests 的写权限}
-  lang: {default: zh, description: 结果表的语言，zh 或 en}
-  fail: {default: "true", description: 有内核启动失败时，是否让这次检查显示为失败}
-  token: {default: "${{ github.token }}", description: 贴评论用的令牌}
+  tests: {required: true, description: "测试文件，或自带入口 case:…（写法见 preflight/cases.py），多个用空格隔开"}
+  gpus: {default: "gfx950,gfx942,gfx1201,gfx1100,gfx1151", description: "要检查的芯片，逗号隔开"}
+  triton: {default: "3.6.0", description: "目标机器上 Triton 的完整版本号，包括加号后面的部分"}
+  sglang: {default: "1.0.1", description: "PyPI 上的版本号，或者本仓库里 SGLang 源码的目录"}
+  overlay: {default: "", description: "只维护几个改动文件时用。目录里的 sglang/ 会覆盖到安装好的 SGLang 上"}
+  comment: {default: "true", description: "是否在 PR 下面贴结果表，需要 pull-requests 的写权限"}
+  lang: {default: zh, description: "结果表的语言，zh 或 en"}
+  fail: {default: "true", description: "有内核启动失败时，是否让这次检查显示为失败"}
+  token: {default: "${{ github.token }}", description: "贴评论用的令牌"}
 runs:
   using: composite
   steps:
-    - uses: actions/setup-python@v5
+    - uses: actions/setup-python@v6
       with: {python-version: "3.12"}
     - name: 安装（CPU 版 PyTorch、SGLang、与目标机器相同的 Triton）
       shell: bash
