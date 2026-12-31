@@ -5,7 +5,7 @@
 录下来的参数是 SGLang 按这张卡选的。换一张卡，它可能选别的块大小、别的算子，那些录不到。"""
 import fcntl, inspect, itertools, json, os, sys, threading, time
 
-from .core import COMP, EDGE, EDGE_BYTES, MEM, NONE, OK, describe, launch_id, named, read, record, tell
+from .core import COMP, EDGE, EDGE_BYTES, MEM, NONE, OK, describe, launch_id, named, options, read, record, tell
 
 
 def start(out, cmd):
@@ -57,7 +57,7 @@ def hook():
         except Exception as e: print(f"preflight：有一次启动没录上。{type(e).__name__}: {e}", file=sys.stderr, flush=True)
 
     def note(fn, signature, constexprs, attrs, device):
-        case = describe(fn, signature, constexprs, attrs, {k: v for k, v in now.kw.items() if k not in {p.name for p in fn.params}})
+        case = describe(fn, signature, constexprs, attrs, options(fn, now.kw))
         tuning = getattr(now, "tuning", None)
         return dict(kernel=fn.__name__, **card(device)[0], consts=named(fn, case), opts=case["opts"], source=caller(), case=case, launch=launch_id(fn, case), when=time.strftime("%F %T UTC", time.gmtime()),
                     **({"tuning": tuning} if tuning else {})), card(device)[1]

@@ -1,0 +1,589 @@
+[aiter] merge tuned file under model_configs/ and configs/ /opt/venv/lib/python3.12/site-packages/aiter/configs/a8w8_bpreshuffle_tuned_gemm.csv:/opt/venv/lib/python3.12/site-packages/aiter/configs/model_configs/a8w8_bpreshuffle_tuned_gemm_dsv3.csv
+[aiter] merge tuned file under model_configs/ and configs/ /opt/venv/lib/python3.12/site-packages/aiter/configs/a8w8_blockscale_tuned_gemm.csv:/opt/venv/lib/python3.12/site-packages/aiter/configs/model_configs/a8w8_blockscale_tuned_gemm_ds_v3.csv
+[aiter] merge tuned file under model_configs/ and configs/ /opt/venv/lib/python3.12/site-packages/aiter/configs/a8w8_blockscale_bpreshuffle_tuned_gemm.csv:/opt/venv/lib/python3.12/site-packages/aiter/configs/model_configs/a8w8_blockscale_bpreshuffle_tuned_gemm_dsv3.csv
+[aiter] import [module_aiter_enum] under /opt/venv/lib/python3.12/site-packages/aiter/jit/module_aiter_enum.so
+/opt/venv/lib/python3.12/site-packages/apex/transformer/functional/fused_rope.py:49: UserWarning: Aiter backend is selected for fused RoPE. This has lower precision. To disable aiter, export USE_ROCM_AITER_ROPE_BACKEND=0
+  warnings.warn("Aiter backend is selected for fused RoPE. This has lower precision. To disable aiter, export USE_ROCM_AITER_ROPE_BACKEND=0", UserWarning)
+/opt/venv/lib/python3.12/site-packages/sglang/launch_server.py:61: UserWarning: 'python -m sglang.launch_server' is still supported, but 'sglang serve' is the recommended entrypoint.
+  Example: sglang serve --model-path <model> [options]
+  warnings.warn(
+/opt/venv/lib/python3.12/site-packages/apex/csrc/amp_C_frontend.cpp -> /opt/venv/lib/python3.12/site-packages/apex/csrc/amp_C_frontend.cpp [skipped, no changes]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/compat.h -> /opt/venv/lib/python3.12/site-packages/apex/csrc/compat.h [skipped, no changes]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/multi_tensor_apply.cuh -> /opt/venv/lib/python3.12/site-packages/apex/csrc/multi_tensor_apply_hip.cuh [skipped, already hipified]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/multi_tensor_sgd_kernel.cu -> /opt/venv/lib/python3.12/site-packages/apex/csrc/multi_tensor_sgd_kernel.hip [skipped, already hipified]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/type_shim.h -> /opt/venv/lib/python3.12/site-packages/apex/csrc/type_shim_hip.h [skipped, already hipified]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/multi_tensor_scale_kernel.cu -> /opt/venv/lib/python3.12/site-packages/apex/csrc/multi_tensor_scale_kernel.hip [skipped, already hipified]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/multi_tensor_axpby_kernel.cu -> /opt/venv/lib/python3.12/site-packages/apex/csrc/multi_tensor_axpby_kernel.hip [skipped, already hipified]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/multi_tensor_apply_base.cuh -> /opt/venv/lib/python3.12/site-packages/apex/csrc/multi_tensor_apply_base_hip.cuh [skipped, already hipified]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/multi_tensor_l2norm_kernel.cu -> /opt/venv/lib/python3.12/site-packages/apex/csrc/multi_tensor_l2norm_kernel.hip [skipped, already hipified]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/multi_tensor_l2norm_kernel_mp.cu -> /opt/venv/lib/python3.12/site-packages/apex/csrc/multi_tensor_l2norm_kernel_mp.hip [skipped, already hipified]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/multi_tensor_l2norm_scale_kernel.cu -> /opt/venv/lib/python3.12/site-packages/apex/csrc/multi_tensor_l2norm_scale_kernel.hip [skipped, already hipified]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/multi_tensor_lamb_stage_1.cu -> /opt/venv/lib/python3.12/site-packages/apex/csrc/multi_tensor_lamb_stage_1.hip [skipped, already hipified]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/multi_tensor_lamb_stage_2.cu -> /opt/venv/lib/python3.12/site-packages/apex/csrc/multi_tensor_lamb_stage_2.hip [skipped, already hipified]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/multi_tensor_adam.cu -> /opt/venv/lib/python3.12/site-packages/apex/csrc/multi_tensor_adam.hip [skipped, already hipified]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/multi_tensor_adagrad.cu -> /opt/venv/lib/python3.12/site-packages/apex/csrc/multi_tensor_adagrad.hip [skipped, already hipified]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/multi_tensor_novograd.cu -> /opt/venv/lib/python3.12/site-packages/apex/csrc/multi_tensor_novograd.hip [skipped, already hipified]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/multi_tensor_lars.cu -> /opt/venv/lib/python3.12/site-packages/apex/csrc/multi_tensor_lars.hip [skipped, already hipified]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/multi_tensor_lamb.cu -> /opt/venv/lib/python3.12/site-packages/apex/csrc/multi_tensor_lamb.hip [skipped, already hipified]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/multi_tensor_lamb_mp.cu -> /opt/venv/lib/python3.12/site-packages/apex/csrc/multi_tensor_lamb_mp.hip [skipped, already hipified]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/type_shim.h -> /opt/venv/lib/python3.12/site-packages/apex/csrc/type_shim_hip.h [skipped, already hipified]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/multi_tensor_apply.cuh -> /opt/venv/lib/python3.12/site-packages/apex/csrc/multi_tensor_apply_hip.cuh [skipped, already hipified]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/compat.h -> /opt/venv/lib/python3.12/site-packages/apex/csrc/compat.h [skipped, no changes]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/multi_tensor_apply_base.cuh -> /opt/venv/lib/python3.12/site-packages/apex/csrc/multi_tensor_apply_base_hip.cuh [skipped, already hipified]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/static_switch.h -> /opt/venv/lib/python3.12/site-packages/apex/csrc/static_switch.h [skipped, no changes]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/megatron/scaled_upper_triang_masked_softmax.h -> /opt/venv/lib/python3.12/site-packages/apex/csrc/megatron/scaled_upper_triang_masked_softmax_hip.h [skipped, already hipified]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/megatron/fused_rotary_positional_embedding.h -> /opt/venv/lib/python3.12/site-packages/apex/csrc/megatron/fused_rotary_positional_embedding_hip.h [skipped, already hipified]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/megatron/generic_scaled_masked_softmax.h -> /opt/venv/lib/python3.12/site-packages/apex/csrc/megatron/generic_scaled_masked_softmax_hip.h [skipped, already hipified]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/megatron/scaled_masked_softmax.h -> /opt/venv/lib/python3.12/site-packages/apex/csrc/megatron/scaled_masked_softmax_hip.h [skipped, already hipified]
+[92mSuccessfully preprocessed all matching files.[0m
+Total number of unsupported CUDA function calls: 0
+
+
+Total number of replaced kernel launches: 89
+[1/1] c++ multi_tensor_lamb.cuda.o multi_tensor_novograd.cuda.o multi_tensor_sgd_kernel.cuda.o multi_tensor_adagrad.cuda.o amp_C_frontend.o multi_tensor_axpby_kernel.cuda.o multi_tensor_l2norm_kernel_mp.cuda.o multi_tensor_l2norm_scale_kernel.cuda.o multi_tensor_adam.cuda.o multi_tensor_scale_kernel.cuda.o multi_tensor_l2norm_kernel.cuda.o multi_tensor_lamb_mp.cuda.o multi_tensor_lamb_stage_1.cuda.o multi_tensor_lars.cuda.o multi_tensor_lamb_stage_2.cuda.o -shared -L/opt/venv/lib/python3.12/site-packages/torch/lib -lc10 -lc10_hip -ltorch_cpu -ltorch_hip -ltorch -ltorch_python -L/opt/rocm-7.2.4/lib -lamdhip64 -o amp_C.so
+Time to load amp_C op: 1.4390881061553955 seconds
+/opt/venv/lib/python3.12/site-packages/apex/csrc/syncbn.cpp -> /opt/venv/lib/python3.12/site-packages/apex/csrc/syncbn.cpp [skipped, no changes]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/welford.cu -> /opt/venv/lib/python3.12/site-packages/apex/csrc/welford.hip [skipped, already hipified]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/type_shim.h -> /opt/venv/lib/python3.12/site-packages/apex/csrc/type_shim_hip.h [skipped, already hipified]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/multi_tensor_apply.cuh -> /opt/venv/lib/python3.12/site-packages/apex/csrc/multi_tensor_apply_hip.cuh [skipped, already hipified]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/compat.h -> /opt/venv/lib/python3.12/site-packages/apex/csrc/compat.h [skipped, no changes]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/multi_tensor_apply_base.cuh -> /opt/venv/lib/python3.12/site-packages/apex/csrc/multi_tensor_apply_base_hip.cuh [skipped, already hipified]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/static_switch.h -> /opt/venv/lib/python3.12/site-packages/apex/csrc/static_switch.h [skipped, no changes]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/megatron/scaled_upper_triang_masked_softmax.h -> /opt/venv/lib/python3.12/site-packages/apex/csrc/megatron/scaled_upper_triang_masked_softmax_hip.h [skipped, already hipified]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/megatron/fused_rotary_positional_embedding.h -> /opt/venv/lib/python3.12/site-packages/apex/csrc/megatron/fused_rotary_positional_embedding_hip.h [skipped, already hipified]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/megatron/generic_scaled_masked_softmax.h -> /opt/venv/lib/python3.12/site-packages/apex/csrc/megatron/generic_scaled_masked_softmax_hip.h [skipped, already hipified]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/megatron/scaled_masked_softmax.h -> /opt/venv/lib/python3.12/site-packages/apex/csrc/megatron/scaled_masked_softmax_hip.h [skipped, already hipified]
+[92mSuccessfully preprocessed all matching files.[0m
+Total number of unsupported CUDA function calls: 0
+
+
+Total number of replaced kernel launches: 100
+[1/1] c++ syncbn.o welford.cuda.o -shared -L/opt/venv/lib/python3.12/site-packages/torch/lib -lc10 -lc10_hip -ltorch_cpu -ltorch_hip -ltorch -ltorch_python -L/opt/rocm-7.2.4/lib -lamdhip64 -o syncbn.so
+Time to load syncbn op: 0.45780158042907715 seconds
+/opt/venv/lib/python3.12/site-packages/apex/csrc/megatron/fused_weight_gradient_dense.cpp -> /opt/venv/lib/python3.12/site-packages/apex/csrc/megatron/fused_weight_gradient_dense.cpp [skipped, no changes]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/megatron/fused_weight_gradient_dense_cuda.cu -> /opt/venv/lib/python3.12/site-packages/apex/csrc/megatron/fused_weight_gradient_dense_hip.hip [skipped, already hipified]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/megatron/fused_weight_gradient_dense_16bit_prec_cuda.cu -> /opt/venv/lib/python3.12/site-packages/apex/csrc/megatron/fused_weight_gradient_dense_16bit_prec_hip.hip [skipped, already hipified]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/type_shim.h -> /opt/venv/lib/python3.12/site-packages/apex/csrc/type_shim_hip.h [skipped, already hipified]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/multi_tensor_apply.cuh -> /opt/venv/lib/python3.12/site-packages/apex/csrc/multi_tensor_apply_hip.cuh [skipped, already hipified]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/compat.h -> /opt/venv/lib/python3.12/site-packages/apex/csrc/compat.h [skipped, no changes]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/multi_tensor_apply_base.cuh -> /opt/venv/lib/python3.12/site-packages/apex/csrc/multi_tensor_apply_base_hip.cuh [skipped, already hipified]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/static_switch.h -> /opt/venv/lib/python3.12/site-packages/apex/csrc/static_switch.h [skipped, no changes]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/megatron/scaled_upper_triang_masked_softmax.h -> /opt/venv/lib/python3.12/site-packages/apex/csrc/megatron/scaled_upper_triang_masked_softmax_hip.h [skipped, already hipified]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/megatron/fused_rotary_positional_embedding.h -> /opt/venv/lib/python3.12/site-packages/apex/csrc/megatron/fused_rotary_positional_embedding_hip.h [skipped, already hipified]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/megatron/generic_scaled_masked_softmax.h -> /opt/venv/lib/python3.12/site-packages/apex/csrc/megatron/generic_scaled_masked_softmax_hip.h [skipped, already hipified]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/megatron/scaled_masked_softmax.h -> /opt/venv/lib/python3.12/site-packages/apex/csrc/megatron/scaled_masked_softmax_hip.h [skipped, already hipified]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/megatron/scaled_upper_triang_masked_softmax.h -> /opt/venv/lib/python3.12/site-packages/apex/csrc/megatron/scaled_upper_triang_masked_softmax_hip.h [skipped, already hipified]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/megatron/fused_rotary_positional_embedding.h -> /opt/venv/lib/python3.12/site-packages/apex/csrc/megatron/fused_rotary_positional_embedding_hip.h [skipped, already hipified]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/megatron/generic_scaled_masked_softmax.h -> /opt/venv/lib/python3.12/site-packages/apex/csrc/megatron/generic_scaled_masked_softmax_hip.h [skipped, already hipified]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/megatron/scaled_masked_softmax.h -> /opt/venv/lib/python3.12/site-packages/apex/csrc/megatron/scaled_masked_softmax_hip.h [skipped, already hipified]
+[92mSuccessfully preprocessed all matching files.[0m
+Total number of unsupported CUDA function calls: 0
+
+
+Total number of replaced kernel launches: 164
+[1/1] c++ fused_weight_gradient_dense_hip.cuda.o fused_weight_gradient_dense.o fused_weight_gradient_dense_16bit_prec_hip.cuda.o -shared -L/opt/venv/lib/python3.12/site-packages/torch/lib -lc10 -lc10_hip -ltorch_cpu -ltorch_hip -ltorch -ltorch_python -L/opt/rocm-7.2.4/lib -lamdhip64 -o fused_weight_gradient_mlp_cuda.so
+[2026-12-31 21:29:00] server_args=ServerArgs(model_path='/workspace/models/Qwen3-8B', tokenizer_path='/workspace/models/Qwen3-8B', tokenizer_mode='auto', tokenizer_backend='huggingface', tokenizer_worker_num=1, detokenizer_worker_num=1, skip_tokenizer_init=False, load_format='auto', model_loader_extra_config='{}', trust_remote_code=False, context_length=None, is_embedding=False, enable_multimodal=None, revision=None, model_impl='auto', model_config_parser='auto', json_model_override_args='{}', dtype='auto', quantization=None, quantization_param_path=None, kv_cache_dtype='auto', enable_fp32_lm_head=False, modelopt_quant=None, modelopt_checkpoint_restore_path=None, modelopt_checkpoint_save_path=None, modelopt_export_path=None, quantize_and_serve=False, rl_quant_profile=None, enable_tf32_matmul=False, mem_fraction_static=0.9, max_running_requests=8, max_queued_requests=None, max_total_tokens=44768, chunked_prefill_size=4096, prefill_decode_interval=0, enable_dynamic_chunking=False, max_prefill_tokens=16384, prefill_max_requests=None, schedule_policy='fcfs', enable_priority_scheduling=False, disable_priority_preemption=False, default_priority_value=None, abort_on_priority_when_disabled=False, schedule_low_priority_values_first=False, priority_scheduling_preemption_threshold=10, retraction_policy='length', schedule_conservativeness=1.0, page_size=1, c128_page_size=16, swa_full_tokens_ratio=0.8, disable_hybrid_swa_memory=False, radix_eviction_policy='lru', prefill_only_disable_kv_cache=False, disable_radix_cache=False, enable_page_major_kv_layout=False, enable_unified_memory=False, disable_chunked_prefix_cache=False, disable_overlap_schedule=True, num_continuous_decode_steps=1, scheduler_recv_interval=1, enable_mixed_chunk=False, nccl_port=None, dist_timeout=None, dist_init_addr=None, nnodes=1, node_rank=0, tp_size=1, dcp_size=1, pp_size=1, pp_max_micro_batch_size=None, pp_async_batch_depth=0, dp_size=1, load_balance_method='round_robin', attn_cp_size=1, moe_dp_size=1, dwdp_size=1, dcp_comm_backend='ag_rs', dcp_replicate_q_proj=None, enable_prefill_cp=False, cp_strategy=None, enable_dsa_cache_layer_split=False, enable_dsa_prefill_context_parallel=False, dsa_prefill_cp_mode='round-robin-split', enable_prefill_context_parallel=False, prefill_cp_mode='in-seq-split', enable_cp_decode_attn_tp=False, enable_dp_attention=False, enable_dp_attention_local_control_broadcast=False, enable_dp_lm_head=False, enable_tp_lm_head_all_to_all=False, enable_attn_tp_input_scattered=False, enable_shared_experts_attn_tp=False, enable_dense_mlp_attn_tp=False, disable_attn_tp_gather=False, enable_p2p_check=False, device='cuda', base_gpu_id=0, gpu_id_step=1, random_seed=759475440, mlx_enable_sampling=False, watchdog_timeout=300, soft_watchdog_timeout=None, sleep_on_idle=False, use_ray=False, custom_sigquit_handler=None, numa_node=None, gc_threshold=None, host='127.0.0.1', port=30037, fastapi_root_path='', smg_grpc_mode=False, grpc_mode=False, grpc_port=None, sidecar=None, sidecar_args=None, skip_server_warmup=False, warmups=None, enable_http2=False, http2_max_concurrent_streams=200, ssl_keyfile=None, ssl_certfile=None, ssl_ca_certs=None, ssl_keyfile_password=None, enable_ssl_refresh=False, api_key=None, admin_api_key=None, served_model_name='/workspace/models/Qwen3-8B', weight_version='default', chat_template=None, hf_chat_template_name=None, completion_template=None, file_storage_path='sglang_storage', enable_cache_report=False, reasoning_parser=None, default_chat_template_kwargs=None, strip_thinking_cache=False, enable_strict_thinking=False, tool_call_parser=None, tool_server=None, sampling_defaults='model', asr_max_buffer_seconds=60, asr_max_concurrent_sessions=32, preferred_sampling_params=None, allow_auto_truncate=False, stream_interval=1, batch_notify_size=16, stream_response_default_include_usage=False, incremental_streaming_output=False, enable_streaming_session=False, enable_session_radix_cache=False, log_level='info', log_level_http=None, log_requests=False, log_requests_level=2, log_requests_format='text', log_requests_target=None, uvicorn_access_log_exclude_prefixes=[], crash_dump_folder=None, show_time_cost=False, enable_metrics=False, smg_http_sidecar_port=None, enable_mfu_metrics=False, enable_metrics_for_all_schedulers=False, load_snapshot_publish_interval=15, tokenizer_metrics_custom_labels_header='x-custom-labels', tokenizer_metrics_allowed_custom_labels=None, extra_metric_labels=None, bucket_time_to_first_token=None, bucket_inter_token_latency=None, bucket_e2e_request_latency=None, prompt_tokens_buckets=None, generation_tokens_buckets=None, gc_warning_threshold_secs=0.0, decode_log_interval=40, enable_request_time_stats_logging=False, kv_events_config=None, enable_forward_pass_metrics=False, forward_pass_metrics_worker_id='', forward_pass_metrics_ipc_name=None, enable_trace=False, trace_modules='request', otlp_traces_endpoint='localhost:4317', export_metrics_to_file=False, export_metrics_to_file_dir=None, stat_loggers=None, constrained_json_whitespace_pattern=None, constrained_json_disable_any_whitespace=False, attention_backend='triton', decode_attention_backend=None, prefill_attention_backend=None, sampling_backend='pytorch', grammar_backend='xgrammar', radix_cache_backend=None, mm_attention_backend=None, fp8_gemm_runner_backend='auto', fp4_gemm_runner_backend='auto', bf16_gemm_backend='auto', dsa_prefill_backend=None, dsv4_prefill_backend='auto', dsa_decode_backend=None, dsa_paged_mqa_logits_backend='auto', dsa_topk_backend='sgl-kernel', disable_flashinfer_autotune=False, flashinfer_autotune_skip_ops=None, mamba_backend='triton', cuda_graph_config=CudaGraphConfig(decode=PhaseConfig(backend='disabled', max_bs=32, bs=[1, 2, 4, 8, 12, 16, 24, 32], tc_compiler='eager', full_prefill_max_req=None, full_prefill_prefix_chunk_tokens=None), prefill=PhaseConfig(backend='disabled', max_bs=4096, bs=[4, 8, 12, 16, 20, 24, 28, 32, 48, 64, 80, 96, 112, 128, 144, 160, 176, 192, 208, 224, 240, 256, 288, 320, 352, 384, 416, 448, 480, 512, 576, 640, 704, 768, 832, 896, 960, 1024, 1280, 1536, 1792, 2048, 2304, 2560, 2816, 3072, 3328, 3584, 3840, 4096], tc_compiler='eager', full_prefill_max_req=None, full_prefill_prefix_chunk_tokens=None)), cuda_graph_backend_decode=None, cuda_graph_backend_prefill=None, cuda_graph_max_bs_decode=None, cuda_graph_max_bs_prefill=None, cuda_graph_bs_decode=None, cuda_graph_bs_prefill=None, cuda_graph_tc_compiler=None, disable_prefill_cuda_graph=True, disable_decode_cuda_graph=True, disable_cuda_graph=True, disable_cuda_graph_padding=False, enable_profile_cuda_graph=False, enable_cudagraph_gc=False, debug_cuda_graph=False, enable_layerwise_nvtx_marker=False, enable_nccl_nvls=False, enable_symm_mem=False, triton_attention_reduce_in_fp32=False, triton_attention_num_kv_splits=16, triton_attention_split_tile_size=None, flashinfer_mla_disable_ragged=False, enable_fused_qk_norm_rope=False, enable_precise_embedding_interpolation=False, enable_fused_moe_sum_all_reduce=False, enable_deepseek_v4_fp4_indexer=False, disable_custom_all_reduce=False, enable_mscclpp=False, enable_torch_symm_mem=False, enable_scattered_sconv=False, pre_warm_nccl=False, enable_quant_communications=False, enable_flashinfer_allreduce_fusion=False, enforce_disable_flashinfer_allreduce_fusion=False, flashinfer_allreduce_fusion_backend=None, enable_aiter_allreduce_fusion=False, enable_torch_compile=False, enable_torch_compile_debug_mode=False, torch_compile_max_bs=32, speculative_algorithm=None, speculative_draft_model_path=None, speculative_draft_model_revision=None, speculative_draft_load_format=None, speculative_num_steps=None, speculative_eagle_topk=None, speculative_num_draft_tokens=None, speculative_dflash_block_size=None, speculative_dspark_block_size=None, speculative_dspark_sps_table_path=None, speculative_dspark_confidence_sts_path=None, speculative_dspark_align_verify_tokens_to_graph_tier=False, speculative_accept_threshold_single=1.0, speculative_accept_threshold_acc=1.0, speculative_use_rejection_sampling=False, speculative_token_map=None, speculative_attention_mode='prefill', speculative_draft_attention_backend=None, speculative_draft_kv_cache_dtype=None, speculative_draft_window_size=None, speculative_moe_runner_backend='auto', speculative_moe_a2a_backend=None, speculative_draft_model_quantization=None, _speculative_draft_quantization_explicitly_set=False, speculative_skip_dp_mlp_sync=False, enable_multi_layer_eagle=False, speculative_adaptive=False, speculative_adaptive_config=None, decoupled_spec_bind_endpoint=None, decoupled_spec_connect_endpoints=None, decoupled_spec_rank=None, decoupled_spec_role='null', spec_trace_dir=None, speculative_ngram_min_bfs_breadth=1, speculative_ngram_max_bfs_breadth=10, speculative_ngram_match_type='BFS', speculative_ngram_max_trie_depth=18, speculative_ngram_capacity=10000000, speculative_ngram_external_corpus_path=None, speculative_ngram_external_sam_budget=0, speculative_ngram_external_corpus_max_tokens=10000000, ep_size=1, moe_a2a_backend='none', enable_w4a4_mxfp4_megamoe=False, moe_runner_backend='auto', flashinfer_mxfp4_moe_precision='default', deepep_mode='auto', fuseep_mode=2, deepep_dispatcher_output_dtype='auto', ep_num_redundant_experts=0, ep_dispatch_algorithm=None, init_expert_location='trivial', enable_eplb=False, eplb_algorithm='auto', eplb_rebalance_num_iterations=1000, eplb_rebalance_layers_per_chunk=None, eplb_min_rebalancing_utilization_threshold=1.0, expert_distribution_recorder_mode=None, expert_distribution_recorder_buffer_size=1000, expert_balancedness_report_mode='off', deepep_config=None, moe_dense_tp_size=None, elastic_ep_backend=None, enable_elastic_expert_backup=False, mooncake_ib_device=None, enable_waterfill=False, ep_join_mode=None, ep_join_rank_offset=0, elastic_ep_initial_size=None, max_ep_size=None, elastic_ep_scale_timeout=600, elastic_ep_rejoin=False, disable_flashinfer_cutlass_moe_fp4_allgather=False, disable_shared_experts_fusion=False, enforce_shared_experts_fusion=False, max_mamba_cache_size=None, mamba_ssm_dtype=None, mamba_max_states_per_path=-1, enable_mamba_cache_stochastic_rounding=False, mamba_cache_philox_rounds=0, mamba_full_memory_ratio=0.9, mamba_radix_cache_strategy='auto', uses_mamba_radix_cache=False, mamba_track_interval=256, enable_int8_mamba_checkpoint=False, int8_mamba_ckpt_size=None, linear_attn_backend='triton', linear_attn_decode_backend=None, linear_attn_prefill_backend=None, linear_attn_verify_backend=None, enable_linear_replayssm=False, linear_replayssm_cache_len=16, enable_linear_replayssm_spec=False, enable_hierarchical_cache=False, hicache_host_memory_mode='cache', hicache_ratio=2.0, hicache_size=0, hicache_write_policy='write_through', hicache_io_backend='kernel', hicache_mem_layout='page_first', hicache_storage_backend=None, hicache_storage_prefetch_policy='timeout', hicache_storage_backend_extra_config=None, enable_hisparse=False, hisparse_config=None, enable_broadcast_mm_inputs_process=False, enable_prefix_mm_cache=False, mm_enable_dp_encoder=False, mm_process_config={}, mm_processor_worker_num=0, mm_io_worker_num=0, allowed_media_domains=[], media_url_max_file_size_mb=64, mm_preprocess_cache_size_mb=None, trust_mm_content_hashes=False, limit_mm_data_per_request=None, enable_mm_global_cache=False, image_processor_backend='auto', mm_global_cache_backend='mooncake', disable_fast_image_processor=False, mm_feature_transport='cpu', keep_mm_feature_on_device=False, enable_lora=None, enable_lora_overlap_loading=None, max_lora_rank=None, lora_target_modules=None, lora_paths=None, max_loaded_loras=None, max_loras_per_batch=8, lora_eviction_policy='lru', lora_backend='csgmv', max_lora_chunk_size=16, experts_shared_outer_loras=None, lora_use_virtual_experts=False, lora_strict_loading=False, lora_drain_wait_threshold=0.0, enable_two_batch_overlap=False, enable_single_batch_overlap=False, tbo_token_distribution_threshold=0.48, cpu_offload_gb=0, offload_group_size=-1, offload_num_in_group=1, offload_prefetch_step=1, offload_mode='cpu', enable_lmcache=False, lmcache_config_file=None, enable_flexkv=False, flexkv_config_file=None, kt_weight_path=None, kt_method='AMXINT4', kt_cpuinfer=None, kt_threadpool_count=2, kt_num_gpu_experts=None, kt_max_deferred_experts_per_token=None, dllm_algorithm=None, dllm_algorithm_config=None, dllm_fdfo=True, disaggregation_mode='null', disaggregation_transfer_backend='mooncake', disaggregation_bootstrap_port=8998, disaggregation_ib_device=None, disaggregation_decode_enable_radix_cache=False, disaggregation_decode_enable_offload_kvcache=False, disaggregation_decode_retraction_backup=None, num_reserved_decode_tokens=512, disaggregation_decode_extra_slots=None, disaggregation_decode_polling_interval=1, optimistic_prefill_attempts=0, encoder_only=False, language_only=False, language_model_only=False, encoder_transfer_backend='zmq_to_scheduler', encoder_urls=[], encoder_bootstrap_port=8997, encoder_register_urls=[], enable_adaptive_dispatch_to_encoder=False, enable_pdmux=False, pdmux_config_path=None, sm_group_num=8, startup_weight_load_mode='serial', custom_weight_loader=[], weight_loader_disable_mmap=False, weight_loader_prefetch_checkpoints=False, weight_loader_prefetch_num_threads=4, weight_loader_drop_cache_after_load=False, remote_instance_weight_loader_seed_instance_ip=None, remote_instance_weight_loader_seed_instance_service_port=None, remote_instance_weight_loader_send_weights_group_ports=None, remote_instance_weight_loader_backend='nccl', remote_instance_weight_loader_start_seed_via_transfer_engine=False, engine_info_bootstrap_port=6789, modelexpress_config=None, download_dir=None, model_checksum=None, delete_ckpt_after_loading=False, decrypted_config_file=None, decrypted_draft_config_file=None, checkpoint_engine_wait_weights_before_ready=False, enable_prefill_delayer=False, prefill_delayer_max_delay_passes=30, prefill_delayer_token_usage_low_watermark=None, prefill_delayer_forward_passes_buckets=None, prefill_delayer_wait_seconds_buckets=None, prefill_delayer_queue_min_ratio=None, prefill_delayer_max_delay_ms=None, min_free_slots_delay=None, enable_deterministic_inference=False, rl_on_policy_target=None, kv_canary='none', kv_canary_real_data='none', kv_canary_sweep_interval=0, enable_dynamic_batch_tokenizer=False, dynamic_batch_tokenizer_batch_size=32, dynamic_batch_tokenizer_batch_timeout=0.002, enable_tokenizer_batch_encode=False, disable_tokenizer_batch_decode=False, debug_tensor_dump_output_folder=None, debug_tensor_dump_layers=None, debug_tensor_dump_input_file=None, enable_memory_saver=False, enable_weights_cpu_backup=False, enable_draft_weights_cpu_backup=False, enable_custom_logit_processor=False, enable_return_hidden_states=False, return_hidden_states_mode=None, enable_return_routed_experts=False, enable_return_indexer_topk=False, disable_outlines_disk_cache=False, enable_mis=False, weight_cache_mode='off', weight_cache_socket=None, weight_cache_timeout=1800, forward_hooks=None, msprobe_dump_config=None)
+Time to load fused_weight_gradient_mlp_cuda op: 0.5036592483520508 seconds
+[2026-12-31 21:29:01] Using default HuggingFace chat template with detected content format: string
+[2026-12-31 21:29:01] Auto-detected template features: reasoning_config=ReasoningToggleConfig(toggle_param='enable_thinking', default_enabled=True, special_case=None, effort_kwarg=None), reasoning_parser=qwen3, tool_call_parser=qwen
+[aiter] merge tuned file under model_configs/ and configs/ /opt/venv/lib/python3.12/site-packages/aiter/configs/a8w8_bpreshuffle_tuned_gemm.csv:/opt/venv/lib/python3.12/site-packages/aiter/configs/model_configs/a8w8_bpreshuffle_tuned_gemm_dsv3.csv
+[aiter] merge tuned file under model_configs/ and configs/ /opt/venv/lib/python3.12/site-packages/aiter/configs/a8w8_bpreshuffle_tuned_gemm.csv:/opt/venv/lib/python3.12/site-packages/aiter/configs/model_configs/a8w8_bpreshuffle_tuned_gemm_dsv3.csv
+[aiter] merge tuned file under model_configs/ and configs/ /opt/venv/lib/python3.12/site-packages/aiter/configs/a8w8_blockscale_tuned_gemm.csv:/opt/venv/lib/python3.12/site-packages/aiter/configs/model_configs/a8w8_blockscale_tuned_gemm_ds_v3.csv
+[aiter] merge tuned file under model_configs/ and configs/ /opt/venv/lib/python3.12/site-packages/aiter/configs/a8w8_blockscale_bpreshuffle_tuned_gemm.csv:/opt/venv/lib/python3.12/site-packages/aiter/configs/model_configs/a8w8_blockscale_bpreshuffle_tuned_gemm_dsv3.csv
+[aiter] merge tuned file under model_configs/ and configs/ /opt/venv/lib/python3.12/site-packages/aiter/configs/a8w8_blockscale_tuned_gemm.csv:/opt/venv/lib/python3.12/site-packages/aiter/configs/model_configs/a8w8_blockscale_tuned_gemm_ds_v3.csv
+[aiter] merge tuned file under model_configs/ and configs/ /opt/venv/lib/python3.12/site-packages/aiter/configs/a8w8_blockscale_bpreshuffle_tuned_gemm.csv:/opt/venv/lib/python3.12/site-packages/aiter/configs/model_configs/a8w8_blockscale_bpreshuffle_tuned_gemm_dsv3.csv
+[aiter] import [module_aiter_enum] under /opt/venv/lib/python3.12/site-packages/aiter/jit/module_aiter_enum.so
+[aiter] import [module_aiter_enum] under /opt/venv/lib/python3.12/site-packages/aiter/jit/module_aiter_enum.so
+/opt/venv/lib/python3.12/site-packages/apex/transformer/functional/fused_rope.py:49: UserWarning: Aiter backend is selected for fused RoPE. This has lower precision. To disable aiter, export USE_ROCM_AITER_ROPE_BACKEND=0
+  warnings.warn("Aiter backend is selected for fused RoPE. This has lower precision. To disable aiter, export USE_ROCM_AITER_ROPE_BACKEND=0", UserWarning)
+/opt/venv/lib/python3.12/site-packages/apex/transformer/functional/fused_rope.py:49: UserWarning: Aiter backend is selected for fused RoPE. This has lower precision. To disable aiter, export USE_ROCM_AITER_ROPE_BACKEND=0
+  warnings.warn("Aiter backend is selected for fused RoPE. This has lower precision. To disable aiter, export USE_ROCM_AITER_ROPE_BACKEND=0", UserWarning)
+/opt/venv/lib/python3.12/site-packages/apex/csrc/amp_C_frontend.cpp -> /opt/venv/lib/python3.12/site-packages/apex/csrc/amp_C_frontend.cpp [skipped, no changes]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/compat.h -> /opt/venv/lib/python3.12/site-packages/apex/csrc/compat.h [skipped, no changes]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/multi_tensor_apply.cuh -> /opt/venv/lib/python3.12/site-packages/apex/csrc/multi_tensor_apply_hip.cuh [skipped, already hipified]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/multi_tensor_sgd_kernel.cu -> /opt/venv/lib/python3.12/site-packages/apex/csrc/multi_tensor_sgd_kernel.hip [skipped, already hipified]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/type_shim.h -> /opt/venv/lib/python3.12/site-packages/apex/csrc/type_shim_hip.h [skipped, already hipified]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/multi_tensor_scale_kernel.cu -> /opt/venv/lib/python3.12/site-packages/apex/csrc/multi_tensor_scale_kernel.hip [skipped, already hipified]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/multi_tensor_axpby_kernel.cu -> /opt/venv/lib/python3.12/site-packages/apex/csrc/multi_tensor_axpby_kernel.hip [skipped, already hipified]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/multi_tensor_apply_base.cuh -> /opt/venv/lib/python3.12/site-packages/apex/csrc/multi_tensor_apply_base_hip.cuh [skipped, already hipified]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/multi_tensor_l2norm_kernel.cu -> /opt/venv/lib/python3.12/site-packages/apex/csrc/multi_tensor_l2norm_kernel.hip [skipped, already hipified]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/multi_tensor_l2norm_kernel_mp.cu -> /opt/venv/lib/python3.12/site-packages/apex/csrc/multi_tensor_l2norm_kernel_mp.hip [skipped, already hipified]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/multi_tensor_l2norm_scale_kernel.cu -> /opt/venv/lib/python3.12/site-packages/apex/csrc/multi_tensor_l2norm_scale_kernel.hip [skipped, already hipified]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/multi_tensor_lamb_stage_1.cu -> /opt/venv/lib/python3.12/site-packages/apex/csrc/multi_tensor_lamb_stage_1.hip [skipped, already hipified]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/multi_tensor_lamb_stage_2.cu -> /opt/venv/lib/python3.12/site-packages/apex/csrc/multi_tensor_lamb_stage_2.hip [skipped, already hipified]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/multi_tensor_adam.cu -> /opt/venv/lib/python3.12/site-packages/apex/csrc/multi_tensor_adam.hip [skipped, already hipified]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/multi_tensor_adagrad.cu -> /opt/venv/lib/python3.12/site-packages/apex/csrc/multi_tensor_adagrad.hip [skipped, already hipified]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/multi_tensor_novograd.cu -> /opt/venv/lib/python3.12/site-packages/apex/csrc/multi_tensor_novograd.hip [skipped, already hipified]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/multi_tensor_lars.cu -> /opt/venv/lib/python3.12/site-packages/apex/csrc/multi_tensor_lars.hip [skipped, already hipified]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/multi_tensor_lamb.cu -> /opt/venv/lib/python3.12/site-packages/apex/csrc/multi_tensor_lamb.hip [skipped, already hipified]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/multi_tensor_lamb_mp.cu -> /opt/venv/lib/python3.12/site-packages/apex/csrc/multi_tensor_lamb_mp.hip [skipped, already hipified]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/type_shim.h -> /opt/venv/lib/python3.12/site-packages/apex/csrc/type_shim_hip.h [skipped, already hipified]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/multi_tensor_apply.cuh -> /opt/venv/lib/python3.12/site-packages/apex/csrc/multi_tensor_apply_hip.cuh [skipped, already hipified]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/compat.h -> /opt/venv/lib/python3.12/site-packages/apex/csrc/compat.h [skipped, no changes]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/multi_tensor_apply_base.cuh -> /opt/venv/lib/python3.12/site-packages/apex/csrc/multi_tensor_apply_base_hip.cuh [skipped, already hipified]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/static_switch.h -> /opt/venv/lib/python3.12/site-packages/apex/csrc/static_switch.h [skipped, no changes]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/megatron/scaled_upper_triang_masked_softmax.h -> /opt/venv/lib/python3.12/site-packages/apex/csrc/megatron/scaled_upper_triang_masked_softmax_hip.h [skipped, already hipified]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/megatron/fused_rotary_positional_embedding.h -> /opt/venv/lib/python3.12/site-packages/apex/csrc/megatron/fused_rotary_positional_embedding_hip.h [skipped, already hipified]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/megatron/generic_scaled_masked_softmax.h -> /opt/venv/lib/python3.12/site-packages/apex/csrc/megatron/generic_scaled_masked_softmax_hip.h [skipped, already hipified]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/megatron/scaled_masked_softmax.h -> /opt/venv/lib/python3.12/site-packages/apex/csrc/megatron/scaled_masked_softmax_hip.h [skipped, already hipified]
+[92mSuccessfully preprocessed all matching files.[0m
+Total number of unsupported CUDA function calls: 0
+
+
+Total number of replaced kernel launches: 89
+[1/1] c++ multi_tensor_lamb_stage_2.cuda.o amp_C_frontend.o multi_tensor_l2norm_kernel_mp.cuda.o multi_tensor_novograd.cuda.o multi_tensor_lamb_mp.cuda.o multi_tensor_lamb_stage_1.cuda.o multi_tensor_axpby_kernel.cuda.o multi_tensor_adagrad.cuda.o multi_tensor_lamb.cuda.o multi_tensor_sgd_kernel.cuda.o multi_tensor_scale_kernel.cuda.o multi_tensor_adam.cuda.o multi_tensor_lars.cuda.o multi_tensor_l2norm_scale_kernel.cuda.o multi_tensor_l2norm_kernel.cuda.o -shared -L/opt/venv/lib/python3.12/site-packages/torch/lib -lc10 -lc10_hip -ltorch_cpu -ltorch_hip -ltorch -ltorch_python -L/opt/rocm-7.2.4/lib -lamdhip64 -o amp_C.so
+Time to load amp_C op: 1.433767557144165 seconds
+/opt/venv/lib/python3.12/site-packages/apex/csrc/syncbn.cpp -> /opt/venv/lib/python3.12/site-packages/apex/csrc/syncbn.cpp [skipped, no changes]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/welford.cu -> /opt/venv/lib/python3.12/site-packages/apex/csrc/welford.hip [skipped, already hipified]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/type_shim.h -> /opt/venv/lib/python3.12/site-packages/apex/csrc/type_shim_hip.h [skipped, already hipified]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/multi_tensor_apply.cuh -> /opt/venv/lib/python3.12/site-packages/apex/csrc/multi_tensor_apply_hip.cuh [skipped, already hipified]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/compat.h -> /opt/venv/lib/python3.12/site-packages/apex/csrc/compat.h [skipped, no changes]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/multi_tensor_apply_base.cuh -> /opt/venv/lib/python3.12/site-packages/apex/csrc/multi_tensor_apply_base_hip.cuh [skipped, already hipified]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/static_switch.h -> /opt/venv/lib/python3.12/site-packages/apex/csrc/static_switch.h [skipped, no changes]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/megatron/scaled_upper_triang_masked_softmax.h -> /opt/venv/lib/python3.12/site-packages/apex/csrc/megatron/scaled_upper_triang_masked_softmax_hip.h [skipped, already hipified]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/megatron/fused_rotary_positional_embedding.h -> /opt/venv/lib/python3.12/site-packages/apex/csrc/megatron/fused_rotary_positional_embedding_hip.h [skipped, already hipified]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/megatron/generic_scaled_masked_softmax.h -> /opt/venv/lib/python3.12/site-packages/apex/csrc/megatron/generic_scaled_masked_softmax_hip.h [skipped, already hipified]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/megatron/scaled_masked_softmax.h -> /opt/venv/lib/python3.12/site-packages/apex/csrc/megatron/scaled_masked_softmax_hip.h [skipped, already hipified]
+[92mSuccessfully preprocessed all matching files.[0m
+Total number of unsupported CUDA function calls: 0
+
+
+Total number of replaced kernel launches: 100
+[1/1] c++ welford.cuda.o syncbn.o -shared -L/opt/venv/lib/python3.12/site-packages/torch/lib -lc10 -lc10_hip -ltorch_cpu -ltorch_hip -ltorch -ltorch_python -L/opt/rocm-7.2.4/lib -lamdhip64 -o syncbn.so
+Time to load syncbn op: 0.4707961082458496 seconds
+/opt/venv/lib/python3.12/site-packages/apex/csrc/megatron/fused_weight_gradient_dense.cpp -> /opt/venv/lib/python3.12/site-packages/apex/csrc/megatron/fused_weight_gradient_dense.cpp [skipped, no changes]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/megatron/fused_weight_gradient_dense_cuda.cu -> /opt/venv/lib/python3.12/site-packages/apex/csrc/megatron/fused_weight_gradient_dense_hip.hip [skipped, already hipified]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/megatron/fused_weight_gradient_dense_16bit_prec_cuda.cu -> /opt/venv/lib/python3.12/site-packages/apex/csrc/megatron/fused_weight_gradient_dense_16bit_prec_hip.hip [skipped, already hipified]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/type_shim.h -> /opt/venv/lib/python3.12/site-packages/apex/csrc/type_shim_hip.h [skipped, already hipified]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/multi_tensor_apply.cuh -> /opt/venv/lib/python3.12/site-packages/apex/csrc/multi_tensor_apply_hip.cuh [skipped, already hipified]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/compat.h -> /opt/venv/lib/python3.12/site-packages/apex/csrc/compat.h [skipped, no changes]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/multi_tensor_apply_base.cuh -> /opt/venv/lib/python3.12/site-packages/apex/csrc/multi_tensor_apply_base_hip.cuh [skipped, already hipified]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/static_switch.h -> /opt/venv/lib/python3.12/site-packages/apex/csrc/static_switch.h [skipped, no changes]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/megatron/scaled_upper_triang_masked_softmax.h -> /opt/venv/lib/python3.12/site-packages/apex/csrc/megatron/scaled_upper_triang_masked_softmax_hip.h [skipped, already hipified]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/megatron/fused_rotary_positional_embedding.h -> /opt/venv/lib/python3.12/site-packages/apex/csrc/megatron/fused_rotary_positional_embedding_hip.h [skipped, already hipified]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/megatron/generic_scaled_masked_softmax.h -> /opt/venv/lib/python3.12/site-packages/apex/csrc/megatron/generic_scaled_masked_softmax_hip.h [skipped, already hipified]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/megatron/scaled_masked_softmax.h -> /opt/venv/lib/python3.12/site-packages/apex/csrc/megatron/scaled_masked_softmax_hip.h [skipped, already hipified]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/megatron/scaled_upper_triang_masked_softmax.h -> /opt/venv/lib/python3.12/site-packages/apex/csrc/megatron/scaled_upper_triang_masked_softmax_hip.h [skipped, already hipified]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/megatron/fused_rotary_positional_embedding.h -> /opt/venv/lib/python3.12/site-packages/apex/csrc/megatron/fused_rotary_positional_embedding_hip.h [skipped, already hipified]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/megatron/generic_scaled_masked_softmax.h -> /opt/venv/lib/python3.12/site-packages/apex/csrc/megatron/generic_scaled_masked_softmax_hip.h [skipped, already hipified]
+/opt/venv/lib/python3.12/site-packages/apex/csrc/megatron/scaled_masked_softmax.h -> /opt/venv/lib/python3.12/site-packages/apex/csrc/megatron/scaled_masked_softmax_hip.h [skipped, already hipified]
+[92mSuccessfully preprocessed all matching files.[0m
+Total number of unsupported CUDA function calls: 0
+
+
+Total number of replaced kernel launches: 164
+ninja: no work to do.
+[2026-12-31 21:29:13] Init torch distributed begin.
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[2026-12-31 21:29:13] Init torch distributed ends. elapsed=0.06 s, mem usage=0.23 GB
+[2026-12-31 21:29:14] Ignore import error when loading sglang.srt.models.inkling: No module named 'cutlass'
+[2026-12-31 21:29:14] Load weight begin. avail mem=47.73 GB
+Time to load fused_weight_gradient_mlp_cuda op: 0.052498817443847656 seconds
+Multi-thread loading shards:   0% Completed | 0/5 [00:00<?, ?it/s]Multi-thread loading shards:  20% Completed | 1/5 [00:07<00:30,  7.57s/it]Multi-thread loading shards:  40% Completed | 2/5 [00:15<00:23,  7.94s/it]Multi-thread loading shards:  60% Completed | 3/5 [00:23<00:16,  8.07s/it]Multi-thread loading shards:  80% Completed | 4/5 [00:31<00:07,  7.74s/it]Multi-thread loading shards: 100% Completed | 5/5 [00:34<00:00,  6.02s/it]Multi-thread loading shards: 100% Completed | 5/5 [00:34<00:00,  6.84s/it]
+[2026-12-31 21:29:51] Load weight end. elapsed=36.88 s, type=Qwen3ForCausalLM, avail mem=19.14 GB, mem usage=28.59 GB.
+[2026-12-31 21:29:51] KV Cache is allocated. dtype: torch.bfloat16, #tokens: 44768, K size: 3.07 GB, V size: 3.07 GB
+[2026-12-31 21:29:51] Memory pool end. avail mem=12.96 GB
+[2026-12-31 21:29:52] Disable prefill CUDA graph because cuda_graph_config resolved prefill.backend='disabled' (e.g. via --cuda-graph-backend-prefill=disabled or auto-disable rules).
+[2026-12-31 21:29:52] max_total_num_tokens=44768, chunked_prefill_size=4096, max_prefill_tokens=16384, max_running_requests=8, context_len=40960, available_gpu_mem=12.84 GB
+[2026-12-31 21:29:52] Init Unified Radix Cache. Components: (<ComponentType.FULL: 0>,). Tree Core: UnifiedTreeCore
+[2026-12-31 21:29:52] Tree cache initialized: source=default impl=UnifiedRadixCache hybrid_swa=False hybrid_ssm=False hicache_attached=False streaming_wrapped=False
+[2026-12-31 21:29:52] Engine startup timings (s): load_weight=36.88, kv_cache_allocation=0.02, scheduler_e2e=39.04, cuda_graph={prefill=0.00, decode=0.00, target_verify=0.00, draft_prefill=0.00, draft_decode=0.00, draft_extend=0.00}, tokenizer_e2e=52.14
+[2026-12-31 21:29:52] INFO:     Started server process [8856]
+[2026-12-31 21:29:52] INFO:     Waiting for application startup.
+[2026-12-31 21:29:52] Using default chat sampling params from model generation config: {'temperature': 0.6, 'top_k': 20, 'top_p': 0.95}
+[2026-12-31 21:29:52] INFO:     Application startup complete.
+[2026-12-31 21:29:52] INFO:     Uvicorn running on http://127.0.0.1:30037 (Press CTRL+C to quit)
+[2026-12-31 21:29:53] INFO:     127.0.0.1:52866 - "GET /model_info HTTP/1.1" 200 OK
+[2026-12-31 21:29:53] INFO:     127.0.0.1:52878 - "GET /health_generate HTTP/1.1" 503 Service Unavailable
+[rank0]:[W1231 21:29:53.814218278 Context.cpp:511] Warning: Attempting to use CK on an unsupported architecture! Cannot set backend to CK (function operator())
+[2026-12-31 21:29:53] Prefill batch, #new-seq: 1, #new-token: 6, #cached-token: 0, token usage: 0.00, #running-req: 0, #queue-req: 0, #pending-token: 0, cuda graph: False, input throughput (token/s): 3.23
+[2026-12-31 21:29:54] INFO:     127.0.0.1:52870 - "POST /generate HTTP/1.1" 200 OK
+[2026-12-31 21:29:54] Freezing GC in Scheduler process. gen0: 138->0, gen1: 2020->0, gen2: 1118783->0
+[2026-12-31 21:29:54] Freezing GC in Tokenizer Manager process. gen0: 382->0, gen1: 0->0, gen2: 1224102->0
+[2026-12-31 21:29:54] INFO:     127.0.0.1:39998 - "POST /freeze_gc HTTP/1.1" 200 OK
+[2026-12-31 21:29:54] The server is fired up and ready to roll!
+[2026-12-31 21:29:54] Freezing GC in Detokenizer Manager process. gen0: 373->0, gen1: 0->0, gen2: 942977->0
+[2026-12-31 21:29:55] Prefill batch, #new-seq: 1, #new-token: 1, #cached-token: 0, token usage: 0.00, #running-req: 0, #queue-req: 0, #pending-token: 0, cuda graph: False, input throughput (token/s): 0.58
+[2026-12-31 21:29:56] INFO:     127.0.0.1:40014 - "GET /health_generate HTTP/1.1" 200 OK
+[2026-12-31 21:29:56] INFO:     127.0.0.1:40018 - "POST /generate HTTP/1.1" 200 OK
+[2026-12-31 21:29:57] Prefill batch, #new-seq: 1, #new-token: 4096, #cached-token: 0, token usage: 0.09, #running-req: 0, #queue-req: 0, #pending-token: 28736, cuda graph: False, input throughput (token/s): 1992.24
+[2026-12-31 21:29:59] Prefill batch, #new-seq: 1, #new-token: 4096, #cached-token: 0, token usage: 0.18, #running-req: 0, #queue-req: 0, #pending-token: 24640, cuda graph: False, input throughput (token/s): 3131.54
+[2026-12-31 21:30:00] Prefill batch, #new-seq: 1, #new-token: 4096, #cached-token: 0, token usage: 0.27, #running-req: 0, #queue-req: 0, #pending-token: 20544, cuda graph: False, input throughput (token/s): 2702.50
+[2026-12-31 21:30:02] Prefill batch, #new-seq: 1, #new-token: 4096, #cached-token: 0, token usage: 0.37, #running-req: 0, #queue-req: 0, #pending-token: 16448, cuda graph: False, input throughput (token/s): 2363.96
+[2026-12-31 21:30:04] Prefill batch, #new-seq: 1, #new-token: 4096, #cached-token: 0, token usage: 0.46, #running-req: 0, #queue-req: 0, #pending-token: 12352, cuda graph: False, input throughput (token/s): 2094.22
+[2026-12-31 21:30:06] Prefill batch, #new-seq: 1, #new-token: 4096, #cached-token: 0, token usage: 0.55, #running-req: 0, #queue-req: 0, #pending-token: 8256, cuda graph: False, input throughput (token/s): 1877.13
+[2026-12-31 21:30:08] Prefill batch, #new-seq: 1, #new-token: 4096, #cached-token: 0, token usage: 0.64, #running-req: 0, #queue-req: 0, #pending-token: 4160, cuda graph: False, input throughput (token/s): 1697.26
+[2026-12-31 21:30:11] Prefill batch, #new-seq: 1, #new-token: 4096, #cached-token: 0, token usage: 0.73, #running-req: 0, #queue-req: 0, #pending-token: 64, cuda graph: False, input throughput (token/s): 1546.47
+[2026-12-31 21:30:11] Prefill batch, #new-seq: 1, #new-token: 64, #cached-token: 0, token usage: 0.00, #running-req: 0, #queue-req: 0, #pending-token: 0, cuda graph: False, input throughput (token/s): 377.24
+[2026-12-31 21:30:11] INFO:     127.0.0.1:48024 - "POST /generate HTTP/1.1" 200 OK
+[2026-12-31 21:30:11] Prefill batch, #new-seq: 1, #new-token: 64, #cached-token: 32768, token usage: 0.73, #running-req: 0, #queue-req: 0, #pending-token: 0, cuda graph: False, input throughput (token/s): 214.72
+[2026-12-31 21:30:12] INFO:     127.0.0.1:48032 - "POST /generate HTTP/1.1" 200 OK
+[2026-12-31 21:30:12] Prefill batch, #new-seq: 1, #new-token: 64, #cached-token: 32768, token usage: 0.73, #running-req: 0, #queue-req: 0, #pending-token: 0, cuda graph: False, input throughput (token/s): 133.62
+[2026-12-31 21:30:12] INFO:     127.0.0.1:48044 - "POST /generate HTTP/1.1" 200 OK
+[2026-12-31 21:30:12] Prefill batch, #new-seq: 1, #new-token: 64, #cached-token: 32768, token usage: 0.73, #running-req: 0, #queue-req: 0, #pending-token: 0, cuda graph: False, input throughput (token/s): 133.64
+[2026-12-31 21:30:13] INFO:     127.0.0.1:48060 - "POST /generate HTTP/1.1" 200 OK
+[2026-12-31 21:30:13] Prefill batch, #new-seq: 1, #new-token: 64, #cached-token: 32768, token usage: 0.73, #running-req: 0, #queue-req: 0, #pending-token: 0, cuda graph: False, input throughput (token/s): 133.32
+[2026-12-31 21:30:13] INFO:     127.0.0.1:48072 - "POST /generate HTTP/1.1" 200 OK
+[2026-12-31 21:30:14] Prefill batch, #new-seq: 1, #new-token: 64, #cached-token: 32768, token usage: 0.73, #running-req: 0, #queue-req: 0, #pending-token: 0, cuda graph: False, input throughput (token/s): 98.74
+[2026-12-31 21:30:14] INFO:     127.0.0.1:52832 - "POST /generate HTTP/1.1" 200 OK
+[2026-12-31 21:30:14] Prefill batch, #new-seq: 1, #new-token: 64, #cached-token: 32768, token usage: 0.73, #running-req: 0, #queue-req: 0, #pending-token: 0, cuda graph: False, input throughput (token/s): 158.51
+[2026-12-31 21:30:14] INFO:     127.0.0.1:52838 - "POST /generate HTTP/1.1" 200 OK
+[2026-12-31 21:30:14] Prefill batch, #new-seq: 1, #new-token: 64, #cached-token: 32768, token usage: 0.73, #running-req: 0, #queue-req: 0, #pending-token: 0, cuda graph: False, input throughput (token/s): 166.68
+[2026-12-31 21:30:15] INFO:     127.0.0.1:52844 - "POST /generate HTTP/1.1" 200 OK
+[2026-12-31 21:30:15] Prefill batch, #new-seq: 1, #new-token: 64, #cached-token: 32768, token usage: 0.73, #running-req: 0, #queue-req: 0, #pending-token: 0, cuda graph: False, input throughput (token/s): 163.13
+[2026-12-31 21:30:15] INFO:     127.0.0.1:52852 - "POST /generate HTTP/1.1" 200 OK
+[2026-12-31 21:30:15] Prefill batch, #new-seq: 1, #new-token: 64, #cached-token: 32768, token usage: 0.73, #running-req: 0, #queue-req: 0, #pending-token: 0, cuda graph: False, input throughput (token/s): 138.35
+[2026-12-31 21:30:15] INFO:     127.0.0.1:52860 - "POST /generate HTTP/1.1" 200 OK
+[2026-12-31 21:30:16] Prefill batch, #new-seq: 1, #new-token: 64, #cached-token: 32768, token usage: 0.73, #running-req: 0, #queue-req: 0, #pending-token: 0, cuda graph: False, input throughput (token/s): 158.74
+[2026-12-31 21:30:16] INFO:     127.0.0.1:52872 - "POST /generate HTTP/1.1" 200 OK
+[2026-12-31 21:30:16] Prefill batch, #new-seq: 1, #new-token: 64, #cached-token: 32768, token usage: 0.73, #running-req: 0, #queue-req: 0, #pending-token: 0, cuda graph: False, input throughput (token/s): 207.78
+[2026-12-31 21:30:16] Decode batch, #running-req: 1, #token: 0, token usage: 0.00, cuda graph: False, gen throughput (token/s): 1.64, #queue-req: 0
+[2026-12-31 21:30:16] INFO:     127.0.0.1:52876 - "POST /generate HTTP/1.1" 200 OK
+[2026-12-31 21:30:16] Prefill batch, #new-seq: 1, #new-token: 64, #cached-token: 32768, token usage: 0.73, #running-req: 0, #queue-req: 0, #pending-token: 0, cuda graph: False, input throughput (token/s): 207.58
+[2026-12-31 21:30:16] INFO:     127.0.0.1:52890 - "POST /generate HTTP/1.1" 200 OK
+[2026-12-31 21:30:17] Prefill batch, #new-seq: 1, #new-token: 64, #cached-token: 8192, token usage: 0.18, #running-req: 0, #queue-req: 0, #pending-token: 0, cuda graph: False, input throughput (token/s): 193.62
+[2026-12-31 21:30:17] INFO:     127.0.0.1:52906 - "POST /generate HTTP/1.1" 200 OK
+[2026-12-31 21:30:17] Prefill batch, #new-seq: 1, #new-token: 64, #cached-token: 8192, token usage: 0.18, #running-req: 0, #queue-req: 0, #pending-token: 0, cuda graph: False, input throughput (token/s): 169.52
+[2026-12-31 21:30:17] INFO:     127.0.0.1:52912 - "POST /generate HTTP/1.1" 200 OK
+[2026-12-31 21:30:17] Prefill batch, #new-seq: 1, #new-token: 64, #cached-token: 8192, token usage: 0.18, #running-req: 0, #queue-req: 0, #pending-token: 0, cuda graph: False, input throughput (token/s): 169.34
+[2026-12-31 21:30:18] INFO:     127.0.0.1:52920 - "POST /generate HTTP/1.1" 200 OK
+[2026-12-31 21:30:18] Prefill batch, #new-seq: 1, #new-token: 64, #cached-token: 8192, token usage: 0.18, #running-req: 0, #queue-req: 0, #pending-token: 0, cuda graph: False, input throughput (token/s): 169.59
+[2026-12-31 21:30:18] INFO:     127.0.0.1:52928 - "POST /generate HTTP/1.1" 200 OK
+[2026-12-31 21:30:18] Prefill batch, #new-seq: 1, #new-token: 64, #cached-token: 8192, token usage: 0.18, #running-req: 0, #queue-req: 0, #pending-token: 0, cuda graph: False, input throughput (token/s): 176.86
+[2026-12-31 21:30:18] INFO:     127.0.0.1:52934 - "POST /generate HTTP/1.1" 200 OK
+[2026-12-31 21:30:18] Prefill batch, #new-seq: 1, #new-token: 64, #cached-token: 8192, token usage: 0.18, #running-req: 0, #queue-req: 0, #pending-token: 0, cuda graph: False, input throughput (token/s): 194.43
+[2026-12-31 21:30:19] INFO:     127.0.0.1:52940 - "POST /generate HTTP/1.1" 200 OK
+[2026-12-31 21:30:19] Prefill batch, #new-seq: 1, #new-token: 64, #cached-token: 8192, token usage: 0.18, #running-req: 0, #queue-req: 0, #pending-token: 0, cuda graph: False, input throughput (token/s): 191.96
+[2026-12-31 21:30:19] INFO:     127.0.0.1:52946 - "POST /generate HTTP/1.1" 200 OK
+[2026-12-31 21:30:19] Prefill batch, #new-seq: 1, #new-token: 64, #cached-token: 8192, token usage: 0.18, #running-req: 0, #queue-req: 0, #pending-token: 0, cuda graph: False, input throughput (token/s): 179.64
+[2026-12-31 21:30:19] INFO:     127.0.0.1:52954 - "POST /generate HTTP/1.1" 200 OK
+[2026-12-31 21:30:19] Prefill batch, #new-seq: 1, #new-token: 64, #cached-token: 8192, token usage: 0.18, #running-req: 0, #queue-req: 0, #pending-token: 0, cuda graph: False, input throughput (token/s): 179.74
+[2026-12-31 21:30:20] INFO:     127.0.0.1:52962 - "POST /generate HTTP/1.1" 200 OK
+[2026-12-31 21:30:20] Prefill batch, #new-seq: 1, #new-token: 64, #cached-token: 8192, token usage: 0.18, #running-req: 0, #queue-req: 0, #pending-token: 0, cuda graph: False, input throughput (token/s): 218.27
+[2026-12-31 21:30:20] INFO:     127.0.0.1:52976 - "POST /generate HTTP/1.1" 200 OK
+[2026-12-31 21:30:20] Prefill batch, #new-seq: 1, #new-token: 64, #cached-token: 8192, token usage: 0.18, #running-req: 0, #queue-req: 0, #pending-token: 0, cuda graph: False, input throughput (token/s): 235.68
+[2026-12-31 21:30:20] INFO:     127.0.0.1:52990 - "POST /generate HTTP/1.1" 200 OK
+[2026-12-31 21:30:20] Prefill batch, #new-seq: 1, #new-token: 64, #cached-token: 8192, token usage: 0.18, #running-req: 0, #queue-req: 0, #pending-token: 0, cuda graph: False, input throughput (token/s): 235.64
+[2026-12-31 21:30:20] INFO:     127.0.0.1:52994 - "POST /generate HTTP/1.1" 200 OK
+[2026-12-31 21:30:21] Prefill batch, #new-seq: 1, #new-token: 64, #cached-token: 32768, token usage: 0.73, #running-req: 0, #queue-req: 0, #pending-token: 0, cuda graph: False, input throughput (token/s): 181.22
+[2026-12-31 21:30:21] Decode batch, #running-req: 1, #token: 32833, token usage: 0.73, cuda graph: False, gen throughput (token/s): 8.64, #queue-req: 0
+[2026-12-31 21:30:23] Decode batch, #running-req: 1, #token: 32873, token usage: 0.73, cuda graph: False, gen throughput (token/s): 19.48, #queue-req: 0
+[2026-12-31 21:30:25] Decode batch, #running-req: 1, #token: 32913, token usage: 0.74, cuda graph: False, gen throughput (token/s): 19.43, #queue-req: 0
+[2026-12-31 21:30:26] INFO:     127.0.0.1:55792 - "POST /generate HTTP/1.1" 200 OK
+[2026-12-31 21:30:26] Prefill batch, #new-seq: 1, #new-token: 64, #cached-token: 32768, token usage: 0.73, #running-req: 0, #queue-req: 0, #pending-token: 0, cuda graph: False, input throughput (token/s): 12.34
+[2026-12-31 21:30:27] Decode batch, #running-req: 1, #token: 32858, token usage: 0.73, cuda graph: False, gen throughput (token/s): 15.42, #queue-req: 0
+[2026-12-31 21:30:30] Decode batch, #running-req: 1, #token: 32898, token usage: 0.73, cuda graph: False, gen throughput (token/s): 16.55, #queue-req: 0
+[2026-12-31 21:30:32] INFO:     127.0.0.1:55800 - "POST /generate HTTP/1.1" 200 OK
+[2026-12-31 21:30:32] Prefill batch, #new-seq: 1, #new-token: 64, #cached-token: 32768, token usage: 0.73, #running-req: 0, #queue-req: 0, #pending-token: 0, cuda graph: False, input throughput (token/s): 10.78
+[2026-12-31 21:30:32] Decode batch, #running-req: 1, #token: 32843, token usage: 0.73, cuda graph: False, gen throughput (token/s): 16.81, #queue-req: 0
+[2026-12-31 21:30:34] Decode batch, #running-req: 1, #token: 32883, token usage: 0.73, cuda graph: False, gen throughput (token/s): 25.41, #queue-req: 0
+[2026-12-31 21:30:35] Decode batch, #running-req: 1, #token: 32923, token usage: 0.74, cuda graph: False, gen throughput (token/s): 25.42, #queue-req: 0
+[2026-12-31 21:30:36] INFO:     127.0.0.1:52732 - "POST /generate HTTP/1.1" 200 OK
+[2026-12-31 21:30:36] Prefill batch, #new-seq: 1, #new-token: 64, #cached-token: 32768, token usage: 0.73, #running-req: 0, #queue-req: 0, #pending-token: 0, cuda graph: False, input throughput (token/s): 16.20
+[2026-12-31 21:30:38] Decode batch, #running-req: 1, #token: 32868, token usage: 0.73, cuda graph: False, gen throughput (token/s): 15.71, #queue-req: 0
+[2026-12-31 21:30:40] Decode batch, #running-req: 1, #token: 32908, token usage: 0.74, cuda graph: False, gen throughput (token/s): 16.55, #queue-req: 0
+[2026-12-31 21:30:42] INFO:     127.0.0.1:52746 - "POST /generate HTTP/1.1" 200 OK
+[2026-12-31 21:30:42] Prefill batch, #new-seq: 1, #new-token: 64, #cached-token: 32768, token usage: 0.73, #running-req: 0, #queue-req: 0, #pending-token: 0, cuda graph: False, input throughput (token/s): 10.59
+[2026-12-31 21:30:43] Decode batch, #running-req: 1, #token: 32853, token usage: 0.73, cuda graph: False, gen throughput (token/s): 14.73, #queue-req: 0
+[2026-12-31 21:30:45] Decode batch, #running-req: 1, #token: 32893, token usage: 0.73, cuda graph: False, gen throughput (token/s): 16.58, #queue-req: 0
+[2026-12-31 21:30:48] INFO:     127.0.0.1:47214 - "POST /generate HTTP/1.1" 200 OK
+[2026-12-31 21:30:48] Prefill batch, #new-seq: 1, #new-token: 64, #cached-token: 32768, token usage: 0.73, #running-req: 0, #queue-req: 0, #pending-token: 0, cuda graph: False, input throughput (token/s): 10.64
+[2026-12-31 21:30:48] Decode batch, #running-req: 1, #token: 32838, token usage: 0.73, cuda graph: False, gen throughput (token/s): 15.56, #queue-req: 0
+[2026-12-31 21:30:50] Decode batch, #running-req: 1, #token: 32878, token usage: 0.73, cuda graph: False, gen throughput (token/s): 25.44, #queue-req: 0
+[2026-12-31 21:30:51] Decode batch, #running-req: 1, #token: 32918, token usage: 0.74, cuda graph: False, gen throughput (token/s): 25.42, #queue-req: 0
+[2026-12-31 21:30:52] INFO:     127.0.0.1:47218 - "POST /generate HTTP/1.1" 200 OK
+[2026-12-31 21:30:52] Prefill batch, #new-seq: 1, #new-token: 64, #cached-token: 8192, token usage: 0.18, #running-req: 0, #queue-req: 0, #pending-token: 0, cuda graph: False, input throughput (token/s): 15.64
+[2026-12-31 21:30:54] Decode batch, #running-req: 1, #token: 8287, token usage: 0.19, cuda graph: False, gen throughput (token/s): 16.50, #queue-req: 0
+[2026-12-31 21:30:56] Decode batch, #running-req: 1, #token: 8327, token usage: 0.19, cuda graph: False, gen throughput (token/s): 18.08, #queue-req: 0
+[2026-12-31 21:30:57] INFO:     127.0.0.1:54690 - "POST /generate HTTP/1.1" 200 OK
+[2026-12-31 21:30:57] Prefill batch, #new-seq: 1, #new-token: 64, #cached-token: 8192, token usage: 0.18, #running-req: 0, #queue-req: 0, #pending-token: 0, cuda graph: False, input throughput (token/s): 11.71
+[2026-12-31 21:30:58] Decode batch, #running-req: 1, #token: 8272, token usage: 0.18, cuda graph: False, gen throughput (token/s): 16.53, #queue-req: 0
+[2026-12-31 21:31:00] Decode batch, #running-req: 1, #token: 8312, token usage: 0.19, cuda graph: False, gen throughput (token/s): 18.14, #queue-req: 0
+[2026-12-31 21:31:03] INFO:     127.0.0.1:54692 - "POST /generate HTTP/1.1" 200 OK
+[2026-12-31 21:31:03] Prefill batch, #new-seq: 1, #new-token: 64, #cached-token: 8192, token usage: 0.18, #running-req: 0, #queue-req: 0, #pending-token: 0, cuda graph: False, input throughput (token/s): 11.80
+[2026-12-31 21:31:03] Decode batch, #running-req: 1, #token: 8257, token usage: 0.18, cuda graph: False, gen throughput (token/s): 16.77, #queue-req: 0
+[2026-12-31 21:31:05] Decode batch, #running-req: 1, #token: 8297, token usage: 0.19, cuda graph: False, gen throughput (token/s): 21.73, #queue-req: 0
+[2026-12-31 21:31:06] Decode batch, #running-req: 1, #token: 8337, token usage: 0.19, cuda graph: False, gen throughput (token/s): 21.66, #queue-req: 0
+[2026-12-31 21:31:07] INFO:     127.0.0.1:37508 - "POST /generate HTTP/1.1" 200 OK
+[2026-12-31 21:31:07] Prefill batch, #new-seq: 1, #new-token: 64, #cached-token: 8192, token usage: 0.18, #running-req: 0, #queue-req: 0, #pending-token: 0, cuda graph: False, input throughput (token/s): 14.06
+[2026-12-31 21:31:08] Decode batch, #running-req: 1, #token: 8282, token usage: 0.18, cuda graph: False, gen throughput (token/s): 23.44, #queue-req: 0
+[2026-12-31 21:31:10] Decode batch, #running-req: 1, #token: 8322, token usage: 0.19, cuda graph: False, gen throughput (token/s): 29.29, #queue-req: 0
+[2026-12-31 21:31:11] INFO:     127.0.0.1:37510 - "POST /generate HTTP/1.1" 200 OK
+[2026-12-31 21:31:11] Prefill batch, #new-seq: 1, #new-token: 64, #cached-token: 8192, token usage: 0.18, #running-req: 0, #queue-req: 0, #pending-token: 0, cuda graph: False, input throughput (token/s): 18.51
+[2026-12-31 21:31:11] Decode batch, #running-req: 1, #token: 8267, token usage: 0.18, cuda graph: False, gen throughput (token/s): 22.14, #queue-req: 0
+[2026-12-31 21:31:14] Decode batch, #running-req: 1, #token: 8307, token usage: 0.19, cuda graph: False, gen throughput (token/s): 18.16, #queue-req: 0
+[2026-12-31 21:31:16] Decode batch, #running-req: 1, #token: 8347, token usage: 0.19, cuda graph: False, gen throughput (token/s): 18.17, #queue-req: 0
+[2026-12-31 21:31:16] INFO:     127.0.0.1:48246 - "POST /generate HTTP/1.1" 200 OK
+[2026-12-31 21:31:16] Prefill batch, #new-seq: 1, #new-token: 64, #cached-token: 8192, token usage: 0.18, #running-req: 0, #queue-req: 0, #pending-token: 0, cuda graph: False, input throughput (token/s): 11.81
+[2026-12-31 21:31:17] Decode batch, #running-req: 1, #token: 8292, token usage: 0.19, cuda graph: False, gen throughput (token/s): 24.38, #queue-req: 0
+[2026-12-31 21:31:19] Decode batch, #running-req: 1, #token: 8332, token usage: 0.19, cuda graph: False, gen throughput (token/s): 29.30, #queue-req: 0
+[2026-12-31 21:31:20] INFO:     127.0.0.1:48254 - "POST /generate HTTP/1.1" 200 OK
+[2026-12-31 21:31:20] Prefill batch, #new-seq: 1, #new-token: 64, #cached-token: 32768, token usage: 0.73, #running-req: 0, #queue-req: 0, #pending-token: 0, cuda graph: False, input throughput (token/s): 17.87
+[2026-12-31 21:31:21] Decode batch, #running-req: 1, #token: 32853, token usage: 0.73, cuda graph: False, gen throughput (token/s): 22.03, #queue-req: 0
+[2026-12-31 21:31:22] Decode batch, #running-req: 1, #token: 32893, token usage: 0.73, cuda graph: False, gen throughput (token/s): 25.43, #queue-req: 0
+[2026-12-31 21:31:24] INFO:     127.0.0.1:51802 - "POST /generate HTTP/1.1" 200 OK
+[2026-12-31 21:31:24] Prefill batch, #new-seq: 1, #new-token: 64, #cached-token: 32768, token usage: 0.73, #running-req: 0, #queue-req: 0, #pending-token: 0, cuda graph: False, input throughput (token/s): 15.94
+[2026-12-31 21:31:24] Decode batch, #running-req: 1, #token: 32838, token usage: 0.73, cuda graph: False, gen throughput (token/s): 21.60, #queue-req: 0
+[2026-12-31 21:31:26] Decode batch, #running-req: 1, #token: 32878, token usage: 0.73, cuda graph: False, gen throughput (token/s): 25.40, #queue-req: 0
+[2026-12-31 21:31:27] Decode batch, #running-req: 1, #token: 32918, token usage: 0.74, cuda graph: False, gen throughput (token/s): 25.43, #queue-req: 0
+[2026-12-31 21:31:28] INFO:     127.0.0.1:51814 - "POST /generate HTTP/1.1" 200 OK
+[2026-12-31 21:31:28] Prefill batch, #new-seq: 1, #new-token: 64, #cached-token: 32768, token usage: 0.73, #running-req: 0, #queue-req: 0, #pending-token: 0, cuda graph: False, input throughput (token/s): 15.85
+[2026-12-31 21:31:30] Decode batch, #running-req: 1, #token: 32863, token usage: 0.73, cuda graph: False, gen throughput (token/s): 15.76, #queue-req: 0
+[2026-12-31 21:31:32] Decode batch, #running-req: 1, #token: 32903, token usage: 0.73, cuda graph: False, gen throughput (token/s): 16.53, #queue-req: 0
+[2026-12-31 21:31:34] INFO:     127.0.0.1:43640 - "POST /generate HTTP/1.1" 200 OK
+[2026-12-31 21:31:34] Prefill batch, #new-seq: 1, #new-token: 64, #cached-token: 32768, token usage: 0.73, #running-req: 0, #queue-req: 0, #pending-token: 0, cuda graph: False, input throughput (token/s): 10.72
+[2026-12-31 21:31:35] Decode batch, #running-req: 1, #token: 32848, token usage: 0.73, cuda graph: False, gen throughput (token/s): 15.18, #queue-req: 0
+[2026-12-31 21:31:37] Decode batch, #running-req: 1, #token: 32888, token usage: 0.73, cuda graph: False, gen throughput (token/s): 16.53, #queue-req: 0
+[2026-12-31 21:31:40] INFO:     127.0.0.1:43644 - "POST /generate HTTP/1.1" 200 OK
+[2026-12-31 21:31:40] Prefill batch, #new-seq: 1, #new-token: 64, #cached-token: 32768, token usage: 0.73, #running-req: 0, #queue-req: 0, #pending-token: 0, cuda graph: False, input throughput (token/s): 10.67
+[2026-12-31 21:31:40] Decode batch, #running-req: 1, #token: 32833, token usage: 0.73, cuda graph: False, gen throughput (token/s): 15.02, #queue-req: 0
+[2026-12-31 21:31:42] Decode batch, #running-req: 1, #token: 32873, token usage: 0.73, cuda graph: False, gen throughput (token/s): 19.53, #queue-req: 0
+[2026-12-31 21:31:44] Decode batch, #running-req: 1, #token: 32913, token usage: 0.74, cuda graph: False, gen throughput (token/s): 19.47, #queue-req: 0
+[2026-12-31 21:31:45] INFO:     127.0.0.1:48128 - "POST /generate HTTP/1.1" 200 OK
+[2026-12-31 21:31:45] Prefill batch, #new-seq: 1, #new-token: 64, #cached-token: 32768, token usage: 0.73, #running-req: 0, #queue-req: 0, #pending-token: 0, cuda graph: False, input throughput (token/s): 12.37
+[2026-12-31 21:31:46] Decode batch, #running-req: 1, #token: 32858, token usage: 0.73, cuda graph: False, gen throughput (token/s): 15.44, #queue-req: 0
+[2026-12-31 21:31:49] Decode batch, #running-req: 1, #token: 32898, token usage: 0.73, cuda graph: False, gen throughput (token/s): 16.52, #queue-req: 0
+[2026-12-31 21:31:51] INFO:     127.0.0.1:48142 - "POST /generate HTTP/1.1" 200 OK
+[2026-12-31 21:31:51] Prefill batch, #new-seq: 1, #new-token: 64, #cached-token: 8192, token usage: 0.18, #running-req: 0, #queue-req: 0, #pending-token: 0, cuda graph: False, input throughput (token/s): 10.47
+[2026-12-31 21:31:52] Decode batch, #running-req: 1, #token: 8267, token usage: 0.18, cuda graph: False, gen throughput (token/s): 14.67, #queue-req: 0
+[2026-12-31 21:31:54] Decode batch, #running-req: 1, #token: 8307, token usage: 0.19, cuda graph: False, gen throughput (token/s): 18.14, #queue-req: 0
+[2026-12-31 21:31:56] Decode batch, #running-req: 1, #token: 8347, token usage: 0.19, cuda graph: False, gen throughput (token/s): 18.17, #queue-req: 0
+[2026-12-31 21:31:56] INFO:     127.0.0.1:58468 - "POST /generate HTTP/1.1" 200 OK
+[2026-12-31 21:31:56] Prefill batch, #new-seq: 1, #new-token: 64, #cached-token: 8192, token usage: 0.18, #running-req: 0, #queue-req: 0, #pending-token: 0, cuda graph: False, input throughput (token/s): 11.85
+[2026-12-31 21:31:58] Decode batch, #running-req: 1, #token: 8292, token usage: 0.19, cuda graph: False, gen throughput (token/s): 24.67, #queue-req: 0
+[2026-12-31 21:31:59] Decode batch, #running-req: 1, #token: 8332, token usage: 0.19, cuda graph: False, gen throughput (token/s): 29.31, #queue-req: 0
+[2026-12-31 21:32:00] INFO:     127.0.0.1:58470 - "POST /generate HTTP/1.1" 200 OK
+[2026-12-31 21:32:00] Prefill batch, #new-seq: 1, #new-token: 64, #cached-token: 8192, token usage: 0.18, #running-req: 0, #queue-req: 0, #pending-token: 0, cuda graph: False, input throughput (token/s): 18.51
+[2026-12-31 21:32:01] Decode batch, #running-req: 1, #token: 8277, token usage: 0.18, cuda graph: False, gen throughput (token/s): 19.80, #queue-req: 0
+[2026-12-31 21:32:03] Decode batch, #running-req: 1, #token: 8317, token usage: 0.19, cuda graph: False, gen throughput (token/s): 18.12, #queue-req: 0
+[2026-12-31 21:32:05] INFO:     127.0.0.1:45926 - "POST /generate HTTP/1.1" 200 OK
+[2026-12-31 21:32:05] Prefill batch, #new-seq: 1, #new-token: 64, #cached-token: 8192, token usage: 0.18, #running-req: 0, #queue-req: 0, #pending-token: 0, cuda graph: False, input throughput (token/s): 11.77
+[2026-12-31 21:32:06] Decode batch, #running-req: 1, #token: 8262, token usage: 0.18, cuda graph: False, gen throughput (token/s): 16.66, #queue-req: 0
+[2026-12-31 21:32:08] Decode batch, #running-req: 1, #token: 8302, token usage: 0.19, cuda graph: False, gen throughput (token/s): 18.06, #queue-req: 0
+[2026-12-31 21:32:10] Decode batch, #running-req: 1, #token: 8342, token usage: 0.19, cuda graph: False, gen throughput (token/s): 18.07, #queue-req: 0
+[2026-12-31 21:32:11] INFO:     127.0.0.1:45932 - "POST /generate HTTP/1.1" 200 OK
+[2026-12-31 21:32:11] Prefill batch, #new-seq: 1, #new-token: 64, #cached-token: 8192, token usage: 0.18, #running-req: 0, #queue-req: 0, #pending-token: 0, cuda graph: False, input throughput (token/s): 11.75
+[2026-12-31 21:32:12] Decode batch, #running-req: 1, #token: 8287, token usage: 0.19, cuda graph: False, gen throughput (token/s): 22.94, #queue-req: 0
+[2026-12-31 21:32:13] Decode batch, #running-req: 1, #token: 8327, token usage: 0.19, cuda graph: False, gen throughput (token/s): 29.39, #queue-req: 0
+[2026-12-31 21:32:14] INFO:     127.0.0.1:50390 - "POST /generate HTTP/1.1" 200 OK
+[2026-12-31 21:32:14] Prefill batch, #new-seq: 1, #new-token: 64, #cached-token: 8192, token usage: 0.18, #running-req: 0, #queue-req: 0, #pending-token: 0, cuda graph: False, input throughput (token/s): 18.69
+[2026-12-31 21:32:15] Decode batch, #running-req: 1, #token: 8272, token usage: 0.18, cuda graph: False, gen throughput (token/s): 22.96, #queue-req: 0
+[2026-12-31 21:32:17] Decode batch, #running-req: 1, #token: 8312, token usage: 0.19, cuda graph: False, gen throughput (token/s): 21.78, #queue-req: 0
+[2026-12-31 21:32:19] INFO:     127.0.0.1:50402 - "POST /generate HTTP/1.1" 200 OK
+[2026-12-31 21:32:19] Prefill batch, #new-seq: 1, #new-token: 64, #cached-token: 32768, token usage: 0.73, #running-req: 0, #queue-req: 0, #pending-token: 0, cuda graph: False, input throughput (token/s): 13.71
+[2026-12-31 21:32:19] Decode batch, #running-req: 1, #token: 32833, token usage: 0.73, cuda graph: False, gen throughput (token/s): 18.56, #queue-req: 0
+[2026-12-31 21:32:21] Decode batch, #running-req: 1, #token: 32873, token usage: 0.73, cuda graph: False, gen throughput (token/s): 16.56, #queue-req: 0
+[2026-12-31 21:32:24] Decode batch, #running-req: 1, #token: 32913, token usage: 0.74, cuda graph: False, gen throughput (token/s): 16.57, #queue-req: 0
+[2026-12-31 21:32:25] INFO:     127.0.0.1:38266 - "POST /generate HTTP/1.1" 200 OK
+[2026-12-31 21:32:25] Prefill batch, #new-seq: 1, #new-token: 64, #cached-token: 32768, token usage: 0.73, #running-req: 0, #queue-req: 0, #pending-token: 0, cuda graph: False, input throughput (token/s): 10.80
+[2026-12-31 21:32:26] Decode batch, #running-req: 1, #token: 32858, token usage: 0.73, cuda graph: False, gen throughput (token/s): 19.45, #queue-req: 0
+[2026-12-31 21:32:27] Decode batch, #running-req: 1, #token: 32898, token usage: 0.73, cuda graph: False, gen throughput (token/s): 25.52, #queue-req: 0
+[2026-12-31 21:32:29] INFO:     127.0.0.1:38272 - "POST /generate HTTP/1.1" 200 OK
+[2026-12-31 21:32:29] Prefill batch, #new-seq: 1, #new-token: 64, #cached-token: 32768, token usage: 0.73, #running-req: 0, #queue-req: 0, #pending-token: 0, cuda graph: False, input throughput (token/s): 16.26
+[2026-12-31 21:32:29] Decode batch, #running-req: 1, #token: 32843, token usage: 0.73, cuda graph: False, gen throughput (token/s): 19.89, #queue-req: 0
+[2026-12-31 21:32:32] Decode batch, #running-req: 1, #token: 32883, token usage: 0.73, cuda graph: False, gen throughput (token/s): 16.60, #queue-req: 0
+[2026-12-31 21:32:34] Decode batch, #running-req: 1, #token: 32923, token usage: 0.74, cuda graph: False, gen throughput (token/s): 16.59, #queue-req: 0
+[2026-12-31 21:32:35] INFO:     127.0.0.1:46854 - "POST /generate HTTP/1.1" 200 OK
+[2026-12-31 21:32:35] Prefill batch, #new-seq: 1, #new-token: 64, #cached-token: 32768, token usage: 0.73, #running-req: 0, #queue-req: 0, #pending-token: 0, cuda graph: False, input throughput (token/s): 10.66
+[2026-12-31 21:32:36] Decode batch, #running-req: 1, #token: 32868, token usage: 0.73, cuda graph: False, gen throughput (token/s): 20.72, #queue-req: 0
+[2026-12-31 21:32:38] Decode batch, #running-req: 1, #token: 32908, token usage: 0.74, cuda graph: False, gen throughput (token/s): 25.52, #queue-req: 0
+[2026-12-31 21:32:39] INFO:     127.0.0.1:46858 - "POST /generate HTTP/1.1" 200 OK
+[2026-12-31 21:32:39] Prefill batch, #new-seq: 1, #new-token: 64, #cached-token: 32768, token usage: 0.73, #running-req: 0, #queue-req: 0, #pending-token: 0, cuda graph: False, input throughput (token/s): 16.10
+[2026-12-31 21:32:40] Decode batch, #running-req: 1, #token: 32853, token usage: 0.73, cuda graph: False, gen throughput (token/s): 19.35, #queue-req: 0
+[2026-12-31 21:32:42] Decode batch, #running-req: 1, #token: 32893, token usage: 0.73, cuda graph: False, gen throughput (token/s): 19.53, #queue-req: 0
+[2026-12-31 21:32:44] INFO:     127.0.0.1:42598 - "POST /generate HTTP/1.1" 200 OK
+[2026-12-31 21:32:44] Prefill batch, #new-seq: 1, #new-token: 64, #cached-token: 32768, token usage: 0.73, #running-req: 0, #queue-req: 0, #pending-token: 0, cuda graph: False, input throughput (token/s): 12.39
+[2026-12-31 21:32:44] Decode batch, #running-req: 1, #token: 32838, token usage: 0.73, cuda graph: False, gen throughput (token/s): 16.62, #queue-req: 0
+[2026-12-31 21:32:47] Decode batch, #running-req: 1, #token: 32878, token usage: 0.73, cuda graph: False, gen throughput (token/s): 16.56, #queue-req: 0
+[2026-12-31 21:32:49] Decode batch, #running-req: 1, #token: 32918, token usage: 0.74, cuda graph: False, gen throughput (token/s): 16.55, #queue-req: 0
+[2026-12-31 21:32:50] INFO:     127.0.0.1:42604 - "POST /generate HTTP/1.1" 200 OK
+[2026-12-31 21:32:50] Prefill batch, #new-seq: 1, #new-token: 64, #cached-token: 8192, token usage: 0.18, #running-req: 0, #queue-req: 0, #pending-token: 0, cuda graph: False, input throughput (token/s): 10.56
+[2026-12-31 21:32:52] Decode batch, #running-req: 1, #token: 8287, token usage: 0.19, cuda graph: False, gen throughput (token/s): 15.53, #queue-req: 0
+[2026-12-31 21:32:54] Decode batch, #running-req: 1, #token: 8327, token usage: 0.19, cuda graph: False, gen throughput (token/s): 18.18, #queue-req: 0
+[2026-12-31 21:32:55] INFO:     127.0.0.1:36828 - "POST /generate HTTP/1.1" 200 OK
+[2026-12-31 21:32:55] Prefill batch, #new-seq: 1, #new-token: 64, #cached-token: 8192, token usage: 0.18, #running-req: 0, #queue-req: 0, #pending-token: 0, cuda graph: False, input throughput (token/s): 11.86
+[2026-12-31 21:32:56] Decode batch, #running-req: 1, #token: 8272, token usage: 0.18, cuda graph: False, gen throughput (token/s): 19.64, #queue-req: 0
+[2026-12-31 21:32:57] Decode batch, #running-req: 1, #token: 8312, token usage: 0.19, cuda graph: False, gen throughput (token/s): 29.33, #queue-req: 0
+[2026-12-31 21:32:59] INFO:     127.0.0.1:36830 - "POST /generate HTTP/1.1" 200 OK
+[2026-12-31 21:32:59] Prefill batch, #new-seq: 1, #new-token: 64, #cached-token: 8192, token usage: 0.18, #running-req: 0, #queue-req: 0, #pending-token: 0, cuda graph: False, input throughput (token/s): 18.66
+[2026-12-31 21:32:59] Decode batch, #running-req: 1, #token: 8257, token usage: 0.18, cuda graph: False, gen throughput (token/s): 25.56, #queue-req: 0
+[2026-12-31 21:33:01] Decode batch, #running-req: 1, #token: 8297, token usage: 0.19, cuda graph: False, gen throughput (token/s): 21.76, #queue-req: 0
+[2026-12-31 21:33:02] Decode batch, #running-req: 1, #token: 8337, token usage: 0.19, cuda graph: False, gen throughput (token/s): 21.72, #queue-req: 0
+[2026-12-31 21:33:03] INFO:     127.0.0.1:36832 - "POST /generate HTTP/1.1" 200 OK
+[2026-12-31 21:33:03] Prefill batch, #new-seq: 1, #new-token: 64, #cached-token: 8192, token usage: 0.18, #running-req: 0, #queue-req: 0, #pending-token: 0, cuda graph: False, input throughput (token/s): 14.03
+[2026-12-31 21:33:04] Decode batch, #running-req: 1, #token: 8282, token usage: 0.18, cuda graph: False, gen throughput (token/s): 23.18, #queue-req: 0
+[2026-12-31 21:33:06] Decode batch, #running-req: 1, #token: 8322, token usage: 0.19, cuda graph: False, gen throughput (token/s): 29.36, #queue-req: 0
+[2026-12-31 21:33:07] INFO:     127.0.0.1:50644 - "POST /generate HTTP/1.1" 200 OK
+[2026-12-31 21:33:07] Prefill batch, #new-seq: 1, #new-token: 64, #cached-token: 8192, token usage: 0.18, #running-req: 0, #queue-req: 0, #pending-token: 0, cuda graph: False, input throughput (token/s): 18.66
+[2026-12-31 21:33:07] Decode batch, #running-req: 1, #token: 8267, token usage: 0.18, cuda graph: False, gen throughput (token/s): 22.41, #queue-req: 0
+[2026-12-31 21:33:10] Decode batch, #running-req: 1, #token: 8307, token usage: 0.19, cuda graph: False, gen throughput (token/s): 18.15, #queue-req: 0
+[2026-12-31 21:33:12] Decode batch, #running-req: 1, #token: 8347, token usage: 0.19, cuda graph: False, gen throughput (token/s): 18.18, #queue-req: 0
+[2026-12-31 21:33:12] INFO:     127.0.0.1:50652 - "POST /generate HTTP/1.1" 200 OK
+[2026-12-31 21:33:12] Prefill batch, #new-seq: 1, #new-token: 64, #cached-token: 8192, token usage: 0.18, #running-req: 0, #queue-req: 0, #pending-token: 0, cuda graph: False, input throughput (token/s): 11.76
+[2026-12-31 21:33:14] Decode batch, #running-req: 1, #token: 8292, token usage: 0.19, cuda graph: False, gen throughput (token/s): 16.52, #queue-req: 0
+[2026-12-31 21:33:16] Decode batch, #running-req: 1, #token: 8332, token usage: 0.19, cuda graph: False, gen throughput (token/s): 18.10, #queue-req: 0
+[2026-12-31 21:33:18] INFO:     127.0.0.1:34600 - "POST /generate HTTP/1.1" 200 OK
+[2026-12-31 21:33:18] Prefill batch, #new-seq: 1, #new-token: 64, #cached-token: 32768, token usage: 0.73, #running-req: 0, #queue-req: 0, #pending-token: 0, cuda graph: False, input throughput (token/s): 11.21
+[2026-12-31 21:33:19] Decode batch, #running-req: 1, #token: 32853, token usage: 0.73, cuda graph: False, gen throughput (token/s): 14.39, #queue-req: 0
+[2026-12-31 21:33:22] Decode batch, #running-req: 1, #token: 32893, token usage: 0.73, cuda graph: False, gen throughput (token/s): 16.59, #queue-req: 0
+[2026-12-31 21:33:24] INFO:     127.0.0.1:53586 - "POST /generate HTTP/1.1" 200 OK
+[2026-12-31 21:33:24] Prefill batch, #new-seq: 1, #new-token: 64, #cached-token: 32768, token usage: 0.73, #running-req: 0, #queue-req: 0, #pending-token: 0, cuda graph: False, input throughput (token/s): 10.81
+[2026-12-31 21:33:24] Decode batch, #running-req: 1, #token: 32838, token usage: 0.73, cuda graph: False, gen throughput (token/s): 16.13, #queue-req: 0
+[2026-12-31 21:33:26] Decode batch, #running-req: 1, #token: 32878, token usage: 0.73, cuda graph: False, gen throughput (token/s): 25.46, #queue-req: 0
+[2026-12-31 21:33:27] Decode batch, #running-req: 1, #token: 32918, token usage: 0.74, cuda graph: False, gen throughput (token/s): 25.48, #queue-req: 0
+[2026-12-31 21:33:28] INFO:     127.0.0.1:53602 - "POST /generate HTTP/1.1" 200 OK
+[2026-12-31 21:33:28] Prefill batch, #new-seq: 1, #new-token: 64, #cached-token: 32768, token usage: 0.73, #running-req: 0, #queue-req: 0, #pending-token: 0, cuda graph: False, input throughput (token/s): 15.97
+[2026-12-31 21:33:29] Decode batch, #running-req: 1, #token: 32863, token usage: 0.73, cuda graph: False, gen throughput (token/s): 21.66, #queue-req: 0
+[2026-12-31 21:33:31] Decode batch, #running-req: 1, #token: 32903, token usage: 0.73, cuda graph: False, gen throughput (token/s): 25.48, #queue-req: 0
+[2026-12-31 21:33:32] INFO:     127.0.0.1:53616 - "POST /generate HTTP/1.1" 200 OK
+[2026-12-31 21:33:32] Prefill batch, #new-seq: 1, #new-token: 64, #cached-token: 32768, token usage: 0.73, #running-req: 0, #queue-req: 0, #pending-token: 0, cuda graph: False, input throughput (token/s): 15.89
+[2026-12-31 21:33:33] Decode batch, #running-req: 1, #token: 32848, token usage: 0.73, cuda graph: False, gen throughput (token/s): 18.13, #queue-req: 0
+[2026-12-31 21:33:35] Decode batch, #running-req: 1, #token: 32888, token usage: 0.73, cuda graph: False, gen throughput (token/s): 16.57, #queue-req: 0
+[2026-12-31 21:33:38] INFO:     127.0.0.1:57916 - "POST /generate HTTP/1.1" 200 OK
+[2026-12-31 21:33:38] Prefill batch, #new-seq: 1, #new-token: 64, #cached-token: 32768, token usage: 0.73, #running-req: 0, #queue-req: 0, #pending-token: 0, cuda graph: False, input throughput (token/s): 10.69
+[2026-12-31 21:33:38] Decode batch, #running-req: 1, #token: 32833, token usage: 0.73, cuda graph: False, gen throughput (token/s): 15.05, #queue-req: 0
+[2026-12-31 21:33:40] Decode batch, #running-req: 1, #token: 32873, token usage: 0.73, cuda graph: False, gen throughput (token/s): 19.53, #queue-req: 0
+[2026-12-31 21:33:42] Decode batch, #running-req: 1, #token: 32913, token usage: 0.74, cuda graph: False, gen throughput (token/s): 19.50, #queue-req: 0
+[2026-12-31 21:33:43] INFO:     127.0.0.1:57928 - "POST /generate HTTP/1.1" 200 OK
+[2026-12-31 21:33:43] Prefill batch, #new-seq: 1, #new-token: 64, #cached-token: 32768, token usage: 0.73, #running-req: 0, #queue-req: 0, #pending-token: 0, cuda graph: False, input throughput (token/s): 12.38
+[2026-12-31 21:33:45] Decode batch, #running-req: 1, #token: 32858, token usage: 0.73, cuda graph: False, gen throughput (token/s): 15.47, #queue-req: 0
+[2026-12-31 21:33:47] Decode batch, #running-req: 1, #token: 32898, token usage: 0.73, cuda graph: False, gen throughput (token/s): 16.58, #queue-req: 0
+[2026-12-31 21:33:49] INFO:     127.0.0.1:56718 - "POST /generate HTTP/1.1" 200 OK
+[2026-12-31 21:33:49] Prefill batch, #new-seq: 1, #new-token: 64, #cached-token: 8192, token usage: 0.18, #running-req: 0, #queue-req: 0, #pending-token: 0, cuda graph: False, input throughput (token/s): 10.53
+[2026-12-31 21:33:50] Decode batch, #running-req: 1, #token: 8267, token usage: 0.18, cuda graph: False, gen throughput (token/s): 14.79, #queue-req: 0
+[2026-12-31 21:33:52] Decode batch, #running-req: 1, #token: 8307, token usage: 0.19, cuda graph: False, gen throughput (token/s): 18.14, #queue-req: 0
+[2026-12-31 21:33:54] Decode batch, #running-req: 1, #token: 8347, token usage: 0.19, cuda graph: False, gen throughput (token/s): 18.14, #queue-req: 0
+[2026-12-31 21:33:54] INFO:     127.0.0.1:50678 - "POST /generate HTTP/1.1" 200 OK
+[2026-12-31 21:33:55] Prefill batch, #new-seq: 1, #new-token: 64, #cached-token: 8192, token usage: 0.18, #running-req: 0, #queue-req: 0, #pending-token: 0, cuda graph: False, input throughput (token/s): 11.79
+[2026-12-31 21:33:56] Decode batch, #running-req: 1, #token: 8292, token usage: 0.19, cuda graph: False, gen throughput (token/s): 24.42, #queue-req: 0
+[2026-12-31 21:33:57] Decode batch, #running-req: 1, #token: 8332, token usage: 0.19, cuda graph: False, gen throughput (token/s): 29.38, #queue-req: 0
+[2026-12-31 21:33:58] INFO:     127.0.0.1:50684 - "POST /generate HTTP/1.1" 200 OK
+[2026-12-31 21:33:58] Prefill batch, #new-seq: 1, #new-token: 64, #cached-token: 8192, token usage: 0.18, #running-req: 0, #queue-req: 0, #pending-token: 0, cuda graph: False, input throughput (token/s): 18.68
+[2026-12-31 21:33:59] Decode batch, #running-req: 1, #token: 8277, token usage: 0.18, cuda graph: False, gen throughput (token/s): 22.18, #queue-req: 0
+[2026-12-31 21:34:01] Decode batch, #running-req: 1, #token: 8317, token usage: 0.19, cuda graph: False, gen throughput (token/s): 21.73, #queue-req: 0
+[2026-12-31 21:34:02] INFO:     127.0.0.1:50694 - "POST /generate HTTP/1.1" 200 OK
+[2026-12-31 21:34:03] Prefill batch, #new-seq: 1, #new-token: 64, #cached-token: 8192, token usage: 0.18, #running-req: 0, #queue-req: 0, #pending-token: 0, cuda graph: False, input throughput (token/s): 13.95
+[2026-12-31 21:34:03] Decode batch, #running-req: 1, #token: 8262, token usage: 0.18, cuda graph: False, gen throughput (token/s): 18.95, #queue-req: 0
+[2026-12-31 21:34:05] Decode batch, #running-req: 1, #token: 8302, token usage: 0.19, cuda graph: False, gen throughput (token/s): 18.19, #queue-req: 0
+[2026-12-31 21:34:07] Decode batch, #running-req: 1, #token: 8342, token usage: 0.19, cuda graph: False, gen throughput (token/s): 18.16, #queue-req: 0
+[2026-12-31 21:34:08] INFO:     127.0.0.1:46402 - "POST /generate HTTP/1.1" 200 OK
+[2026-12-31 21:34:08] Prefill batch, #new-seq: 1, #new-token: 64, #cached-token: 8192, token usage: 0.18, #running-req: 0, #queue-req: 0, #pending-token: 0, cuda graph: False, input throughput (token/s): 11.81
+[2026-12-31 21:34:10] Decode batch, #running-req: 1, #token: 8287, token usage: 0.19, cuda graph: False, gen throughput (token/s): 16.72, #queue-req: 0
+[2026-12-31 21:34:12] Decode batch, #running-req: 1, #token: 8327, token usage: 0.19, cuda graph: False, gen throughput (token/s): 18.17, #queue-req: 0
+[2026-12-31 21:34:13] INFO:     127.0.0.1:47384 - "POST /generate HTTP/1.1" 200 OK
+[2026-12-31 21:34:13] Prefill batch, #new-seq: 1, #new-token: 64, #cached-token: 8192, token usage: 0.18, #running-req: 0, #queue-req: 0, #pending-token: 0, cuda graph: False, input throughput (token/s): 11.85
+[2026-12-31 21:34:14] Decode batch, #running-req: 1, #token: 8272, token usage: 0.18, cuda graph: False, gen throughput (token/s): 19.60, #queue-req: 0
+[2026-12-31 21:34:15] Decode batch, #running-req: 1, #token: 8312, token usage: 0.19, cuda graph: False, gen throughput (token/s): 29.34, #queue-req: 0
+[2026-12-31 21:34:17] INFO:     127.0.0.1:47386 - "POST /generate HTTP/1.1" 200 OK
+[2026-12-31 21:34:17] Prefill batch, #new-seq: 1, #new-token: 64, #cached-token: 32768, token usage: 0.73, #running-req: 0, #queue-req: 0, #pending-token: 0, cuda graph: False, input throughput (token/s): 17.23
+[2026-12-31 21:34:17] Decode batch, #running-req: 1, #token: 32833, token usage: 0.73, cuda graph: False, gen throughput (token/s): 21.46, #queue-req: 0
+[2026-12-31 21:34:20] Decode batch, #running-req: 1, #token: 32873, token usage: 0.73, cuda graph: False, gen throughput (token/s): 16.60, #queue-req: 0
+[2026-12-31 21:34:22] Decode batch, #running-req: 1, #token: 32913, token usage: 0.74, cuda graph: False, gen throughput (token/s): 16.59, #queue-req: 0
+[2026-12-31 21:34:23] INFO:     127.0.0.1:47398 - "POST /generate HTTP/1.1" 200 OK
+[2026-12-31 21:34:23] Prefill batch, #new-seq: 1, #new-token: 64, #cached-token: 32768, token usage: 0.73, #running-req: 0, #queue-req: 0, #pending-token: 0, cuda graph: False, input throughput (token/s): 10.66
+[2026-12-31 21:34:24] Decode batch, #running-req: 1, #token: 32858, token usage: 0.73, cuda graph: False, gen throughput (token/s): 18.66, #queue-req: 0
+[2026-12-31 21:34:26] Decode batch, #running-req: 1, #token: 32898, token usage: 0.73, cuda graph: False, gen throughput (token/s): 25.48, #queue-req: 0
+[2026-12-31 21:34:27] INFO:     127.0.0.1:39536 - "POST /generate HTTP/1.1" 200 OK
+[2026-12-31 21:34:27] Prefill batch, #new-seq: 1, #new-token: 64, #cached-token: 32768, token usage: 0.73, #running-req: 0, #queue-req: 0, #pending-token: 0, cuda graph: False, input throughput (token/s): 16.08
+[2026-12-31 21:34:28] Decode batch, #running-req: 1, #token: 32843, token usage: 0.73, cuda graph: False, gen throughput (token/s): 20.50, #queue-req: 0
+[2026-12-31 21:34:30] Decode batch, #running-req: 1, #token: 32883, token usage: 0.73, cuda graph: False, gen throughput (token/s): 19.55, #queue-req: 0
+[2026-12-31 21:34:32] Decode batch, #running-req: 1, #token: 32923, token usage: 0.74, cuda graph: False, gen throughput (token/s): 19.47, #queue-req: 0
+[2026-12-31 21:34:32] INFO:     127.0.0.1:39546 - "POST /generate HTTP/1.1" 200 OK
+[2026-12-31 21:34:32] Prefill batch, #new-seq: 1, #new-token: 64, #cached-token: 32768, token usage: 0.73, #running-req: 0, #queue-req: 0, #pending-token: 0, cuda graph: False, input throughput (token/s): 12.65
+[2026-12-31 21:34:34] Decode batch, #running-req: 1, #token: 32868, token usage: 0.73, cuda graph: False, gen throughput (token/s): 22.04, #queue-req: 0
+[2026-12-31 21:34:35] Decode batch, #running-req: 1, #token: 32908, token usage: 0.74, cuda graph: False, gen throughput (token/s): 25.43, #queue-req: 0
+[2026-12-31 21:34:36] INFO:     127.0.0.1:35872 - "POST /generate HTTP/1.1" 200 OK
+[2026-12-31 21:34:36] Prefill batch, #new-seq: 1, #new-token: 64, #cached-token: 32768, token usage: 0.73, #running-req: 0, #queue-req: 0, #pending-token: 0, cuda graph: False, input throughput (token/s): 15.85
+[2026-12-31 21:34:37] Decode batch, #running-req: 1, #token: 32853, token usage: 0.73, cuda graph: False, gen throughput (token/s): 17.26, #queue-req: 0
+[2026-12-31 21:34:40] Decode batch, #running-req: 1, #token: 32893, token usage: 0.73, cuda graph: False, gen throughput (token/s): 16.56, #queue-req: 0
+[2026-12-31 21:34:42] INFO:     127.0.0.1:35880 - "POST /generate HTTP/1.1" 200 OK
+[2026-12-31 21:34:42] Prefill batch, #new-seq: 1, #new-token: 64, #cached-token: 32768, token usage: 0.73, #running-req: 0, #queue-req: 0, #pending-token: 0, cuda graph: False, input throughput (token/s): 10.75
+[2026-12-31 21:34:42] Decode batch, #running-req: 1, #token: 32838, token usage: 0.73, cuda graph: False, gen throughput (token/s): 15.20, #queue-req: 0
+[2026-12-31 21:34:45] Decode batch, #running-req: 1, #token: 32878, token usage: 0.73, cuda graph: False, gen throughput (token/s): 16.59, #queue-req: 0
+[2026-12-31 21:34:47] Decode batch, #running-req: 1, #token: 32918, token usage: 0.74, cuda graph: False, gen throughput (token/s): 16.57, #queue-req: 0
+[2026-12-31 21:34:48] INFO:     127.0.0.1:44118 - "POST /generate HTTP/1.1" 200 OK
+[2026-12-31 21:34:48] Prefill batch, #new-seq: 1, #new-token: 64, #cached-token: 8192, token usage: 0.18, #running-req: 0, #queue-req: 0, #pending-token: 0, cuda graph: False, input throughput (token/s): 10.08
+[2026-12-31 21:34:50] Decode batch, #running-req: 1, #token: 8287, token usage: 0.19, cuda graph: False, gen throughput (token/s): 13.92, #queue-req: 0
+[2026-12-31 21:34:52] Decode batch, #running-req: 1, #token: 8327, token usage: 0.19, cuda graph: False, gen throughput (token/s): 18.09, #queue-req: 0
+[2026-12-31 21:34:54] INFO:     127.0.0.1:52438 - "POST /generate HTTP/1.1" 200 OK
+[2026-12-31 21:34:54] Prefill batch, #new-seq: 1, #new-token: 64, #cached-token: 8192, token usage: 0.18, #running-req: 0, #queue-req: 0, #pending-token: 0, cuda graph: False, input throughput (token/s): 11.71
+[2026-12-31 21:34:55] Decode batch, #running-req: 1, #token: 8272, token usage: 0.18, cuda graph: False, gen throughput (token/s): 16.53, #queue-req: 0
+[2026-12-31 21:34:57] Decode batch, #running-req: 1, #token: 8312, token usage: 0.19, cuda graph: False, gen throughput (token/s): 18.14, #queue-req: 0
+[2026-12-31 21:34:59] INFO:     127.0.0.1:52454 - "POST /generate HTTP/1.1" 200 OK
+[2026-12-31 21:34:59] Prefill batch, #new-seq: 1, #new-token: 64, #cached-token: 8192, token usage: 0.18, #running-req: 0, #queue-req: 0, #pending-token: 0, cuda graph: False, input throughput (token/s): 11.78
+[2026-12-31 21:34:59] Decode batch, #running-req: 1, #token: 8257, token usage: 0.18, cuda graph: False, gen throughput (token/s): 16.81, #queue-req: 0
+[2026-12-31 21:35:01] Decode batch, #running-req: 1, #token: 8297, token usage: 0.19, cuda graph: False, gen throughput (token/s): 29.30, #queue-req: 0
+[2026-12-31 21:35:02] Decode batch, #running-req: 1, #token: 8337, token usage: 0.19, cuda graph: False, gen throughput (token/s): 29.36, #queue-req: 0
+[2026-12-31 21:35:03] INFO:     127.0.0.1:52456 - "POST /generate HTTP/1.1" 200 OK
+[2026-12-31 21:35:03] Prefill batch, #new-seq: 1, #new-token: 64, #cached-token: 8192, token usage: 0.18, #running-req: 0, #queue-req: 0, #pending-token: 0, cuda graph: False, input throughput (token/s): 18.55
+[2026-12-31 21:35:04] Decode batch, #running-req: 1, #token: 8282, token usage: 0.18, cuda graph: False, gen throughput (token/s): 18.88, #queue-req: 0
+[2026-12-31 21:35:06] Decode batch, #running-req: 1, #token: 8322, token usage: 0.19, cuda graph: False, gen throughput (token/s): 18.17, #queue-req: 0
+[2026-12-31 21:35:08] INFO:     127.0.0.1:48260 - "POST /generate HTTP/1.1" 200 OK
+[2026-12-31 21:35:08] Prefill batch, #new-seq: 1, #new-token: 64, #cached-token: 8192, token usage: 0.18, #running-req: 0, #queue-req: 0, #pending-token: 0, cuda graph: False, input throughput (token/s): 11.81
+[2026-12-31 21:35:09] Decode batch, #running-req: 1, #token: 8267, token usage: 0.18, cuda graph: False, gen throughput (token/s): 17.43, #queue-req: 0
+[2026-12-31 21:35:11] Decode batch, #running-req: 1, #token: 8307, token usage: 0.19, cuda graph: False, gen throughput (token/s): 21.72, #queue-req: 0
+[2026-12-31 21:35:12] Decode batch, #running-req: 1, #token: 8347, token usage: 0.19, cuda graph: False, gen throughput (token/s): 21.70, #queue-req: 0
+[2026-12-31 21:35:13] INFO:     127.0.0.1:48262 - "POST /generate HTTP/1.1" 200 OK
+[2026-12-31 21:35:13] Prefill batch, #new-seq: 1, #new-token: 64, #cached-token: 8192, token usage: 0.18, #running-req: 0, #queue-req: 0, #pending-token: 0, cuda graph: False, input throughput (token/s): 14.09
+[2026-12-31 21:35:14] Decode batch, #running-req: 1, #token: 8292, token usage: 0.19, cuda graph: False, gen throughput (token/s): 25.29, #queue-req: 0
+[2026-12-31 21:35:15] Decode batch, #running-req: 1, #token: 8332, token usage: 0.19, cuda graph: False, gen throughput (token/s): 29.34, #queue-req: 0
+[2026-12-31 21:35:16] INFO:     127.0.0.1:52396 - "POST /generate HTTP/1.1" 200 OK
+[2026-12-31 21:35:16] Prefill batch, #new-seq: 1, #new-token: 64, #cached-token: 32768, token usage: 0.73, #running-req: 0, #queue-req: 0, #pending-token: 0, cuda graph: False, input throughput (token/s): 18.16
+[2026-12-31 21:35:17] Decode batch, #running-req: 1, #token: 32853, token usage: 0.73, cuda graph: False, gen throughput (token/s): 22.76, #queue-req: 0
+[2026-12-31 21:35:19] Decode batch, #running-req: 1, #token: 32893, token usage: 0.73, cuda graph: False, gen throughput (token/s): 25.47, #queue-req: 0
+[2026-12-31 21:35:20] INFO:     127.0.0.1:52408 - "POST /generate HTTP/1.1" 200 OK
+[2026-12-31 21:35:20] Prefill batch, #new-seq: 1, #new-token: 64, #cached-token: 32768, token usage: 0.73, #running-req: 0, #queue-req: 0, #pending-token: 0, cuda graph: False, input throughput (token/s): 15.89
+[2026-12-31 21:35:21] Decode batch, #running-req: 1, #token: 32838, token usage: 0.73, cuda graph: False, gen throughput (token/s): 20.05, #queue-req: 0
+[2026-12-31 21:35:23] Decode batch, #running-req: 1, #token: 32878, token usage: 0.73, cuda graph: False, gen throughput (token/s): 16.58, #queue-req: 0
+[2026-12-31 21:35:26] Decode batch, #running-req: 1, #token: 32918, token usage: 0.74, cuda graph: False, gen throughput (token/s): 16.55, #queue-req: 0
+[2026-12-31 21:35:26] INFO:     127.0.0.1:35716 - "POST /generate HTTP/1.1" 200 OK
+[2026-12-31 21:35:26] Prefill batch, #new-seq: 1, #new-token: 64, #cached-token: 32768, token usage: 0.73, #running-req: 0, #queue-req: 0, #pending-token: 0, cuda graph: False, input throughput (token/s): 10.64
+[2026-12-31 21:35:28] Decode batch, #running-req: 1, #token: 32863, token usage: 0.73, cuda graph: False, gen throughput (token/s): 19.63, #queue-req: 0
+[2026-12-31 21:35:29] Decode batch, #running-req: 1, #token: 32903, token usage: 0.73, cuda graph: False, gen throughput (token/s): 25.46, #queue-req: 0
+[2026-12-31 21:35:30] INFO:     127.0.0.1:35722 - "POST /generate HTTP/1.1" 200 OK
+[2026-12-31 21:35:30] Prefill batch, #new-seq: 1, #new-token: 64, #cached-token: 32768, token usage: 0.73, #running-req: 0, #queue-req: 0, #pending-token: 0, cuda graph: False, input throughput (token/s): 16.08
+[2026-12-31 21:35:31] Decode batch, #running-req: 1, #token: 32848, token usage: 0.73, cuda graph: False, gen throughput (token/s): 19.90, #queue-req: 0
+[2026-12-31 21:35:33] Decode batch, #running-req: 1, #token: 32888, token usage: 0.73, cuda graph: False, gen throughput (token/s): 19.53, #queue-req: 0
+[2026-12-31 21:35:35] INFO:     127.0.0.1:56742 - "POST /generate HTTP/1.1" 200 OK
+[2026-12-31 21:35:35] Prefill batch, #new-seq: 1, #new-token: 64, #cached-token: 32768, token usage: 0.73, #running-req: 0, #queue-req: 0, #pending-token: 0, cuda graph: False, input throughput (token/s): 12.40
+[2026-12-31 21:35:36] Decode batch, #running-req: 1, #token: 32833, token usage: 0.73, cuda graph: False, gen throughput (token/s): 16.98, #queue-req: 0
+[2026-12-31 21:35:38] Decode batch, #running-req: 1, #token: 32873, token usage: 0.73, cuda graph: False, gen throughput (token/s): 16.57, #queue-req: 0
+[2026-12-31 21:35:40] Decode batch, #running-req: 1, #token: 32913, token usage: 0.74, cuda graph: False, gen throughput (token/s): 16.56, #queue-req: 0
+[2026-12-31 21:35:41] INFO:     127.0.0.1:56746 - "POST /generate HTTP/1.1" 200 OK
+[2026-12-31 21:35:41] Prefill batch, #new-seq: 1, #new-token: 64, #cached-token: 32768, token usage: 0.73, #running-req: 0, #queue-req: 0, #pending-token: 0, cuda graph: False, input throughput (token/s): 10.76
+[2026-12-31 21:35:43] Decode batch, #running-req: 1, #token: 32858, token usage: 0.73, cuda graph: False, gen throughput (token/s): 15.22, #queue-req: 0
+[2026-12-31 21:35:45] Decode batch, #running-req: 1, #token: 32898, token usage: 0.73, cuda graph: False, gen throughput (token/s): 16.54, #queue-req: 0
+[2026-12-31 21:35:47] INFO:     127.0.0.1:60268 - "POST /generate HTTP/1.1" 200 OK
+[2026-12-31 21:35:47] Prefill batch, #new-seq: 1, #new-token: 64, #cached-token: 8192, token usage: 0.18, #running-req: 0, #queue-req: 0, #pending-token: 0, cuda graph: False, input throughput (token/s): 10.64
+[2026-12-31 21:35:48] Decode batch, #running-req: 1, #token: 8267, token usage: 0.18, cuda graph: False, gen throughput (token/s): 16.66, #queue-req: 0
+[2026-12-31 21:35:49] Decode batch, #running-req: 1, #token: 8307, token usage: 0.19, cuda graph: False, gen throughput (token/s): 29.31, #queue-req: 0
+[2026-12-31 21:35:51] Decode batch, #running-req: 1, #token: 8347, token usage: 0.19, cuda graph: False, gen throughput (token/s): 29.39, #queue-req: 0
+[2026-12-31 21:35:51] INFO:     127.0.0.1:60274 - "POST /generate HTTP/1.1" 200 OK
+[2026-12-31 21:35:51] Prefill batch, #new-seq: 1, #new-token: 64, #cached-token: 8192, token usage: 0.18, #running-req: 0, #queue-req: 0, #pending-token: 0, cuda graph: False, input throughput (token/s): 18.66
+[2026-12-31 21:35:53] Decode batch, #running-req: 1, #token: 8292, token usage: 0.19, cuda graph: False, gen throughput (token/s): 20.18, #queue-req: 0
+[2026-12-31 21:35:54] Decode batch, #running-req: 1, #token: 8332, token usage: 0.19, cuda graph: False, gen throughput (token/s): 21.72, #queue-req: 0
+[2026-12-31 21:35:55] INFO:     127.0.0.1:35872 - "POST /generate HTTP/1.1" 200 OK
+[2026-12-31 21:35:55] Prefill batch, #new-seq: 1, #new-token: 64, #cached-token: 8192, token usage: 0.18, #running-req: 0, #queue-req: 0, #pending-token: 0, cuda graph: False, input throughput (token/s): 13.96
+[2026-12-31 21:35:57] Decode batch, #running-req: 1, #token: 8277, token usage: 0.18, cuda graph: False, gen throughput (token/s): 17.78, #queue-req: 0
+[2026-12-31 21:35:59] Decode batch, #running-req: 1, #token: 8317, token usage: 0.19, cuda graph: False, gen throughput (token/s): 18.12, #queue-req: 0
+[2026-12-31 21:36:01] INFO:     127.0.0.1:35882 - "POST /generate HTTP/1.1" 200 OK
+[2026-12-31 21:36:01] Prefill batch, #new-seq: 1, #new-token: 64, #cached-token: 8192, token usage: 0.18, #running-req: 0, #queue-req: 0, #pending-token: 0, cuda graph: False, input throughput (token/s): 11.78
+[2026-12-31 21:36:01] Decode batch, #running-req: 1, #token: 8262, token usage: 0.18, cuda graph: False, gen throughput (token/s): 16.69, #queue-req: 0
+[2026-12-31 21:36:03] Decode batch, #running-req: 1, #token: 8302, token usage: 0.19, cuda graph: False, gen throughput (token/s): 18.10, #queue-req: 0
+[2026-12-31 21:36:06] Decode batch, #running-req: 1, #token: 8342, token usage: 0.19, cuda graph: False, gen throughput (token/s): 18.09, #queue-req: 0
+[2026-12-31 21:36:06] INFO:     127.0.0.1:38486 - "POST /generate HTTP/1.1" 200 OK
+[2026-12-31 21:36:06] Prefill batch, #new-seq: 1, #new-token: 64, #cached-token: 8192, token usage: 0.18, #running-req: 0, #queue-req: 0, #pending-token: 0, cuda graph: False, input throughput (token/s): 11.77
+[2026-12-31 21:36:07] Decode batch, #running-req: 1, #token: 8287, token usage: 0.19, cuda graph: False, gen throughput (token/s): 22.92, #queue-req: 0
+[2026-12-31 21:36:09] Decode batch, #running-req: 1, #token: 8327, token usage: 0.19, cuda graph: False, gen throughput (token/s): 29.34, #queue-req: 0
+[2026-12-31 21:36:10] INFO:     127.0.0.1:38498 - "POST /generate HTTP/1.1" 200 OK
+[2026-12-31 21:36:10] Prefill batch, #new-seq: 1, #new-token: 64, #cached-token: 8192, token usage: 0.18, #running-req: 0, #queue-req: 0, #pending-token: 0, cuda graph: False, input throughput (token/s): 18.54
+[2026-12-31 21:36:11] Decode batch, #running-req: 1, #token: 8272, token usage: 0.18, cuda graph: False, gen throughput (token/s): 20.90, #queue-req: 0
+[2026-12-31 21:36:13] Decode batch, #running-req: 1, #token: 8312, token usage: 0.19, cuda graph: False, gen throughput (token/s): 18.13, #queue-req: 0
+[2026-12-31 21:36:15] SIGTERM received. signum=None frame=None. Draining requests and shutting down...
+[2026-12-31 21:36:16] Subprocess scheduler_0 (pid=9047) crashed with exit code -15. Triggering SIGQUIT for cleanup...
+[2026-12-31 21:36:16] SIGQUIT received. signum=None, frame=None. It usually means one child failed.
+[2026-12-31 21:36:16] Sleeping 5 seconds before crash diagnostics to let GPU activity settle.
+[2026-12-31 21:36:21] No live scheduler processes found; skipping py-spy and CUDA coredump.
+[2026-12-31 21:36:21] kill_process_tree called: parent_pid=8856, include_parent=True, pid=8856

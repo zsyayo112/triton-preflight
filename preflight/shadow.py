@@ -6,7 +6,7 @@ import collections, importlib, os, re, sys, types
 import torch
 from torch.overrides import TorchFunctionMode
 
-from .core import COMP, GPUS, MEM, NONE, compile_and_read, describe, launch_id, named, record
+from .core import COMP, GPUS, MEM, NONE, compile_and_read, describe, launch_id, named, options, record
 
 # 装成 AMD 卡以后，导入 tvm_ffi（FlashInfer、xgrammar 都用它）会去现编一个本机编不成的 ROCm 小库：每个进程编一次，还排同一把锁，一次几分钟。
 # 那个库只管张量转手快慢，和算子怎么编无关
@@ -256,7 +256,7 @@ class Recorder:
 
     def describe(self, fn, args, grid, kw):
         names = [p.name for p in fn.params]
-        self.now = dict(opts={k: v for k, v in kw.items() if k not in names}, grid=grid)
+        self.now = dict(opts=options(fn, kw), grid=grid)
         if callable(grid):  # 发射规模可能是函数，用真实参数算一遍
             bound = {p.name: p.default for p in fn.params if p.has_default}
             bound.update(zip(names, args)); bound.update({k: v for k, v in kw.items() if k in names})

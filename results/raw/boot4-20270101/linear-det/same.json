@@ -1,0 +1,1 @@
+[{"shape": "qkv", "calls": 1, "equal": true}, {"shape": "o", "calls": 1, "equal": true}, {"shape": "gate_up", "calls": 1, "equal": true}, {"shape": "down", "calls": 1, "equal": true}]

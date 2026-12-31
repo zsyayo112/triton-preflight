@@ -1,5 +1,5 @@
 """判定规则、显卡参数、读编译结果。不碰 torch，也不碰 SGLang。"""
-import ctypes, hashlib, importlib.metadata, importlib.util, json, os, re, resource, signal, struct, sys, tempfile
+import ctypes, functools, hashlib, importlib.metadata, importlib.util, json, os, re, resource, signal, struct, sys, tempfile
 
 OK, EDGE, MEM, COMP, NONE = "起得来", "压线", "起不来·内存", "起不来·编译", "没结论"
 STARTS, FAILS = (OK, EDGE), (MEM, COMP)
@@ -85,14 +85,34 @@ def soft(v):
 
 def describe(fn, signature, constexprs, attrs, opts):
     """一次启动交给编译器的全部参数，照它就能在别的卡、别的 Triton 上重编"""
+    on = switches()
     return dict(module=fn.__module__, name=fn.__name__, signature={k: list(v) if isinstance(v, tuple) else v for k, v in signature.items()},
-                constexprs=[[list(k), soft(v)] for k, v in constexprs.items()], attrs=[[list(k), v] for k, v in attrs.items()], opts=opts)
+                constexprs=[[list(k), soft(v)] for k, v in constexprs.items()], attrs=[[list(k), v] for k, v in attrs.items()], opts=opts, **({"knobs": on} if on else {}))
+
+
+def switches():
+    """启动时被临时改过的 Triton AMD 编译开关。SGLang 有两处会改：MI350X 上关掉异步拷贝、关掉 buffer 指令。没改过就是空的"""
+    amd = getattr(getattr(sys.modules.get("triton"), "knobs", None), "amd", None)  # 旧版 Triton 没有 knobs
+    return {k: v for k, v in (vars(amd) if amd is not None else {}).items() if isinstance(v, (bool, int, str))}
 
 
 def named(fn, case):
     """常量参数的名字和值，给人看的"""
     names = [p.name for p in fn.params]
     return {".".join([names[k[0]], *map(str, k[1:])]): v for k, v in case["constexprs"]} if case else {}
+
+
+def options(fn, kw):
+    """启动时按关键字写的选项。内核参数也可以叫 num_warps 这类名字，Triton 会把它既当参数又当选项，两边都要记"""
+    names = {p.name for p in fn.params}
+    return {k: v for k, v in kw.items() if k not in names or k in option_names()}
+
+
+@functools.lru_cache(None)
+def option_names():
+    from triton.backends.amd.compiler import HIPOptions
+    from triton.backends.nvidia.compiler import CUDAOptions
+    return frozenset(HIPOptions.__dataclass_fields__) | frozenset(CUDAOptions.__dataclass_fields__)
 
 
 def launch_id(fn, case):

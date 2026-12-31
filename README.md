@@ -54,6 +54,8 @@ $ python -m preflight run --gpu gfx1151 --triton 3.6.0 --tests case:lean:int64
 
 **与上游真实显卡报告的对照。** 上游在真实的 MI325X 上报告，一个内核在 ROCm 7.2 环境中编译失败，[174 组测试中有 147 组失败](https://github.com/sgl-project/sglang/pull/54081)。本项目没有这种显卡，只用 CPU 运行同一套测试，预检同样给出 147 组失败；换成修复后的代码，失败数为 0。
 
+**SGLang 1.0.1 在五种 AMD 芯片上的启动兼容性。** 用预检把 SGLang 1.0.1 自带的内核测试面向五种 AMD 芯片各编译一遍，每种芯片截取到约 3,400 至 4,300 次启动。以官方 ROCm 7.2 镜像所带的 Triton 3.7.0 编译时，服务会执行的内核在 MI350X 上全部能够启动，在 MI300X、W7900、Strix Halo 和 RX 9070 XT 上分别有 1、6、6 和 2 个启动失败；以公开发布的 Triton 3.6.0 编译时，五种芯片（MI300X、MI350X、W7900、Strix Halo、RX 9070 XT）上分别有 5、26、9、9 和 5 个启动失败。各内核的失败原因、涉及的服务和处理办法见[启动兼容性总表](results/compat/README.md)。这些结论来自离线编译：W7900 有真实显卡的记录可供核对，SGLang 自带测试中两边相同的 2,115 次启动结论全部一致；其余四种芯片没有真实显卡。
+
 **不一致的 4 个历史故障。** F19 和 F24 的原因相同：评测使用公开发布的 Triton，而同一版本号还存在另一个构建。改用 SGLang 官方镜像所带的构建后，两个用例都与记录一致；这是事后分析，不计入成绩。F14 和 F22 按事先规定的最严判据记为不一致：F14 涉及两种芯片，原文注明其中一种的故障此前已经修复；F22 点名的故障判断正确，但修复后同一配置仍有 2 次启动超出上限，本项目没有 MI300X，无法核实。
 
 **对照事先登记的合格标准。** 标准有三条：主用例集的漏报不超过 1 个，误报率不超过 2%，与真实显卡的一致率不低于 99%。后两条满足。第一条取决于 F14 的归类：明确的漏报只有 F19 一个；如果把 F14 中判为能启动的那一半也算作漏报，则为 2 个，没有达到。
@@ -162,12 +164,12 @@ jobs:
 
 ## 评测设置
 
-- **硬件。** 核对预测使用两张真实显卡：一张 Radeon PRO W7900（gfx1100，云主机）和一张 RTX 2070（sm_75），其余芯片只与公开结果核对。三项应用的速度只在 W7900 上测量，前后开机三次，共用到三张 W7900。
+- **硬件。** 核对预测使用两张真实显卡：一张 Radeon PRO W7900（gfx1100，云主机）和一张 RTX 2070（sm_75），其余芯片只与公开结果核对。三项应用的速度只在 W7900 上测量，前后开机四次，每次的显卡都不同。
 - **软件。** SGLang 1.0.1。W7900 使用 Triton 3.6.0 与 3.9.0，RTX 2070 使用 3.8.0；历史故障使用原文对应的代码提交和 Triton 版本。整机测量使用云镜像自带的 SGLang 0.5.19 开发版（提交 51b27f7）。
 - **判定。** 以真实显卡为准：提交启动后被 Triton 拒绝即为启动失败。内核名、参数类型、编译期常量、对齐属性和启动选项五项相同，算同一次启动，只计一次。
 - **历史故障的一致条件。** 修复前判为启动失败且故障种类相同，修复后判为能启动，并且同一路径上没有其他内核启动失败。缺少任何一项都记为不一致。
 - **登记。** 规则先写后跑，只追加、不修改；看到结果之后做的分析都标明为事后分析，不计入成绩。
-- **程序版本。** 表 1 的成绩由评测当时的版本给出；程序后来有过修正，仓库中的是最终版。用最终版重新运行历史故障的主用例集和补充用例，与计分时的 2,455 次启动逐次比较：1,993 次重新截取，458 次受本机内存限制，改为按记录的参数重新编译，这 2,451 次的结论、共享内存字节数和报错首行全部相同；其余 4 次没有重新运行，都属于一个因内存不足而中断的用例。其他各组没有用最终版重新运行。
+- **程序版本。** 表 1 的成绩由评测当时的版本给出；程序后来有过修正，仓库中的是最终版。换版时重新运行历史故障的主用例集和补充用例，与计分时的 2,455 次启动逐次比较：1,993 次重新截取，458 次受本机内存限制，改为按记录的参数重新编译，这 2,451 次的结论、共享内存字节数和报错首行全部相同；其余 4 次没有重新运行，都属于一个因内存不足而中断的用例。2027 年 1 月 1 日又修正了「按记录重新编译」的三处问题，截取启动参数的主流程不受影响；上述 458 次用修正后的程序再编译一遍，结果仍然全部相同。其他各组没有用最终版重新运行。
 - **统计口径。** 用例和启动参数不是随机抽样，因此只报告计数，不报告百分比和置信区间。
 
 ## 三项应用
@@ -204,7 +206,7 @@ jobs:
 
 [`kernels/linear/`](kernels/linear/README.md) 处理解码时的线性层。SGLang 在 W7900 上使用 PyTorch 的 `F.linear`；按 Qwen3-8B 的形状，换用按行读取权重的 Triton 内核之后，只有一行输入时，一层四个线性层的合计耗时从 1,057.6 微秒降到 488.8 微秒；其中只改设置可以降到 750.9 微秒。在实际运行的 SGLang 服务上，1 路解码从每秒 19.4 个 token 提高到 32.5 个，8 路从 161.8 个提高到 265.2 个；其中只改设置分别可以达到 23.5 个和 188.4 个。以上取两次开机中较低的一次。内核的思路来自 SGLang 为 gfx950 编写的 `_rowmajor_partial`；同时计算的行数不超过 8 时，vLLM 已有的 wvSplitK 比它快 1% 到 2%。
 
-注意力和线性层的改动可以同时启用。历史已在缓存中、新输入 64 个 token、输出 96 个时，总时间比只改设置少 24.4%（历史 32,768）和 26.5%（历史 8,192）；答完 1,319 道 GSM8K 题，两项都换答对 1,193 道，默认的两遍答对 1,191 道和 1,194 道。这两项都只有一次开机。
+注意力和线性层的改动可以同时启用。历史已在缓存中、新输入 64 个 token、输出 96 个时，总时间比只改设置少 24.1%（历史 32,768）和 26.1%（历史 8,192）；答完 1,319 道 GSM8K 题，两项都换答对 1,193 道，默认的两遍答对 1,191 道和 1,194 道。总时间取两次开机中较低的一次；1,319 道题只在一次开机中答过，另一次开机复测其中随机抽取的 200 道，两项都换答对 178 道，默认的两遍都答对 181 道（p = 0.375）。
 
 ## 复现
 
@@ -212,7 +214,7 @@ jobs:
 python results/recompute.py      # 只需要 Python，约 20 秒
 ```
 
-该脚本不使用本仓库的其他代码，直接从 `results/raw/` 和 `results/speed/` 的原始记录重新计算表 1、表 2 和正文中的评测数字，也包括 `kernels/` 和 `results/agent/` 两份说明中三次开机的速度；任何一个不一致都会报错并返回非零退出码。线性层的数字由 `python kernels/linear/recount.py` 用同样的方式重新计算，包括上面那一节。安装用时、单次预检用时等环境相关的数字不在其中。
+该脚本不使用本仓库的其他代码，直接从 `results/raw/` 和 `results/speed/` 的原始记录重新计算表 1、表 2 和正文中的评测数字，也包括 `kernels/` 和 `results/agent/` 两份说明中三次开机的速度；任何一个不一致都会报错并返回非零退出码。线性层的数字由 `python kernels/linear/recount.py` 用同样的方式重新计算，包括上面那一节。启动兼容性总表和本说明引用它的数字，由 `python results/compat/compat.py --check` 核对。安装用时、单次预检用时等环境相关的数字不在其中。
 
 历史故障的用例说明、答案和提交的预测都在 `faults/` 与 `results/raw/`，第三方公开结果的每个配置都附原文链接，见 `results/truth/blind.json`。大模型每一轮的输入、回复、代码和检查结果也全部保留，可以重新判定。
 
@@ -226,7 +228,7 @@ python results/recompute.py      # 只需要 Python，约 20 秒
 - [`judge/`](judge/)：数值正确性评测程序。90 个边界用例与 float64 参考实现比较；程序自身用 33 个故意写错的内核检验，全部拦截
 - [`bench/`](bench/)：性能测量脚本
 - [`faults/`](faults/)：历史故障用例
-- [`results/`](results/)：原始记录（[`raw/`](results/raw/README.md)）和复算脚本
+- [`results/`](results/)：原始记录（[`raw/`](results/raw/README.md)）、五种 AMD 芯片的启动兼容性总表（[`compat/`](results/compat/README.md)）和复算脚本
 - [`figures/`](figures/)：说明中的插图
 - [`PROTOCOL.md`](PROTOCOL.md)：事先登记的规则和全部改动记录
 
@@ -256,4 +258,4 @@ python results/recompute.py      # 只需要 Python，约 20 秒
 
 ## English summary
 
-triton-preflight predicts whether an SGLang Triton kernel will launch on a GPU you do not have. It runs SGLang's own launch code against a shadow device, compiles the captured launch with the same Triton build as the target machine, and compares the compiler's shared-memory figure with the chip's limit; no GPU is required. Predictions were sealed before being checked. On one real Radeon PRO W7900 they matched all 514 launches chosen around the memory limit and raised no false alarm on the 1,899 successful launches from SGLang's own tests; on an RTX 2070 they matched all 72 launches. Of 18 past SGLang faults that could be evaluated, 14 matched, with exact byte counts for all 12 out-of-memory cases. The tool does not predict speed or numerical correctness, and its predictions were checked on only two physical GPUs.
+triton-preflight predicts whether an SGLang Triton kernel will launch on a GPU you do not have. It runs SGLang's own launch code against a shadow device, compiles the captured launch with the same Triton build as the target machine, and compares the compiler's shared-memory figure with the chip's limit; no GPU is required. Predictions were sealed before being checked. On one real Radeon PRO W7900 they matched all 514 launches chosen around the memory limit and raised no false alarm on the 1,899 successful launches from SGLang's own tests; on an RTX 2070 they matched all 72 launches. Of 18 past SGLang faults that could be evaluated, 14 matched, with exact byte counts for all 12 out-of-memory cases. A table of which SGLang 1.0.1 kernels start on five AMD chips, compiled with this tool, is in [`results/compat`](results/compat/README.md). The tool does not predict speed or numerical correctness, and its predictions were checked on only two physical GPUs.

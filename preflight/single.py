@@ -1,10 +1,11 @@
 """单独查一个算子：源码用改过的那份，启动参数用 run 截下来的。
 
 先走轻路：从源码里只挑出目标算子和它用到的函数、常量，不导入 torch 和 SGLang，一个进程查完所有的卡。
-挑不出来（用到了要导入 SGLang 才知道的值），或者单独执行不了，就走重路：每张卡 fork 一个进程，装好影子，再整个文件导入。"""
+挑不出来（用到了要导入 SGLang 才知道的值），或者单独执行不了，就走重路：每张卡 fork 一个进程，装好影子，再整个文件导入。
+轻路编译失败的，也用重路再核对一次，以重路为准：轻路不执行模块里的其他语句，而 SGLang 有几处靠它们给旧版 Triton 补上缺的接口。"""
 import ast, builtins, dis, importlib, importlib.util, json, os, re, sys, types
 
-from .core import COMP, ENV_ERRORS, GPUS, NONE, Compiler, Missing, compile_and_read, launch_id, no_dump, record, warm_up
+from .core import COMP, ENV_ERRORS, GPUS, NONE, Compiler, Missing, compile_and_read, launch_id, no_dump, option_names, record, warm_up
 
 STD = set(sys.stdlib_module_names) | {"triton"}
 JIT = re.compile(r"\b(triton|gluon)\.jit\b")
@@ -146,32 +147,31 @@ def build(fn, case, gpu, get):
         if p.name in case["signature"]: sig[p.name] = untuple(case["signature"][p.name])
         elif p.is_constexpr and p.has_default: sig[p.name], consts[p.num,] = "constexpr", p.default
         else: raise Missing(f"源码里多了参数 {p.name}，记录里没有它的值。改了参数就要改启动代码，请用 run 重新截")
-    opts = {**case["opts"], "debug": bool(case["opts"].get("debug") or fn.debug)}
+    same = {p.name: consts[p.num,] for p in fn.params if p.name in option_names() and (p.num,) in consts}  # 和选项同名的参数。2027-01-01 以前的记录没有把它们写进 opts
+    opts = {**same, **case["opts"], "debug": bool(case["opts"].get("debug") or fn.debug)}
     backend, arch, warp, *_ = GPUS[gpu]
+    for k, v in case.get("knobs", {}).items():  # 这里已经在单独的子进程里，编完就退，不用还原
+        if amd := getattr(getattr(sys.modules["triton"], "knobs", None), "amd", None): setattr(amd, k, v)
     return compile_and_read(compile_, source_class(fn)(fn, sig, consts, move(case["attrs"])), GPUTarget(backend, arch, warp), opts, gpu)
 
 
 def main():
     no_dump()
     cfg = json.loads(sys.stdin.read())
-    out, light = open(cfg["out"], "a", encoding="utf-8"), Light(cfg["overlay"])
+    out, light, again = open(cfg["out"], "a", encoding="utf-8"), Light(cfg["overlay"]), []
 
     def done(tag, r):
+        first = tag.pop("first", None)
+        if tag.get("how") == "轻" and r["verdict"] == COMP: return again.append(dict(tag, how=None, launch=None, first=r))
+        if first and r["verdict"] == NONE: r = dict(first, error=f"{first['error']}\n（整个文件导入再核对时没有结论：{r['error'][:200]}）")
         out.write(json.dumps(record(**{**tag, **r}), ensure_ascii=False) + "\n"); out.flush()
     pool = Compiler(cfg["jobs"], cfg["cpu_sec"], done)
     warm_up()
-    for tag in cfg["todo"]:
-        case, fn, why, broken = tag["case"], None, None, None
-        if not cfg["heavy"]:
-            try: fn = bare(light.get(case["module"], case["name"]))
-            except Hard as e: why = str(e)
-            except ENV_ERRORS as e:
-                done(tag, dict(verdict=NONE, error=f"源码执行不了。{type(e).__name__}: {e}"))
-                continue
-            except Exception as e: broken = f"{type(e).__name__}: {e}"; why = f"单独执行不了：{broken}"  # 不一定是源码的错：SGLang 导入时会改几处 Triton，重路再试一次
-        if fn is None:
+
+    def submit(tag, fn, why=None, broken=None):
+        case, by_hand = tag["case"], fn is not None
+        if not by_hand:
             import torch  # 先导入再 fork，几张卡共用一份内存
-        by_hand = fn is not None
 
         def work():
             try: f = fn if by_hand else bare(heavy(cfg["overlay"], case["module"], case["name"], tag["gpu"]))
@@ -181,6 +181,19 @@ def main():
             get = light.get if by_hand else lambda m, n: getattr(importlib.import_module(m), n)
             return dict(build(f, case, tag["gpu"], get), launch=launch_id(f, case))
         pool.submit(dict(tag, how="轻" if by_hand else "重", **({"why_heavy": why} if why else {}), launch=launch_id(fn, case) if by_hand else None), work)
+
+    for tag in cfg["todo"]:
+        case, fn, why, broken = tag["case"], None, None, None
+        if not cfg["heavy"]:
+            try: fn = bare(light.get(case["module"], case["name"]))
+            except Hard as e: why = str(e)
+            except ENV_ERRORS as e:
+                done(tag, dict(verdict=NONE, error=f"源码执行不了。{type(e).__name__}: {e}"))
+                continue
+            except Exception as e: broken = f"{type(e).__name__}: {e}"; why = f"单独执行不了：{broken}"  # 不一定是源码的错：SGLang 导入时会改几处 Triton，重路再试一次
+        submit(tag, fn, why, broken)
+    pool.drain()
+    for tag in again: submit(tag, None, "轻路编译失败，整个文件导入再核对一次")
     pool.drain()
     out.close()
     os._exit(0)

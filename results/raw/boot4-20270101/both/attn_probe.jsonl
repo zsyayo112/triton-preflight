@@ -1,0 +1,24 @@
+{"run": 1798750159, "memory": {"driver_free": 51430555648, "own_free": 51495911424, "total": 51522830336}, "pid": 1549, "who": "mem_get_info"}
+{"run": 1798750159, "memory": {"driver_free": 51273269248, "own_free": 51253215232, "total": 51522830336}, "pid": 1549, "who": "mem_get_info"}
+{"run": 1798750159, "memory": {"driver_free": 51273269248, "own_free": 51253215232, "total": 51522830336}, "pid": 1549, "who": "mem_get_info"}
+{"run": 1798750159, "memory": {"driver_free": 51273269248, "own_free": 51253215232, "total": 51522830336}, "pid": 1549, "who": "mem_get_info"}
+{"run": 1798750159, "memory": {"driver_free": 51273269248, "own_free": 51253215232, "total": 51522830336}, "pid": 1549, "who": "mem_get_info"}
+{"run": 1798750159, "memory": {"driver_free": 34842083328, "own_free": 34801025024, "total": 51522830336}, "pid": 1549, "who": "mem_get_info"}
+{"run": 1798750159, "memory": {"driver_free": 34842083328, "own_free": 34800402432, "total": 51522830336}, "pid": 1549, "who": "mem_get_info"}
+{"run": 1798750159, "memory": {"driver_free": 20573061120, "own_free": 20554563584, "total": 51522830336}, "pid": 1549, "who": "mem_get_info"}
+{"run": 1798750159, "memory": {"driver_free": 20570963968, "own_free": 20552466432, "total": 51522830336}, "pid": 1549, "who": "mem_get_info"}
+{"run": 1798750159, "memory": {"driver_free": 13927186432, "own_free": 13916827648, "total": 51522830336}, "pid": 1549, "who": "mem_get_info"}
+{"run": 1798750159, "memory": {"driver_free": 13797163008, "own_free": 13787553792, "total": 51522830336}, "pid": 1549, "who": "mem_get_info"}
+{"run": 1798750159, "memory": {"driver_free": 13790871552, "own_free": 13693136896, "total": 51522830336}, "pid": 1549, "who": "mem_get_info"}
+{"run": 1798750159, "memory": {"driver_free": 13786677248, "own_free": 13691027456, "total": 51522830336}, "pid": 1549, "who": "mem_get_info"}
+{"run": 1798750159, "memory": {"driver_free": 13778288640, "own_free": 13685489664, "total": 51522830336}, "pid": 1549, "who": "mem_get_info"}
+{"run": 1798750159, "memory": {"driver_free": 13662945280, "own_free": 13579231232, "total": 51522830336}, "pid": 1549, "who": "mem_get_info"}
+{"run": 1798750159, "memory": {"driver_free": 13623099392, "own_free": 13546639360, "total": 51522830336}, "pid": 1549, "who": "mem_get_info"}
+{"run": 1798750159, "memory": {"driver_free": 13621002240, "own_free": 13546627072, "total": 51522830336}, "pid": 1549, "who": "mem_get_info"}
+{"run": 1798750159, "memory": {"driver_free": 13618905088, "own_free": 13546606592, "total": 51522830336}, "pid": 1549, "who": "mem_get_info"}
+{"run": 1798750159, "memory": {"driver_free": 13616807936, "own_free": 13546586112, "total": 51522830336}, "pid": 1549, "who": "mem_get_info"}
+{"run": 1798750159, "memory": {"driver_free": 12798918656, "own_free": 12732858368, "total": 51522830336}, "pid": 1549, "who": "mem_get_info"}
+{"run": 1798750159, "chosen": {"BLOCK_M": 32, "BLOCK_N": 64, "num_warps": 4}, "mode": 1, "new": 64, "prefix": 32768, "batch": 1}
+{"run": 1798750159, "chosen": {"arm": "own_blocks"}, "mode": 2, "new": 64, "prefix": 32768, "batch": 1}
+{"run": 1798750159, "chosen": {"BLOCK_M": 32, "BLOCK_N": 64, "num_warps": 4}, "mode": 1, "new": 64, "prefix": 8192, "batch": 1}
+{"run": 1798750159, "chosen": {"arm": "own_blocks"}, "mode": 2, "new": 64, "prefix": 8192, "batch": 1}

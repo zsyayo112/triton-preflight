@@ -1,0 +1,8 @@
+{"event": "begin", "file": "case:lean", "test": ""}
+{"event": "test", "file": "case:lean", "test": "", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["5ca1a008d65f6114"], "tried": [], "sec": 0.2}
+{"event": "begin", "file": "case:lean:int64", "test": ""}
+{"event": "test", "file": "case:lean:int64", "test": "", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["19f650c643c125a5"], "tried": [], "sec": 0.0}
+{"event": "begin", "file": "case:extend:bf16@matrix_instr_nonkdim=16", "test": ""}
+{"event": "test", "file": "case:extend:bf16@matrix_instr_nonkdim=16", "test": "", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["771f62d0386e0db3"], "tried": [], "sec": 0.5}
+{"event": "begin", "file": "case:extend:bf16@matrix_instr_nonkdim=32", "test": ""}
+{"event": "test", "file": "case:extend:bf16@matrix_instr_nonkdim=32", "test": "", "outcome": "跑完", "why": null, "calls": 1, "new": 1, "launches": ["9921db40951a6542"], "tried": [], "sec": 0.0}

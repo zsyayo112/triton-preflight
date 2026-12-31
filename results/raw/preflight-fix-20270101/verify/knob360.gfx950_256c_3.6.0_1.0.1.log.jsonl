@@ -1,0 +1,6 @@
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_triton_mla_window_dcp.py", "test": "(导入)"}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_triton_mla_window_dcp.py", "test": "(导入)", "outcome": "中断", "why": "E   ModuleNotFoundError: No module named 'aiter'", "calls": 0, "new": 0, "launches": [], "tried": [], "sec": 0.0, "later": true}
+{"event": "file", "file": "test/registered/kernels/ops/attention/test_triton_mla_window_dcp.py", "sec": 10.2, "rss_mb": 949}
+{"event": "begin", "file": "test/registered/kernels/ops/attention/test_triton_mla_window_dcp.py", "test": "test_ring_rows_read_as_the_request_window", "hollow": true}
+{"event": "test", "file": "test/registered/kernels/ops/attention/test_triton_mla_window_dcp.py", "test": "test_ring_rows_read_as_the_request_window", "outcome": "跑完", "why": null, "calls": 17, "new": 10, "launches": ["f7d91ec8e978110e", "4a8e1ed9f3926329", "170521495438c744", "980fbf90e57d0e97", "31e70deb0b6b1f6c", "6d38cdf442ef29e5", "4d20b3f4bdf69ada", "5144b0e6a18744f7", "163a4562f791ba50", "8077e2821d9c1fca"], "tried": [], "sec": 3.5, "hollow": true}
+{"event": "file", "file": "test/registered/kernels/ops/attention/test_triton_mla_window_dcp.py", "sec": 12.9, "rss_mb": 948, "hollow": true}

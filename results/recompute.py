@@ -138,14 +138,17 @@ for tag, w in (("F34-pre", 147), ("F34-post", 0)):
     say("测试组数", len(T), 174); say("修复前，预检判为失败的组数" if w else "修复后，预检判为失败的组数", sum(any(x in down for x in r["launches"]) for r in T), w)
 
 print("　　用仓库里的最终版程序重新运行主用例集和补充用例，与计分时的记录逐次比较")
-SW = "preflight-switch-20261231"; again = collections.Counter(); first = lambda r: re.sub(r"0x[0-9a-f]+", "#", ((r.get("error") or "").strip().splitlines() or [""])[0])
+SW, FX = "preflight-switch-20261231", "preflight-fix-20270101"; again = collections.Counter(); first = lambda r: re.sub(r"0x[0-9a-f]+", "#", ((r.get("error") or "").strip().splitlines() or [""])[0])
 runs = lambda f: {(r["gpu"], r["cores"], r["triton"], r["sglang"], r["launch"]): r for r in lines(f) if r.get("launch") and "verdict" in r}
 for lst, sealed in (("main.txt", "faults-20261231"), ("extra.txt", "faults-extra-20261231")):
     for name in ("-".join(l.split()[:2]) for l in open(os.path.join(RAW, SW, lst), encoding="utf-8")):
         A, B, C = runs(f"{sealed}/{name}.jsonl"), runs(f"{SW}/again/{name}.jsonl"), runs(f"{SW}/again/{name}-replay.jsonl"); B = {**C, **B}
         again["计分时"] += len(A); again["重新截取"] += sum(k in A and k not in C for k in B); again["按参数重编"] += sum(k in A for k in C)
-        again["相同"] += sum(all(A[k][n] == B[k][n] for n in ("verdict", "shared", "limit")) and first(A[k]) == first(B[k]) for k in A.keys() & B.keys())
+        same = lambda X: sum(all(A[k][n] == X[k][n] for n in ("verdict", "shared", "limit")) and first(A[k]) == first(X[k]) for k in A.keys() & X.keys()); again["相同"] += same(B)
+        D = {(r["gpu"], r["cores"], r["triton"], r["sglang"], r["was"]): r for r in lines(f"{FX}/redo458/{name}.jsonl")} if C else {}  # 2027-01-01 修正之后，按记录的参数再编译一遍；was 是计分时的启动编号
+        again["修正后再编译"] += len(A.keys() & D.keys()); again["修正后相同"] += same(D)
 say("计分时的启动次数；重新截取的；按记录的参数重新编译的；结论、共享内存、上限和报错都相同的", (again["计分时"], again["重新截取"], again["按参数重编"], again["相同"]), (2455, 1993, 458, 2451))
+say("2027-01-01 修正预检之后，按记录的参数再编译一遍的次数；与计分时全部相同的", (again["修正后再编译"], again["修正后相同"]), (458, 458))
 
 print("六、由大模型修复内核：3 个真实故障，反馈组和对照组各 3 次")
 FIX = os.path.join(RAW, "agent-fix-20261231")
@@ -461,12 +464,13 @@ def fixes(pat):
     return out
 
 
-LX = {1: fixes("boot1-leanfix-*/leanfix.jsonl"), 3: fixes("boot3-leanfix-*/leanfix.jsonl")}; count = lambda n: {c: v for c, v in LX[n].items() if abs(v["自比"] - 1) <= 0.02}
+LX = {1: fixes("boot1-leanfix-*/leanfix.jsonl"), 3: fixes("boot3-leanfix-*/leanfix.jsonl"), 4: fixes("boot4-*/leanfix/leanfix.jsonl")}; count = lambda n: {c: v for c, v in LX[n].items() if abs(v["自比"] - 1) <= 0.02}
 for n in LX: say(f"第 {n} 次开机：负载数；原内核启动失败、报错为需求 66,560 字节和上限 65,536 字节的负载数", (len(LX[n]), sum(need(v["原"]) == (66560, 65536) for v in LX[n].values())), (12, 12))
-for n, k, w in ((1, W8, (12, 10, 0.51, 0.75, (1.06, 1.09))), (3, W8, (11, 10, 0.50, 0.75, (1.07,))), (3, S1, (11, 10, 0.49, 0.73, (1.05,)))):
+for n, k, w in ((1, W8, (12, 10, 0.51, 0.75, (1.06, 1.09))), (3, W8, (11, 10, 0.50, 0.75, (1.07,))), (3, S1, (11, 10, 0.49, 0.73, (1.05,))), (4, W8, (11, 10, 0.51, 0.75, (1.07,))), (4, S1, (11, 10, 0.49, 0.73, (1.06,)))):
     x = sorted(v[k][0] for v in count(n).values()); slow = [y for y in x if y < 1]
     say(f"第 {n} 次开机，{'num_warps 8' if k == W8 else 'num_stages 1'}：有效负载数、慢于回退内核的负载数、这些负载的最低和最高倍数、其余负载的倍数", (len(x), len(slow), round(slow[0], 2), round(slow[-1], 2), tuple(round(y, 2) for y in x if y >= 1)), w)
-say("第 3 次开机，两种修改的误差与回退内核之比，最小值和最大值", tuple(round(f(v[k][1] for v in LX[3].values() for k in (W8, S1)), 2) for f in (min, max)), (1.0, 1.02))
+for n in (3, 4): say(f"第 {n} 次开机，两种修改的误差与回退内核之比，最小值和最大值", tuple(round(f(v[k][1] for v in LX[n].values() for k in (W8, S1)), 2) for f in (min, max)), (1.0, 1.02))
+say("第 3 次和第 4 次开机不计的负载相同", set(LX[3]) - set(count(3)) == set(LX[4]) - set(count(4)), True)
 say("num_warps 8 在两次开机中相差的最大百分比", round(100 * max(abs(v[W8][0] / LX[1][c][W8][0] - 1) for c, v in count(3).items() if c in count(1)), 1), 1.6)
 T4 = {"b1x65536": ((0.53, 0.51), (0.75, 0.73), (0.53, 0.51)), "b16x8192": ((0.65, 0.63), (0.57, 0.55), (0.66, 0.63)), "b16mix1k-16k": ((0.55, 0.55), (0.50, 0.49), (0.56, 0.55)), "b64x4096": (None, (0.64, 0.61), (1.07, 1.05))}
 for load_, w in T4.items(): say(f"第 3 次开机，负载 {load_}，16/8、28/4、32/8 头：num_warps 8 和 num_stages 1 的倍数，不计的写 None", tuple(tuple(round(v[k][0], 2) for k in (W8, S1)) if (v := count(3).get(f"{h}-{load_}")) else None for h in ("16x8", "28x4", "32x8")), w)

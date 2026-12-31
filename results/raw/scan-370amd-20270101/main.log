@@ -1,0 +1,30 @@
+2027-01-01 02:42:45 开始，预检指纹 ced21bcd442bd3ab，测试文件 651 个，libtriton.so 的 sha256 前 16 位 98815a8893f405d3
+2027-01-01 02:42:46 开始 gfx1100
+2027-01-01 02:49:43 开始，预检指纹 ced21bcd442bd3ab，测试文件 651 个，libtriton.so 的 sha256 前 16 位 98815a8893f405d3
+2027-01-01 02:49:44 开始 gfx1151
+2027-01-01 02:58:04 开始，预检指纹 ced21bcd442bd3ab，测试文件 651 个，libtriton.so 的 sha256 前 16 位 98815a8893f405d3
+2027-01-01 02:58:05 开始 gfx950
+2027-01-01 03:04:05 开始，预检指纹 ced21bcd442bd3ab，测试文件 651 个，libtriton.so 的 sha256 前 16 位 98815a8893f405d3
+2027-01-01 03:04:06 开始 gfx942
+2027-01-01 03:09:41 开始，预检指纹 ced21bcd442bd3ab，测试文件 651 个，libtriton.so 的 sha256 前 16 位 98815a8893f405d3
+2027-01-01 03:09:41 开始 gfx1201
+2027-01-01 03:12:33 结束 gfx950，退出码 1，用了 14 分 28 秒，27015 行
+2027-01-01 03:12:33 扫描结束
+2027-01-01 03:17:15 结束 gfx942，退出码 1，用了 13 分 9 秒，29484 行
+2027-01-01 03:17:15 扫描结束
+2027-01-01 03:26:48 结束 gfx1201，退出码 1，用了 17 分 7 秒，29850 行
+2027-01-01 03:26:48 扫描结束
+/workspace/boot3-more/scan-img/scan5i.sh: line 8: 154021 Killed                  nice -n 10 python3 -m preflight run --gpu $g --triton $V --sgl $here/sglang --tests-root $here/test/registered --skip test_rope.py --workers ${WORKERS:-14} --jobs 1 --max-rss-mb 9000 --out $O/$g/$g-$V.jsonl > $O/$g/report.md 2> $O/$g/err.txt
+2027-01-01 03:36:09 结束 gfx1100，退出码 137，用了 53 分 23 秒，26203 行
+2027-01-01 03:36:09 扫描结束
+2027-01-01 03:36:12 开始，预检指纹 ced21bcd442bd3ab，测试文件 651 个，libtriton.so 的 sha256 前 16 位 98815a8893f405d3
+2027-01-01 03:36:13 开始 gfx1100
+2027-01-01 03:39:02 结束 gfx1100，退出码 1，用了 2 分 49 秒，29931 行
+2027-01-01 03:39:02 扫描结束
+/workspace/boot3-more/scan-img/scan5i.sh: line 8: 157730 Killed                  nice -n 10 python3 -m preflight run --gpu $g --triton $V --sgl $here/sglang --tests-root $here/test/registered --skip test_rope.py --workers ${WORKERS:-14} --jobs 1 --max-rss-mb 9000 --out $O/$g/$g-$V.jsonl > $O/$g/report.md 2> $O/$g/err.txt
+2027-01-01 03:45:36 结束 gfx1151，退出码 137，用了 55 分 52 秒，26201 行
+2027-01-01 03:45:36 扫描结束
+2027-01-01 03:45:39 开始，预检指纹 ced21bcd442bd3ab，测试文件 651 个，libtriton.so 的 sha256 前 16 位 98815a8893f405d3
+2027-01-01 03:45:40 开始 gfx1151
+2027-01-01 03:48:13 结束 gfx1151，退出码 1，用了 2 分 33 秒，29929 行
+2027-01-01 03:48:13 扫描结束

@@ -1,0 +1,39 @@
+######## 2027-01-01 04:48:40 开始 boot4
+2027-01-01 04:48:40 开始 ident，最多 3 分钟
+2027-01-01 04:48:42 结束 ident，退出码 0，用了 0 分 2 秒
+2027-01-01 04:48:42 开始 unpack，最多 5 分钟
+2027-01-01 04:48:46 结束 unpack，退出码 0，用了 0 分 4 秒
+2027-01-01 04:48:46 开始 models，最多 25 分钟
+2027-01-01 04:48:46 开跑前的结果目录：ident.log main.log models.log ok unpack.log 
+2027-01-01 04:48:48 显卡代号 {"capability": [11, 0], "name": "AMD Radeon Graphics", "gcn": "gfx1100", "torch": "2.10.0+rocm7.2.4.git3d3aa833"}
+2027-01-01 04:49:18 结束 models，退出码 0，用了 0 分 32 秒
+2027-01-01 04:49:18 开始 both，最多 16 分钟
+2027-01-01 04:58:07 结束 both，退出码 0，用了 8 分 49 秒
+2027-01-01 04:58:18 开始 both-llama，最多 17 分钟
+2027-01-01 05:04:38 结束 both-llama，退出码 0，用了 6 分 20 秒
+2027-01-01 05:04:38 开始 linear-det，最多 6 分钟
+2027-01-01 05:05:24 结束 linear-det，退出码 0，用了 0 分 46 秒
+2027-01-01 05:05:24 开始 health，最多 4 分钟
+2027-01-01 05:05:32 结束 health，退出码 0，用了 0 分 8 秒
+2027-01-01 05:05:32 开始 leanfix，最多 8 分钟
+2027-01-01 05:06:20 结束 leanfix，退出码 0，用了 0 分 48 秒
+2027-01-01 05:06:20 开始 acc，最多 15 分钟
+2027-01-01 05:15:13 结束 acc，退出码 0，用了 8 分 53 秒
+2027-01-01 05:15:13 开始 conc，最多 14 分钟
+2027-01-01 05:23:22 结束 conc，退出码 0，用了 8 分 9 秒
+2027-01-01 05:23:22 开始 dispatch，最多 8 分钟
+2027-01-01 05:26:02 结束 dispatch，退出码 0，用了 2 分 40 秒
+2027-01-01 05:26:02 开始 dispatch-no-overlap，最多 8 分钟
+2027-01-01 05:28:43 结束 dispatch-no-overlap，退出码 0，用了 2 分 41 秒
+2027-01-01 05:28:43 开始 both-no-overlap，最多 12 分钟
+2027-01-01 05:36:22 结束 both-no-overlap，退出码 0，用了 7 分 39 秒
+2027-01-01 05:36:22 开始 dispatch-after-prefill，最多 8 分钟
+2027-01-01 05:39:03 结束 dispatch-after-prefill，退出码 0，用了 2 分 41 秒
+2027-01-01 05:39:03 dispatch-after-prefill 的插件起作用 139 次
+2027-01-01 05:39:03 开始 both-after-prefill，最多 12 分钟
+2027-01-01 05:46:28 结束 both-after-prefill，退出码 0，用了 7 分 25 秒
+2027-01-01 05:46:28 both-after-prefill 的插件起作用 107 次
+2027-01-01 05:46:29 开始 graph，最多 14 分钟
+2027-01-01 05:52:48 结束 graph，退出码 0，用了 6 分 20 秒
+2027-01-01 05:52:48 全部跑完
+acc both both-after-prefill both-llama both-no-overlap conc dispatch dispatch-after-prefill dispatch-no-overlap graph health ident leanfix linear-det models unpack 

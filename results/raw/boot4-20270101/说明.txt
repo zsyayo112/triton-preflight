@@ -1,0 +1,21 @@
+第 4 次开机的复测　2027 年 1 月 1 日（北京时间），04:48 开机
+
+一、内容
+  把第 3 次开机只测过一次的几项再测一遍。重新创建云主机，程序和参数没有改动。显卡编号 71afc2，开机编号 d311bd-7f5fda，算法同 bench/time_arms.py；
+  前三次开机的显卡编号是 513cc4、9a6745、faf61e，四次用了四张不同的 W7900。
+ 
+  code/sha256.txt 是当时云主机上脚本的校验码，测速用的脚本与 boot3-20261231、boot3-more-20261231、boot3-leanfix-20261231、
+  boot3-conc-20270101 四个目录中 code/ 下的同名文件相同，这里不再重复存放。
+  both、both-llama            两项改动同时启用时的完整请求：Qwen3-8B、Llama-3.1-8B-Instruct
+  linear-det                  确定性推理所用的内核
+  health                      显存带宽、矩阵乘和普通乘加的实测上限
+  leanfix                     Lean 解码内核的两种修改
+  acc                         200 道 GSM8K 题。1,319 道题的完整答题没有复测
+  conc                        1、4、8 个请求同时到达
+  dispatch*、both-no-overlap、both-after-prefill   重叠调度的对照
+  graph                       开启解码图捕获
+  steps/                      各步的日志
+二、经过
+  main.log 记录每一步的起止时间，code/plan.sh 是各步的命令。
+三、登记
+  PROTOCOL.md 2026-12-31 23:49 第五项，2027-01-01 00:55、01:03、01:12、01:58 第三项。

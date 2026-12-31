@@ -1,0 +1,5 @@
+gfx1201  Triton 3.7.0+amd.rocm7.2.0.git89002410  SGLang 1.0.1  19 个文件
+  test/registered/kernels/ops/attention/test_fused_verify_triton_gdn.py test_verify_scratch_rows_past_int32_elements[False]：内存超过 9000 MB
+  test/registered/kernels/ops/attention/test_fused_verify_triton_gdn.py test_verify_scratch_rows_past_int32_elements[True]：内存超过 9000 MB
+  test/registered/kernels/ops/attention/test_dsv4_q_rope_store.py TestQRopeStore::test_large_prefill_exact_output_and_padding：内存超过 9000 MB
+  用时 1025 秒

@@ -1,0 +1,17 @@
+[aiter] merge tuned file under model_configs/ and configs/ /opt/venv/lib/python3.12/site-packages/aiter/configs/a8w8_bpreshuffle_tuned_gemm.csv:/opt/venv/lib/python3.12/site-packages/aiter/configs/model_configs/a8w8_bpreshuffle_tuned_gemm_dsv3.csv
+[aiter] merge tuned file under model_configs/ and configs/ /opt/venv/lib/python3.12/site-packages/aiter/configs/a8w8_blockscale_tuned_gemm.csv:/opt/venv/lib/python3.12/site-packages/aiter/configs/model_configs/a8w8_blockscale_tuned_gemm_ds_v3.csv
+[aiter] merge tuned file under model_configs/ and configs/ /opt/venv/lib/python3.12/site-packages/aiter/configs/a8w8_blockscale_bpreshuffle_tuned_gemm.csv:/opt/venv/lib/python3.12/site-packages/aiter/configs/model_configs/a8w8_blockscale_bpreshuffle_tuned_gemm_dsv3.csv
+[aiter] import [module_aiter_enum] under /opt/venv/lib/python3.12/site-packages/aiter/jit/module_aiter_enum.so
+16x8-b1x65536 grouped 0.377 ms；自己比自己 1.000 lean_orig 起不来 | lean_n128_w8_x1 0.53× | lean_s1 0.51×
+16x8-b16x8192 grouped 0.900 ms；自己比自己 1.002 lean_orig 起不来 | lean_n128_w8_x1 0.66× | lean_s1 0.63×
+16x8-b16mix1k-16k grouped 0.475 ms；自己比自己 0.998 lean_orig 起不来 | lean_n128_w8_x1 0.56× | lean_s1 0.55×
+16x8-b64x4096 grouped 2.888 ms；自己比自己 0.974 lean_orig 起不来 | lean_n128_w8_x1 1.05× | lean_s1 1.03×
+28x4-b1x65536 grouped 0.292 ms；自己比自己 1.000 lean_orig 起不来 | lean_n128_w8_x1 0.75× | lean_s1 0.73×
+28x4-b16x8192 grouped 0.409 ms；自己比自己 0.999 lean_orig 起不来 | lean_n128_w8_x1 0.58× | lean_s1 0.55×
+28x4-b16mix1k-16k grouped 0.224 ms；自己比自己 0.999 lean_orig 起不来 | lean_n128_w8_x1 0.51× | lean_s1 0.49×
+28x4-b64x4096 grouped 0.879 ms；自己比自己 1.000 lean_orig 起不来 | lean_n128_w8_x1 0.64× | lean_s1 0.62×
+32x8-b1x65536 grouped 0.379 ms；自己比自己 1.000 lean_orig 起不来 | lean_n128_w8_x1 0.53× | lean_s1 0.51×
+32x8-b16x8192 grouped 0.902 ms；自己比自己 0.999 lean_orig 起不来 | lean_n128_w8_x1 0.66× | lean_s1 0.64×
+32x8-b16mix1k-16k grouped 0.480 ms；自己比自己 0.999 lean_orig 起不来 | lean_n128_w8_x1 0.56× | lean_s1 0.56×
+32x8-b64x4096 grouped 2.966 ms；自己比自己 1.011 lean_orig 起不来 | lean_n128_w8_x1 1.07× | lean_s1 1.06×
+退出码 0

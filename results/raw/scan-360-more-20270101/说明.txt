@@ -1,0 +1,10 @@
+3.6.0 版扫描在 gfx1100 上漏掉的一个测试文件，单独补跑　2027 年 1 月 1 日（北京时间）
+
+  scan-360-20270101 的 gfx1100 那一遍，speculative/test_domino_rollout_fused.py 在导入时中断：同一进程里前一个测试文件设的环境变量
+  SGLANG_USE_AITER 没有还原。这里只重跑这一个文件，Triton 3.6.0，预检与那遍扫描是同一版（指纹 ced21bcd442bd3ab），其余条件相同，
+  在另一台电脑上编译。results/compat/compat.py 把它和 scan-360-20270101 合并成一遍。
+
+  gfx1100/domino.*   逐次启动的记录、逐个用例的流水、汇总
+  main.log           起止时间
+  code/run.sh        命令
+  登记在 PROTOCOL.md 2027-01-01 05:35 那节。

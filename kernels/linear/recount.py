@@ -54,7 +54,7 @@ def prose(name, pattern, *got, gone=None):
     for i, g in enumerate(got): pair(name + (f"，第 {i + 1} 个数" if len(got) > 1 else ""), g, bit(*m.span(i + 1)))
 
 
-TITLES = ("单层：", "整机解码", "对照登记", "一层耗时的一半", "没有用过的形状", "完整请求", "答题结果", "确定性推理", "图捕获", "换成 Llama", "三种调度方式")  # 各张表的表题里独有的一个词；前九个是最初的编号，后两个是后来加的
+TITLES = ("单层：", "整机解码", "对照登记", "一层耗时的一半", "没有用过的形状", "完整请求", "答题结果", "确定性推理", "图捕获", "换成 Llama", "三种调度方式", "几个请求同时到达", "重新开机后的复测")  # 各张表的表题里独有的一个词；前九个是最初的编号，后四个是后来加的
 
 
 def tables():
@@ -93,6 +93,26 @@ class Boot:
 def extra_steps(root):
     """第 3 次开机最后补做的几项：Llama 的完整请求、全部 1,319 道题、再试一次图捕获，以及另外两种调度方式下的完整请求"""
     return {k: last(list(read(os.path.join(root, *f)))) if root else [] for k, f in (("llama", ("both-llama", "both.jsonl")), ("acc", ("acc-full", "acc.jsonl")), ("graph", ("graph", "graph.jsonl")), ("off", ("both-no-overlap", "both.jsonl")), ("first", ("both-after-prefill", "both.jsonl")))}
+
+
+def retest(dirs):
+    """第 3 次和第 4 次开机都测过的几项，各算出一个数：{项目: 数或 None}。dirs 是一次开机的几个目录，同一项有几份时取排在前面的"""
+    load = lambda *p: next((x for d in dirs if (x := last(list(read(os.path.join(d, *p)))))), [])
+    less, faster = (lambda k: (lambda xs: 100 * (1 - med(x["两项都换"][k] / x["只改设置"][k] for x in xs)))), {}
+    for who, d, n in (("Qwen3-8B", "both", LAYERS), ("Llama-3.1-8B", "both-llama", 32)):
+        for h in (32768, 8192):
+            x = whole(load(d, "both.jsonl"), h, n); faster[f"{who}，历史 {h:,}"] = x and 100 * (1 - med(p / q for p, q in zip(x["两项都换"]["total_ms"], x["只改设置"]["total_ms"])))
+    for n in (1, 4, 8): x = together(load("conc", "conc.jsonl"), n); faster[f"同时到达 {n} 个请求"] = x and less("wall_ms")(x)
+    g = load("graph", "graph.jsonl"); v = lambda k, n: med(z) if (z := [r["tok_s"] for r in g if r["what"] == "解码" and r["arm"] == k and r["n"] == n and r["tok_s"]]) else None
+    graph = {f"{n} 路": v("新核", n) and v("只改设置", n) and v("新核", n) / v("只改设置", n) for n in (1, 8)}
+    d = {(r["set"], r["t"]): r for r in load("linear-det", "det.jsonl") if r["us"] and r["counts"]}
+    plus = {f"T = {t}": (r := d.get((LAYER, t))) and ratio(total(r, lambda l: setting(l) or det(l)), total(r, new))[0] for t in KEY}
+    first = {k: (x := whole(load(p, "both.jsonl"), 8192)) and med(x["两项都换"]["ttft_ms"]) for k, p in (("默认（重叠调度）", "both"), ("关闭重叠调度", "both-no-overlap"), ("预填充之后先返回", "both-after-prefill"))}
+    rec = {k: {r["i"]: r for r in load("acc", "acc.jsonl") if "i" in r and r["arm"] == k} for k in ("原样", "两项都换", "原样（再测）")}; ids = set.intersection(*map(set, rec.values()))
+    w = {(d, h): whole(load(d, "both.jsonl"), h) for d in ("both", "both-no-overlap", "both-after-prefill") for h in (32768, 8192)}; q = lambda d, h, arm, key: med(w[d, h][arm][key])  # 三种调度方式的代价
+    sched = all(w.values()) and {(d, key): [100 * (q(d, h, arm, key) / q("both", h, arm, key) - 1) for h in (32768, 8192) for arm in w[d, h]] for d in ("both-no-overlap", "both-after-prefill") for key in ("step_ms", "total_ms")}  # 六种走法、两种历史，与默认调度相比变化的百分比
+    went = {r["arm"]: r["went"]["注意力"]["一共"] for r in load("acc", "acc.jsonl") if r.get("what") == "这一遍"}; lost = lambda p, q: sum(right(rec[p][i]) and not right(rec[q][i]) for i in ids)
+    return dict(faster=faster, graph=graph, plus=plus, first=first, sched=sched, acc=ids and [str(sum(right(q[i]) for i in ids)) for q in rec.values()], n=len(ids), pair=ids and (lost("原样", "两项都换"), lost("两项都换", "原样")), text={k: {i: q[i]["text"] for i in ids} for k, q in rec.items()}, batches={k: v / LAYERS for k, v in went.items()})  # 每一批预填充，每层各调用一次注意力内核
 
 
 # ---------------------------------------------------------------- 单层
@@ -152,6 +172,18 @@ def whole(rows, h, layers=LAYERS):
     return out if out and abs(med(p / q for p, q in zip(out["原样（再测）"]["total_ms"], out["原样"]["total_ms"])) - 1) <= 0.02 else None
 
 
+def together(rows, n, layers=LAYERS):
+    """n 个请求同时到达：每一轮四种走法的记录。只用四种走法齐全、每个请求都答满、内核确实换上的轮次；两份默认路径的总时间相差 2% 以上，这一格不计入"""
+    way, g = {"只改设置": "只改设置", "两项都换": "新内核"}, collections.defaultdict(dict)
+    def fine(r):
+        k = way.get(r["arm"], "原样"); swapped = r["arm"] in way
+        return not r["bad"] and r["n_out"] == n * 96 and len(r["ttft_ms"]) == len(r["step_ms"]) == n and r["linear"][k] > 0 and sum(r["linear"].values()) == r["linear"][k] and not r["attn"]["不支持"] and not r["attn"]["报错"] and (r["attn"]["换上了"] == r["attn"]["一共"] >= layers if swapped else r["attn"]["换上了"] == 0)
+    for r in rows:
+        if r["n"] == n: g[r["round"]][r["arm"]] = r
+    good = [x for x in g.values() if len(x) == 4 and all(map(fine, x.values()))]
+    return good if good and abs(med(x["原样（再测）"]["wall_ms"] / x["原样"]["wall_ms"] for x in good) - 1) <= 0.02 else None
+
+
 def right(r):
     """从回答的文字里取数：「####」后面紧跟的数（中间只隔空格和 $），没有就取全文最后一个数；与标准答案相等算对"""
     m = re.search(r"####\s*\$?\s*(-?[\d,]*\.?\d+)", r["text"]); xs = [m[1]] if m else re.findall(r"-?\d[\d,]*(?:\.\d+)?", r["text"])
@@ -203,6 +235,10 @@ def main():
     if 2 not in boot: sys.exit("没有找到第 2 次开机的记录，用 --raw 指定")
     more = extra_steps(next((d for d in roots if "boot3-more" in os.path.basename(os.path.normpath(d))), None))
     text = open(a.readme, encoding="utf-8").read(); T, b2, b3, bs = tables(), boot[2], boot.get(3), list(boot.values())
+    b4 = next((d for d in a.raw or sorted(glob.glob(os.path.join(HERE, "..", "..", "results", "raw", "boot4-*"))) if "boot4" in os.path.basename(os.path.normpath(d))), None)
+    redo = [retest(sorted((d for d in roots if "boot3" in os.path.basename(os.path.normpath(d))), key=lambda d: "boot3-more" not in d)), retest([b4])] if b4 else []  # 第 3 次开机的图捕获有两份，用最后补做的那份
+    full4 = next((x for d in ([os.path.dirname(os.path.normpath(b4))] if b4 else []) for f in sorted(glob.glob(os.path.join(d, "boot[45]-*", "acc-full", "acc.jsonl*"))) if (x := last(list(read(f.removesuffix(".gz")))))), [])  # 加测的 1,319 道题，没有就是空的
+    low4 = {k: min((z["faster"][k] for z in redo if z["faster"][k] is not None), default=None) for k in redo[0]["faster"]} if redo else {}  # 重新开机复测过的，正文引用较低的一次
     low = lambda f: min(f(b) for b in bs)  # 两次开机取较低的一次
     lower = lambda f: min(bs, key=f)       # 较低的是哪一次
     for n, b in boot.items(): say(f"{NAMES[n]}开机，不计入的单层配置数", sum(not r["counts"] for r in b.one.values()), 0)
@@ -270,6 +306,7 @@ def main():
     asked = [r for r in (b3.both if b3 else []) + more["llama"]]
     if asked: prose("完整请求", "新输入 □ 个 token，输出 □ 个", *("/".join(map(str, sorted({r[k] for r in asked}))) for k in ("new", "n_out")))
     save = {(w, h): x and (1 - med(p / q for p, q in zip(x["两项都换"]["total_ms"], x["只改设置"]["total_ms"]))) * 100 for w, both in (("Qwen3-8B", qwen), ("Llama-3.1-8B", llama)) for h, x in both.items()}
+    if low4: save = {(w, h): low4[f"{w}，历史 {h:,}"] for w, h in save}
     if b3: say("Qwen3-8B 的两格都少 10% 以上，才写进主要结果", "**与注意力内核同时启用。**" in text, all(x is not None and x >= 10 for (w, _), x in save.items() if w == "Qwen3-8B"))
     if "**与注意力内核同时启用。**" in text: prose("主要结果里的同样几个数", "Qwen3-8B 少 □% 和 □%，Llama-3.1-8B 少 □% 和 □%", *(None if x is None else f"{x:.1f}" for x in save.values()))
 
@@ -337,6 +374,48 @@ def main():
         prose("关闭重叠调度的代价", "六种走法的每步解码都变慢 □% 到 □%", *(f"{f(step(off)) * 100:.1f}" for f in (min, max))); prose("先返回的代价", "解码仍然重叠，每步解码的变化不超过 □%", f"{math.ceil(max(map(abs, step(first_))) * 1000) / 10:.1f}")
         say("两种做法都没有缩短两项都换的总时间", all(t(k, h, key="total_ms") >= t(base, h, key="total_ms") for k in (off, first_) for h in (32768, 8192)), True)
         c = next((os.path.join(d, "both-after-prefill", "count.bin") for d in roots if os.path.exists(os.path.join(d, "both-after-prefill", "count.bin"))), None); say("先返回的修改在每个计时的请求上都起了作用", bool(c) and int.from_bytes(open(c, "rb").read(8), "little") >= len(more["first"]), True)
+
+    print("表 12　几个请求同时到达")
+    rows = last(list(read(*(p for d in roots for p in glob.glob(os.path.join(d, "conc", "conc.jsonl")))))); ns = (1, 4, 8); once = {n: together(rows, n) for n in ns}
+    if b3: say("三种请求数都测到，才有这张表", 12 in T, all(once.values()))
+    up = lambda n, foe, k="两项都换": med(x[foe]["wall_ms"] / x[k]["wall_ms"] for x in once[n]); get = lambda n, k, f: med(f(x[k]) for x in once[n])
+    for row in T.get(12, []):
+        n, k = int(row[0].split()[0]), alias.get(row[1], row[1])
+        cells(f"同时 {row[0]}，{row[1]}", row[2:], [f1(get(n, k, lambda r: med(r["ttft_ms"]))), f2(get(n, k, lambda r: med(r["step_ms"]))), f"{get(n, k, lambda r: r['wall_ms']):,.0f}", f1(get(n, k, lambda r: r["tok_s"])), None if k == "原样" else f2(up(n, "原样", k)), f2(up(n, "只改设置", k)) if k == "两项都换" else None] if once[n] else [None] * 6)
+    if all(once.values()):
+        prose("比只改设置少多少", "1、4、8 个请求时比只改设置分别少 □%、□% 和 □%", *(f"{(1 - med(x['两项都换']['wall_ms'] / x['只改设置']['wall_ms'] for x in once[n])) * 100:.1f}" for n in ns))
+        say("请求越多，收益越小", up(1, "原样") > up(4, "原样") > up(8, "原样") and up(1, "只改设置") > up(4, "只改设置") > up(8, "只改设置"), True)
+        prose("与默认相比，每步解码省下的时间", "分别是 □、□ 和 □ 毫秒，而每步的总耗时随请求数增加", *(f1(get(n, "原样", lambda r: med(r["step_ms"])) - get(n, "两项都换", lambda r: med(r["step_ms"]))) for n in ns))
+        say("4 个和 8 个请求都分两批完成预填充，1 个只有一批", {(n, r["prefills"]) for n in ns for x in once[n] for r in x.values()}, {(1, 1), (4, 2), (8, 2)})
+        say("最慢的首 token 与中位数相差不到 1 毫秒", max(max(r["ttft_ms"]) - med(r["ttft_ms"]) for n in ns for x in once[n] for r in x.values()) < 1, True)
+        say("每个请求的历史和新输入", {(r["history"], r["new"]) for r in rows}, {(8192, 64)})
+        alone = whole(b3.both, 8192); say("登记的预测：1 个请求时与完整请求那一格相差 0.02 以内；4 个、8 个时不到默认的 0.80 倍，也比只改设置短；请求越多收益越小", bool(alone) and abs(1 / up(1, "原样") - med(p / q for p, q in zip(alone["两项都换"]["total_ms"], alone["原样"]["total_ms"]))) <= 0.02 and all(up(n, "原样") > 1 / 0.8 and up(n, "只改设置") > 1 for n in (4, 8)) and up(1, "原样") > up(4, "原样") > up(8, "原样"), True)
+
+    if b3: say("第 4 次开机有记录，才有复测的表", 13 in T, bool(b4))
+    if b4:
+        print("表 13　重新开机后的复测")
+        kinds = {"总时间比只改设置少": ("faster", lambda x: f"{x:.1f}%"), "解码加速比，开启图捕获": ("graph", f2), "单层加速比，确定性推理的内核计入候选": ("plus", f2), "首 token，历史 8,192": ("first", lambda x: f"{x:.1f} 毫秒")}; done = collections.Counter()
+        for row in T.get(13, []):
+            k, _, item = row[0].partition("："); key, show = kinds.get(k, (None, None))
+            if key: got = [z[key].get(item) for z in redo]; cells(row[0], row[1:3], [None if x is None else show(x) for x in got]); done[key] += 1
+            elif "1,319" in item + k: cells(row[0], row[1:3], ["、".join(q[1][z][0] for z in ("原样", "两项都换", "原样（再测）")) for q in (full, grade(full4))]); done["full"] += 1
+            else: cells(row[0], row[1:3], ["、".join(z["acc"]) if z["acc"] else None for z in redo]); done["acc"] += 1
+        say("复测的每一项都在表里", dict(done), dict(faster=len(redo[1]["faster"]), graph=2, plus=3, first=3, acc=1, **(dict(full=1) if full4 else {})))
+        if full4:
+            n, sums, x, u = grade(full4); three = [sums[z][0] for z in ("两项都换", "原样", "原样（再测）")]
+            prose("第 5 次开机的 1,319 道题，逐题配对", "第 5 次开机的 □ 道题中，默认答对而两项都换答错的有 □ 道，相反的有 □ 道，双侧精确二项检验 p = □；默认的两遍之间，两个方向是 □ 道和 □ 道", f"{n:,}", *pq(x), str(u[0]), str(u[1]))
+            prose("主要结果里第 5 次开机的 1,319 道题", "第 5 次开机重答一轮，两项都换答对 □ 道，默认的两遍答对 □ 道和 □ 道，p = □", *three, fp(sign(*x))); say("第 5 次开机的 1,319 道题没有观察到差别", sign(*x) >= 0.05, True)
+            say("两次开机答的是同一批 1,319 道题", {r["i"] for r in full4 if "i" in r}, {r["i"] for r in more["acc"] if "i" in r})
+        prose("两次开机中较低的一次，完整请求", "Qwen3-8B 少 □% 和 □%，Llama-3.1-8B 少 □% 和 □%", *(f"{low4[k]:.1f}" for k in list(low4)[:4])); prose("两次开机中较低的一次，几个请求同时到达", "同时到达 1、4、8 个请求时少 □%、□% 和 □%", *(f"{low4[k]:.1f}" for k in list(low4)[4:]))
+        if redo[1]["sched"]:
+            c = redo[1]["sched"]; off, early = ([c[d, k] for k in ("step_ms", "total_ms")] for d in ("both-no-overlap", "both-after-prefill"))
+            prose("第 4 次开机，三种调度方式的代价", "第 4 次开机关闭重叠调度时，每步解码变慢 □% 到 □%，总时间变长 □% 到 □%；只在预填充之后先返回时，每步解码的变化不超过 □%，十二格的总时间都短 □% 到 □%", *(f"{f(x):.1f}" for x in off for f in (min, max)), f"{math.ceil(max(map(abs, early[0])) * 10) / 10:.1f}", f"{-max(early[1]):.1f}", f"{-min(early[1]):.1f}"); say("第 4 次开机，先返回时十二格的总时间都略短", len(early[1]) == 12 and max(early[1]) < 0, True)
+        if redo[1]["pair"]:
+            x, one_, two = redo[1]["pair"], redo[1]["acc"], redo[1]["text"]; prose("第 4 次开机的 200 道题，逐题配对", "第 4 次开机的 □ 道题中，有 □ 道默认答对而两项都换答错，□ 道相反，双侧精确二项检验 p = □", str(redo[1]["n"]), str(x[0]), str(x[1]), fp(sign(*x)))
+            prose("主要结果里第 4 次开机的答题", "第 4 次开机复测其中随机抽取的 □ 道，两项都换答对 □ 道，默认的两遍都答对 □ 道，p = □", str(redo[1]["n"]), one_[1], one_[0], fp(sign(*x))); say("第 4 次开机，默认的两遍答对的一样多，逐字相同", (one_[0] == one_[2], two["原样"] == two["原样（再测）"]), (True, True))
+            say("两次开机答的是同一批题", set(redo[0]["text"]["原样"]) == set(two["原样"]), True); same = lambda k: sum(redo[0]["text"][k][i] == t for i, t in two[k].items())
+            prose("两次开机逐字相同的题数和分批", "与第 3 次开机相比，默认的答案有 □ 道逐字相同，两项都换有 □ 道；两项都换那一遍的预填充，两次开机分别是 □ 批和 □ 批", str(same("原样")), str(same("两项都换")), *(f"{z['batches']['两项都换']:g}" for z in redo))
+        gap4 = [abs(redo[0]["faster"][k] - redo[1]["faster"][k]) for k in low4 if None not in (redo[0]["faster"][k], redo[1]["faster"][k])]; prose("两次开机相差多少个百分点", "两次开机相差不超过 □ 个百分点", f"{math.ceil(max(gap4) * 10) / 10:.1f}")
 
     print("正文")
     prose("本目录内核的耗时比 wvSplitK 多多少", "T = 1 和 8 时，它们的耗时比 vLLM 的 wvSplitK 多 □% 到 □%", *gap)

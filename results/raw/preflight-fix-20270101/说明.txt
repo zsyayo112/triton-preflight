@@ -1,0 +1,25 @@
+预检「按记录重新编译」的三处修正及核对　2027 年 1 月 1 日（北京时间）
+
+一、修正的内容
+  预检有两条路。「run --tests / --tests-root」截取一次启动后立即编译，结论用于各项扫描和评测；「run --from」和「kernel」
+  按记录重新编译。三处问题都在第二条路，登记在 PROTOCOL.md 2027-01-01 02:41 和 03:06 两节：
+  1. 只导入用到的定义时，漏掉了模块开头对旧版 Triton 的接口补丁，误报编译失败。
+  2. 与启动选项同名的内核参数没有写入选项。
+  3. 启动前临时改动的 Triton 编译开关没有写入记录。
+  code/changes.diff 是三处修正的全部代码差异。
+
+二、程序的指纹（cat preflight/*.py preflight/hook/*.py | sha256sum 的前 16 位）
+  修正前 ced21bcd442bd3ab；第 1、2 处修正之后 4b8ee972b9316aea；三处都修正之后 b5e9f3d354dba8d3。
+
+三、各目录
+  redo458/   换版复核（preflight-switch-20261231）中按记录重新编译的 458 次，用 b5e9f3d354dba8d3 再编译一遍。六份输入共
+             461 次，另外 3 次不在当时的计分范围内。用 code/cmp458.py 与原记录比较，结论、共享内存、上限、寄存器、指令数和
+             报错首行全部相同。run.log 中的退出码 1 表示这一组里有启动失败的内核，不是程序出错。
+  verify/    cap.*          截取：test_minimax_nvfp4_sparse_decode.py，gfx950，Triton 3.9.0。用 4b8ee972b9316aea。
+             replay.*       按 cap 的记录重新编译。用 b5e9f3d354dba8d3。42 次启动逐项相同。
+             knob.*         截取：test_triton_mla_window_dcp.py，gfx950，官方 ROCm 7.2 镜像的 Triton。用 b5e9f3d354dba8d3。
+             knob-replay.*  按 knob 的记录重新编译。10 次启动逐项相同，包括改过编译开关的那 1 次（36,864 字节）。
+             knob360.*      同一个测试文件，Triton 3.6.0。这个版本没有该开关，SGLang 不改动它，记录中也没有这一项。
+             self-test.*    自检：13 个已公开的真实显卡数字、4 项矩阵指令、3 项输入张量的检查，全部一致。用 b5e9f3d354dba8d3。
+  code/      redo458.sh 是重新编译的命令，cmp458.py 和 cmpcap.py 是比较程序。本机路径换成了变量名（$OUT、$PREFLIGHT_HOME），
+             其余没有改动。

@@ -1,0 +1,171 @@
+diff -ruN -x __pycache__ a/preflight/core.py b/preflight/core.py
+--- a/preflight/core.py	2026-12-31 08:38:31.490334968 -1000
++++ b/preflight/core.py	2026-12-31 09:04:14.058733876 -1000
+@@ -1,5 +1,5 @@
+ """判定规则、显卡参数、读编译结果。不碰 torch，也不碰 SGLang。"""
+-import ctypes, hashlib, importlib.metadata, importlib.util, json, os, re, resource, signal, struct, sys, tempfile
++import ctypes, functools, hashlib, importlib.metadata, importlib.util, json, os, re, resource, signal, struct, sys, tempfile
+ 
+ OK, EDGE, MEM, COMP, NONE = "起得来", "压线", "起不来·内存", "起不来·编译", "没结论"
+ STARTS, FAILS = (OK, EDGE), (MEM, COMP)
+@@ -85,8 +85,15 @@
+ 
+ def describe(fn, signature, constexprs, attrs, opts):
+     """一次启动交给编译器的全部参数，照它就能在别的卡、别的 Triton 上重编"""
++    on = switches()
+     return dict(module=fn.__module__, name=fn.__name__, signature={k: list(v) if isinstance(v, tuple) else v for k, v in signature.items()},
+-                constexprs=[[list(k), soft(v)] for k, v in constexprs.items()], attrs=[[list(k), v] for k, v in attrs.items()], opts=opts)
++                constexprs=[[list(k), soft(v)] for k, v in constexprs.items()], attrs=[[list(k), v] for k, v in attrs.items()], opts=opts, **({"knobs": on} if on else {}))
++
++
++def switches():
++    """启动时被临时改过的 Triton AMD 编译开关。SGLang 有两处会改：MI350X 上关掉异步拷贝、关掉 buffer 指令。没改过就是空的"""
++    amd = getattr(getattr(sys.modules.get("triton"), "knobs", None), "amd", None)  # 旧版 Triton 没有 knobs
++    return {k: v for k, v in (vars(amd) if amd is not None else {}).items() if isinstance(v, (bool, int, str))}
+ 
+ 
+ def named(fn, case):
+@@ -95,6 +102,19 @@
+     return {".".join([names[k[0]], *map(str, k[1:])]): v for k, v in case["constexprs"]} if case else {}
+ 
+ 
++def options(fn, kw):
++    """启动时按关键字写的选项。内核参数也可以叫 num_warps 这类名字，Triton 会把它既当参数又当选项，两边都要记"""
++    names = {p.name for p in fn.params}
++    return {k: v for k, v in kw.items() if k not in names or k in option_names()}
++
++
++@functools.lru_cache(None)
++def option_names():
++    from triton.backends.amd.compiler import HIPOptions
++    from triton.backends.nvidia.compiler import CUDAOptions
++    return frozenset(HIPOptions.__dataclass_fields__) | frozenset(CUDAOptions.__dataclass_fields__)
++
++
+ def launch_id(fn, case):
+     """同一次启动的编号：算子源码 + 参数类型 + 常量 + 哪些参数能被 16 整除 + 启动选项。
+     不含显卡和 Triton 版本，所以能跨卡、跨版本对照。各版本给参数贴的别的标记不一样，不能算进来。"""
+diff -ruN -x __pycache__ a/preflight/record.py b/preflight/record.py
+--- a/preflight/record.py	2026-12-31 08:38:31.493396468 -1000
++++ b/preflight/record.py	2026-12-31 08:38:52.335595708 -1000
+@@ -5,7 +5,7 @@
+ 录下来的参数是 SGLang 按这张卡选的。换一张卡，它可能选别的块大小、别的算子，那些录不到。"""
+ import fcntl, inspect, itertools, json, os, sys, threading, time
+ 
+-from .core import COMP, EDGE, EDGE_BYTES, MEM, NONE, OK, describe, launch_id, named, read, record, tell
++from .core import COMP, EDGE, EDGE_BYTES, MEM, NONE, OK, describe, launch_id, named, options, read, record, tell
+ 
+ 
+ def start(out, cmd):
+@@ -57,7 +57,7 @@
+         except Exception as e: print(f"preflight：有一次启动没录上。{type(e).__name__}: {e}", file=sys.stderr, flush=True)
+ 
+     def note(fn, signature, constexprs, attrs, device):
+-        case = describe(fn, signature, constexprs, attrs, {k: v for k, v in now.kw.items() if k not in {p.name for p in fn.params}})
++        case = describe(fn, signature, constexprs, attrs, options(fn, now.kw))
+         tuning = getattr(now, "tuning", None)
+         return dict(kernel=fn.__name__, **card(device)[0], consts=named(fn, case), opts=case["opts"], source=caller(), case=case, launch=launch_id(fn, case), when=time.strftime("%F %T UTC", time.gmtime()),
+                     **({"tuning": tuning} if tuning else {})), card(device)[1]
+diff -ruN -x __pycache__ a/preflight/shadow.py b/preflight/shadow.py
+--- a/preflight/shadow.py	2026-12-31 08:38:31.491070668 -1000
++++ b/preflight/shadow.py	2026-12-31 08:38:52.324745208 -1000
+@@ -6,7 +6,7 @@
+ import torch
+ from torch.overrides import TorchFunctionMode
+ 
+-from .core import COMP, GPUS, MEM, NONE, compile_and_read, describe, launch_id, named, record
++from .core import COMP, GPUS, MEM, NONE, compile_and_read, describe, launch_id, named, options, record
+ 
+ # 装成 AMD 卡以后，导入 tvm_ffi（FlashInfer、xgrammar 都用它）会去现编一个本机编不成的 ROCm 小库：每个进程编一次，还排同一把锁，一次几分钟。
+ # 那个库只管张量转手快慢，和算子怎么编无关
+@@ -256,7 +256,7 @@
+ 
+     def describe(self, fn, args, grid, kw):
+         names = [p.name for p in fn.params]
+-        self.now = dict(opts={k: v for k, v in kw.items() if k not in names}, grid=grid)
++        self.now = dict(opts=options(fn, kw), grid=grid)
+         if callable(grid):  # 发射规模可能是函数，用真实参数算一遍
+             bound = {p.name: p.default for p in fn.params if p.has_default}
+             bound.update(zip(names, args)); bound.update({k: v for k, v in kw.items() if k in names})
+diff -ruN -x __pycache__ a/preflight/single.py b/preflight/single.py
+--- a/preflight/single.py	2026-12-31 08:38:31.476110769 -1000
++++ b/preflight/single.py	2026-12-31 09:04:14.059512976 -1000
+@@ -1,10 +1,11 @@
+ """单独查一个算子：源码用改过的那份，启动参数用 run 截下来的。
+ 
+ 先走轻路：从源码里只挑出目标算子和它用到的函数、常量，不导入 torch 和 SGLang，一个进程查完所有的卡。
+-挑不出来（用到了要导入 SGLang 才知道的值），或者单独执行不了，就走重路：每张卡 fork 一个进程，装好影子，再整个文件导入。"""
++挑不出来（用到了要导入 SGLang 才知道的值），或者单独执行不了，就走重路：每张卡 fork 一个进程，装好影子，再整个文件导入。
++轻路编译失败的，也用重路再核对一次，以重路为准：轻路不执行模块里的其他语句，而 SGLang 有几处靠它们给旧版 Triton 补上缺的接口。"""
+ import ast, builtins, dis, importlib, importlib.util, json, os, re, sys, types
+ 
+-from .core import COMP, ENV_ERRORS, GPUS, NONE, Compiler, Missing, compile_and_read, launch_id, no_dump, record, warm_up
++from .core import COMP, ENV_ERRORS, GPUS, NONE, Compiler, Missing, compile_and_read, launch_id, no_dump, option_names, record, warm_up
+ 
+ STD = set(sys.stdlib_module_names) | {"triton"}
+ JIT = re.compile(r"\b(triton|gluon)\.jit\b")
+@@ -146,32 +147,31 @@
+         if p.name in case["signature"]: sig[p.name] = untuple(case["signature"][p.name])
+         elif p.is_constexpr and p.has_default: sig[p.name], consts[p.num,] = "constexpr", p.default
+         else: raise Missing(f"源码里多了参数 {p.name}，记录里没有它的值。改了参数就要改启动代码，请用 run 重新截")
+-    opts = {**case["opts"], "debug": bool(case["opts"].get("debug") or fn.debug)}
++    same = {p.name: consts[p.num,] for p in fn.params if p.name in option_names() and (p.num,) in consts}  # 和选项同名的参数。2027-01-01 以前的记录没有把它们写进 opts
++    opts = {**same, **case["opts"], "debug": bool(case["opts"].get("debug") or fn.debug)}
+     backend, arch, warp, *_ = GPUS[gpu]
++    for k, v in case.get("knobs", {}).items():  # 这里已经在单独的子进程里，编完就退，不用还原
++        if amd := getattr(getattr(sys.modules["triton"], "knobs", None), "amd", None): setattr(amd, k, v)
+     return compile_and_read(compile_, source_class(fn)(fn, sig, consts, move(case["attrs"])), GPUTarget(backend, arch, warp), opts, gpu)
+ 
+ 
+ def main():
+     no_dump()
+     cfg = json.loads(sys.stdin.read())
+-    out, light = open(cfg["out"], "a", encoding="utf-8"), Light(cfg["overlay"])
++    out, light, again = open(cfg["out"], "a", encoding="utf-8"), Light(cfg["overlay"]), []
+ 
+     def done(tag, r):
++        first = tag.pop("first", None)
++        if tag.get("how") == "轻" and r["verdict"] == COMP: return again.append(dict(tag, how=None, launch=None, first=r))
++        if first and r["verdict"] == NONE: r = dict(first, error=f"{first['error']}\n（整个文件导入再核对时没有结论：{r['error'][:200]}）")
+         out.write(json.dumps(record(**{**tag, **r}), ensure_ascii=False) + "\n"); out.flush()
+     pool = Compiler(cfg["jobs"], cfg["cpu_sec"], done)
+     warm_up()
+-    for tag in cfg["todo"]:
+-        case, fn, why, broken = tag["case"], None, None, None
+-        if not cfg["heavy"]:
+-            try: fn = bare(light.get(case["module"], case["name"]))
+-            except Hard as e: why = str(e)
+-            except ENV_ERRORS as e:
+-                done(tag, dict(verdict=NONE, error=f"源码执行不了。{type(e).__name__}: {e}"))
+-                continue
+-            except Exception as e: broken = f"{type(e).__name__}: {e}"; why = f"单独执行不了：{broken}"  # 不一定是源码的错：SGLang 导入时会改几处 Triton，重路再试一次
+-        if fn is None:
++
++    def submit(tag, fn, why=None, broken=None):
++        case, by_hand = tag["case"], fn is not None
++        if not by_hand:
+             import torch  # 先导入再 fork，几张卡共用一份内存
+-        by_hand = fn is not None
+ 
+         def work():
+             try: f = fn if by_hand else bare(heavy(cfg["overlay"], case["module"], case["name"], tag["gpu"]))
+@@ -181,6 +181,19 @@
+             get = light.get if by_hand else lambda m, n: getattr(importlib.import_module(m), n)
+             return dict(build(f, case, tag["gpu"], get), launch=launch_id(f, case))
+         pool.submit(dict(tag, how="轻" if by_hand else "重", **({"why_heavy": why} if why else {}), launch=launch_id(fn, case) if by_hand else None), work)
++
++    for tag in cfg["todo"]:
++        case, fn, why, broken = tag["case"], None, None, None
++        if not cfg["heavy"]:
++            try: fn = bare(light.get(case["module"], case["name"]))
++            except Hard as e: why = str(e)
++            except ENV_ERRORS as e:
++                done(tag, dict(verdict=NONE, error=f"源码执行不了。{type(e).__name__}: {e}"))
++                continue
++            except Exception as e: broken = f"{type(e).__name__}: {e}"; why = f"单独执行不了：{broken}"  # 不一定是源码的错：SGLang 导入时会改几处 Triton，重路再试一次
++        submit(tag, fn, why, broken)
++    pool.drain()
++    for tag in again: submit(tag, None, "轻路编译失败，整个文件导入再核对一次")
+     pool.drain()
+     out.close()
+     os._exit(0)

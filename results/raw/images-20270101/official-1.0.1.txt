@@ -1,0 +1,28 @@
+lmsysorg/sglang-rocm:v1.0.1-rocm720-mi30x
+  配置 sha256:d50f5587aeac7e7810620daf631013a2f4289e52408f035342254edad4677625，建于 2026-12-19T02:47:54Z
+  GPU_ARCH=gfx942-rocm720  BUILD_TRITON=1  AITER_USE_SYSTEM_TRITON=1
+  安装固定版本： pip install --extra-index-url ${TRITON_INDEX_URL} "triton==${TRITON_VERSION}" "triton-kernels==${TRITON_KERNELS_VERSION}"
+  其中 TRITON_KERNELS_VERSION=1.0.0+amd.rocm7.2.0.git89002410 TRITON_VERSION=3.7.0+amd.rocm7.2.0.git89002410
+lmsysorg/sglang-rocm:v1.0.1-rocm724-mi30x
+  配置 sha256:348c3255aca9854932b0a3aef9050cf5bcf1852ecb044f56adb28ba2d3560451，建于 2026-12-19T03:18:48Z
+  GPU_ARCH=gfx942-rocm724  BUILD_TRITON=1  AITER_USE_SYSTEM_TRITON=1
+  安装固定版本： pip install --extra-index-url ${TRITON_INDEX_URL} "triton==${TRITON_VERSION}" "triton-kernels==${TRITON_KERNELS_VERSION}"
+  其中 TRITON_KERNELS_VERSION=1.0.0+amd.rocm7.2.0.git89002410 TRITON_VERSION=3.7.0+amd.rocm7.2.0.git89002410
+lmsysorg/sglang-rocm:v1.0.1-rocm720-mi35x
+  配置 sha256:852e818a0f3807b3d02f3b2a18e6c98530daaa2f32141003917a443db9920e5f，建于 2026-12-19T03:48:00Z
+  GPU_ARCH=gfx950-rocm720  BUILD_TRITON=1  AITER_USE_SYSTEM_TRITON=1
+  安装固定版本： pip install --extra-index-url ${TRITON_INDEX_URL} "triton==${TRITON_VERSION}" "triton-kernels==${TRITON_KERNELS_VERSION}"
+  其中 TRITON_KERNELS_VERSION=1.0.0+amd.rocm7.2.0.git89002410 TRITON_VERSION=3.7.0+amd.rocm7.2.0.git89002410
+lmsysorg/sglang-rocm:v1.0.1-rocm724-mi35x
+  配置 sha256:84881a63582ed8aa2b49284579427b1e6e5b3b47582ec5162d92bf78119e3519，建于 2026-12-19T03:36:00Z
+  GPU_ARCH=gfx950-rocm724  BUILD_TRITON=1  AITER_USE_SYSTEM_TRITON=1
+  安装固定版本： pip install --extra-index-url ${TRITON_INDEX_URL} "triton==${TRITON_VERSION}" "triton-kernels==${TRITON_KERNELS_VERSION}"
+  其中 TRITON_KERNELS_VERSION=1.0.0+amd.rocm7.2.0.git89002410 TRITON_VERSION=3.7.0+amd.rocm7.2.0.git89002410
+lmsysorg/sglang-rocm:v1.0.1-rocm10-mi30x
+  配置 sha256:1c335d48168d21580fa279e20700af7df17ca7a145324251abd886bfb91ffe8d，建于 2026-12-19T02:44:07Z
+  GPU_ARCH=gfx942-rocm1000  BUILD_TRITON=0  AITER_USE_SYSTEM_TRITON=1
+  不走 BUILD_TRITON 这一步，保留前面装好的： ROCM1000_TRITON_OVERRIDE_VERSION=3.8.0+git669b31ac （安装语句为 triton==${triton_override}.rocm${sdk}）
+lmsysorg/sglang-rocm:v1.0.1-rocm10-mi35x
+  配置 sha256:72443bc6b9454f92c6eca987b6bf6b40fb025f74b7de8894e30d870a81ca7187，建于 2026-12-19T03:24:54Z
+  GPU_ARCH=gfx950-rocm1000  BUILD_TRITON=1  AITER_USE_SYSTEM_TRITON=1
+  从源码构建，提交 b7ddcf86c095de79527ba3098503e73158bb94bd

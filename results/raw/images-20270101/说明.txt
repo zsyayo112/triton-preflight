@@ -1,0 +1,10 @@
+SGLang 1.0.1 的六个官方 ROCm 镜像安装的是哪一份 Triton　2027 年 1 月 1 日 04:00（北京时间）
+
+匿名读 Docker Hub 上公开的 lmsysorg/sglang-rocm，只读清单和配置，没有下载镜像层，也没有运行镜像。
+  official-1.0.1.txt   六个标签各自的配置摘要、建成时间、目标芯片和安装 Triton 的语句
+  read.py              读取用的脚本。命令：python3 read.py v1.0.1-rocm720-mi30x v1.0.1-rocm724-mi30x v1.0.1-rocm720-mi35x
+                       v1.0.1-rocm724-mi35x v1.0.1-rocm10-mi30x v1.0.1-rocm10-mi35x
+结果：四个 ROCm 7.2 镜像都安装 3.7.0+amd.rocm7.2.0.git89002410；两个 ROCm 10 镜像不同，MI300X 的是 AMD 构建的 3.8.0（提交 669b31ac），
+MI350X 的从源码构建（提交 b7ddcf86）。
+同一天查过两个公开仓库的标签，都没有面向 gfx1100 和 gfx1201 的 SGLang 镜像；gfx1151 只有 rocm/sgl-dev 中每夜构建的镜像，
+它的层文件在 images-20261231/。
