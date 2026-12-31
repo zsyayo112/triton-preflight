@@ -1,0 +1,31 @@
+[aiter] merge tuned file under model_configs/ and configs/ /opt/venv/lib/python3.12/site-packages/aiter/configs/a8w8_bpreshuffle_tuned_gemm.csv:/opt/venv/lib/python3.12/site-packages/aiter/configs/model_configs/a8w8_bpreshuffle_tuned_gemm_dsv3.csv
+[aiter] merge tuned file under model_configs/ and configs/ /opt/venv/lib/python3.12/site-packages/aiter/configs/a8w8_blockscale_tuned_gemm.csv:/opt/venv/lib/python3.12/site-packages/aiter/configs/model_configs/a8w8_blockscale_tuned_gemm_ds_v3.csv
+[aiter] merge tuned file under model_configs/ and configs/ /opt/venv/lib/python3.12/site-packages/aiter/configs/a8w8_blockscale_bpreshuffle_tuned_gemm.csv:/opt/venv/lib/python3.12/site-packages/aiter/configs/model_configs/a8w8_blockscale_bpreshuffle_tuned_gemm_dsv3.csv
+[aiter] import [module_aiter_enum] under /opt/venv/lib/python3.12/site-packages/aiter/jit/module_aiter_enum.so
+/workspace/agent-retest/sglang/extend_attention.py:917:48: error: no matching matrix core intrinsic due to unsupported element type: A='bf16' B='bf16' C='f32'
+                    dot = tl.dot(p.to(v.dtype), v)
+                                               ^
+/workspace/agent-retest/sglang/extend_attention.py:844:27: error: no matching matrix core intrinsic due to unsupported element type: A='bf16' B='bf16' C='f32'
+            qk = tl.dot(q, k, out_dtype=tl.float32)
+                          ^
+/workspace/agent-retest/sglang/extend_attention.py:748:48: error: no matching matrix core intrinsic due to unsupported element type: A='bf16' B='bf16' C='f32'
+                    dot = tl.dot(p.to(v.dtype), v)
+                                               ^
+/workspace/agent-retest/sglang/extend_attention.py:653:43: error: no matching matrix core intrinsic due to unsupported element type: A='bf16' B='bf16' C='f32'
+                qk = tl.dot(q.to(k.dtype), k)
+                                          ^
+32,8,128,32768,64 默认 3.135 毫秒，自比 0.997，显存最低 1124 MHz，重排 0 | 默认 3.135（对默认 1.00×，对最好的默认 1.00×，误差 1.000）；默认 nonkdim=0 3.135（对默认 1.00×，对最好的默认 1.00×，误差 1.000）；默认再来 3.144（对默认 1.00×，对最好的默认 1.00×，误差 1.000）；默认 nonkdim=32 32.851（对默认 0.10×，对最好的默认 0.10×，误差 1.000） | {}
+32,8,128,32768,256 默认 4.148 毫秒，自比 1.001，显存最低 1124 MHz，重排 0 | 默认再来 4.146（对默认 1.00×，对最好的默认 1.00×，误差 1.000）；默认 4.148（对默认 1.00×，对最好的默认 1.00×，误差 1.000）；默认 nonkdim=0 4.152（对默认 1.00×，对最好的默认 1.00×，误差 1.000）；默认 nonkdim=32 104.864（对默认 0.04×，对最好的默认 0.04×，误差 1.000） | {}
+/workspace/agent-retest/sglang/extend_attention.py:917:48: error: no matching matrix core intrinsic due to unsupported element type: A='bf16' B='bf16' C='f32'
+                    dot = tl.dot(p.to(v.dtype), v)
+                                               ^
+/workspace/agent-retest/sglang/extend_attention.py:844:27: error: no matching matrix core intrinsic due to unsupported element type: A='bf16' B='bf16' C='f32'
+            qk = tl.dot(q, k, out_dtype=tl.float32)
+                          ^
+/workspace/agent-retest/sglang/extend_attention.py:748:48: error: no matching matrix core intrinsic due to unsupported element type: A='bf16' B='bf16' C='f32'
+                    dot = tl.dot(p.to(v.dtype), v)
+                                               ^
+/workspace/agent-retest/sglang/extend_attention.py:653:43: error: no matching matrix core intrinsic due to unsupported element type: A='bf16' B='bf16' C='f32'
+                qk = tl.dot(q.to(k.dtype), k)
+                                          ^
+24,4,256,32768,64 默认 9.957 毫秒，自比 1.000，显存最低 1124 MHz，重排 0 | 默认 9.957（对默认 1.00×，对最好的默认 1.00×，误差 1.000）；默认再来 9.959（对默认 1.00×，对最好的默认 1.00×，误差 1.000）；默认 nonkdim=0 9.992（对默认 1.00×，对最好的默认 1.00×，误差 1.000）；默认 nonkdim=32 74.743（对默认 0.13×，对最好的默认 0.13×，误差 1.000） | {}

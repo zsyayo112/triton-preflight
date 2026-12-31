@@ -1,0 +1,463 @@
+{
+"6144,4096,1": {
+"kind": "dot",
+"BM": 16,
+"BN": 64,
+"BK": 128,
+"SK": 1,
+"num_warps": 4,
+"num_stages": 2,
+"ROT": 1
+},
+"4096,4096,1": {
+"kind": "mul",
+"BM": 1,
+"BN": 4,
+"BK": 128,
+"U": 1,
+"SK": 1,
+"num_warps": 1,
+"num_stages": 1,
+"ROT": 0
+},
+"24576,4096,1": {
+"kind": "mul",
+"BM": 1,
+"BN": 1,
+"BK": 1024,
+"U": 8,
+"SK": 1,
+"num_warps": 4,
+"num_stages": 1,
+"ROT": 5
+},
+"4096,12288,1": {
+"kind": "mul",
+"BM": 1,
+"BN": 4,
+"BK": 512,
+"U": 1,
+"SK": 1,
+"num_warps": 8,
+"num_stages": 1,
+"ROT": 1
+},
+"151936,4096,1": {
+"kind": "mul",
+"BM": 1,
+"BN": 1,
+"BK": 1024,
+"U": 8,
+"SK": 1,
+"num_warps": 4,
+"num_stages": 2,
+"ROT": 5
+},
+"6144,4096,8": {
+"kind": "dot",
+"BM": 16,
+"BN": 64,
+"BK": 128,
+"SK": 1,
+"num_warps": 4,
+"num_stages": 2,
+"ROT": 5
+},
+"4096,4096,8": {
+"kind": "dot",
+"BM": 16,
+"BN": 16,
+"BK": 128,
+"SK": 1,
+"num_warps": 2,
+"num_stages": 2,
+"ROT": 1
+},
+"24576,4096,8": {
+"kind": "dot",
+"BM": 16,
+"BN": 16,
+"BK": 128,
+"SK": 1,
+"num_warps": 1,
+"num_stages": 3,
+"ROT": 5
+},
+"4096,12288,8": {
+"kind": "dot",
+"BM": 16,
+"BN": 32,
+"BK": 256,
+"SK": 1,
+"num_warps": 2,
+"num_stages": 2,
+"ROT": 5
+},
+"151936,4096,8": {
+"kind": "mul",
+"BM": 8,
+"BN": 4,
+"BK": 512,
+"U": 1,
+"SK": 1,
+"num_warps": 4,
+"num_stages": 1,
+"ROT": 5
+},
+"6144,4096,64": {
+"kind": "dot",
+"BM": 64,
+"BN": 32,
+"BK": 128,
+"SK": 1,
+"num_warps": 4,
+"num_stages": 2,
+"ROT": 1
+},
+"4096,4096,64": {
+"kind": "dot",
+"BM": 64,
+"BN": 32,
+"BK": 128,
+"SK": 1,
+"num_warps": 4,
+"num_stages": 2,
+"ROT": 5
+},
+"24576,4096,64": {
+"kind": "dot",
+"BM": 64,
+"BN": 64,
+"BK": 64,
+"SK": 1,
+"num_warps": 8,
+"num_stages": 3,
+"ROT": 1
+},
+"4096,12288,64": {
+"kind": "dot",
+"BM": 64,
+"BN": 32,
+"BK": 128,
+"SK": 1,
+"num_warps": 4,
+"num_stages": 2,
+"ROT": 5
+},
+"151936,4096,64": {
+"kind": "dot",
+"BM": 64,
+"BN": 64,
+"BK": 64,
+"SK": 1,
+"num_warps": 8,
+"num_stages": 3,
+"ROT": 0
+},
+"6144,4096,16": {
+"kind": "dot",
+"BM": 16,
+"BN": 64,
+"BK": 128,
+"SK": 1,
+"num_warps": 4,
+"num_stages": 2,
+"ROT": 5
+},
+"4096,4096,16": {
+"kind": "dot",
+"BM": 16,
+"BN": 16,
+"BK": 128,
+"SK": 1,
+"num_warps": 2,
+"num_stages": 2,
+"ROT": 1
+},
+"24576,4096,16": {
+"kind": "dot",
+"BM": 16,
+"BN": 64,
+"BK": 128,
+"SK": 1,
+"num_warps": 4,
+"num_stages": 3,
+"ROT": 0
+},
+"4096,12288,16": {
+"kind": "dot",
+"BM": 16,
+"BN": 32,
+"BK": 256,
+"SK": 1,
+"num_warps": 2,
+"num_stages": 2,
+"ROT": 5
+},
+"151936,4096,16": {
+"kind": "dot",
+"BM": 16,
+"BN": 16,
+"BK": 128,
+"SK": 1,
+"num_warps": 1,
+"num_stages": 3,
+"ROT": 0
+},
+"6144,4096,128": {
+"kind": "dot",
+"BM": 128,
+"BN": 64,
+"BK": 64,
+"SK": 1,
+"num_warps": 8,
+"num_stages": 3,
+"ROT": 1
+},
+"4096,4096,128": {
+"kind": "dot",
+"BM": 64,
+"BN": 64,
+"BK": 128,
+"SK": 1,
+"num_warps": 4,
+"num_stages": 2,
+"ROT": 5
+},
+"24576,4096,128": {
+"kind": "dot",
+"BM": 128,
+"BN": 128,
+"BK": 64,
+"SK": 1,
+"num_warps": 8,
+"num_stages": 2,
+"ROT": 1
+},
+"4096,12288,128": {
+"kind": "dot",
+"BM": 64,
+"BN": 64,
+"BK": 128,
+"SK": 1,
+"num_warps": 4,
+"num_stages": 2,
+"ROT": 0
+},
+"151936,4096,128": {
+"kind": "dot",
+"BM": 128,
+"BN": 128,
+"BK": 64,
+"SK": 1,
+"num_warps": 8,
+"num_stages": 2,
+"ROT": 1
+},
+"6144,4096,4": {
+"kind": "dot",
+"BM": 16,
+"BN": 64,
+"BK": 128,
+"SK": 1,
+"num_warps": 4,
+"num_stages": 2,
+"ROT": 1
+},
+"4096,4096,4": {
+"kind": "dot",
+"BM": 16,
+"BN": 16,
+"BK": 128,
+"SK": 1,
+"num_warps": 2,
+"num_stages": 2,
+"ROT": 1
+},
+"24576,4096,4": {
+"kind": "mul",
+"BM": 4,
+"BN": 4,
+"BK": 1024,
+"U": 1,
+"SK": 1,
+"num_warps": 4,
+"num_stages": 1,
+"ROT": 1
+},
+"4096,12288,4": {
+"kind": "dot",
+"BM": 16,
+"BN": 32,
+"BK": 256,
+"SK": 1,
+"num_warps": 2,
+"num_stages": 2,
+"ROT": 1
+},
+"151936,4096,4": {
+"kind": "mul",
+"BM": 4,
+"BN": 4,
+"BK": 1024,
+"U": 1,
+"SK": 1,
+"num_warps": 8,
+"num_stages": 1,
+"ROT": 0
+},
+"6144,4096,32": {
+"kind": "dot",
+"BM": 32,
+"BN": 64,
+"BK": 128,
+"SK": 1,
+"num_warps": 8,
+"num_stages": 2,
+"ROT": 5
+},
+"4096,4096,32": {
+"kind": "dot",
+"BM": 32,
+"BN": 16,
+"BK": 128,
+"SK": 1,
+"num_warps": 1,
+"num_stages": 2,
+"ROT": 5
+},
+"24576,4096,32": {
+"kind": "dot",
+"BM": 32,
+"BN": 64,
+"BK": 128,
+"SK": 1,
+"num_warps": 8,
+"num_stages": 3,
+"ROT": 5
+},
+"4096,12288,32": {
+"kind": "dot",
+"BM": 32,
+"BN": 32,
+"BK": 256,
+"SK": 1,
+"num_warps": 4,
+"num_stages": 2,
+"ROT": 0
+},
+"151936,4096,32": {
+"kind": "dot",
+"BM": 32,
+"BN": 64,
+"BK": 128,
+"SK": 1,
+"num_warps": 8,
+"num_stages": 3,
+"ROT": 5
+},
+"6144,4096,256": {
+"kind": "dot",
+"BM": 128,
+"BN": 64,
+"BK": 64,
+"SK": 1,
+"num_warps": 8,
+"num_stages": 2,
+"ROT": 0
+},
+"4096,4096,256": {
+"kind": "dot",
+"BM": 128,
+"BN": 64,
+"BK": 64,
+"SK": 1,
+"num_warps": 8,
+"num_stages": 2,
+"ROT": 0
+},
+"24576,4096,256": {
+"kind": "dot",
+"BM": 128,
+"BN": 128,
+"BK": 64,
+"SK": 1,
+"num_warps": 8,
+"num_stages": 2,
+"ROT": 1
+},
+"4096,12288,256": {
+"kind": "dot",
+"BM": 128,
+"BN": 64,
+"BK": 64,
+"SK": 1,
+"num_warps": 8,
+"num_stages": 2,
+"ROT": 0
+},
+"151936,4096,256": {
+"kind": "dot",
+"BM": 128,
+"BN": 128,
+"BK": 64,
+"SK": 1,
+"num_warps": 8,
+"num_stages": 2,
+"ROT": 0
+},
+"6144,4096,2": {
+"kind": "dot",
+"BM": 16,
+"BN": 64,
+"BK": 128,
+"SK": 1,
+"num_warps": 4,
+"num_stages": 2,
+"ROT": 5
+},
+"4096,4096,2": {
+"kind": "mul",
+"BM": 2,
+"BN": 4,
+"BK": 128,
+"U": 1,
+"SK": 1,
+"num_warps": 1,
+"num_stages": 1,
+"ROT": 0
+},
+"24576,4096,2": {
+"kind": "mul",
+"BM": 2,
+"BN": 4,
+"BK": 512,
+"U": 1,
+"SK": 1,
+"num_warps": 4,
+"num_stages": 1,
+"ROT": 1
+},
+"4096,12288,2": {
+"kind": "mul",
+"BM": 2,
+"BN": 4,
+"BK": 512,
+"U": 1,
+"SK": 1,
+"num_warps": 8,
+"num_stages": 1,
+"ROT": 1
+},
+"151936,4096,2": {
+"kind": "mul",
+"BM": 2,
+"BN": 4,
+"BK": 1024,
+"U": 1,
+"SK": 1,
+"num_warps": 2,
+"num_stages": 1,
+"ROT": 1
+}
+}

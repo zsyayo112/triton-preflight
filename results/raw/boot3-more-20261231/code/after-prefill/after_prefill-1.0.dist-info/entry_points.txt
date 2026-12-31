@@ -1,0 +1,2 @@
+[sglang.srt.plugins]
+after_prefill = after_prefill:install

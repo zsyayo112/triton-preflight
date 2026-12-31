@@ -1,0 +1,8 @@
+## 探索：开着解码图捕获，每种走法单独起服务
+
+- 解码 1 路，每秒 token 数：原样 19.9（4 轮，19.8–20.0）；新核 33.9（4 轮，33.9–33.9）；只改设置 24.0（4 轮，24.0–24.1）；原样（再测） 20.0（4 轮，19.8–20.0）。新核是原样的 1.702 倍，只改设置是原样的 1.206 倍，原样（再测）是原样的 1.004 倍
+- 解码 8 路，每秒 token 数：原样 163.9（4 轮，163.9–164.0）；新核 274.5（4 轮，274.4–274.5）；只改设置 192.8（4 轮，192.8–192.8）；原样（再测） 163.6（4 轮，163.6–163.7）。新核是原样的 1.674 倍，只改设置是原样的 1.176 倍，原样（再测）是原样的 0.998 倍
+- 原样：{"what": "日志", "graph_on": 19, "decode_graph_off": 0, "capture": ["[2027-01-01 00:44:50] Capture target decode CUDA graph begin. backend=full, num_tokens_per_req=1, bs=[1, 2, 4, 8], avail mem=12.84 GB", "[2027-01-01 00:44:52] Capture target decode CUDA graph end. elapsed=1.86 s, mem usage=0.28 GB, avail mem=12.56 GB."]}
+- 新核：{"what": "日志", "graph_on": 19, "decode_graph_off": 0, "capture": ["[2027-01-01 00:46:25] Capture target decode CUDA graph begin. backend=full, num_tokens_per_req=1, bs=[1, 2, 4, 8], avail mem=12.84 GB", "[2027-01-01 00:46:27] Capture target decode CUDA graph end. elapsed=2.05 s, mem usage=1.39 GB, avail mem=11.45 GB."]}
+- 只改设置：{"what": "日志", "graph_on": 19, "decode_graph_off": 0, "capture": ["[2027-01-01 00:47:42] Capture target decode CUDA graph begin. backend=full, num_tokens_per_req=1, bs=[1, 2, 4, 8], avail mem=12.84 GB", "[2027-01-01 00:47:44] Capture target decode CUDA graph end. elapsed=2.01 s, mem usage=1.46 GB, avail mem=11.38 GB."]}
+- 原样（再测）：{"what": "日志", "graph_on": 19, "decode_graph_off": 0, "capture": ["[2027-01-01 00:49:09] Capture target decode CUDA graph begin. backend=full, num_tokens_per_req=1, bs=[1, 2, 4, 8], avail mem=12.84 GB", "[2027-01-01 00:49:11] Capture target decode CUDA graph end. elapsed=2.02 s, mem usage=0.28 GB, avail mem=12.56 GB."]}

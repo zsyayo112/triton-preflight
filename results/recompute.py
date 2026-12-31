@@ -235,11 +235,13 @@ say("启动 / 成功 / 被拒绝", (len(seen2), sum(r["started"] for r in seen2.
 say("能否启动与预测一致；共享内存用量与预测相同", (sum((said[k]["shared"] <= said[k]["limit"]) == r["started"] for k, r in seen2.items()), sum(said[k]["shared"] == r["need"] for k, r in seen2.items())), (72, 72))
 say("用量恰好等于上限且成功启动的；被拒绝的启动最少超出的字节数", (sum(r["started"] and r["need"] == r["card"]["limit"] for r in seen2.values()), min(r["need"] - r["card"]["limit"] for r in seen2.values() if not r["started"])), (18, 32768))
 
-print("九、只改一个编译提示（matrix_instr_nonkdim 从 16 改为 32），默认注意力内核，真实 W7900，Triton 3.6.0，每种形状 15 轮")
-for (cell_, want) in (((32, 8, 128, 32768, 64), (10.6, 128, 0)), ((32, 8, 128, 32768, 256), (25.0, 128, 0)), ((24, 4, 256, 32768, 64), (7.5, 256, 0))):
-    r = next(r for r in lines("matrix-hint-20261231/w7900-timing.jsonl") if tuple(r["cell"]) == cell_); a = {k: mid(v["raw"]) for k, v in r["arms"].items()}; w = {x["nonkdim"]: x["wmma"] for x in r["asm"]}
-    say("%d/%d 头、头维 %d，历史 %d，新 token %d：耗时变为几倍；矩阵指令条数，修改前、修改后" % cell_, (round(a["默认 nonkdim=32"] / a["默认"], 1), w[16], w[32]), want)
-say("数值误差与默认内核之比，三种形状中的最大值", round(max(r["arms"]["默认 nonkdim=32"]["rmse_x"] for r in lines("matrix-hint-20261231/w7900-timing.jsonl")), 2), 1.0)
+print("九、只改一个编译提示（matrix_instr_nonkdim 从 16 改为 32），默认注意力内核，真实 W7900，Triton 3.6.0，两次开机各用一张显卡，每种形状每次 15 轮")
+HINT = [{tuple(r["cell"]): r for r in lines(f)} for f in ("matrix-hint-20261231/w7900-timing.jsonl", "boot3-more-20261231/matrix-hint/w7900-timing.jsonl")]
+for (cell_, want) in (((32, 8, 128, 32768, 64), (10.6, 10.5, 128, 0)), ((32, 8, 128, 32768, 256), (25.0, 25.3, 128, 0)), ((24, 4, 256, 32768, 64), (7.5, 7.5, 256, 0))):
+    two = [{k: mid(v["raw"]) for k, v in h[cell_]["arms"].items()} for h in HINT]; w = {x["nonkdim"]: x["wmma"] for h in HINT for x in h[cell_]["asm"]}
+    say("%d/%d 头、头维 %d，历史 %d，新 token %d：耗时变为几倍，第 1 次、第 3 次开机；矩阵指令条数，修改前、修改后" % cell_, (*(round(a["默认 nonkdim=32"] / a["默认"], 1) for a in two), w[16], w[32]), want)
+say("数值误差与默认内核之比，两次开机、三种形状中的最大值", round(max(r["arms"]["默认 nonkdim=32"]["rmse_x"] for h in HINT for r in h.values()), 2), 1.0)
+say("默认内核自己与自己比，两次开机、三种形状中最多相差百分之几", round(max(abs(mid(r["arms"]["默认再来"]["raw"]) / mid(r["arms"]["默认"]["raw"]) - 1) for h in HINT for r in h.values()) * 100, 1), 0.9)
 
 print("十、kernels/ 的数值正确性检查与离线预检")
 SP = os.path.join(HERE, "speed"); of_ = lambda f: [json.loads(l) for l in open(os.path.join(SP, f), encoding="utf-8")]

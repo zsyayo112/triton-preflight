@@ -1,0 +1,2 @@
+[sglang.srt.plugins]
+linear_switch = linear_switch:install

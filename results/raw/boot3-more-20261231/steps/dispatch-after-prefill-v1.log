@@ -1,0 +1,2 @@
+起服务：-m sglang.launch_server --model-path Qwen3-8B --host 127.0.0.1 --port 30037 --max-total-tokens 44768 --mem-fraction-static 0.9 --attention-backend triton --disable-prefill-cuda-graph --disable-decode-cuda-graph --max-running-requests 8
+服务起来了，用了 71 秒；垫过的权重 144 份
