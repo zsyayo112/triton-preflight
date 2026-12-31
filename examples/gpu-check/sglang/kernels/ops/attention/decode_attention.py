@@ -2303,6 +2303,6 @@ def _decode_lean_attention_fwd(
         xcd_programs=xcd_programs,
         Lk=Lk,
         Lv=Lv,
-        num_warps=8 if _is_rdna() else 4,
+        num_warps=4,
         num_stages=2,
     )
