@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.venv/
+tritons/
+.pytest_cache/
+*.log.tmp

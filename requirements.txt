@@ -1,0 +1,12 @@
+# 只用 CPU 查算子时要的几个小包（配 CPU 版 torch 和不带依赖的 sglang）。
+# 查注意力、解码、矩阵乘够用；查 MoE 或者跑 SGLang 自带的全部测试，要装全套 SGLang。
+numpy
+tqdm
+pybase64
+requests
+aiohttp
+msgspec
+meteorjson
+packaging
+psutil
+pyzmq

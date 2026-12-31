@@ -1,0 +1,14 @@
+name: 显卡兼容性检查
+on:
+  pull_request: {paths: ["examples/gpu-check/**", "preflight/**", "ci/**", "action.yml"]}
+  push: {branches: [main], paths: ["examples/gpu-check/**", "preflight/**", "ci/**", "action.yml"]}
+  workflow_dispatch:
+permissions: {contents: read, pull-requests: write}
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ./
+        with: {tests: "case:lean:int64", overlay: examples/gpu-check}
