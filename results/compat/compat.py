@@ -240,7 +240,7 @@ def tables(data, new, cross, ahead):
     return T, [k for k in union if k[1] is None]
 
 
-def claims(data, cross, got):
+def claims(data, cross, got, ahead=()):
     """本页和仓库主说明中引用的数：(说的是什么, 原句, 记录中的数, 在不在本页)。原句中的 □ 是一个数"""
     x = {(t, c["gpu"]): c for t, (_, _, total) in data.items() for c in total}; served = lambda t, *gs: [x[t, g]["bad_served"] if (t, g) in x else None for g in gs]; rdna = ("gfx1100", "gfx1151", "gfx1201")
     only950 = sum(len(v) for k, v in failing(data[PUBLIC][1]) if k[1] == API) if PUBLIC in data else None; real = sum(c[2] for c in cross if "实机，SGLang 自带测试" in c[0])
@@ -255,7 +255,11 @@ def claims(data, cross, got):
             ("编译超时后重新编译的", "用满时限的启动共有 □ 次，放宽时限重新编译，□ 次得到结论；其余 □ 次使用", [len(slow), sum(bool(r.get("again")) for r in slow), sum(r["verdict"] == NONE for r in slow)]),
             ("停用 Lean 之后所用的两个内核，五种芯片共截取几次、失败几次", "`_fwd_kernel_stage2`，五种芯片共截取到 □ 次启动，失败 □ 次", [sum(count(k, *q) for k in ("_fwd_grouped_kernel_stage1", "_fwd_kernel_stage2")) for q in (("launches",), ("memory", "compile"))]),
             ("改用 bf16 之后所用的内核，五种芯片共截取几次、失败几次", "`set_mla_kv_buffer_kernel`，五种芯片共截取到 □ 次启动，失败 □ 次", [count("set_mla_kv_buffer_kernel", "launches"), count("set_mla_kv_buffer_kernel", "memory", "compile")])]
-    home = [("主说明，官方镜像，四种芯片各有几个", "在 MI300X、W7900、Strix Halo 和 RX 9070 XT 上分别有 □、□、□ 和 □ 个启动失败", served(IMAGE, "gfx942", *rdna)),
+    part = {g: round(100 * both / len(got[PUBLIC][g][0])) for g, _, _, _, _, _, _, both, *_ in ahead if g in rdna}; share = [part.get("gfx1201"), part.get("gfx1100") if part.get("gfx1100") == part.get("gfx1151") else None]
+    now = {g: (n, sorted(k for k, _ in lost)) for g, _, _, n, _, _, lost, *_ in ahead if g in rdna}; two = ["_lean_attention_decode_kernel", "bmm_kernel_persistent"]; same = lambda i: next(iter({str(v[i]) for v in now.values()}), None) if len(now) == 3 and len({str(v[i]) for v in now.values()}) == 1 else None
+    page += [("公开发布的 3.9.0，三种 RDNA 芯片各剩几个", "三种 RDNA 芯片上启动失败的内核都只剩 □ 个，均为共享内存超限", [2 if same(1) == str(two) else same(1)]), ("公开发布的 3.9.0，三种 RDNA 芯片运行的测试文件", "三种 RDNA 芯片运行了同一组共 □ 个测试文件", [same(0)]),
+             ("公开发布的 3.9.0，三种 RDNA 芯片各覆盖 3.6.0 扫描中几成的启动", "只覆盖 3.6.0 扫描中约 □% 的启动，另外两种芯片约为 □%", share)]
+    home = [("主说明，公开发布的 3.9.0，两种没有官方镜像的芯片各剩几个", "改用公开发布的 3.9.0 后各剩 □ 个", [2 if same(1) == str(two) else same(1)]), ("主说明，官方镜像，四种芯片各有几个", "在 MI300X、W7900、Strix Halo 和 RX 9070 XT 上分别有 □、□、□ 和 □ 个启动失败", served(IMAGE, "gfx942", *rdna)),
             ("主说明，3.6.0，五种芯片各有几个", "RX 9070 XT）上分别有 □、□、□、□ 和 □ 个启动失败", served(PUBLIC, "gfx942", "gfx950", *rdna)),
             ("主说明，与 W7900 实机核对的启动数", "自带测试中两边相同的 □ 次启动结论全部一致", [f"{real:,}"])]
     on942 = [k for k, r in body.items() if any((r["cells"].get("gfx942") or {}).get(q) for q in ("memory", "compile")) and serves(k, r["module"], "gfx942")]
@@ -269,9 +273,9 @@ def claims(data, cross, got):
 def pattern(q): return re.compile(r"\s*".join(r"(\d[\d,]*)" if c == "□" else re.escape(c) for c in q if c != " "))  # 不管空格
 
 
-def says(text, data, cross, got):
+def says(text, data, cross, got, ahead):
     """正文中的数，逐句与记录核对。返回对不上的"""
-    todo, out = claims(data, cross, got); main = os.path.join(HERE, "..", "..", "README.md"); main = open(main, encoding="utf-8").read() if os.path.exists(main) else None
+    todo, out = claims(data, cross, got, ahead); main = os.path.join(HERE, "..", "..", "README.md"); main = open(main, encoding="utf-8").read() if os.path.exists(main) else None
     for n, q, want, here in todo:
         if not here and main is None: continue
         m = pattern(q).search(text if here else main)
@@ -297,7 +301,7 @@ def main():
         if json.load(open(os.path.join(HERE, "compat.json"), encoding="utf-8")) != json.loads(json.dumps(out)): wrong.append("compat.json 与记录不一致")
     else:
         open(page, "w", encoding="utf-8").write(made); json.dump(out, open(os.path.join(HERE, "compat.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-    wrong += says(made, data, cross, got) + [f"{g}，{t}：有 {len(down)} 次由能启动变为失败，例如 {down[0]}；第 5 节写的是 0 次" for g, _, t, *_, down, _ in ahead if down]
+    wrong += says(made, data, cross, got, ahead) + [f"{g}，{t}：有 {len(down)} 次由能启动变为失败，例如 {down[0]}；第 5 节写的是 0 次" for g, _, t, *_, down, _ in ahead if down]
     wrong += [f"{SCANS[t][0]}：只有 {len(got.get(t, {}))} 种芯片的记录" for t in SCANS if len(got.get(t, {})) != len(CHIPS)] + [f"没有整理原因：{k[0]}" for k in todo] + [f"{n}：{len(d)} 次结论不一致" for n, *_, d in cross if d]
     if short: wrong.append(f"换版本重新编译的记录缺 {short} 次，或者没有结论")
     for t, (_, _, total) in data.items():

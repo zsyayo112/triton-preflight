@@ -38975,6 +38975,36 @@
    "became_candidates": 12
   },
   {
+   "gpu": "gfx1100",
+   "triton": "3.9.0",
+   "files": 262,
+   "launches": 3495,
+   "unknown": 0,
+   "bad_kernels": [
+    "_lean_attention_decode_kernel",
+    "bmm_kernel_persistent"
+   ],
+   "same_launch": 3438,
+   "fixed": 138,
+   "broken": [],
+   "became_candidates": 0
+  },
+  {
+   "gpu": "gfx1151",
+   "triton": "3.9.0",
+   "files": 262,
+   "launches": 3494,
+   "unknown": 0,
+   "bad_kernels": [
+    "_lean_attention_decode_kernel",
+    "bmm_kernel_persistent"
+   ],
+   "same_launch": 3437,
+   "fixed": 138,
+   "broken": [],
+   "became_candidates": 0
+  },
+  {
    "gpu": "gfx1201",
    "triton": "3.9.0",
    "files": 262,
